@@ -5,7 +5,7 @@ updated: 2026-05-14
 
 # Codex Video Generation — Multi-Lens Verdict
 
-Researcher: Codex Video. Source: David Ondrej, "Codex can now make videos… it's insane" (2026-05-09 YouTube). See `Sources/Codex can now make videos… it's insane.md`.
+Researcher: Codex Video. Source: David Ondrej, "Codex can [[now]] make videos… it's insane" (2026-05-09 YouTube). See `Sources/Codex can now make videos… it's insane.md`.
 
 ## 1. What is actually being described
 

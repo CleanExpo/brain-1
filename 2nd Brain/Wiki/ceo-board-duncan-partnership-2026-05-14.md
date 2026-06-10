@@ -17,11 +17,11 @@ updated: 2026-05-14
 
 **Revenue Officer.** Pure equity is wrong here. Duncan is bringing distribution, not capital. A hybrid is the right shape: small minority equity (10–15%) in the combined NewCo for genuine alignment, plus a tapered revenue share on Duncan-sourced accounts (20% net rev, sunset over 5 years to 5% in years 6+). Equity vests over 36 months on distribution KPIs — referred-broker activations, accountant signups, $ARR sourced. The revenue share is the engine; the equity is the handcuff. Avoid 50/50 — it kills the cap table and blocks any future raise. Phill retains majority and operational control; Duncan retains genuine upside without veto rights on the operating company.
 
-**Product Strategist.** Whatever structure you pick, lock it to KPIs that survive contact with reality. Equity vesting on "founder duties" is unenforceable; vest it against unambiguous numbers — number of brokers onboarded, number of accountants who pay, $ARR sourced through Duncan's pipeline. If Duncan delivers, he earns; if he doesn't, equity reverts to treasury.
+**Product Strategist.** Whatever structure you pick, lock it to KPIs that survive contact with reality. Equity vesting on "[[founder]] duties" is unenforceable; vest it against unambiguous numbers — number of brokers onboarded, number of accountants who pay, $ARR sourced through Duncan's pipeline. If Duncan delivers, he earns; if he doesn't, equity reverts to treasury.
 
 ## Q2 — Legal structure
 
-**Technical Architect.** Use Unite-Group Nexus Pty Ltd as the parent. Spin a single NewCo — "Lodgey Group Pty Ltd" or similar — that holds both products as internal brands. Two-cos doubles the admin (two ASIC filings, two BAS, two PI insurances) for zero benefit while the products share 70% of their data model and 100% of their platform layer. The shared `packages/ato-integration/` lives at NewCo level under a perpetual royalty-free licence back to Unite-Group Nexus for use across the wider portfolio (RestoreAssist, CCW, DR, NRPG). Duncan holds his minority directly in NewCo with a single-class ordinary share structure (no preferred, no options pool yet — keep it simple). Phill remains 85% / Duncan 15% pre-vest. Board: 2 Phill seats, 1 Duncan seat, deadlock-broken by Phill (majority controls).
+**Technical Architect.** Use Unite-Group Nexus Pty Ltd as the parent. Spin a single NewCo — "Lodgey Group Pty Ltd" or similar — that holds both products as internal brands. Two-cos doubles the admin (two ASIC filings, two BAS, two PI insurances) for zero benefit while the products share 70% of their data model and 100% of their platform layer. The shared `packages/ato-integration/` lives at NewCo level under a perpetual royalty-free licence back to Unite-Group Nexus for use across the wider portfolio (RestoreAssist, [[ccw]], DR, NRPG). Duncan holds his minority directly in NewCo with a single-class ordinary share structure (no preferred, no options pool yet — keep it simple). Phill remains 85% / Duncan 15% pre-vest. Board: 2 Phill seats, 1 Duncan seat, deadlock-broken by Phill (majority controls).
 
 ## Q3 — IP allocation
 
@@ -40,7 +40,7 @@ updated: 2026-05-14
 1. **Pricing** — Replace milestone fees with a smaller "build co-investment" from Duncan (his contribution = distribution + domain expertise + a $25–50k cash co-investment that gives him skin-in-the-game and funds platform infra for 6 months). No more milestone-fee schedule.
 2. **IP transfer** — Delete "IP transfers per milestone." Replace with the IP allocation in Q3.
 3. **Termination** — Add founders' lock-in (24 months) and good-leaver / bad-leaver provisions. Termination for cause forfeits unvested equity; termination without cause accelerates 12 months of vesting.
-4. **Buyout** — Add a put/call at fair-market-value (independent valuation) after year 3, with right-of-first-refusal to the other founder.
+4. **Buyout** — Add a put/call at fair-market-value (independent valuation) after year 3, with right-of-first-refusal to the other [[founder]].
 5. **Non-compete** — 24 months post-exit within AU mortgage-broker + accountant SaaS. Reasonable and enforceable in QLD.
 6. **Reporting** — Monthly P&L + KPI dashboard, quarterly board meeting, annual strategy offsite.
 
@@ -88,9 +88,9 @@ updated: 2026-05-14
 
 ## Q9 — The Custom Oracle (the unsaid question)
 
-**Custom Oracle.** The question Phill hasn't asked: **what happens to Duncan's equity and revenue share if Phill is the one who exits — through illness, sale of Unite-Group Nexus, or a strategic acquisition of Lodgey Group?** The current line of thinking is all about Duncan-exit scenarios. But if Phill sells the parent in 2027 to an acquirer who wants 100% of Lodgey, Duncan has drag-along/tag-along rights questions that need answering NOW.
+**Custom Oracle.** The question Phill hasn't asked: **what happens to Duncan's equity and revenue share if Phill is the one who exits — through illness, sale of Unite-Group Nexus, or a strategic acquisition of Lodgey Group?** The current line of thinking is all about Duncan-exit scenarios. But if Phill sells the parent in 2027 to an acquirer who wants 100% of Lodgey, Duncan has drag-along/tag-along rights questions that need answering [[now]].
 
-Solve it in the shareholders' agreement: (a) **drag-along** — Phill can drag Duncan into a sale above an agreed valuation threshold (e.g. $20M); (b) **tag-along** — Duncan can tag onto any Phill transfer at the same per-share price; (c) **key-person insurance** — both founders insured for $2M each, with the proceeds funding a buyout of the affected founder's stake by the survivor at FMV; (d) **change-of-control acceleration** — Duncan's unvested equity accelerates 24 months on a Phill-side exit, protecting him from being squeezed out by a new owner. Get these clauses in the term sheet, not the SHA — that signals seriousness and prevents a 2027 dispute.
+Solve it in the shareholders' agreement: (a) **drag-along** — Phill can drag Duncan into a sale above an agreed valuation threshold (e.g. $20M); (b) **tag-along** — Duncan can tag onto any Phill transfer at the same per-share price; (c) **key-person insurance** — both founders insured for $2M each, with the proceeds funding a buyout of the affected [[founder]]'s stake by the survivor at FMV; (d) **change-of-control acceleration** — Duncan's unvested equity accelerates 24 months on a Phill-side exit, protecting him from being squeezed out by a new owner. Get these clauses in the term sheet, not the SHA — that signals seriousness and prevents a 2027 dispute.
 
 ---
 

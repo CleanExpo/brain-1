@@ -3,9 +3,9 @@ type: wiki
 updated: 2026-05-14
 ---
 
-# CCW-CRM Review — Market Strategist — 2026-05-14
+# [[ccw]]-CRM Review — Market Strategist — 2026-05-14
 
-Reviewer: Market Strategist persona ([[pi-ceo-architecture]] Board). Source audit: [[ccw-crm-discovery-audit-2026-05-14]]. Scope: CCW-CRM is a white-label ERP/CRM for Toby Carstairs at [[ccw]] — not a multi-tenant acquisition product. The public surface exists to (a) give Toby's team and sub-users a credible front door, (b) accept new staff sign-ups into the workspace, (c) hold contact / demo intake for inbound inquiries. Conversion strategy is read through that lens.
+Reviewer: Market Strategist persona ([[pi-ceo-architecture]] Board). Source audit: [[ccw-crm-discovery-audit-2026-05-14]]. Scope: [[ccw]]-CRM is a white-label ERP/CRM for Toby Carstairs at [[ccw]] — not a multi-tenant acquisition product. The public surface exists to (a) give Toby's team and sub-users a credible front door, (b) accept new staff sign-ups into the workspace, (c) hold contact / demo intake for inbound inquiries. Conversion strategy is read through that lens.
 
 ## 1. Public-facing surface audit
 
@@ -30,7 +30,7 @@ The audit counted 91 of 223 API routes without auth gates. Most are correct (aut
 
 The audit flagged the following routes as "no auth gate found, likely unintentional". From a market-conversion standpoint these are not conversion surfaces but they are **brand-damage vectors** — anyone discovering them can scrape competitive intel:
 
-- `api/ccw/products` — proxies a Shopify product feed; **public CCW catalog data exposed** without rate limit. SEO risk if Google indexes it as duplicate of `ccwonline.com.au` Shopify catalog.
+- `api/ccw/products` — proxies a Shopify product feed; **public [[ccw]] catalog data exposed** without rate limit. SEO risk if Google indexes it as duplicate of `ccwonline.com.au` Shopify catalog.
 - `api/ccw/summary` — business summary.
 - `api/dashboard/metrics-stream` — Edge SSE stream of dashboard metrics (no auth).
 - `api/inventory-stream` — Edge SSE stream of inventory state (no auth).
@@ -84,15 +84,15 @@ The intended path (per homepage CTAs): visit `/` → click "Start with your team
 
 **What's broken**
 
-1. **The hero primary CTA copy lies.** Button text: "Start with your team". Destination: `/login`. A first-time visitor who is NOT yet a CCW staffer hits a login screen and bounces. The correct destination for "start" is `/register`, OR the copy should be "Sign in to continue" + a secondary "New here? Create your workspace" link to `/register`. This is the single biggest activation killer on the page.
-2. **Open registration on a single-tenant white-label CRM.** `api/auth/register/route.ts:34` — first-ever signup becomes `owner`; every subsequent signup becomes `admin`. There is no email-domain restriction, no invite-only gate, no workspace selector. Any visitor who finds `/register` and submits an email+password gets `admin` on CCW's production data. This is both a security gap AND an activation problem — Toby's actual staff will be onboarded by him, not by self-serve registration. The register button should likely be removed from the public header, or registration should be invite-only via `/team/invite`.
+1. **The hero primary CTA copy lies.** Button text: "Start with your team". Destination: `/login`. A first-time visitor who is NOT yet a [[ccw]] staffer hits a login screen and bounces. The correct destination for "start" is `/register`, OR the copy should be "Sign in to continue" + a secondary "New here? Create your workspace" link to `/register`. This is the single biggest activation killer on the page.
+2. **Open registration on a single-tenant white-label CRM.** `api/auth/register/route.ts:34` — first-ever signup becomes `owner`; every subsequent signup becomes `admin`. There is no email-domain restriction, no invite-only gate, no workspace selector. Any visitor who finds `/register` and submits an email+password gets `admin` on [[ccw]]'s production data. This is both a security gap AND an activation problem — Toby's actual staff will be onboarded by him, not by self-serve registration. The register button should likely be removed from the public header, or registration should be invite-only via `/team/invite`.
 3. **No demo / contact-to-sales surface.** The Prisma schema has `DemoRequest` + `ContactSubmission` tables. The API has `POST /api/demo-requests` and `POST /api/contact-submissions` accepting anonymous submissions. **Neither has a frontend form.** `/contact` is a `mailto:` link (broken — wrong domain — see Section 5 U-2). The full demo-intake → SubmissionNote → sales-followup loop exists in the DB but has zero entry point on the website.
 4. **Time-to-aha is undefined.** A new authed user lands on `/dashboard`. There is no onboarding wizard wired into the post-register redirect path — `/onboarding` exists as a page but `register/route.ts` redirects to `/dashboard` directly. So the first thing a brand-new owner sees is an empty CRM with no customers, no products, no quotes. No "Hello! Let's import your first 10 products" prompt. The autosave/draft-restore feature was just ripped out (audit Section 9 — 6+ form sweep). Combined: a new user sees an empty product table with no guidance.
 5. **Login → dashboard hard-reload.** `window.location.replace('/dashboard')` post-login (vs a soft `router.push`) was a deliberate fix to force middleware re-check of the new session cookie. It's the right call for correctness but adds ~600ms of perceived latency vs the alternative. Acceptable but worth noting.
 
 **What's missing**
 
-- No social proof on the login surface (the testimonials are buried at section 6 of the homepage; new visitors who click "Log in" from the header never see them).
+- No social proof on the login surface (the testimonials are buried at section 6 of the homepage; new visitors who click "[[log]] in" from the header never see them).
 - No SSO / Google sign-in. For a B2B distributor's staff, Microsoft 365 or Google Workspace SSO would cut friction dramatically.
 - No "magic link" passwordless option — only email+password.
 - No mobile-app deep-link or PWA install prompt despite `manifest.json` being present.
@@ -123,10 +123,10 @@ But none of these are conversion events — they're transaction events that happ
 
 | # | Title | Why | Effort |
 |---|---|---|---|
-| **U-1** | **Close open self-serve registration; replace with invite-only** | `api/auth/register/route.ts:34` lets any visitor become `admin`. For a single-tenant white-label CRM holding Toby's customer + financial data, this is a critical commercial leak (competitors can sign in and see CCW workflows) and a security risk. Wire `/register` behind a team-invite token (`api/team/invite` already exists) and remove the "Sign up" button from `MarketingHeader`. Keep registration only for invite-token URLs. | S |
+| **U-1** | **Close open self-serve registration; replace with invite-only** | `api/auth/register/route.ts:34` lets any visitor become `admin`. For a single-tenant white-label CRM holding Toby's customer + financial data, this is a critical commercial leak (competitors can sign in and see [[ccw]] workflows) and a security risk. Wire `/register` behind a team-invite token (`api/team/invite` already exists) and remove the "Sign up" button from `MarketingHeader`. Keep registration only for invite-token URLs. | S |
 | **U-2** | **Rewrite `src/app/sitemap.ts` + add `src/app/robots.ts`** | Current sitemap lists 5 non-existent routes (`/service`, `/walk-in`, `/internet`, `/phone`, `/faq`) and zero real ones. Replace with the 7 actual marketing routes (`/`, `/product`, `/features`, `/how-it-works`, `/pricing`, `/contact`, `/privacy`, `/terms`). Add `robots.ts` that disallows `/dashboard/*`, `/api/*`, `/portal/*`, `/supplier/*`, `/demo`, `/demo-live`, `/playground`, `/design-system`. Highest SEO leverage per engineering hour in the entire codebase. While here: resolve the 3-way domain/email identity drift — site is `ccwonline.com.au`, contact page mailtos `sales@ccwequipment.com.au`, JSON-LD says `sales@ccwonline.com.au`. Pick one and ripgrep-replace. | S |
 | **U-3** | **Wire the homepage hero CTA + add a contact form on `/contact`** | "Start with your team" → `/login` is a copy-destination mismatch; change either the copy ("Sign in to continue") or the destination (`/register`-via-invite per U-1, or a new `/contact` form). On `/contact`: replace the broken mailto with a real form that POSTs to `/api/contact-submissions` (the API + Prisma table already exist; only the form is missing). Bonus: add a second form variant POSTing to `/api/demo-requests` for inbound "book a walkthrough" leads. Both feed `SubmissionNote` for sales follow-up — the entire backend is already there. | S |
-| **U-4** | **Install one analytics tool + wire trackTelemetry to fire** | Pick one (PostHog self-hosted is the cleanest for B2B funnels and respects Phill's no-ad-spend rule — free tier covers CCW's volume). Add a script to `layout.tsx`, wire `trackTelemetry` to also forward to PostHog (so the existing typed event allowlist becomes the conversion event schema), and instrument 5 critical events: `landing_view`, `cta_click_hero`, `register_submit`, `login_submit`, `contact_form_submit`. Without this, every other optimisation in this list is unmeasurable. | M |
+| **U-4** | **Install one analytics tool + wire trackTelemetry to fire** | Pick one (PostHog self-hosted is the cleanest for B2B funnels and respects Phill's no-ad-spend rule — free tier covers [[ccw]]'s volume). Add a script to `layout.tsx`, wire `trackTelemetry` to also forward to PostHog (so the existing typed event allowlist becomes the conversion event schema), and instrument 5 critical events: `landing_view`, `cta_click_hero`, `register_submit`, `login_submit`, `contact_form_submit`. Without this, every other optimisation in this list is unmeasurable. | M |
 | **U-5** | **Emit `FAQPage` JSON-LD on `/` (and per-marketing-page where Q&A exists)** | `LandingFaq` has 6 well-formed Q&A pairs that map cleanly to the schema.org FAQPage spec. Emitting the structured data unlocks Google FAQ rich results — free organic traffic uplift without writing more content. Use the existing `<JsonLd>` component pattern from `layout.tsx`. Same lift applies to `/pricing` (likely Q&A about packaging) and `/how-it-works` (rollout phase Q&A). Compounds with U-2 once Google can re-crawl the new sitemap. | S |
 
 (Effort: S = ≤1 day, M = 2–4 days)
@@ -147,7 +147,7 @@ But none of these are conversion events — they're transaction events that happ
 
 ---
 
-Recommendation to Phill: queue U-1 + U-2 + U-3 as the next CCW-CRM PR — all three are <1 engineer-day total, all three close known-customer credibility gaps (broken mailto, open admin signup, missing sitemap), and U-4 (PostHog wiring) makes everything else measurable. Skip ad spend, skip Slack per [[feedback-no-slack]], do not propose a generic acquisition funnel — the conversion goal for CCW-CRM is **Toby's staff can sign in cleanly, his prospects can reach him through the contact form, and Google can find his marketing pages**. Nothing more.
+Recommendation to Phill: queue U-1 + U-2 + U-3 as the next [[ccw]]-CRM PR — all three are <1 engineer-day total, all three close known-customer credibility gaps (broken mailto, open admin signup, missing sitemap), and U-4 (PostHog wiring) makes everything else measurable. Skip ad spend, skip Slack per [[feedback-no-slack]], do not propose a generic acquisition funnel — the conversion goal for [[ccw]]-CRM is **Toby's staff can sign in cleanly, his prospects can reach him through the contact form, and Google can find his marketing pages**. Nothing more.
 
 ## Cross-refs
 

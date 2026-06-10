@@ -1,6 +1,6 @@
 # Proposal — Dimitri ITR Platform
 
-**From:** Phill McGurk — Unite-Group / Synthex
+**From:** Phill McGurk — Unite-Group / [[synthex]]
 **To:** Duncan Perkins — Home Loan Essentials
 **Date:** 13 May 2026
 **Subject:** The ITR app — what I'd build, what it costs, what we're locking in
@@ -65,7 +65,7 @@ My read: **Otto** for universality if you want to grow beyond Aus eventually, **
 
 ## The build approach
 
-Small team, weekly cadence, evidence over claims. No giant Gantt nobody reads — just rolling 2-week sprints with a written status note Friday afternoons so you always know where we are. You log into the Unite-Group CRM portal any time to see the live status, deliverables, and what's coming next.
+Small team, weekly cadence, evidence over claims. No giant Gantt nobody reads — just rolling 2-week sprints with a written status note Friday afternoons so you always know where we are. You [[log]] into the Unite-Group CRM portal any time to see the live status, deliverables, and what's coming next.
 
 You'll have direct line to me throughout — you talk to Phill, not an account manager.
 
@@ -81,7 +81,7 @@ These are realistic windows, not hard deadlines. Quality over rushing — we shi
 | 3–4 | DIMITRI build — interview UI, the MyGov OAuth connection once ATO approves, D13 flow, TFN custody layer |
 | 5–6 | Tax-agent handoff to XPM, NOAH post-lodgement flow, Stripe fee gate, encrypted ZIP envelope |
 | 7–8 | The embed button, first approved-partner pilot (Sams Home Loans if you want them in the test) |
-| 9–12 | Production hardening, additional tax-agent partners, marketing engine via Synthex |
+| 9–12 | Production hardening, additional tax-agent partners, marketing engine via [[synthex]] |
 
 Working MVP target lands somewhere in the Month 4–5 window. Production launch around Month 8–10. We adjust as the ATO partner timeline becomes clearer — that's the only piece outside our control.
 
@@ -101,9 +101,9 @@ Working MVP target lands somewhere in the Month 4–5 window. Production launch 
 
 - All engineering — me, hands-on
 - Full agent team running daily on the build (PM, architect, privacy/compliance, data, AI agent engineer, AppSec, tax SME, brand/UX, QA)
-- Unite-Group CRM client portal — you log in and see live status, deliverables, weekly written reports
-- Synthex marketing engine — launch content, broker outreach assets, partner pitch decks when you're ready to recruit partners
-- Direct founder access — phone, email, message, whatever's fastest
+- Unite-Group CRM client portal — you [[log]] in and see live status, deliverables, weekly written reports
+- [[synthex]] marketing engine — launch content, broker outreach assets, partner pitch decks when you're ready to recruit partners
+- Direct [[founder]] access — phone, email, message, whatever's fastest
 - Hosting and AI execution costs (Claude API, Supabase Sydney, Vercel) within reasonable usage. True-up only if third-party spend goes over $1,000/month, which it shouldn't.
 
 **Not included:**
@@ -111,7 +111,7 @@ Working MVP target lands somewhere in the Month 4–5 window. Production launch 
 - ATO partner-program enrolment fees (if any — that's between you and the ATO)
 - XPM API costs (paid directly to Xero)
 - Stripe processing fees (paid directly to Stripe)
-- Paid advertising — we go organic. Synthex creates content, not paid campaigns.
+- Paid advertising — we go organic. [[synthex]] creates content, not paid campaigns.
 - Optional external TPB-registered legal review if you want a second set of eyes on the TASA copy.
 
 **IP ownership:** 100% yours. Every line of code, every agent, every design asset — yours. No platform-rent trap, no lock-in.
@@ -131,7 +131,7 @@ A fair side-by-side. Lumine's team has real depth and the AiDA roadmap is real. 
 | **Platform you depend on** | None — your code, your hosting, your call | Lumine's AiDA (you tenant on it) | Lumine's AiDA backend | None (build everything) |
 | **IP ownership** | 100% yours | Agents yours, AiDA Lumine's | Agents yours, AiDA Lumine's | 100% yours |
 | **Roadmap control** | Yours | Lumine Labs governs (their words) | Lumine Labs governs | Yours |
-| **Marketing / launch help** | Synthex engine included | Not included | Not specified | Not included |
+| **Marketing / launch help** | [[synthex]] engine included | Not included | Not specified | Not included |
 
 The honest tell from Lumine's own pack: their fastest option is "ready July 2026" and the platform is "in active refinement" (their words). My version: working app by Month 4–5, every line of code in your name, every roadmap call yours.
 
@@ -145,7 +145,7 @@ Mate, this is the first app. Whether it's Otto or Sorted or something else, what
 
 Best outcome from where I sit: we ship the ITR app well, you start seeing what it does for your conversion rate and your tax-agent partner pipeline, and we line up Project 2 (DIY Home Loans, or whichever idea you want to take next). Over the next 12–24 months I'd like to be the person you ship apps with — and at some point on the road, if both of us are getting good value out of it, we have a conversation about a more structured partnership on these ventures. Today is not the time for that conversation, but I want it on the table so you know where my head is.
 
-For now: the ITR app, signed retainer, 12 months, and we ship.
+For [[now]]: the ITR app, signed retainer, 12 months, and we ship.
 
 ---
 
@@ -159,5 +159,5 @@ For now: the ITR app, signed retainer, 12 months, and we ship.
 
 — Phill
 
-Phill McGurk · Founder · Unite-Group / Synthex
+Phill McGurk · [[founder]] · Unite-Group / [[synthex]]
 contact@unite-group.in · +61 …

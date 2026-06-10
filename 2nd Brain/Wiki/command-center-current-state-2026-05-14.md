@@ -29,7 +29,7 @@ Brutal diagnostic of the surface served at `/en/empire` (the live Empire Command
 - `src/components/empire/SystemHealthTile.tsx` (363 L) — 6 sub-tile grid (Database / API / Integrations / Businesses / Pi-CEO Scanner / Deploys). Each tile = coloured dot + summary string. Hits `/api/empire/system-health`.
 - `src/components/empire/SourceMatrixGrid.tsx` (649 L) — 6 brands × 5 sources = 30 status dots in a table. Click a cell → side drawer with details + remediation mailto. Hits `/api/empire/source-matrix`.
 - `src/components/empire/BusinessLogo.tsx` (100 L) — real PNG/SVG logos from `/public/logos/` with geometric mark fallback (`SynthexMark` etc. from `src/components/ui/marks.tsx`).
-- `src/components/empire/EmpireSidebar.tsx` (239 L) — 240 px sidebar. Brand wordmark, Command Center + CCW Portal nav, Intelligence section (Wiki / Sources / Activity / Developers / Health / SEO Reports), Portfolio list with 6 brands + per-brand SEO sub-link, Clients section.
+- `src/components/empire/EmpireSidebar.tsx` (239 L) — 240 px sidebar. Brand wordmark, Command Center + [[ccw]] Portal nav, Intelligence section (Wiki / Sources / Activity / Developers / Health / SEO Reports), Portfolio list with 6 brands + per-brand SEO sub-link, Clients section.
 
 **Live but used elsewhere on sub-routes:**
 - `ActivitySparkline.tsx` (54 L), `BranchTicketMatrix.tsx` (106 L), `DeveloperCard.tsx` (172 L), `IntegrationMatrix.tsx` (157 L), `StaleBranchAlert.tsx` (85 L) — all driven by `/empire/developers` and `/empire/integrations`, **not** the Command Center home.
@@ -75,7 +75,7 @@ The 2 tiles also fetch their own data:
 - **Typography:** `system-ui, sans-serif` for body (`page.tsx:615`); `var(--font-mono)` for every number, label, ticker. Section titles are 11 px mono uppercase with 0.08em tracking — **dense ops register, but no visual hierarchy beyond size**.
 - **Motion:** Single CSS `pulse-dot` animation (the green ● in the header at `page.tsx:633`), `empire-fade-in` 300 ms on each PriorityCard (`page.tsx:253`), Shimmer skeletons. No framer-motion, no entrance choreography, no scroll-driven anything. The 916-line legacy `CeoDashboard.tsx` had framer-motion + animated SVG ring; the live page **stripped all of it**.
 - **Iconography:** Compliance is mixed. Sidebar uses custom `marks.tsx` (`CommandCenterMark, ClientsMark, ActivityMark` etc.) — Option B compliant. **But** the live home page itself uses raw emoji glyphs (`⚠` at `page.tsx:447, 508`, `→` arrows at `page.tsx:907`, `×` close at `page.tsx:257`, `▲` at `StaleBranchAlert.tsx:67`) instead of marks. Legacy `CeoDashboard.tsx` + `TelegramFeed.tsx` still import Lucide — banned by [[feedback-design-preferences]].
-- **Imagery:** Real brand logos (Synthex, RestoreAssist, CCW, NRPG, CARSI, DR) load from `/public/logos/`. BusinessLogo falls back to geometric `marks.tsx` glyphs when image missing. **Good.**
+- **Imagery:** Real brand logos ([[synthex]], RestoreAssist, [[ccw]], NRPG, [[carsi]], DR) load from `/public/logos/`. BusinessLogo falls back to geometric `marks.tsx` glyphs when image missing. **Good.**
 - **Density:** Honest dense ops feel — 13 px row text, 10–11 px mono labels. No "spacious marketing whitespace". This is the strongest thing the surface has going for it.
 
 ## Strengths
@@ -124,7 +124,7 @@ Top → bottom on `/empire`:
 - Deal pipeline (Duncan + Toby + future clients) — no surface.
 - An "approve" affordance on owner-action items (every priority is a passive Linear link).
 - A clock + AEST timestamp anchor (the only time-related signal is "computed Ns ago" on the tile headers).
-- "What is Margot working on right now?" — agent currently has no visible representation on the home.
+- "What is Margot working on right [[now]]?" — agent currently has no visible representation on the home.
 - 7-day / 30-day trendlines (the `/api/pi-ceo/history` endpoint returns up to 100 health snapshots — never charted).
 
 ## Specific gaps vs an ops-grade Command Center

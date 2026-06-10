@@ -3,6 +3,7 @@ title: "Your Coding Agent Should Do AI System Engineering — Ben Burtenshaw, Hu
 source: "https://www.youtube.com/watch?v=JomVvNDjGb8&t=604s"
 author:
   - "[[AI Engineer]]"
+channel: "AI Engineer"
 published: 2026-05-21
 created: 2026-05-22
 description: "An agent written RMSNorm kernel hit 1.88x speedups on H100s. A finetuned Qwen3 0.6B hit 35% on LiveCodeBench. Neither result required a systems engineer. Just coding agents with the right skills loade"

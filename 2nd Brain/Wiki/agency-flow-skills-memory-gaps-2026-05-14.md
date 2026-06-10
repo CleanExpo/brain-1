@@ -100,7 +100,7 @@ Phill's existing `user_` / `project_` / `feedback_` / `reference_` cover reactiv
 - **Examples:** `playbook_client_onboarding_7stage.md`, `playbook_weekly_proof_video.md`
 
 ### `decision_` — durable strategic calls with rationale
-- **Captures:** Calls Phill (or Board) made with a "why now / why this / what changes if wrong" trail
+- **Captures:** Calls Phill (or Board) made with a "why [[now]] / why this / what changes if wrong" trail
 - **READ when:** considering revisiting a previously-decided question
 - **WRITE when:** Phill or `ceo-board` issues a verdict that future sessions might second-guess
 - **Examples:** `decision_recall_ai_over_otter_2026-05-14.md`, `decision_stripe_over_xero_billing.md`
@@ -145,7 +145,7 @@ These three chain together — SOW signed → Stripe deposit link sent → depos
 ## 4. Skip list
 
 - **`magic-link-approval` skill** — Already LIVE per-project code in unite-group; abstracting it as a global skill is premature until 2+ projects share it.
-- **`qbr-deck` / renewal skill** — First renewal isn't until ~Q3 (CCW + Duncan both fresh); writing it now is speculative per [[simplicity-first]].
+- **`qbr-deck` / renewal skill** — First renewal isn't until ~Q3 ([[ccw]] + Duncan both fresh); writing it [[now]] is speculative per [[simplicity-first]].
 - **`abr-lookup` standalone skill** — Just a function inside `sow-draft`; doesn't justify its own skill.
 - **`lead-triage` skill** — Telegram plugin already routes; adding NLP classification is solving a problem Phill doesn't have yet (low inbound volume).
 - **`recall-meeting-capture` ahead of Duncan kickoff** — Recall.ai costs ~$0.30/hr but adds an external dependency; defer until first Duncan call is scheduled (post 26 May). Listed as Top-5 because it'll be needed soon, but not in Top-3 this-week wins.

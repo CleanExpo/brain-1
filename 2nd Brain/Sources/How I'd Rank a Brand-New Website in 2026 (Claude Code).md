@@ -3,6 +3,7 @@ title: "How I'd Rank a Brand-New Website in 2026 (Claude Code)"
 source: "https://www.youtube.com/watch?v=mXqh-cUIft8"
 author:
   - "[[Nico | AI Ranking]]"
+channel: "Nico | AI Ranking"
 published: 2026-05-19
 created: 2026-05-21
 description: "Write Content AI Search Will Love https://clicktrack.nico-510.workers.dev/freeI built and launched a brand new website from scratch and got it ranking in Google, organically in Bing, and cited by th"

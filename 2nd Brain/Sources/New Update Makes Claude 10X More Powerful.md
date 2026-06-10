@@ -3,6 +3,7 @@ title: "New Update Makes Claude 10X More Powerful"
 source: "https://www.youtube.com/watch?v=OL4StWObVfM"
 author:
   - "[[Julian Goldie SEO]]"
+channel: "Julian Goldie SEO"
 published: 2026-05-19
 created: 2026-05-19
 description: "Get the Claude Masterclass 👉 https://www.skool.com/ai-profit-lab-7462/aboutWant to make money and save time with AI? Join here: https://www.skool.com/ai-profit-lab-7462/aboutVideo notes + links t"

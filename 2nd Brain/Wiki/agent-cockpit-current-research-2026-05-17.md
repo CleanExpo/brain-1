@@ -20,7 +20,7 @@ Recommended build path:
 4. Keep Hermes for long-running goals, Kanban, cron, update scout, and governance.
 5. Keep Codex Max for architecture, final review, and high-risk code.
 6. Use Claude Max lanes for implementation sessions where already available.
-7. Use OpenRouter/Qwen for low-cost research, summaries, UI critique, and log compression.
+7. Use OpenRouter/Qwen for low-cost research, summaries, UI critique, and [[log]] compression.
 8. Use OpenAI transcription for Plaud voice intake first; evaluate Qwen or other ASR only after a current model page and cost page are verified.
 
 ## Latest verified capabilities
@@ -79,7 +79,7 @@ Verified OpenRouter source:
 
 Use in this system:
 - Cheap research workers.
-- Log compression.
+- [[log]] compression.
 - UI/UX critique.
 - First-pass summaries before Codex Max or Claude Max review.
 
@@ -99,7 +99,7 @@ Use in this system:
 - Plaud NotePin S recordings become transcripts.
 - Margot turns transcripts into structured briefs.
 - Unite-Group CRM receives the task record first.
-- Synthex receives the work only if the classifier says it is marketing/campaign work.
+- [[synthex]] receives the work only if the classifier says it is marketing/campaign work.
 
 Cost note:
 - Voice intake is not the expensive part. Even one hour of transcription is low single-digit dollars depending on model choice.
@@ -160,7 +160,7 @@ Implementation implications:
 - Cockpit sessions should start with a repo map, current git state, recent commits, and the relevant Wiki pages.
 - Stop-session reflection should propose instruction or skill updates, but never silently mutate governance.
 - Large repo work needs symbol-aware navigation where available; `rg` remains the fallback.
-- Goal-driven execution is now a first-class cockpit control: each task needs a completion condition, checks, and close-loop evidence.
+- Goal-driven execution is [[now]] a first-class cockpit control: each task needs a completion condition, checks, and close-loop evidence.
 - Voice/phone intake belongs in the same evidence trail as Plaud and Telegram, not in a separate assistant silo.
 
 Approval gates:

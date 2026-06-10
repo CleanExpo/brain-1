@@ -3,7 +3,7 @@ title: "restoreassist Tech Stack"
 source: "https://github.com/CleanExpo/RestoreAssist"
 repo: "CleanExpo/RestoreAssist"
 file_type: "tech-stack"
-captured: "2026-05-21"
+captured: "2026-06-10"
 tags:
   - clippings
   - github
@@ -25,9 +25,12 @@ tags:
   "type": "module",
   "pnpm": {
     "overrides": {
-      "dompurify": "^3.4.4",
+      "dompurify": "^3.4.5",
       "loader-utils": "^2.0.4",
       "tar": "^7.5.13",
+      "tmp": ">=0.2.6",
+      "ws": ">=8.20.1",
+      "qs": ">=6.15.2",
       "effect": ">=3.20.0",
       "defu": ">=6.1.5",
       "nodemailer": ">=8.0.5",
@@ -35,6 +38,7 @@ tags:
       "uuid": ">=11.1.1",
       "ip-address": ">=10.1.1",
       "brace-expansion": ">=2.0.3",
+      "minimatch@3.1.5>brace-expansion": "1.1.12",
       "minimatch": ">=9.0.5",
       "@tootallnate/once": ">=3.0.1",
       "fast-xml-builder": ">=1.1.7",
@@ -52,11 +56,14 @@ tags:
   },
   "scripts": {
     "postinstall": "prisma generate",
-    "build": "sh scripts/build.sh",
+    "build": "NODE_OPTIONS=\"--max-old-space-size=8192\" sh scripts/build.sh",
+    "validate:next-build-no-db": "sh scripts/validate-next-build-no-db.sh",
     "dev": "next dev",
     "start": "next start",
     "lint": "eslint .",
-    "type-check": "tsc --noEmit",
+    "type-check": "NODE_OPTIONS=\"--max-old-space-size=8192\" tsc --noEmit",
+    "audit:ai": "tsx scripts/audit-ai-call-sites.ts --gate",
+    "security:scan": "node scripts/security/route-safety-scan.mjs",
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate deploy",
     "db:studio": "prisma studio",
@@ -67,7 +74,10 @@ tags:
     "test:smoke": "playwright test --grep @smoke",
     "test:smoke:ci": "playwright test --grep @smoke --reporter=line",
     "test:smoke:prod": "CI=true PLAYWRIGHT_BASE_URL=https://restoreassist.app playwright test --grep @smoke --reporter=line",
-    "test:smoke:sandbox": "CI=true PLAYWRIGHT_BASE_URL=https://restoreassist-sandbox.vercel.app playwright test --grep @smoke --reporter=line"
+    "test:smoke:sandbox": "CI=true PLAYWRIGHT_BASE_URL=https://restoreassist-sandbox.vercel.app playwright test --grep @smoke --reporter=line",
+    "render:tutorials": "tsx remotion/render-all.ts",
+    "studio": "npx remotion studio",
+    "preview:tutorials": "npx remotion preview"
   },
   "dependencies": {
     "@ai-sdk/anthropic": "^3.0.78",
@@ -84,14 +94,4 @@ tags:
     "@capacitor/filesystem": "^8.1.2",
     "@capacitor/geolocation": "^8.2.0",
     "@capacitor/haptics": "^8.0.2",
-    "@capacitor/ios": "^8.3.4",
-    "@capacitor/local-notifications": "^8.2.0",
-    "@capacitor/network": "^8.0.1",
-    "@capacitor/push-notifications": "^8.1.1",
-    "@capacitor/share": "^8.0.1",
-    "@capacitor/splash-screen": "^8.0.1",
-    "@capacitor/status-bar": "^8.0.2",
-    "@capgo/capacitor-social-login": "^8.3.22",
-    "@google/genai": "^2.4.0",
-    "@google/generative-ai": "^0.24.1",
 ```

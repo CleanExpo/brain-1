@@ -24,13 +24,13 @@ This page is the **single durable playbook** Pi-CEO uses for any new paying clie
 | 6 — Approval cycles | Swarm captures | Signed approvals per milestone | Magic-link portal (sha256 hash) |
 | 7 — Renewal / Expand | Phill QBR | Month-3 NPS ≥ 9 | QBR deck + expansion SOW |
 
-**Founder bottleneck audit:** Stages 1, 2, 3 require Phill (trust is sold by a human in 2026). Stages 4, 5, 6, 7-drafting are **100% agentic** — if Phill is doing anything other than reviewing in those stages, autonomy is broken.
+**[[founder]] bottleneck audit:** Stages 1, 2, 3 require Phill (trust is sold by a human in 2026). Stages 4, 5, 6, 7-drafting are **100% agentic** — if Phill is doing anything other than reviewing in those stages, autonomy is broken.
 
 ## The 5 "wow vs my last agency" Duncan moments (Margot)
 
 1. **Hour-1 portal** — Within 60 min of signature, Duncan has a live URL with Linear board, Supabase staging, and a Loom intro from "Margot".
 2. **The unprompted Loom** — Friday opens with a 4-min walkthrough of the week's build, before he asks.
-3. **Decision log he didn't write** — Every Otto design decision auto-logged with alternatives + his recorded approval clip.
+3. **Decision [[log]] he didn't write** — Every Otto design decision auto-logged with alternatives + his recorded approval clip.
 4. **The mid-week save** — Day 9 agent detects + fixes Duncan's webhook before he notices.
 5. **Numbers, not vibes** — Month-1 review opens with `47 tickets closed · 3.2-day cycle · 99.4% CI green · $X saved`.
 
@@ -147,7 +147,7 @@ Later: Invoice #2 (Build), Invoice #3 (Launch)
 | **Sorted** | 🔴 DEAD | sorted.org.nz — 25-year NZ government finance/mortgage brand. Airtasker holds .com.au defensively. |
 | **Tick** | 🔴 DEAD | Generali's Tick Travel Insurance sits in Class 36 (financial services) where Duncan must file. |
 
-**Day-2 portal brand vote is now a 2-candidate vote: Lodgey vs BeauHQ.**
+**Day-2 portal brand vote is [[now]] a 2-candidate vote: Lodgey vs BeauHQ.**
 **Next gate:** before any design or domain spend, commission a paid TM-attorney ATMOSS knockout search on Lodgey in Classes 9/35/36/42 (~A$450).
 
 ## Risks (cross-Board)
@@ -172,4 +172,4 @@ Later: Invoice #2 (Build), Invoice #3 (Launch)
 
 ## Cross-refs
 
-[[autonomous-build-log-2026-05-14]] · [[project-contextbot-platform]] · [[bulcs-holdings]] (Ivi, separate client) · [[ccw]] · [[master-plan-2b-by-2028-v3]] · [[design-preferences]]
+[[autonomous-build-[[log]]-2026-05-14]] · [[project-contextbot-platform]] · [[bulcs-holdings]] (Ivi, separate client) · [[ccw]] · [[master-plan-2b-by-2028-v3]] · [[design-preferences]]

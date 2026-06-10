@@ -5,7 +5,7 @@ updated: 2026-05-21
 
 # Gemini API Platform Notes
 
-Purpose: capture the new Google Gemini API Source notes for future Synthex, Unite-Group, and Pi-CEO model-routing work.
+Purpose: capture the new Google Gemini API Source notes for future [[synthex]], Unite-Group, and Pi-CEO model-routing work.
 
 ## Current API Shape
 
@@ -30,7 +30,7 @@ The newer Interactions API is the strategic agentic direction. It is designed fo
 - Google GenAI SDK support for Interactions starts at Python `google-genai` 1.55.0 and JavaScript `@google/genai` 1.33.0.
 - Google publishes a Gemini Docs MCP at `https://gemini-api-docs-mcp.dev`; use it as a docs-grounding source before building Gemini integrations.
 - Google publishes Gemini API skills for general API development, Live API work, and Interactions API work. Treat these as project-local tools only after compatibility and repo policy are checked.
-- Gemini managed agents can mount `AGENTS.md`, skills, and workspace files into an Antigravity runtime; this is useful research signal but not yet a replacement for the existing Codex/Hermes/Synthex runtime.
+- Gemini managed agents can mount `AGENTS.md`, skills, and workspace files into an Antigravity runtime; this is useful research signal but not yet a replacement for the existing Codex/Hermes/[[synthex]] runtime.
 - Model notes captured on 2026-05-21 list Gemini 3.5 Flash as stable and Gemini 3.1 Pro / Gemini 3 Flash / Nano Banana variants as preview surfaces. Preview models require explicit sandbox gating.
 
 ## Fit

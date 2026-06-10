@@ -3,6 +3,7 @@ title: "Claude Code is 1000x better when you use this tool"
 source: "https://www.youtube.com/watch?v=VQPWyS2KGt0"
 author:
   - "[[Alex Finn]]"
+channel: "Alex Finn"
 published: 2026-05-18
 created: 2026-05-19
 description: "Here is the one tool you need to make Claude Code so much more powerful. You are going to love this workflow2nd Youtube Channel:  https://youtube.com/@AlexFinnLabsOfficialFULL Claude Code bootcamp"

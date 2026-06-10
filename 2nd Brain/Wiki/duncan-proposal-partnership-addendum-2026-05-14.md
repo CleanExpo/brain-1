@@ -17,7 +17,7 @@ Duncan,
 
 The SOW you're signing on Monday covers what we agreed: I build the Dimitri ITR Platform, you pay the milestones, your team gets a working product in ~86 days. That's Phase A. Straight-up software engineering for hire. No surprises.
 
-This letter is about **Phase B** — what happens once the platform is live, has paying users, and has proved out the thesis. Phase B isn't binding yet and we don't need to sign anything for it now. But I want you to see where I think this is heading so when the time comes, the conversation is the second one, not the first one.
+This letter is about **Phase B** — what happens once the platform is live, has paying users, and has proved out the thesis. Phase B isn't binding yet and we don't need to sign anything for it [[now]]. But I want you to see where I think this is heading so when the time comes, the conversation is the second one, not the first one.
 
 ## The bigger picture
 
@@ -25,7 +25,7 @@ Two products, one shared engine.
 
 **Lodgey** (or BeauHQ — your vote decides on Day 2) is the mortgage-broker product the SOW covers. ITR drafting, income verification, AFSL-compliant lender submission. Your broker network is the demand side; my build team plus the Pi-CEO swarm is the supply side. Phase A delivers this.
 
-**ATO-APP** is something I already have in production — a forensic-accounting and audit-risk platform for accountants and SMBs they advise. Thirty-plus tables live in Supabase. MYOB connectors, FBT, CGT, jurisdictional tax engines. It's been a solo project until now.
+**ATO-APP** is something I already have in production — a forensic-accounting and audit-risk platform for accountants and SMBs they advise. Thirty-plus tables live in Supabase. MYOB connectors, FBT, CGT, jurisdictional tax engines. It's been a solo project until [[now]].
 
 Brokers and accountants refer to each other constantly. Every broker in your network already has an accountant on the other side of the desk. Lodgey gives us the broker channel; ATO-APP gives us the accountant channel. The cross-sell graph between them is the most valuable thing in Australian SMB software, and we'd both have a seat at it.
 
@@ -53,9 +53,9 @@ When the platform is **live with paying users + early revenue**, here's the fram
 - Change-of-control acceleration on the unvested equity (you don't get stuck if there's a sale)
 - Good-leaver / bad-leaver standard clauses
 
-**ATIA is carved out.** The Australian Trade Industry Association moat I'm building stays 100% with me. Your equity is in Lodgey Group, not in ATIA. But as a founder in Lodgey Group, you sit on the inside of the distribution network ATIA generates as it grows — members flow to products, products generate proof, proof grows membership. The compounding is what makes Phase B worth doing as partners rather than as an ongoing service contract.
+**ATIA is carved out.** The Australian Trade Industry Association moat I'm building stays 100% with me. Your equity is in Lodgey Group, not in ATIA. But as a [[founder]] in Lodgey Group, you sit on the inside of the distribution network ATIA generates as it grows — members flow to products, products generate proof, proof grows membership. The compounding is what makes Phase B worth doing as partners rather than as an ongoing service contract.
 
-## What this means for Phase A (right now)
+## What this means for Phase A (right [[now]])
 
 Phase A is unchanged. You pay the milestone fees in the SOW. I build the platform. We deliver inside 86 days. Standard service engagement.
 
@@ -64,7 +64,7 @@ This letter creates **no current obligation on either side**. It exists so when 
 ## What I need from you this week
 
 1. **Read this letter once with your lawyer** — get a second opinion on the framework. Not for sign-off; for sanity-check.
-2. **Tell me if anything in the structure feels structurally wrong** — better to know now than mid-build.
+2. **Tell me if anything in the structure feels structurally wrong** — better to know [[now]] than mid-build.
 3. **Sign the SOW (Phase A)** — that's the only thing you actually need to commit to this month.
 4. **Confirm you're comfortable with the ATO-APP licensing concept** — that's the one piece of Phase B that touches Phase A (the shared platform layer I start building during the build engagement).
 5. **Pick Lodgey or BeauHQ** when the brand-mark vote opens on Day 2.

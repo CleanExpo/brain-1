@@ -24,7 +24,7 @@ Infrastructure tier = the three internal systems that underpin the $2B thesis: P
 
 **Autonomy trigger live.** Linear-to-Claude-Code pipeline activated with `DRY_RUN=false`, 15-min launchd cron. Pi-CEO is already claiming and executing tickets without human initiation.
 
-**HITL loop with reaction polling.** CoS human-in-the-loop wired with emoji-reaction approval gate. Autonomy is gated, not unchecked — which is exactly what enterprise security frameworks (CSA Agentic Trust Framework, NIST AI RMF) now mandate.
+**HITL loop with reaction polling.** CoS human-in-the-loop wired with emoji-reaction approval gate. Autonomy is gated, not unchecked — which is exactly what enterprise security frameworks (CSA Agentic Trust Framework, NIST AI RMF) [[now]] mandate.
 
 **Hermes as edge node.** Local Mac mini gateway for cron, MCP routing, and Telegram delivery gives the swarm a persistent, low-latency local compute layer that doesn't incur cloud round-trip costs for every agent call.
 
@@ -38,7 +38,7 @@ Infrastructure tier = the three internal systems that underpin the $2B thesis: P
 
 **No agent identity management.** Agents operate without cryptographically verified non-human identities (NHIs). In 2026, NHIs in enterprise environments already outnumber human identities 40:1 to 100:1. Pi-Dev-Ops has no agent identity registry, no capability attestation, and no tamper-evident audit [[log]] per agent action. This is the single largest security gap.
 
-**No structured observability layer.** Telegram is the primary alert channel; there is no centralised observability dashboard tracking hallucination rate, policy violations, escalation frequency, or audit trail completeness. These are the metrics security frameworks now require for production autonomous systems.
+**No structured observability layer.** Telegram is the primary alert channel; there is no centralised observability dashboard tracking hallucination rate, policy violations, escalation frequency, or audit trail completeness. These are the metrics security frameworks [[now]] require for production autonomous systems.
 
 **No error propagation containment.** In multi-agent systems, errors cascade. There is currently no formal circuit-breaker pattern — if an agent produces a bad output that feeds into a downstream agent, the failure mode is undefined.
 
@@ -52,7 +52,7 @@ Infrastructure tier = the three internal systems that underpin the $2B thesis: P
 
 **Claude 5 "Mythos" release (September 2026 target).** Infinite context, advanced multi-agent coordination, higher code taste. Pi-Dev-Ops is positioned to be first-mover on Mythos capabilities for autonomous engineering because the TAO architecture is already in place.
 
-**MCP Registry now has 97 official servers.** Tier-2 servers (Context7, Serena, Netdata, DBHub) are immediately addable to the swarm to give agents real-time code context, semantic code retrieval, infrastructure monitoring, and token-efficient database access. These are free or low-cost upgrades.
+**MCP Registry [[now]] has 97 official servers.** Tier-2 servers (Context7, Serena, Netdata, DBHub) are immediately addable to the swarm to give agents real-time code context, semantic code retrieval, infrastructure monitoring, and token-efficient database access. These are free or low-cost upgrades.
 
 **Agent-to-Agent (A2A) coordination standard emerging.** The 2026 trend is A2A interoperability. Pi-Dev-Ops can adopt A2A to make swarm agents composable with external tools and services — turning the swarm into a platform, not just an internal tool.
 
@@ -156,7 +156,7 @@ Infrastructure tier = the three internal systems that underpin the $2B thesis: P
 
 **[[ccw]] as first client validation.** The $33K ARR [[ccw]] contract runs on the [[ccw]]-CRM + [[synthex]] stack. [[ccw]] has compliance obligations (GST, payroll, BAS). A working ATO integration layer would reduce [[ccw]]'s accounting overhead — a tangible ROI for client retention and upsell.
 
-**OECD CARF from 2026.** The Crypto-Asset Reporting Framework enables international tax authority data exchange. ATO data-matching is now cross-referencing income, crypto, bank, and employer data automatically. The compliance surface area is expanding, which means the integration layer has growing addressable scope.
+**OECD CARF from 2026.** The Crypto-Asset Reporting Framework enables international tax authority data exchange. ATO data-matching is [[now]] cross-referencing income, crypto, bank, and employer data automatically. The compliance surface area is expanding, which means the integration layer has growing addressable scope.
 
 ### Weaknesses
 
@@ -213,7 +213,7 @@ Error propagation in multi-agent chains is the #1 operational risk in 2026 auton
 Upgrade from HS256 symmetric signing to RS256 asymmetric. Add a role-based access control layer so portfolio apps built on the starter get RBAC without rebuilding it. This eliminates a category of vulnerability that will affect every app in the portfolio.
 
 **5. Secrets Management Integration (NodeJS-Starter)**
-Replace `.env.local` patterns with a proper secrets management integration. HashiCorp Vault (self-hosted) or AWS Secrets Manager. The template should document the pattern; downstream portfolio apps should adopt it. Normalising secrets management now prevents a class of credential-exposure incidents at scale.
+Replace `.env.local` patterns with a proper secrets management integration. HashiCorp Vault (self-hosted) or AWS Secrets Manager. The template should document the pattern; downstream portfolio apps should adopt it. Normalising secrets management [[now]] prevents a class of credential-exposure incidents at scale.
 
 ### Swarm Capability Gaps
 

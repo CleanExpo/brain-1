@@ -86,17 +86,17 @@ If adopted, three concrete steps across the Vercel portfolio:
 
 ---
 
-## 6. Shopify pattern — CCW + CARSI fit
+## 6. Shopify pattern — [[ccw]] + [[carsi]] fit
 
-**CCW (Carpet Cleaners Warehouse — Toby Carstairs).** Strong fit. CCW is a retail + services business with order intake, customer service, and supplier-pricing workflows — direct structural analogue to the source's Shopify store. Three instrumentation candidates, mapped onto the Shopify source's pattern:
+**[[ccw]] (Carpet Cleaners Warehouse — Toby Carstairs).** Strong fit. [[ccw]] is a retail + services business with order intake, customer service, and supplier-pricing workflows — direct structural analogue to the source's Shopify store. Three instrumentation candidates, mapped onto the Shopify source's pattern:
 
-- **Order intake daily sweep** — managed agent pulls last 24h of orders from CCW's commerce system (whatever Toby runs — needs verification), classifies by customer-history (new / repeat / high-LTV), drafts welcome/upsell touches, posts to a Telegram channel (NOT Slack — see `feedback_no_slack.md`) for Toby's approval. Mirrors the source's L74-84 loop exactly, with Telegram swapped for Slack.
-- **Customer-service triage** — same managed-agent skeleton, pulls support inbox (Gmail MCP via Composio, since native Gmail-in-Claude is broken per source L128), categorises by complaint type, drafts replies grounded in a CCW memory store (brand voice, returns policy, common-issue playbook). Approval-only UX.
+- **Order intake daily sweep** — managed agent pulls last 24h of orders from [[ccw]]'s commerce system (whatever Toby runs — needs verification), classifies by customer-history (new / repeat / high-LTV), drafts welcome/upsell touches, posts to a Telegram channel (NOT Slack — see `feedback_no_slack.md`) for Toby's approval. Mirrors the source's L74-84 loop exactly, with Telegram swapped for Slack.
+- **Customer-service triage** — same managed-agent skeleton, pulls support inbox (Gmail MCP via Composio, since native Gmail-in-Claude is broken per source L128), categorises by complaint type, drafts replies grounded in a [[ccw]] memory store (brand voice, returns policy, common-issue playbook). Approval-only UX.
 - **Supplier-pricing watch** — managed agent on a weekly cron scrapes supplier websites or pulls supplier-portal data, flags margin compression, posts an actionable list. Read-only scopes throughout.
 
-Note: do not initiate this during the CCW holiday window — see `project_ccw_holiday_window.md`. Toby returns 26 May 2026. Pre-build the agent + vault + memory store now; ship the pilot after the 26 May 10am kickoff call.
+Note: do not initiate this during the [[ccw]] holiday window — see `project_ccw_holiday_window.md`. Toby returns 26 May 2026. Pre-build the agent + vault + memory store [[now]]; ship the pilot after the 26 May 10am kickoff call.
 
-**CARSI (LMS).** Partial fit. The Shopify e-com loop maps weakly onto an LMS, but the operator pattern (managed agent + vault + memory store + cron + approval queue) is fully transferable to LMS-shaped operations:
+**[[carsi]] (LMS).** Partial fit. The Shopify e-com loop maps weakly onto an LMS, but the operator pattern (managed agent + vault + memory store + cron + approval queue) is fully transferable to LMS-shaped operations:
 
 - **Enrolment intake** — managed agent polls new enrolments from the LMS DB (Supabase MCP), looks up referral source, checks payment status, drafts welcome email + course-onboarding sequence, posts to Telegram for approval. Pattern: identical loop, Shopify→Supabase, returns→enrolments.
 - **WordPress-import** — managed agent watches a content folder or RSS feed, drafts standardised LMS-ready course modules from incoming WordPress posts, holds in draft until approved. Pattern transferable: scheduled trigger + content-pull + classify + draft + approval-queue.
@@ -116,11 +116,11 @@ Ranked by expected lift / time-to-implement:
 - **Time:** ~2 hours total (30 min × 4 repos, scriptable).
 - **Lift:** Closes the static-analysis blind spot the curator-security-unknown skill cannot reach (broken access control, missing rate limits, fail-open paths) on the four repos handling real customer data and billing.
 
-### #2 — Build a CCW returns/CS managed-agent pilot, ship 26 May
-- **Change:** Replicate the Shopify source's exact pattern for CCW — managed agent + vault (Shopify or CCW commerce MCP + Telegram MCP read scopes) + memory store (CCW brand voice + Toby's tone) + n8n daily cron at 08:00 AEST + Telegram approval queue.
-- **Touch:** Anthropic Console (new managed agent + vault + environment), n8n workflow, new CCW memory store seeded from `project_ccw_holiday_window.md` + CCW brand assets.
+### #2 — Build a [[ccw]] returns/CS managed-agent pilot, ship 26 May
+- **Change:** Replicate the Shopify source's exact pattern for [[ccw]] — managed agent + vault (Shopify or [[ccw]] commerce MCP + Telegram MCP read scopes) + memory store ([[ccw]] brand voice + Toby's tone) + n8n daily cron at 08:00 AEST + Telegram approval queue.
+- **Touch:** Anthropic Console (new managed agent + vault + environment), n8n workflow, new [[ccw]] memory store seeded from `project_ccw_holiday_window.md` + [[ccw]] brand assets.
 - **Time:** ~4 hours pre-build (this week), 30 min activation on 26 May.
-- **Lift:** Demonstrates concrete autonomous CS-ops value to Toby on day 1 back from holiday; positions CCW for managed-agent retainer expansion. Pattern is reusable for Duncan Perkins (Dimitri / ATO-APP) and every future Unite-Group client.
+- **Lift:** Demonstrates concrete autonomous CS-ops value to Toby on day 1 back from holiday; positions [[ccw]] for managed-agent retainer expansion. Pattern is reusable for Duncan Perkins (Dimitri / ATO-APP) and every future Unite-Group client.
 
 ### #3 — Audit Higgsfield-style "preloaded creative skills" gap in the Remotion package
 - **Change:** Not adoption of Higgsfield — instead, audit the Remotion Skills Package against Higgsfield's preloaded skills (ad-creative pack, UGC workflow, storyboard-then-animate, aspect-ratio auto-selection, credit-cost checkpoint). Identify any gaps Phill's own skills don't cover.

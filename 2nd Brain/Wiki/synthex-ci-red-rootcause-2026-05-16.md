@@ -1,6 +1,6 @@
-# Synthex CI Red-on-Main — Root Cause (2026-05-16)
+# [[synthex]] CI Red-on-Main — Root Cause (2026-05-16)
 
-> **Phase**: 1d — Synthex Finalisation Arc
+> **Phase**: 1d — [[synthex]] Finalisation Arc
 > **Diagnosis only**: NO fix pushed by this pass. Existing PR #241 already carries the fix.
 > **Status**: Main is RED on every push since 2026-05-12 (PR #231 merge).
 
@@ -63,7 +63,7 @@ npm test -- __tests__/remotion/brand-registry.test.ts
 ### Risk of merging PR #241 (primary fix)
 
 - **Regression surface**: low. Pure additive imports + removal of an `ignoreBuildErrors` escape hatch. No runtime behaviour change.
-- **Hidden risk**: removing `ignoreBuildErrors: true` will now surface any other latent TS errors at build time. PR #241 verification claims type-check exits 0 — trust but verify by watching Vercel build on first deploy after merge.
+- **Hidden risk**: removing `ignoreBuildErrors: true` will [[now]] surface any other latent TS errors at build time. PR #241 verification claims type-check exits 0 — trust but verify by watching Vercel build on first deploy after merge.
 - **Rollback path**: trivial — revert PR #241.
 
 ### Risk of secondary fix (brand-registry test)
@@ -73,28 +73,28 @@ npm test -- __tests__/remotion/brand-registry.test.ts
 
 ## Whether This Blocks Phase 3
 
-**YES** — this blocks Phase 3 (CCW productionisation).
+**YES** — this blocks Phase 3 ([[ccw]] productionisation).
 
-The Deploy workflow fails on the same `tsc --noEmit` step as CI (see run 25944578386). Until PR #241 lands, **no deploy from `main` will reach Vercel production** — the Deploy job aborts before `vercel deploy`. CCW productionisation requires a clean production rail, which doesn't exist while main is red on every push.
+The Deploy workflow fails on the same `tsc --noEmit` step as CI (see run 25944578386). Until PR #241 lands, **no deploy from `main` will reach Vercel production** — the Deploy job aborts before `vercel deploy`. [[ccw]] productionisation requires a clean production rail, which doesn't exist while main is red on every push.
 
 The brand-registry test failure is unit-only and does not block deploy (deploy doesn't run unit tests in the same job), but it does keep CI red and contributes to alarm fatigue.
 
 ## Linked Failing Run URLs
 
-- https://github.com/CleanExpo/Synthex/actions/runs/25944599697 — Dependabot protobufjs (2026-05-15)
-- https://github.com/CleanExpo/Synthex/actions/runs/25944578386 — Deploy (next 16.2.6) (2026-05-15)
-- https://github.com/CleanExpo/Synthex/actions/runs/25944578378 — CI (next 16.2.6) (2026-05-15)
-- https://github.com/CleanExpo/Synthex/actions/runs/25887881724 — CI (brand-config PR4) (2026-05-14)
-- https://github.com/CleanExpo/Synthex/actions/runs/25887881719 — Deploy (brand-config PR4) (2026-05-14)
-- https://github.com/CleanExpo/Synthex/actions/runs/25884172729 — Dependabot next (2026-05-14)
-- https://github.com/CleanExpo/Synthex/actions/runs/25883852030 — Dependabot protobufjs (2026-05-14)
-- https://github.com/CleanExpo/Synthex/actions/runs/25882586406 — Deploy (RA palette) (2026-05-14)
-- https://github.com/CleanExpo/Synthex/actions/runs/25882586356 — CI (RA palette) (2026-05-14)
-- https://github.com/CleanExpo/Synthex/actions/runs/25810273837 — Dependabot protobufjs (2026-05-13)
+- https://github.com/CleanExpo/[[synthex]]/actions/runs/25944599697 — Dependabot protobufjs (2026-05-15)
+- https://github.com/CleanExpo/[[synthex]]/actions/runs/25944578386 — Deploy (next 16.2.6) (2026-05-15)
+- https://github.com/CleanExpo/[[synthex]]/actions/runs/25944578378 — CI (next 16.2.6) (2026-05-15)
+- https://github.com/CleanExpo/[[synthex]]/actions/runs/25887881724 — CI (brand-config PR4) (2026-05-14)
+- https://github.com/CleanExpo/[[synthex]]/actions/runs/25887881719 — Deploy (brand-config PR4) (2026-05-14)
+- https://github.com/CleanExpo/[[synthex]]/actions/runs/25884172729 — Dependabot next (2026-05-14)
+- https://github.com/CleanExpo/[[synthex]]/actions/runs/25883852030 — Dependabot protobufjs (2026-05-14)
+- https://github.com/CleanExpo/[[synthex]]/actions/runs/25882586406 — Deploy (RA palette) (2026-05-14)
+- https://github.com/CleanExpo/[[synthex]]/actions/runs/25882586356 — CI (RA palette) (2026-05-14)
+- https://github.com/CleanExpo/[[synthex]]/actions/runs/25810273837 — Dependabot protobufjs (2026-05-13)
 
 ## Open PR Carrying the Fix
 
-- PR #241: https://github.com/CleanExpo/Synthex/pull/241 — `chore(hygiene): fix withRateLimit imports + remove SYN-877 typescript-skip workaround`
+- PR #241: https://github.com/CleanExpo/[[synthex]]/pull/241 — `chore(hygiene): fix withRateLimit imports + remove SYN-877 typescript-skip workaround`
 - State: OPEN, MERGEABLE, mergeStateStatus=UNSTABLE (some non-blocking checks still running)
 - Type Check: PASS (verified 2026-05-16)
 - Author: Phill (commit 9e3a6d7b, 2026-05-16 08:56 AEST)

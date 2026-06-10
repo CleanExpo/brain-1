@@ -3,6 +3,7 @@ title: "Inside Anthropic's $100 Billion Al Compute Commitment | CFO Krishna Rao"
 source: "https://www.youtube.com/watch?v=wEEZPpx8qow"
 author:
   - "[[Invest Like The Best]]"
+channel: "Invest Like The Best"
 published: 2026-05-13
 created: 2026-05-14
 description: "In this episode of Invest Like The Best, Patrick O'Shaughnessy sits down with Anthropic CFO Krishna Rao for a fascinating look inside one of the fastest-growing AI companies in the world. Krishna reve"

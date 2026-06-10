@@ -3,7 +3,7 @@
 **Issued:** 2026-05-14
 **For:** External designer (visual identity v1)
 **Status:** Initial — pending naming-conflict resolution (see "Naming risk" below)
-**Owner:** Phill McGurk, Founder
+**Owner:** Phill McGurk, [[founder]]
 
 ---
 
@@ -108,7 +108,7 @@ ATIA is a trade body run **for** tradies. The visual identity must read instantl
 2. **Housing Industry Association (HIA)** — hia.com.au — strong red, decades-old equity; study how the acronym carries.
 3. **Restoration Industry Association (US)** — restorationindustry.org — the US sister body; useful for cert-seal language.
 4. **CORE Restoration (US)** — gowithcore.com — the covert template Phill is modelling DR on; study tone, photography, member-first narrative.
-5. **Carpet Cleaners Warehouse (CCW)** — existing logo — first paying client; ATIA must feel like it could endorse CCW without either brand swallowing the other.
+5. **Carpet Cleaners Warehouse ([[ccw]])** — existing logo — first paying client; ATIA must feel like it could endorse [[ccw]] without either brand swallowing the other.
 
 ## 8. Anti-references — do NOT look like
 
@@ -135,7 +135,7 @@ ATIA is a trade body run **for** tradies. The visual identity must read instantl
 | Phase | Duration | Deliverable |
 |---|---|---|
 | Round 1 — exploration | 2 weeks | 3 directions × wordmark + colour + cert seal |
-| Decision gate | 3 days | Founder selects 1 direction |
+| Decision gate | 3 days | [[founder]] selects 1 direction |
 | Round 2 — refinement | 2 weeks | Full system: wordmark, monogram, 6 sub-body lockups, cert seal, member badge (digital + physical), 1 hero composition |
 | Ship | **Q3 2026 start — 1 July 2026** | Full identity v1 — production-ready files (SVG, PNG, PDF, single-colour variants) + 1-page usage guide |
 

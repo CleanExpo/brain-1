@@ -3,15 +3,15 @@ type: wiki
 updated: 2026-05-13
 ---
 
-# Synthex Evidence Brief — for the grounded Board re-run (2026-05-13)
+# [[synthex]] Evidence Brief — for the grounded Board re-run (2026-05-13)
 
 > Forensic, read-only audit. Every load-bearing claim cites file + line range. No inference — gaps surfaced as `TODO[follow-up-task]:`. Companion to yesterday's `agency-mavericks-research-2026-05-13.md` and `synthex-agency-mavericks-strategy-2026-05-13.md`.
 
 ---
 
-## 1. Synthex completion state — what does "90% complete" mean in code?
+## 1. [[synthex]] completion state — what does "90% complete" mean in code?
 
-**Phill's claim (ground truth):** Synthex is ~90% complete; final pass = finish + validate + connect.
+**Phill's claim (ground truth):** [[synthex]] is ~90% complete; final pass = finish + validate + connect.
 
 **Code evidence:**
 
@@ -26,32 +26,32 @@ updated: 2026-05-13
   - Sentiment analysis pipeline
 
   These four lines are the closest thing to a documented "10% gap". PROGRESS.md was last touched 2026-02-16 — it is stale and trails CHANGELOG by ~10 versions.
-- **Surface footprint:** `app/api/` contains **141 route directories** (verified by `ls | wc -l`); `app/api/cron/` contains **34 cron route directories** — `CHANGELOG.md:39` says "CRON_SECRET enforced on all 21 cron routes" so cron count grew between v11.1 and now. 64-plus top-level page directories under `app/` (e.g. `agencies`, `dashboard`, `bayesian`, `onboarding`, `brand-iq`, `brand-voice`, `brand-dna`, `command-centre`, `autopilot`, `autonomous`).
+- **Surface footprint:** `app/api/` contains **141 route directories** (verified by `ls | wc -l`); `app/api/cron/` contains **34 cron route directories** — `CHANGELOG.md:39` says "CRON_SECRET enforced on all 21 cron routes" so cron count grew between v11.1 and [[now]]. 64-plus top-level page directories under `app/` (e.g. `agencies`, `dashboard`, `bayesian`, `onboarding`, `brand-iq`, `brand-voice`, `brand-dna`, `command-centre`, `autopilot`, `autonomous`).
 - **Prisma model count:** `CONSTITUTION.md:30` says **"91 Prisma models"**; README boasts **"67 models"** (`README.md:97`); changelog v1.0 says **"132 Prisma tables"** (`CHANGELOG.md:285`). Three different numbers — TODO below.
 
-**Net read:** Synthex is *post-MVP, post-launch, post-v11.1 SWARM audit*. The "90% complete" framing reads as **"foundation done; the four PROGRESS.md unticked items are the visible 10%"** — but PROGRESS.md is two months stale and contradicts CHANGELOG.
+**Net read:** [[synthex]] is *post-MVP, post-launch, post-v11.1 SWARM audit*. The "90% complete" framing reads as **"foundation done; the four PROGRESS.md unticked items are the visible 10%"** — but PROGRESS.md is two months stale and contradicts CHANGELOG.
 
 `TODO[verify-version-truth]`: reconcile `package.json:3` (`2.0.1`), `CHANGELOG.md:9` (`v11.1`), and `PROGRESS.md` (stuck at 2026-02-16). Until done, the Board has no canonical "version" to anchor on.
 
-`TODO[verify-completion]`: get a written list from the founder of what they consider the missing 10% — is it the four PROGRESS.md items, the GHL-feature-parity table in `synthex-agency-mavericks-strategy-2026-05-13.md:64-74` (Reputation/GBP, mobile app, phone/SMS), or "funnel finalisation + production readiness" mentioned in Phill's clarifications?
+`TODO[verify-completion]`: get a written list from the [[founder]] of what they consider the missing 10% — is it the four PROGRESS.md items, the GHL-feature-parity table in `synthex-agency-mavericks-strategy-2026-05-13.md:64-74` (Reputation/GBP, mobile app, phone/SMS), or "funnel finalisation + production readiness" mentioned in Phill's clarifications?
 
 ---
 
-## 2. Architectural separation: Synthex (marketing) vs Unite-Group (CRM/dashboard)
+## 2. Architectural separation: [[synthex]] (marketing) vs Unite-Group (CRM/dashboard)
 
-**Phill's clarification #3:** Unite-Group = CRM and client dashboard layer. Synthex = marketing intelligence/funnel/brand/automation/execution layer behind it.
+**Phill's clarification #3:** Unite-Group = CRM and client dashboard layer. [[synthex]] = marketing intelligence/funnel/brand/automation/execution layer behind it.
 
 **Code evidence:**
 
-- **Synthex repo identity** (`Synthex/CONSTITUTION.md:6-10`): "Project: Synthex — AI-powered marketing automation platform | URL: synthex.social | Stack: Next.js 15 / TS 5 / Prisma 6 / Supabase / Vercel / Node 22".
+- **[[synthex]] repo identity** (`Synthex/CONSTITUTION.md:6-10`): "Project: [[synthex]] — AI-powered marketing automation platform | URL: [[synthex]].social | Stack: Next.js 15 / TS 5 / Prisma 6 / Supabase / Vercel / Node 22".
 - **Unite-Group repo:** separate Next.js project at `/Users/phill-mac/pi-seo-workspace/unite-group/`. Has its own `package.json`, Supabase, Vercel deploy at `unite-group.in`. `unite-group/src/components/empire/` contains the dashboard surface: `ActivitySparkline.tsx`, `BranchTicketMatrix.tsx`, `BusinessLogo.tsx`, `DeveloperCard.tsx`, `EmpireSidebar.tsx`, `IntegrationMatrix.tsx`, `StaleBranchAlert.tsx`.
-- **Cross-link surface in Synthex:** `Synthex/app/api/cron/unite-hub-revenue/route.ts` exists — Synthex pushes revenue data into Unite-Hub on a cron. (Path verified; route content not read.)
-- **Synthex feature scope (verified from `Synthex/app/api/` listing):** `brand-dna/`, `brand-iq/`, `brand-profile/`, `brand-voice/`, `brand/` (with sub: calendar, consistency, dna, generate, identity, kg-check, mentions, profile, wikidata), `brand-generator/`, `autopilot/`, `autonomous/`, `ai-content/`, `personas/`, `psychology/`, `prompts/`, `journey/`, `monthly-story/`, `effect-report/`, `eeat/`, `citation/`, `authority/`, `awards/`, `pr/`, `predict/`, `forecast/`, `experiments/`, `geo/`, `seo/`, `backlinks/`, `directories/`, `local/`, `google-business/`, `loyalty/`, `affiliates/`, `gamification/`, plus all 34 cron jobs. **This is exactly the "marketing intelligence/funnel/brand/automation" stack Phill described — at scale.**
-- **No CRM-style entity in Synthex routes:** verified by absence in `app/api/` listing — no `/leads/` deals/pipeline/opportunities/companies/contacts in the CRM sense. Synthex `clients/` exists (`app/api/clients/`) but is agency-portal-style not CRM.
+- **Cross-link surface in [[synthex]]:** `Synthex/app/api/cron/unite-hub-revenue/route.ts` exists — [[synthex]] pushes revenue data into Unite-Hub on a cron. (Path verified; route content not read.)
+- **[[synthex]] feature scope (verified from `Synthex/app/api/` listing):** `brand-dna/`, `brand-iq/`, `brand-profile/`, `brand-voice/`, `brand/` (with sub: calendar, consistency, dna, generate, identity, kg-check, mentions, profile, wikidata), `brand-generator/`, `autopilot/`, `autonomous/`, `ai-content/`, `personas/`, `psychology/`, `prompts/`, `journey/`, `monthly-story/`, `effect-report/`, `eeat/`, `citation/`, `authority/`, `awards/`, `pr/`, `predict/`, `forecast/`, `experiments/`, `geo/`, `seo/`, `backlinks/`, `directories/`, `local/`, `google-business/`, `loyalty/`, `affiliates/`, `gamification/`, plus all 34 cron jobs. **This is exactly the "marketing intelligence/funnel/brand/automation" stack Phill described — at scale.**
+- **No CRM-style entity in [[synthex]] routes:** verified by absence in `app/api/` listing — no `/leads/` deals/pipeline/opportunities/companies/contacts in the CRM sense. [[synthex]] `clients/` exists (`app/api/clients/`) but is agency-portal-style not CRM.
 
-**Net read:** The split Phill described **already exists in code**, mostly. Synthex is the marketing/intelligence stack; Unite-Group hosts the dashboard + CRM surfaces (empire view, integration mesh, dev activity). One real seam: `Synthex/app/api/cron/unite-hub-revenue/route.ts` (Synthex→Unite-Hub push).
+**Net read:** The split Phill described **already exists in code**, mostly. [[synthex]] is the marketing/intelligence stack; Unite-Group hosts the dashboard + CRM surfaces (empire view, integration mesh, dev activity). One real seam: `Synthex/app/api/cron/unite-hub-revenue/route.ts` ([[synthex]]→Unite-Hub push).
 
-`TODO[verify-api-surface]`: enumerate every cross-system call (Synthex calls Unite-Group? Unite-Group reads Synthex DB? Shared Supabase?). Currently undocumented in either CLAUDE.md.
+`TODO[verify-api-surface]`: enumerate every cross-system call ([[synthex]] calls Unite-Group? Unite-Group reads [[synthex]] DB? Shared Supabase?). Currently undocumented in either CLAUDE.md.
 
 ---
 
@@ -64,7 +64,7 @@ updated: 2026-05-13
 The schema string `WHEN.*INPUT.*OUTPUT|CALIBRATION|pass_rate` was searched across `Pi-CEO/Pi-Dev-Ops/skills` and `pi-seo-workspace/`. Only matches are:
 1. `Synthex/.claude/skills/review-board/review-metrics/SKILL.md` — review-board metrics analyser, **uses `triggers`/`output`** not the proposed schema.
 2. `Synthex/lib/ai/content-evaluator.ts` — runtime content scoring (not a skill file).
-3. NodeJS-Starter-V1 + CCW-CRM matches are unrelated (agent metrics).
+3. NodeJS-Starter-V1 + [[ccw]]-CRM matches are unrelated (agent metrics).
 
 **Actual SKILL.md frontmatter in production** (verified across three representative files):
 
@@ -109,11 +109,11 @@ Body structure (verified by line-grep on `marketing-positioning/SKILL.md`): sect
 **Source:** `Pi-CEO/Pi-Dev-Ops/skills/marketing-orchestrator/SKILL.md` (lines 1-174).
 
 - **Today's role:** entry-point router. Reads brief, classifies (campaignType, brand, audience, channels, scale, outcome), emits **wave-plan JSON** at `marketing-studio/.research/wave-plans/{job_id}.json` (line 62), dispatches the 9 sibling skills in topological order. Composes with `remotion-orchestrator` for video deliverables (line 90).
-- **Brand-config source of truth (lines 58, 133):** reads brand voice / forbidden words / audience / tagline from `Synthex/packages/brand-config/src/brands/{slug}.ts` — canonical home per RA-1985 / Synthex SYN-897.
+- **Brand-config source of truth (lines 58, 133):** reads brand voice / forbidden words / audience / tagline from `Synthex/packages/brand-config/src/brands/{slug}.ts` — canonical home per RA-1985 / [[synthex]] SYN-897.
 - **Discovery brief gate (lines 12-36):** mandatory turn-1 brief with hard-stop conditions. `tone` outside `BrandConfig.voice.tone` → block. `outcome` unfalsifiable → block. Already enforces what Troy's "front-load brand voice" claim covers, but on the brief side rather than the artifact side.
 - **5-D critique gate (lines 159-174):** after final wave, spawns `opus-adversary` to score across philosophy/visual/detail/functionality/innovation. Pass = every dim ≥ 6 AND mean ≥ 7. This **is the closest thing to a pass-rate metric** in the current marketing pack — but it lives in the orchestrator, not as a per-skill calibration KPI.
 - **Sibling skills (verified count = 10, by `ls`):** orchestrator, campaign-planner, positioning, icp-research, channel-strategist, copywriter, seo-researcher, social-content, launch-runbook, analytics-attribution.
-- **Integration with Synthex:** marketing-orchestrator writes its outputs to `<calling-project>/.marketing/` by default (line 135). It **does not write into Synthex's database**. It's a content-production pipeline, not a marketing platform integration.
+- **Integration with [[synthex]]:** marketing-orchestrator writes its outputs to `<calling-project>/.marketing/` by default (line 135). It **does not write into [[synthex]]'s database**. It's a content-production pipeline, not a marketing platform integration.
 
 **Net read:** marketing-orchestrator is **adapter-extendable**, not a rewrite candidate. The discovery brief gate + 5-D critique gate are the right hooks for Troy's "QC pass-rate" + "front-load brand voice" claims. The schema change to `WHEN/INPUT/OUTPUT/CALIBRATION/PASS_RATE` is a separate, large refactor across 10 skills + cross-pack Remotion siblings.
 
@@ -135,7 +135,7 @@ const TARGETS = [
 ];
 ```
 
-- Walks public Unite-Group pages + marketing components only. **Does NOT scan Synthex.**
+- Walks public Unite-Group pages + marketing components only. **Does NOT scan [[synthex]].**
 - Extracts JSX text nodes + string literals (prose detector: `/[a-z][a-z ,.'!?;:—-]{12,}/i`, line 24).
 - Runs each sentence through `lintSentence` (`voice-rules.ts:112-116`) — returns `{ ruleId, severity, fix }` per matching rule.
 
@@ -161,7 +161,7 @@ Two severity levels: `"error"` and `"warn"`. 9 rules total:
 
 **Net read:** brand-guardian is **binary** (pass/fail) and **violation-counted**, not **pass-rate-scored**. The strategy-doc claim "brand-guardian pass-rate ≥ 85%" (`synthex-agency-mavericks-strategy-2026-05-13.md:24, 121`) **does not match the current implementation**. Adopting a pass-rate metric requires either (a) running it across many artifacts and counting violation density, or (b) extending voice-rules.ts with a scoring layer. Not a single-line change.
 
-`TODO[verify-coverage]`: is `brand-guardian-lint.ts` wired into Synthex CI too, or only Unite-Group? Plan 4 wiki entry (`wave-roadmap.md:27`) says "brand-guardian 0 violations" on Unite-Group public pages — no mention of Synthex coverage.
+`TODO[verify-coverage]`: is `brand-guardian-lint.ts` wired into [[synthex]] CI too, or only Unite-Group? Plan 4 wiki entry (`wave-roadmap.md:27`) says "brand-guardian 0 violations" on Unite-Group public pages — no mention of [[synthex]] coverage.
 
 ---
 
@@ -173,7 +173,7 @@ Two severity levels: `"error"` and `"warn"`. 9 rules total:
 | 5.3 | Honcho memory promotion → Margot's primary user model | queued |
 ```
 
-That is **the entirety of Wave 5.3 in the canonical wave-roadmap**. One line. Honcho memory promotion. No mention of Synthex, no mention of skill libraries, no mention of WHEN/INPUT/OUTPUT/CALIBRATION schema.
+That is **the entirety of Wave 5.3 in the canonical wave-roadmap**. One line. Honcho memory promotion. No mention of [[synthex]], no mention of skill libraries, no mention of WHEN/INPUT/OUTPUT/CALIBRATION schema.
 
 **Wave 5.4 (`wave-roadmap.md:36`):**
 ```
@@ -183,7 +183,7 @@ That is **the entirety of Wave 5.3 in the canonical wave-roadmap**. One line. Ho
 
 **Wave 5.5–5.6:** First three Margot Senior Agents + Verifiability contract — `wave-roadmap.md:37-38`.
 
-**Yesterday's strategy doc proposed Wave 5.3 = "synthex-skill-library/ repo + skill schema refit"** (`synthex-agency-mavericks-strategy-2026-05-13.md:22, 27, 122`). This is **not in the wave-roadmap**. It would either (a) bump Honcho to a later wave, (b) get a new wave slot (5.3a / 5.7), or (c) need explicit founder approval to overwrite.
+**Yesterday's strategy doc proposed Wave 5.3 = "[[synthex]]-skill-library/ repo + skill schema refit"** (`synthex-agency-mavericks-strategy-2026-05-13.md:22, 27, 122`). This is **not in the wave-roadmap**. It would either (a) bump Honcho to a later wave, (b) get a new wave slot (5.3a / 5.7), or (c) need explicit [[founder]] approval to overwrite.
 
 **Existing superpowers plans (`unite-group/docs/superpowers/plans/`, verified `ls`):**
 - `2026-05-12-three-workstreams-sequenced.md`
@@ -191,11 +191,11 @@ That is **the entirety of Wave 5.3 in the canonical wave-roadmap**. One line. Ho
 - `2026-05-12-unite-group-integration-mesh.md`
 - `2026-05-12-unite-group-security-sweep.md`
 - `2026-05-12-unite-group-voice-landing-rewrite.md`
-- `2026-05-13-agent-empowerment-pathway-alignment.md` (most recent — Margot model + decision-rights + brand-guardian gate + Scout→Synthex bridge + NotebookLM audit + Pi-CEO Board scaffold).
+- `2026-05-13-agent-empowerment-pathway-alignment.md` (most recent — Margot model + decision-rights + brand-guardian gate + Scout→[[synthex]] bridge + NotebookLM audit + Pi-CEO Board scaffold).
 
-**No `2026-05-13-synthex-*` plan exists.** No Wave 5.3 plan exists. The Synthex × Mavericks "90-day execution map" in yesterday's strategy doc (lines 93-107) **has no corresponding Pi-Dev-Ops Plan doc**.
+**No `2026-05-13-synthex-*` plan exists.** No Wave 5.3 plan exists. The [[synthex]] × Mavericks "90-day execution map" in yesterday's strategy doc (lines 93-107) **has no corresponding Pi-Dev-Ops Plan doc**.
 
-`TODO[author-plan]`: if the Board approves Synthex refit as Wave 5.3, a `docs/superpowers/plans/2026-05-13-synthex-skill-library.md` plan needs writing before any code work. Currently zero implementation plan exists.
+`TODO[author-plan]`: if the Board approves [[synthex]] refit as Wave 5.3, a `docs/superpowers/plans/2026-05-13-synthex-skill-library.md` plan needs writing before any code work. Currently zero implementation plan exists.
 
 ---
 
@@ -203,7 +203,7 @@ That is **the entirety of Wave 5.3 in the canonical wave-roadmap**. One line. Ho
 
 **Phill clarification #8:** GHL was reference material only — never substrate.
 
-**Grep audit:** `grep -rln -iE "gohighlevel|GHL"` across Synthex with `.ts/.tsx/.js/.jsx/.json/.md` types.
+**Grep audit:** `grep -rln -iE "gohighlevel|GHL"` across [[synthex]] with `.ts/.tsx/.js/.jsx/.json/.md` types.
 
 After excluding `node_modules/`, `storybook-static/`, and `.next/`:
 - **Real source code (`.ts`/`.tsx`/`.js`/`.jsx`):** ZERO matches.
@@ -215,7 +215,7 @@ After excluding `node_modules/`, `storybook-static/`, and `.next/`:
 
 ---
 
-## 8. Setup / onboarding — what does "build the business persona" mean in current Synthex?
+## 8. Setup / onboarding — what does "build the business persona" mean in current [[synthex]]?
 
 **Source:** `Synthex/ONBOARDING_SETUP.md:183-211`:
 
@@ -249,7 +249,7 @@ Onboarding Complete → onboarding_completed = true → /dashboard
 
 ## 9. Online-data enrichment touchpoints
 
-Where Synthex pulls external data (verified from `Synthex/package.json` + onboarding-pipeline.ts + brand-intelligence):
+Where [[synthex]] pulls external data (verified from `Synthex/package.json` + onboarding-pipeline.ts + brand-intelligence):
 
 | Source | Provider | File / line |
 |---|---|---|
@@ -264,7 +264,7 @@ Where Synthex pulls external data (verified from `Synthex/package.json` + onboar
 | Email | SendGrid + Resend | `package.json:145, 206` |
 | Cron-driven external pulls | 34 cron routes including `fetch-mentions`, `gbp-monitor`, `gsc-auto-index`, `gsc-monitor`, `gsc-topic-sync`, `rank-snapshot`, `model-scout`, `seo-audits`, `weekly-digest`, `analytics-sync` | `app/api/cron/` listing |
 
-**Net read:** External-data enrichment is **broad and live**. Synthex already pulls: search-console data, GBP, rank tracking, mentions, model availability scout, analytics — on cron. Phill's clarification #6 is already true. There is no missing connector for "pull online data where appropriate" — the question is whether outputs surface in the right Unite-Group dashboards (the seam audited in §2).
+**Net read:** External-data enrichment is **broad and live**. [[synthex]] already pulls: search-console data, GBP, rank tracking, mentions, model availability scout, analytics — on cron. Phill's clarification #6 is already true. There is no missing connector for "pull online data where appropriate" — the question is whether outputs surface in the right Unite-Group dashboards (the seam audited in §2).
 
 ---
 
@@ -280,16 +280,16 @@ Where Synthex pulls external data (verified from `Synthex/package.json` + onboar
   // each with maxSocialAccounts / maxAiPosts / maxPersonas / maxSeoAudits / maxSeoPages
   ```
 - **Billing API routes (`app/api/billing/` verified):** `billing-portal`, `change-plan`, `checkout`, plus `app/api/stripe/`, plus `app/api/webhooks/stripe/`.
-- **Stripe live integration is shipped** (`CHANGELOG.md:122-127`): "Stripe live account wired — Pro/Growth/Scale AUD pricing live", "Stripe live webhook registered at https://synthex.social/api/webhooks/stripe".
+- **Stripe live integration is shipped** (`CHANGELOG.md:122-127`): "Stripe live account wired — Pro/Growth/Scale AUD pricing live", "Stripe live webhook registered at https://[[synthex]].social/api/webhooks/stripe".
 - **Invite system exists** (`app/api/auth/validate-invite/route.ts`, verified 40 lines):
   - "Public endpoint that validates an invite code before signup… Rate-limited to prevent brute-force enumeration."
   - Validates code against Prisma DB.
 - **Admin invite management:** `app/api/admin/invites/route.ts` exists.
 - **Onboarding gates on invite (`LAUNCH-RUNBOOK.md:112`):** "The signup path in production is invite-code gated and is treated as a non-destructive smoke check by default (it does not create accounts unless explicitly enabled)."
 
-**Net read:** Two parallel paths exist in code today: (a) **open self-serve tiered Stripe** (free/pro/growth/scale, live since v8.0); (b) **invite-code-gated signup** (validation route shipped; admin invite management shipped; production signup gated). The "controlled, relationship-based" model Phill wants matches path (b) — and (b) is **already the active production behaviour**. Path (a) Stripe tiers exist but are not exposed to open signup. This aligns with `Wiki/operational-priorities-q2-2026.md:60-65` ("Starter/Growth/Pro retainer plans removed. Two real revenue streams: 1. Bespoke SaaS contracts (CCW $33k/yr ARR), 2. Industry Association memberships — Q3 2026.").
+**Net read:** Two parallel paths exist in code today: (a) **open self-serve tiered Stripe** (free/pro/growth/scale, live since v8.0); (b) **invite-code-gated signup** (validation route shipped; admin invite management shipped; production signup gated). The "controlled, relationship-based" model Phill wants matches path (b) — and (b) is **already the active production behaviour**. Path (a) Stripe tiers exist but are not exposed to open signup. This aligns with `Wiki/operational-priorities-q2-2026.md:60-65` ("Starter/Growth/Pro retainer plans removed. Two real revenue streams: 1. Bespoke SaaS contracts ([[ccw]] $33k/yr ARR), 2. Industry Association memberships — Q3 2026.").
 
-`TODO[verify-pricing-truth]`: Is the synthex.social pricing page still showing public Pro/Growth/Scale tiers (per v8.0 launch + `components/marketing/PricingCard.tsx` etc.) or has it been swapped to "invite only" copy? Public-page copy ≠ what backend enforces.
+`TODO[verify-pricing-truth]`: Is the [[synthex]].social pricing page still showing public Pro/Growth/Scale tiers (per v8.0 launch + `components/marketing/PricingCard.tsx` etc.) or has it been swapped to "invite only" copy? Public-page copy ≠ what backend enforces.
 
 ---
 
@@ -323,11 +323,11 @@ Possible interpretations — and what each maps to:
 | TODO ID | Section | Question |
 |---|---|---|
 | `verify-version-truth` | §1 | Reconcile `package.json:2.0.1` vs `CHANGELOG v11.1` vs stale `PROGRESS.md` |
-| `verify-completion` | §1 | Founder-defined list of "the missing 10%" |
-| `verify-api-surface` | §2 | Cross-system call inventory between Synthex and Unite-Group |
-| `verify-coverage` | §5 | Is brand-guardian CI-gated in Synthex too, or only Unite-Group? |
-| `author-plan` | §6 | No `docs/superpowers/plans/` doc exists for the proposed Synthex Wave 5.3 |
-| `verify-pricing-truth` | §10 | Live synthex.social pricing page state vs invite-gated backend |
+| `verify-completion` | §1 | [[founder]]-defined list of "the missing 10%" |
+| `verify-api-surface` | §2 | Cross-system call inventory between [[synthex]] and Unite-Group |
+| `verify-coverage` | §5 | Is brand-guardian CI-gated in [[synthex]] too, or only Unite-Group? |
+| `author-plan` | §6 | No `docs/superpowers/plans/` doc exists for the proposed [[synthex]] Wave 5.3 |
+| `verify-pricing-truth` | §10 | Live [[synthex]].social pricing page state vs invite-gated backend |
 | `clarify-funnel-meaning` | §11 | Which of the four "funnel" interpretations is the work-item? |
 | `verify-production-readiness-gap` | §11 | What is the canonical production-readiness checklist? |
 | `count-prisma-models` | §1 | 67 vs 91 vs 132 Prisma model claims — which is correct? |
@@ -340,11 +340,11 @@ Phill's five questions from yesterday's strategy doc (`synthex-agency-mavericks-
 
 ### Q1. Approve `synthex-skill-library/` as a separate repo (vs subdir)?
 
-Evidence: Skill files already live globally at `~/.claude/skills/marketing-*` symlinked to `Pi-CEO/Pi-Dev-Ops/skills/marketing-*` (marketing-orchestrator/SKILL.md:10). Brand configs already share between Marketing + Remotion packs via `Synthex/packages/brand-config/src/brands/` (canonical home per RA-1985, line 58, 133). The existing pattern is **shared-substrate-with-per-project-runtime** — splitting Synthex skills into a separate repo would break the symlink/shared-config model. Counter-evidence: yesterday's doc framed this as a future-IP-asset move (sell/license to Association). No corresponding superpowers plan exists. Evidence points toward: **extend the existing Pi-Dev-Ops/skills/ tree, don't fork; revisit the separate-repo question if/when Association MaaS goes live** (Q3 2026 per `operational-priorities-q2-2026.md:61-63`).
+Evidence: Skill files already live globally at `~/.claude/skills/marketing-*` symlinked to `Pi-CEO/Pi-Dev-Ops/skills/marketing-*` (marketing-orchestrator/SKILL.md:10). Brand configs already share between Marketing + Remotion packs via `Synthex/packages/brand-config/src/brands/` (canonical home per RA-1985, line 58, 133). The existing pattern is **shared-substrate-with-per-project-runtime** — splitting [[synthex]] skills into a separate repo would break the symlink/shared-config model. Counter-evidence: yesterday's doc framed this as a future-IP-asset move (sell/license to Association). No corresponding superpowers plan exists. Evidence points toward: **extend the existing Pi-Dev-Ops/skills/ tree, don't fork; revisit the separate-repo question if/when Association MaaS goes live** (Q3 2026 per `operational-priorities-q2-2026.md:61-63`).
 
 ### Q2. External direct-client price floor at AUD $5K/mo (vs Troy's $3K anchor)?
 
-Evidence: CCW is paying $2,750/month / $33K/yr (`operational-priorities-q2-2026.md:69`) — and Phill personally vetted them. Industry Association membership pricing per `operational-priorities-q2-2026.md:62`: Base $299 / Professional $799 / Master $2,499 yearly. Synthex SaaS Pro/Growth/Scale tiers are AUD via Stripe live (`CHANGELOG.md:122`). **A $5K/mo floor would be ~2× the CCW relationship-anchor and 60× Master Association membership.** The exit-thesis math in yesterday's research doc (line 174) computes ~$4M/yr per vetted client to hit $200M ARR via 50 clients. Evidence points toward: **the $5K/mo floor is too low for the $200M ARR thesis and slightly above the actual CCW relationship**; the question is mispriced and needs the founder to set the anchor against either the CCW comp or the exit-thesis math — not against Troy's $3K.
+Evidence: [[ccw]] is paying $2,750/month / $33K/yr (`operational-priorities-q2-2026.md:69`) — and Phill personally vetted them. Industry Association membership pricing per `operational-priorities-q2-2026.md:62`: Base $299 / Professional $799 / Master $2,499 yearly. [[synthex]] SaaS Pro/Growth/Scale tiers are AUD via Stripe live (`CHANGELOG.md:122`). **A $5K/mo floor would be ~2× the [[ccw]] relationship-anchor and 60× Master Association membership.** The exit-thesis math in yesterday's research doc (line 174) computes ~$4M/yr per vetted client to hit $200M ARR via 50 clients. Evidence points toward: **the $5K/mo floor is too low for the $200M ARR thesis and slightly above the actual [[ccw]] relationship**; the question is mispriced and needs the [[founder]] to set the anchor against either the [[ccw]] comp or the exit-thesis math — not against Troy's $3K.
 
 ### Q3. Adopt brand-guardian pass-rate ≥ 85% as the gate to autonomous production per brand?
 
@@ -354,9 +354,9 @@ Evidence: brand-guardian today is **binary** (`brand-guardian-lint.ts:92`: `proc
 
 Evidence: §3 confirms **the schema is purely aspirational** — zero SKILL.md files implement it. The 10 marketing-* skills + cross-pack Remotion skills all use the current `name/description/automation/intents` frontmatter + prose `## Triggers` / `## Inputs` / `## Outputs` sections. The marketing-orchestrator already has TWO of the moves the proposed schema is reaching for: the discovery brief gate (lines 12-36, "Hard stop conditions") and the 5-D critique gate (lines 159-174). **Refitting all 10 marketing-* skills + Remotion siblings to a new schema is at minimum a 3-5 day refactor, not a wave-roadmap slot-swap.** The canonical Wave 5.3 is "Honcho memory promotion" (`wave-roadmap.md:35`) — bumping it would defer Margot's primary user model. Evidence points toward: **either schema-refit gets its own wave slot (5.7 / 5.3a / Wave 6), or it gets descoped to a "instrument calibration on the existing orchestrator gates" minor task — not a 10-skill rewrite that bumps Honcho**.
 
-### Q5. Reject GoHighLevel as a substrate — confirm Synthex/Nexus as platform of record?
+### Q5. Reject GoHighLevel as a substrate — confirm [[synthex]]/Nexus as platform of record?
 
-Evidence: §7 confirms **zero real-code GHL references** anywhere in the Synthex repo. GHL exists only as research material at `2nd Brain/Sources/Solutions.md`. Yesterday's strategy doc rejected GHL substantively — but the action item is mooted by reality: **GHL was never adopted, so there is nothing to reject**. Evidence points toward: **a reaffirm-the-current-state vote, not a new decision** — Board should consume the GHL Solutions.md doc as a feature-list spec for build-vs-buy on the 8 capabilities listed in yesterday's strategy doc table (`synthex-agency-mavericks-strategy-2026-05-13.md:64-74`: Agent Studio, MCP, Workflows, white-label portal, mobile app, reputation/GBP, snapshots, dashboards, phone/SMS) and approve which of those 8 build into Synthex/Nexus in which wave.
+Evidence: §7 confirms **zero real-code GHL references** anywhere in the [[synthex]] repo. GHL exists only as research material at `2nd Brain/Sources/Solutions.md`. Yesterday's strategy doc rejected GHL substantively — but the action item is mooted by reality: **GHL was never adopted, so there is nothing to reject**. Evidence points toward: **a reaffirm-the-current-state vote, not a new decision** — Board should consume the GHL Solutions.md doc as a feature-list spec for build-vs-buy on the 8 capabilities listed in yesterday's strategy doc table (`synthex-agency-mavericks-strategy-2026-05-13.md:64-74`: Agent Studio, MCP, Workflows, white-label portal, mobile app, reputation/GBP, snapshots, dashboards, phone/SMS) and approve which of those 8 build into [[synthex]]/Nexus in which wave.
 
 ---
 

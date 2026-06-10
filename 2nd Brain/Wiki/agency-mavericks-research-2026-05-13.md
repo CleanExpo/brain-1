@@ -7,7 +7,7 @@ updated: 2026-05-13
 
 ## TL;DR
 
-Troy Dean (Agency Mavericks, 15 years coaching digital agencies) is publicly proving a **"headless agency"** thesis: **28 clients × $3,000/mo = $1M ARR at ~10 hours/week, solo + AI**, with a 4-week run to 10 clients already banked. The mechanic is a **library of AI "skills"** (brand-voice extraction, ICP/strategy, 1.5–2k-word weekly blog, 40 social posts/mo, weekly newsletter, image gen, **AI-run Asana + Slack**) glued together by MCP-era platform APIs (Meta, Salesforce, etc.), with GoHighLevel as CRM. This is **the working proof point for [[pathway-to-2b-2026-2028]] Pillar 2** — the in-house Synthex marketing engine — but Troy's economics (28 high-volume B2B agency clients, no ad spend stated, productised commodity content) only **partially** map onto Unite-Group's vetted-clients-only, $2B-exit, $200M-ARR thesis.
+Troy Dean (Agency Mavericks, 15 years coaching digital agencies) is publicly proving a **"headless agency"** thesis: **28 clients × $3,000/mo = $1M ARR at ~10 hours/week, solo + AI**, with a 4-week run to 10 clients already banked. The mechanic is a **library of AI "skills"** (brand-voice extraction, ICP/strategy, 1.5–2k-word weekly blog, 40 social posts/mo, weekly newsletter, image gen, **AI-run Asana + Slack**) glued together by MCP-era platform APIs (Meta, Salesforce, etc.), with GoHighLevel as CRM. This is **the working proof point for [[pathway-to-2b-2026-2028]] Pillar 2** — the in-house [[synthex]] marketing engine — but Troy's economics (28 high-volume B2B agency clients, no ad spend stated, productised commodity content) only **partially** map onto Unite-Group's vetted-clients-only, $2B-exit, $200M-ARR thesis.
 
 ## The Agency Mavericks model — extracted verbatim
 
@@ -123,7 +123,7 @@ Guarantee: **"value-back" not money-back.** "I'll just keep working until you've
 | Inbound-only acquisition | Aligns with [[pathway-to-2b-2026-2028]] **"NO AD SPEND. EVER."** Pillar 2 directive |
 | AI does the work end-to-end | Matches [[pathway-to-2b-2026-2028]] Pillar 4 "Engineering autonomy — 3 PRs/day" cadence |
 
-**Headline alignment:** Troy is **the live proof** that Pillar 2 of the $2B pathway (in-house Synthex marketing, free + owned distribution, organic CAC = $0) is **operationally real, not theoretical.** He is doing it solo with a 6-month-old setup. Unite-Group already has the skill library Troy is building — at greater depth (`seo-*` suite, DataForSEO API, [[marketing-brain-system]], Remotion video pipeline, [[hermes-agent]] orchestration).
+**Headline alignment:** Troy is **the live proof** that Pillar 2 of the $2B pathway (in-house [[synthex]] marketing, free + owned distribution, organic CAC = $0) is **operationally real, not theoretical.** He is doing it solo with a 6-month-old setup. Unite-Group already has the skill library Troy is building — at greater depth (`seo-*` suite, DataForSEO API, [[marketing-brain-system]], Remotion video pipeline, [[hermes-agent]] orchestration).
 
 ## Where this DIVERGES from Unite-Group
 
@@ -136,7 +136,7 @@ Guarantee: **"value-back" not money-back.** "I'll just keep working until you've
 | **CRM** | **GoHighLevel** ("clunky") | [[unite-crm]] / `ccw-crm` SaaS via [[unite-group-nexus-architecture]] — **our own product, sold externally** |
 | **PM tool** | Asana / ClickUp | **Linear** (Linear MCP wired) + [[hermes-agent]] |
 | **Comms** | Slack — explicit dependency, "our AI is built for Slack" | **Telegram** ([[feedback_no_slack]] — Phill has repeatedly rejected Slack) |
-| **Acquisition** | Inbound from existing coaching audience | Industry association ([[industry-association-vision-2026]]) + John Coutis YouTube + IAQ Magazine + Synthex GEO/AEO + ANZ-spokesman strategy |
+| **Acquisition** | Inbound from existing coaching audience | Industry association ([[industry-association-vision-2026]]) + John Coutis YouTube + IAQ Magazine + [[synthex]] GEO/AEO + ANZ-spokesman strategy |
 | **AI substrate** | "Not ChatGPT, not Claude" — Troy is vague about what the agents actually run on | Claude Code skills + Composio + Hermes + custom Pi-CEO Board (9-persona deliberation) |
 | **Quality bar** | Editorial QC by Troy 5% of the time | [[brand-guardian]] + [[qa-lead]] auto-gates on every external send |
 | **Moat** | Speed + skill library | Industry association + IICRC compliance moat + IAQ E.E.A.T. + portfolio cross-sell |
@@ -149,10 +149,10 @@ Guarantee: **"value-back" not money-back.** "I'll just keep working until you've
 | **GoHighLevel** CRM | `ccw-crm` ([[unite-crm]]) | **Do NOT adopt GHL.** We sell our own CRM. Direct competitor. |
 | **Asana** PM | **Linear** + [[hermes-agent]] | Stay on Linear. |
 | **Slack** AI channel per client | **Telegram** (per-client channel via plugin_telegram_telegram) | Stay on Telegram. Build per-client channel pattern. [[feedback_no_slack]] is firm. |
-| **WordPress** publishing | Next.js (Synthex / Nexus) + WordPress for client sites if needed | Mixed. Vetted clients on WordPress is acceptable; Unite-Group owned surfaces stay on Next.js. |
+| **WordPress** publishing | Next.js ([[synthex]] / Nexus) + WordPress for client sites if needed | Mixed. Vetted clients on WordPress is acceptable; Unite-Group owned surfaces stay on Next.js. |
 | **Meta MCP** for ads | N/A (no ad spend per [[pathway-to-2b-2026-2028]]) | **Skip entirely.** Constraint 1. |
 | **Brand voice extraction skill** | `remotion-brand-research` + `remotion-brand-codify` + `marketing-positioning` | Already deeper. Audit Troy's process for any extraction tactics worth porting. |
-| **40 social posts/mo skill** | `marketing-social-content` + Synthex multi-platform scheduler ([[synthex]]) | We have it, plus 9-network publishing. Match Troy's cadence per vetted client. |
+| **40 social posts/mo skill** | `marketing-social-content` + [[synthex]] multi-platform scheduler ([[synthex]]) | We have it, plus 9-network publishing. Match Troy's cadence per vetted client. |
 | **Weekly blog skill** | `marketing-copywriter` + `marketing-seo-researcher` + DataForSEO via [[marketing-brain-system]] | We have it, with deeper SEO data layer. |
 | **Auto-run Asana** | Hermes → Linear API auto-ticketing | Equivalent — Linear MCP already wired. |
 | **Auto-run Slack** | Telegram bot replies via `mcp__plugin_telegram_telegram__reply` | Equivalent. |
@@ -174,7 +174,7 @@ Guarantee: **"value-back" not money-back.** "I'll just keep working until you've
 1. **Pricing translation:** At what ARR per vetted client does Troy's model scale to $200M ARR by June 2028 with ≤50 clients total across the portfolio? (Working math: $200M / 50 = **$4M ARR per vetted client**, or $333K/mo — 100× Troy's price point. Is that achievable via Member-Services Stack + SaaS bundle + association partnership, or do we need a different denominator?)
 2. **Skill-library gap audit:** Which of Troy's seven named skills (brand voice / ICP / blog / social / newsletter / PM / client comms) do we already have at production quality vs. need to build? Specifically — is there an equivalent of skill #7 (client-comms autopilot on Telegram) shipped, or is that the open gap to close?
 3. **Slack → Telegram architectural translation:** Troy's "per-client dedicated Slack channel where AI posts updates and handles revision requests" — what is the minimum-viable Telegram-bot equivalent, and does it need its own per-client Telegram group, or can we multiplex through the existing channel + chat_id partitioning?
-4. **Should we publish the "headless agency" thesis under [[synthex]]?** Troy is building a public-facing audience around this playbook. We have a deeper version. Is there a Pillar 5 (Visibility) opportunity to position Synthex publicly as **the** $2B-grade headless agency — and use that as part of the strategic-acquirer narrative for the [[exit-thesis]] pipeline? (See [[seo-linkable-assets]] for related linkable-asset pattern.)
+4. **Should we publish the "headless agency" thesis under [[synthex]]?** Troy is building a public-facing audience around this playbook. We have a deeper version. Is there a Pillar 5 (Visibility) opportunity to position [[synthex]] publicly as **the** $2B-grade headless agency — and use that as part of the strategic-acquirer narrative for the [[exit-thesis]] pipeline? (See [[seo-linkable-assets]] for related linkable-asset pattern.)
 5. **Vetted-client onboarding template:** Troy's 4-stage onboarding (discovery → strategy → production → calibration over 12 weeks) is cleaner than what we have documented in [[marketing-agency-blueprint-2026]]. Do we port his 4-week phase model verbatim into our vetted-client intake SOP, with [[brand-guardian]] + [[qa-lead]] gates inserted at each phase boundary?
 
 ## Source citations
@@ -195,7 +195,7 @@ Inline anchor map (file:line — quoted phrase):
 - Part 1:84 — "I've spent about 90 days setting this up"
 - Part 1:86–94 — output spec (blog, newsletter, 40 social, branded images)
 - Part 1:95 — "I'm not running ads for e-commerce... we're doing productized service delivery"
-- Part 1:97 — "I don't log into Asana anymore... The AI is managing all of the tasks"
+- Part 1:97 — "I don't [[log]] into Asana anymore... The AI is managing all of the tasks"
 - Part 1:111–127 — MCP thesis (Salesforce, Meta, Anthropic, OpenAI, Stripe, Notion)
 - Part 2:54–66 — "A system of specialized AI agents, what I call skills"
 - Part 2:71–80 — the seven named skills

@@ -17,24 +17,24 @@ updated: 2026-05-14
 
 ### a. New CLI commands & flags
 
-- **`hermes curator archive | prune | list-archived`** — manual curator state management; `hermes curator run` now synchronous instead of polling — PR #20200, #21236, #21216
+- **`hermes curator archive | prune | list-archived`** — manual curator state management; `hermes curator run` [[now]] synchronous instead of polling — PR #20200, #21236, #21216
   - Maps to: ContextBot daily preamble trainer + the swarm's curator runs
-  - **Verdict:** 🟢 ADOPT NOW
-  - Integration step: Replace any `hermes curator run` invocations in cron-triggers/LaunchAgents that currently poll for completion — output is now in-band. Plus add a weekly `hermes curator prune` to keep `~/.hermes/curator/` from bloating.
+  - **Verdict:** 🟢 ADOPT [[now]]
+  - Integration step: Replace any `hermes curator run` invocations in cron-triggers/LaunchAgents that currently poll for completion — output is [[now]] in-band. Plus add a weekly `hermes curator prune` to keep `~/.hermes/curator/` from bloating.
 
 - **`hermes update --yes/-y`** — non-interactive update — PR #18261
   - Maps to: A scheduled-tasks routine that runs `hermes update` weekly (currently impossible because of the prompt)
-  - **Verdict:** 🟢 ADOPT NOW
+  - **Verdict:** 🟢 ADOPT [[now]]
   - Integration step: Wire a weekly `hermes update --yes` into `.harness/cron-triggers.json` or a LaunchAgent — exactly the kind of [[no-repeating-alerts]]-friendly silent-when-fine job.
 
 - **`hermes computer-use install --upgrade`** + auto-refresh of cua-driver on every `hermes update` — commit `ced1990c1` (#24063)
   - Maps to: Hermes-side cua-driver MCP that drives Telegram/Stripe/Linear
-  - **Verdict:** 🟢 ADOPT NOW
+  - **Verdict:** 🟢 ADOPT [[now]]
   - Integration step: Run `hermes computer-use status` to confirm version, then `hermes computer-use install --upgrade` once. Future updates will keep it fresh automatically — locks in the Safari window-focus fix that has been missing.
 
 - **`hermes gateway list`** — cross-profile gateway status — PR #21225
   - Maps to: Multi-bot Telegram router (general/dev/research/ops/marketing)
-  - **Verdict:** 🟢 ADOPT NOW — replace any custom "which bot is up" snippets with this.
+  - **Verdict:** 🟢 ADOPT [[now]] — replace any custom "which bot is up" snippets with this.
 
 - **`/steer` and `/queue`** ACP slash commands — PR #18114
   - Maps to: VS Code / Zed ACP sessions; not currently used by Phill's swarm
@@ -48,14 +48,14 @@ updated: 2026-05-14
 
 - **Linear skill — Documents support + Python helper script** — PR #20752
   - Maps to: `~/.hermes/skills/linear/` and `~/.hermes/skills/mcp_linear/` — Linear is the swarm's primary ticket queue
-  - **Verdict:** 🟢 ADOPT NOW
+  - **Verdict:** 🟢 ADOPT [[now]]
   - Integration step: Pull the new Linear skill helper script into the swarm's Linear flows so issue bodies / Linear Documents can be written without bespoke GraphQL.
 
 - **Anthropic financial-services bundle** — PR #21180
   - Maps to: Nothing in Phill's portfolio (no FS clients today)
   - **Verdict:** 🔴 SKIP
 
-- **Shopify (Admin + Storefront GraphQL)**, **shop-app**, **here.now**, **searxng-search** — PRs #18116, #20702, #18170, #20841
+- **Shopify (Admin + Storefront GraphQL)**, **shop-app**, **here.[[now]]**, **searxng-search** — PRs #18116, #20702, #18170, #20841
   - Maps to: None of the 6 portfolio brands are e-commerce/Shopify; SearXNG covers the web-search role already filled by Tavily.
   - **Verdict:** 🔴 SKIP
 
@@ -71,7 +71,7 @@ updated: 2026-05-14
 
 - **MCP image results surfaced as MEDIA tags** — PR #21328
   - Maps to: cua-driver returns screenshots; previously they may have been dropped
-  - **Verdict:** 🟢 ADOPT NOW — no action needed, but verify Telegram delivery of cua-driver screenshots is now intact next time `hermes_dispatch.py` runs.
+  - **Verdict:** 🟢 ADOPT [[now]] — no action needed, but verify Telegram delivery of cua-driver screenshots is [[now]] intact next time `hermes_dispatch.py` runs.
 
 ### d. New providers / models
 
@@ -92,32 +92,32 @@ updated: 2026-05-14
 
 - **`/goal` persistent cross-turn goals (Ralph loop)** — PR #18262
   - Maps to: Any long-running computer-use task (provisioner during Hour-1 portal flow, complex Stripe → Supabase reconciliation)
-  - **Verdict:** 🟢 ADOPT NOW
+  - **Verdict:** 🟢 ADOPT [[now]]
   - Integration step: In `swarm/screen/hermes_dispatch.py`, prepend `/goal <one-line target>` to the prompt before the body. Keeps the agent locked on the objective across context compression.
 
 - **`no_agent` cron mode** — script-only watchdog (silent on empty stdout, posts non-empty verbatim) — PR #19709, `tools/cronjob_tools.py:276`
   - Maps to: `.harness/cron-triggers.json` scheduled scans that currently fire the full agent just to run a shell check
-  - **Verdict:** 🟢 ADOPT NOW
+  - **Verdict:** 🟢 ADOPT [[now]]
   - Integration step: Audit cron-triggers and flip every script-only check (e.g. "is service X up", "any unread Linear issues") to `no_agent: true`. Aligns directly with [[no-repeating-alerts]].
 
 - **Auto-resume interrupted gateway sessions** + **Checkpoints v2** — PRs #21192, #20709
   - Maps to: General Hermes resilience; no integration step beyond `hermes update`.
-  - **Verdict:** 🟢 ADOPT NOW (free; already in effect)
+  - **Verdict:** 🟢 ADOPT [[now]] (free; already in effect)
 
 - **Platform allowlists** (`allowed_chats` on Telegram, Mattermost, Matrix, DingTalk) — PR #21251
   - Maps to: The multi-bot Telegram router — would lock each bot to its intended chat
-  - **Verdict:** 🟢 ADOPT NOW
+  - **Verdict:** 🟢 ADOPT [[now]]
   - Integration step: For each profile under `~/.hermes/`, add `allowed_chats` to the Telegram block in `config.yaml` so the dev bot can never accidentally answer a marketing chat.
 
 ### f. Breaking changes
 
-- **Secret redaction is ON by default** — PR #21193. Anything previously relying on raw secrets appearing in Hermes logs will now see them redacted.
-  - Migration: confirm Pi-CEO log scrapers (if any) don't depend on raw key values. They shouldn't, per [[secrets-handling]].
+- **Secret redaction is ON by default** — PR #21193. Anything previously relying on raw secrets appearing in Hermes logs will [[now]] see them redacted.
+  - Migration: confirm Pi-CEO [[log]] scrapers (if any) don't depend on raw key values. They shouldn't, per [[secrets-handling]].
 
 - **`/provider` alias removed** — PR #20358. Use `/model` instead.
   - Migration: grep any prompt templates or runbooks for `/provider` and replace.
 
-- **Discord `DISCORD_ALLOWED_ROLES`** is now guild-scoped (CVSS 8.1 fix) — PR #21241.
+- **Discord `DISCORD_ALLOWED_ROLES`** is [[now]] guild-scoped (CVSS 8.1 fix) — PR #21241.
   - Migration: no impact (no Discord in stack).
 
 ### g. New observability
@@ -125,7 +125,7 @@ updated: 2026-05-14
 - **Context compression count in CLI + TUI status bar** — PR #21218
 - **`hermes gateway list`** cross-profile status — PR #21225
 - **`/status` token totals read from SessionDB** — PR #18206
-  - **Verdict:** 🟢 ADOPT NOW (zero-effort wins; useful next time debugging a swarm slowdown)
+  - **Verdict:** 🟢 ADOPT [[now]] (zero-effort wins; useful next time debugging a swarm slowdown)
 
 ## Top 3 wins to integrate this week
 
@@ -147,14 +147,14 @@ updated: 2026-05-14
 ## Things to skip
 
 - All Slack-related PRs (#25355, #25014, #18198) — [[no-slack]]
-- Shopify / shop-app / here.now / financial-services / EVM skills — no fit with portfolio brands today
+- Shopify / shop-app / here.[[now]] / financial-services / EVM skills — no fit with portfolio brands today
 - SearXNG search backend — Tavily already covers this role
 - New paid models (Grok 4.3 / DeepSeek V4 Pro / Tencent HY3) — Sonnet 4.6 is pinned for swarm dispatch; revisit only if cost becomes an issue
 - Multi-agent Kanban migration — direct overlap with the Pi-CEO swarm, but a strategic call ([[make-calls-not-questions]] applies — this one is large enough to warrant ceo-board, not a unilateral swap)
 
 ## Open questions for Phill
 
-1. **Pi-CEO swarm vs Hermes Kanban as durable orchestrator** — Hermes Kanban v0.13 now offers everything the swarm hand-rolled (heartbeats, reclaim, hallucination recovery). Migrate, dual-run, or stay on Linear-as-queue? This is a ceo-board-tier decision, not a unilateral call.
+1. **Pi-CEO swarm vs Hermes Kanban as durable orchestrator** — Hermes Kanban v0.13 [[now]] offers everything the swarm hand-rolled (heartbeats, reclaim, hallucination recovery). Migrate, dual-run, or stay on Linear-as-queue? This is a ceo-board-tier decision, not a unilateral call.
 2. **`allowed_chats` rollout** — willing to commit the multi-bot Telegram chat IDs to git (in each profile's `config.yaml`)? Locks down cross-bot bleed but encodes the chat IDs in repo state.
 3. **`hermes update --yes` cadence** — weekly fine, or do you want manual control of when 800+ commits land in production each cycle?
 

@@ -197,7 +197,7 @@ function PulseEdge({ id, sourceX, sourceY, targetX, targetY }) {
 
 `@visx/sparkline` — ~6KB, zero theme: pass `stroke="#dc143c"` and forget. Or hand-roll a 20-line SVG component (8 data points → 8 line segments).
 
-### 5.6 Terminal-style log viewer (typewriter)
+### 5.6 Terminal-style [[log]] viewer (typewriter)
 
 xterm.js is overkill for read-only display logs (~200KB). For "agent speaking" effect:
 

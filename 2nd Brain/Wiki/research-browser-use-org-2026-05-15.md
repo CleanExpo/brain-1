@@ -15,9 +15,9 @@ Memory rules honoured: [[feedback-no-slack]] (template-library ships a Slack tem
 
 ## §0 Headline (≤180 words)
 
-43 repos. Two of them (`bux` + `desktop`) are structural twins of [[hermes-agent]] + [[project-contextbot-platform]] — Claude Code 24/7 on a remote box, Telegram-fronted, browser-attached. Magnus's stack now overlaps Phill's stack on the orchestrator layer, not just the browser layer. That's the strategic update versus the 2026-05-14 browser-harness deliberation.
+43 repos. Two of them (`bux` + `desktop`) are structural twins of [[hermes-agent]] + [[project-contextbot-platform]] — Claude Code 24/7 on a remote box, Telegram-fronted, browser-attached. Magnus's stack [[now]] overlaps Phill's stack on the orchestrator layer, not just the browser layer. That's the strategic update versus the 2026-05-14 browser-harness deliberation.
 
-Three repos are SHIP-WAVE-1 candidates: `bux` (study, do not adopt — confirms Hermes architecture is correct), `vibetest-use` (multi-agent QA MCP server — plugs into [[unite-group-nexus-architecture]] + CCW + CARSI CI as a pre-merge gate), `bubus` (Pydantic-typed async event bus — drop-in replacement for the ad-hoc event plumbing across `swarm/`).
+Three repos are SHIP-WAVE-1 candidates: `bux` (study, do not adopt — confirms Hermes architecture is correct), `vibetest-use` (multi-agent QA MCP server — plugs into [[unite-group-nexus-architecture]] + [[ccw]] + [[carsi]] CI as a pre-merge gate), `bubus` (Pydantic-typed async event bus — drop-in replacement for the ad-hoc event plumbing across `swarm/`).
 
 Three are SKIP: `workflow-use` ("not for production" — vendor admits), `macOS-use` (Hermes `screen_dispatch` already covers, plus MLX dependency lock-in), `n8n-nodes-browser-use` (n8n isn't in Phill's stack and would add a SaaS-substrate the Board would have to ratify).
 
@@ -94,7 +94,7 @@ Each entry: name · stars · last-push · what-it-is · use-case · maturity · 
 - **Killer feature:** "LLM never watches the video" — transcript + on-demand PNG composites only. Cheap on tokens, no frame-by-frame multimodal cost.
 - **Admitted limits:** Transcript-only — visual jumps depend on the eval loop catching them, not on the LLM watching frames; "Requires human approval before execution" (CONFIRMED).
 - **Dependencies:** ffmpeg (required) · yt-dlp (optional) · ElevenLabs Scribe (transcription + diarization) · uv.
-- **Adoption shape for Phill:** **OVERLAPS WITH [[remotion-orchestrator]] but in a DIFFERENT lane.** Phill's Remotion stack creates videos programmatically from templates. `video-use` edits already-recorded footage (Phill's voice memos, Toby walkthroughs, RestoreAssist field videos). Genuinely complementary. ElevenLabs is already in [[hermes-agent]] (line 65 `voice_compose.py`) so the dependency is free. **Verdict: PILOT — Synthex (creator-content workflow) + RestoreAssist (field-video edit-down for IICRC case studies) are the two real use cases.**
+- **Adoption shape for Phill:** **OVERLAPS WITH [[remotion-orchestrator]] but in a DIFFERENT lane.** Phill's Remotion stack creates videos programmatically from templates. `video-use` edits already-recorded footage (Phill's voice memos, Toby walkthroughs, RestoreAssist field videos). Genuinely complementary. ElevenLabs is already in [[hermes-agent]] (line 65 `voice_compose.py`) so the dependency is free. **Verdict: PILOT — [[synthex]] (creator-content workflow) + RestoreAssist (field-video edit-down for IICRC case studies) are the two real use cases.**
 
 ### 2.4 `workflow-use` (4,008 ⭐, pushed 2026-05-08) — Python
 
@@ -105,7 +105,7 @@ Each entry: name · stars · last-push · what-it-is · use-case · maturity · 
 - **Integration model:** Python lib + FastAPI backend + Chrome extension (browser-recorder).
 - **Killer feature:** Generation Mode — natural-language task description → reusable semantic workflow in one BrowserUse execution.
 - **Admitted limits:** LLM fallback weak; self-healing remains roadmap; cloud-replay needs `BROWSER_USE_API_KEY`.
-- **Adoption shape for Phill:** **WATCH-LIST.** Patterns Phill needs (recurrent CCW Cin7 exports, Xero bookkeeping uploads for Duncan-Dimitri) are exactly the workflow-use sweet spot — BUT the vendor explicitly says don't ship in production. Revisit in Q3 2026. **Verdict: WATCH.**
+- **Adoption shape for Phill:** **WATCH-LIST.** Patterns Phill needs (recurrent [[ccw]] Cin7 exports, Xero bookkeeping uploads for Duncan-Dimitri) are exactly the workflow-use sweet spot — BUT the vendor explicitly says don't ship in production. Revisit in Q3 2026. **Verdict: WATCH.**
 
 ### 2.5 `macOS-use` (1,941 ⭐, pushed 2025-03-05) — Python (MLX)
 
@@ -123,7 +123,7 @@ Each entry: name · stars · last-push · what-it-is · use-case · maturity · 
 - **What it is:** Curated collection of effective prompts for Browser-Use agents (README §intro).
 - **Number of prompts:** 13 categories, 50+ examples (CONFIRMED).
 - **Maturity:** Last push 2025-03-26 — 14 months stale. Drift risk: prompts written for browser-use v1, current is v3+.
-- **Categories notable for Phill's portfolio:** "Web Research" (Margot), "E-commerce" (CCW Cin7/Shopify), "Job Applications" (Synthex if recruiting), "Testing & QA" (CCW + CARSI), "Multi-Step Workflows" (general).
+- **Categories notable for Phill's portfolio:** "Web Research" (Margot), "E-commerce" ([[ccw]] Cin7/Shopify), "Job Applications" ([[synthex]] if recruiting), "Testing & QA" ([[ccw]] + [[carsi]]), "Multi-Step Workflows" (general).
 - **Adoption shape for Phill:** **PILOT-LITE — borrow patterns, not the repo.** Read the "Testing & QA" + "Web Research" categories once; lift any prompt patterns into Margot's system prompt or [[qa-lead]]'s rubric. Don't add as a dependency or git submodule. **Verdict: WATCH — single read-through.**
 
 ### 2.7 `vibetest-use` (792 ⭐, pushed 2025-09-02) — Python (MCP server)
@@ -136,7 +136,7 @@ Each entry: name · stars · last-push · what-it-is · use-case · maturity · 
 - **Killer feature:** Parallelised multi-agent testing — spawn 3-10+ agents simultaneously on one URL.
 - **Admitted limits:** None explicit (vendor over-confidence, treat with care). Real limit: Gemini-only (Google API key required).
 - **Dependencies:** Python 3.11+ · Playwright Chromium · **Google API key (Gemini 2.0 Flash)**.
-- **Adoption shape for Phill:** **HIGH — pre-merge QA gate.** This fits the [[qa-lead]] role's "test changed surface before merge" workflow exactly. CCW + CARSI + Nexus all need pre-merge UI smoke tests; today Vercel preview + manual click-through is the gate. Wire vibetest-use as an MCP server in `~/.claude.json` and let [[pm-core]] invoke it before opening PRs. The Gemini API key is already available ([[reference-1password-index]]). **Verdict: SHIP-WAVE-1.**
+- **Adoption shape for Phill:** **HIGH — pre-merge QA gate.** This fits the [[qa-lead]] role's "test changed surface before merge" workflow exactly. [[ccw]] + [[carsi]] + Nexus all need pre-merge UI smoke tests; today Vercel preview + manual click-through is the gate. Wire vibetest-use as an MCP server in `~/.claude.json` and let [[pm-core]] invoke it before opening PRs. The Gemini API key is already available ([[reference-1password-index]]). **Verdict: SHIP-WAVE-1.**
 
 ### 2.8 `agent-sdk` (682 ⭐, pushed 2026-03-30) — Python
 
@@ -181,7 +181,7 @@ Each entry: name · stars · last-push · what-it-is · use-case · maturity · 
 - **Integration model:** Bun runtime (auto-installed), Chrome with remote debugging. Installed via `npx skills add` Claude Code skill pattern.
 - **Killer feature:** "One persistent WebSocket, 56 domains, 652 typed wrappers, zero wrapping of what Chrome already does."
 - **Admitted limits:** "Recipes on the mechanics that are not obvious from the CDP method list" require manual learning — i.e. discoverability problem.
-- **Adoption shape for Phill:** **OVERLAPS WITH `browser-harness`.** The Python flavour is already board-approved per [[board-deliberation-browser-harness-2026-05-14]] (PILOT-ONE scoped to RestoreAssist). If TS/Bun lanes appear (Synthex / Nexus Next.js agents needing browser drive), reconsider. **Verdict: WATCH.**
+- **Adoption shape for Phill:** **OVERLAPS WITH `browser-harness`.** The Python flavour is already board-approved per [[board-deliberation-browser-harness-2026-05-14]] (PILOT-ONE scoped to RestoreAssist). If TS/Bun lanes appear ([[synthex]] / Nexus Next.js agents needing browser drive), reconsider. **Verdict: WATCH.**
 
 ### 2.12 `bux` (327 ⭐, pushed 2026-05-14) — Python
 
@@ -254,7 +254,7 @@ Each entry: name · stars · last-push · what-it-is · use-case · maturity · 
 - **Primary use case:** Find contact info + optimal channel for reaching individuals/orgs.
 - **Maturity:** Proof-of-concept, 10 months stale.
 - **License:** Not in README.
-- **Adoption shape for Phill:** **NO-FIT.** Phill's outreach happens via Composio Gmail ([[reference-composio-connections]]) + manual founder-led outreach. A "contact anyone" agent is the kind of thing that fails [[feedback-no-slack]]-adjacent spam-norms. Also, Magnus's own demo is finding GitHub Codex's renaming-time email outreach — that's spam-volume use that doesn't suit a portfolio-CEO brand. **Verdict: SKIP.**
+- **Adoption shape for Phill:** **NO-FIT.** Phill's outreach happens via Composio Gmail ([[reference-composio-connections]]) + manual [[founder]]-led outreach. A "contact anyone" agent is the kind of thing that fails [[feedback-no-slack]]-adjacent spam-norms. Also, Magnus's own demo is finding GitHub Codex's renaming-time email outreach — that's spam-volume use that doesn't suit a portfolio-CEO brand. **Verdict: SKIP.**
 
 ### 2.19 `n8n-nodes-browser-use` (36 ⭐, pushed 2026-05-09) — TypeScript
 
@@ -303,7 +303,7 @@ Each entry: name · stars · last-push · what-it-is · use-case · maturity · 
 - **Maturity:** Early proposal-spec. Demo exists.
 - **License:** MIT.
 - **Killer concept:** "LLMs are better at writing code than tool calls." Have the LLM write TypeScript that calls declared functions — single-shot chaining + error handling.
-- **Adoption shape for Phill:** **PROVOCATION — long-tail watch.** If this becomes a standard (analogous to robots.txt or sitemap.xml for AI), Synthex + Nexus could publish their own `webagents.md` files so portfolio brands become first-class targets for any browser agent. Cheap optionality. Not Wave-1 urgent. **Verdict: WATCH — Q4 2026 if the spec gets traction.**
+- **Adoption shape for Phill:** **PROVOCATION — long-tail watch.** If this becomes a standard (analogous to robots.txt or sitemap.xml for AI), [[synthex]] + Nexus could publish their own `webagents.md` files so portfolio brands become first-class targets for any browser agent. Cheap optionality. Not Wave-1 urgent. **Verdict: WATCH — Q4 2026 if the spec gets traction.**
 
 ### 2.25 `online-mind2web` (17 ⭐, pushed 2026-03-25) — Python
 
@@ -398,7 +398,7 @@ Each entry: name · stars · last-push · what-it-is · use-case · maturity · 
 
 ### 2.42 `docs` (9 ⭐, pushed 2025-01-14) — MDX — **ARCHIVED**
 
-- **What it is:** Old docs site, now at `docs.browser-use.com`.
+- **What it is:** Old docs site, [[now]] at `docs.browser-use.com`.
 - **Verdict: SKIP (archived).**
 
 ### 2.43 `browser-harness` — **ALREADY COVERED**
@@ -411,7 +411,7 @@ See [[research-browser-harness-pm-synthesis-2026-05-14]] + [[board-deliberation-
 
 Rubric: HIGH = direct production wedge; MED = useful but not unique; LOW = niche / overlaps existing; NO = wrong lane.
 
-| Repo | CCW | CARSI | RestoreAssist | DR/NRPG | Synthex | Nexus | Margot | Pi-CEO swarm | Duncan/ATO-APP | ATIA | Verdict |
+| Repo | [[ccw]] | [[carsi]] | RestoreAssist | DR/NRPG | [[synthex]] | Nexus | Margot | Pi-CEO swarm | Duncan/ATO-APP | ATIA | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | browser-use (parent) | LOW | LOW | MED | LOW | LOW | LOW | MED | LOW | MED | LOW | SKIP (superseded by harness) |
 | web-ui | NO | NO | NO | NO | NO | NO | NO | NO | NO | NO | SKIP |
@@ -459,7 +459,7 @@ Rubric: HIGH = direct production wedge; MED = useful but not unique; LOW = niche
 |---|---|---|---|---|
 | vibetest-use (MCP server in `~/.claude.json`) | 30 min install + 2 h per-repo wiring | $0 (uses existing Gemini key) | LOW — MCP contract is portable | None — MCP servers swap cleanly |
 | bubus (swarm event-bus refactor) | 3-5 d swarm refactor + tests | $0 | MED — would touch 20+ swarm modules; rollback is real diff | None — Pydantic is forever |
-| video-use (Synthex + RA pilot) | 1 d install + 1 d per workflow | ElevenLabs tokens (already in stack per [[hermes-agent]]:65) | LOW — symlinked skill | None |
+| video-use ([[synthex]] + RA pilot) | 1 d install + 1 d per workflow | ElevenLabs tokens (already in stack per [[hermes-agent]]:65) | LOW — symlinked skill | None |
 
 ---
 
@@ -467,11 +467,11 @@ Rubric: HIGH = direct production wedge; MED = useful but not unique; LOW = niche
 
 ### Top 5 highest-leverage (rank-ordered)
 
-1. **`vibetest-use`** — Multi-agent QA MCP server. Plugs into [[pm-core]] pre-merge gate for CCW + CARSI + Nexus + future portfolio. Single biggest leverage point because today's QA is manual click-through + Vercel preview eyeball. Wave-1 install. **$-value: 6-10 h/week swarm hours saved at ~$250/h = $1.5-2.5k/week = $6-10k/month** once Phase 2 ([[unite-group-nexus-architecture]]) lands.
+1. **`vibetest-use`** — Multi-agent QA MCP server. Plugs into [[pm-core]] pre-merge gate for [[ccw]] + [[carsi]] + Nexus + future portfolio. Single biggest leverage point because today's QA is manual click-through + Vercel preview eyeball. Wave-1 install. **$-value: 6-10 h/week swarm hours saved at ~$250/h = $1.5-2.5k/week = $6-10k/month** once Phase 2 ([[unite-group-nexus-architecture]]) lands.
 
 2. **`bubus`** — Pydantic event bus. The swarm's `wiring.py` sentinel parser is single-substrate today; bubus gives replayable + WAL-persisted causality. Pairs naturally with [[autonomy-gap-audit-2026-05-14]] item #4 (PM-Senior-Scoper) — every scoping decision becomes a tracked event. **$-value: indirect** but enables observable autonomy, which is the [[master-plan-2b-by-2028-v3]] L4 ladder requirement.
 
-3. **`video-use`** — Transcript-driven video edit. Synthex creator-content pipeline + RestoreAssist field-video → IICRC case-study workflow. **$-value: ~4 h/week Synthex output + ~6 h/month RA documentation** = $1-1.5k/month.
+3. **`video-use`** — Transcript-driven video edit. [[synthex]] creator-content pipeline + RestoreAssist field-video → IICRC case-study workflow. **$-value: ~4 h/week [[synthex]] output + ~6 h/month RA documentation** = $1-1.5k/month.
 
 4. **`browser-harness` (already approved per [[board-deliberation-browser-harness-2026-05-14]])** — included for completeness. PILOT-ONE on RestoreAssist restricted-portal pipeline. **$-value: $4-7k/month** per Revenue Officer's call.
 
@@ -481,7 +481,7 @@ Rubric: HIGH = direct production wedge; MED = useful but not unique; LOW = niche
 
 1. **`qa-use`** — Looks like a production-ready QA platform but: (a) 9 months stale, (b) heavy Docker + Inngest + Resend SaaS stack, (c) `vibetest-use` covers the same lane lighter. Skip.
 
-2. **`workflow-use`** — RPA 2.0 sounds compelling and would map onto CCW Cin7 exports + Duncan-Dimitri Xero workflows, BUT the vendor explicitly says **"very early development so we don't recommend using this in production"** + "LLM fallback currently really bad." Vendor-admitted not-ready. Skip until Q3 2026 minimum.
+2. **`workflow-use`** — RPA 2.0 sounds compelling and would map onto [[ccw]] Cin7 exports + Duncan-Dimitri Xero workflows, BUT the vendor explicitly says **"very early development so we don't recommend using this in production"** + "LLM fallback currently really bad." Vendor-admitted not-ready. Skip until Q3 2026 minimum.
 
 3. **`macOS-use`** — Looks like a free macOS-driving substrate but: (a) 14 months stale, (b) MLX dependency lock-in, (c) [[hermes-agent]] `computer_use` already owns the lane. Adding it creates two-substrate-fight Linear tickets. Skip.
 
@@ -522,21 +522,21 @@ Repos that pair well, and repos that conflict.
 
 ## §6 Wave plan
 
-### Wave 1 — install / refactor NOW (next 14 days, alongside [[board-deliberation-browser-harness-2026-05-14]] PILOT-ONE)
+### Wave 1 — install / refactor [[now]] (next 14 days, alongside [[board-deliberation-browser-harness-2026-05-14]] PILOT-ONE)
 
 | Item | Effort | $ cost | Owner | Acceptance |
 |---|---|---|---|---|
-| **`vibetest-use` MCP install** | 30 min install + 2 h CCW wiring + 2 h CARSI wiring + 2 h Nexus wiring | $0 (uses existing Gemini API key) | Builder bot ([[pi-ceo-architecture]] §Senior Agents) | Pre-merge: vibetest-use reports zero P0 issues on the PR's preview URL before [[qa-lead]] approves. |
-| **`bubus` swarm refactor — Wave-1 PILOT** | 1 day — refactor `swarm/board/wiring.py` only (NOT all 318 modules) — single sentinel parser becomes a bubus event handler | $0 | PM-Core | All existing sentinel tests pass + WAL log generates causality tree readable from `~/.hermes/bubus_audit.jsonl`. |
+| **`vibetest-use` MCP install** | 30 min install + 2 h [[ccw]] wiring + 2 h [[carsi]] wiring + 2 h Nexus wiring | $0 (uses existing Gemini API key) | Builder bot ([[pi-ceo-architecture]] §Senior Agents) | Pre-merge: vibetest-use reports zero P0 issues on the PR's preview URL before [[qa-lead]] approves. |
+| **`bubus` swarm refactor — Wave-1 PILOT** | 1 day — refactor `swarm/board/wiring.py` only (NOT all 318 modules) — single sentinel parser becomes a bubus event handler | $0 | PM-Core | All existing sentinel tests pass + WAL [[log]] generates causality tree readable from `~/.hermes/bubus_audit.jsonl`. |
 | **Bundle C reading** — read `bux/install.sh` + `agent-studio` iframe component + `evaluation-endpoint` README + `webagents.md` spec | 90 min (1 sitting) | $0 | Phill solo (or Margot dispatch) | Notes captured to a new wiki page `Wiki/research-browser-use-patterns-2026-05-15.md` (this audit, not a new page yet). |
 
 ### Wave 2 — pilot (Q3 2026)
 
 | Item | Effort | $ cost | Owner | Acceptance |
 |---|---|---|---|---|
-| **`video-use` Synthex pilot** | 2 d install + 1 d Synthex workflow integration | ElevenLabs tokens ($20-50/mo cap) | Synthex creator pipeline | 5 talking-head edits/week shipped without per-cut human review; CTR doesn't drop versus hand-edited baseline. |
+| **`video-use` [[synthex]] pilot** | 2 d install + 1 d [[synthex]] workflow integration | ElevenLabs tokens ($20-50/mo cap) | [[synthex]] creator pipeline | 5 talking-head edits/week shipped without per-cut human review; CTR doesn't drop versus hand-edited baseline. |
 | **`video-use` RA pilot** | 1 d wiring | Same | RA documentation | 3 IICRC case-study cuts shipped from field-video footage. |
-| **`bubus` swarm refactor — full** | 5 d — extend to all event-emitting swarm modules | $0 | Builder + PM-Core | All swarm internal events flow through bubus; replay works; audit-log reviewable. |
+| **`bubus` swarm refactor — full** | 5 d — extend to all event-emitting swarm modules | $0 | Builder + PM-Core | All swarm internal events flow through bubus; replay works; audit-[[log]] reviewable. |
 | **`stress-tests` fixtures** | 2 h — clone, host locally, point browser-harness PILOT at it | $0 | RestoreAssist team | At least 10 stress-test scenarios pass on the PILOT browser-harness install. |
 
 ### Wave 3 — Q4 2026 / Q1 2027
@@ -544,8 +544,8 @@ Repos that pair well, and repos that conflict.
 | Item | Effort | $ cost | Owner | Acceptance |
 |---|---|---|---|---|
 | **`webagents.md` portfolio adoption (conditional on spec traction)** | 1 d per portfolio brand (6 brands) = 6 d | $0 | Brand-guardian per brand | Each portfolio brand publishes `/.well-known/webagents.md` declaring tools for AI agents. |
-| **Re-evaluate `workflow-use`** | 2 h read of the changelog + 1 d pilot if production-claim now stands | $0 | PM-Core | Vendor confirms production-readiness in their own README or via a v1.0 release tag. |
-| **`browser-harness-js` if Synthex / Nexus needs TS browser-drive** | 2 d install + pilot | $0 | Synthex / Nexus dev | Triggered only if a Wave-3 ticket actually requires TS-native browser drive. |
+| **Re-evaluate `workflow-use`** | 2 h read of the changelog + 1 d pilot if production-claim [[now]] stands | $0 | PM-Core | Vendor confirms production-readiness in their own README or via a v1.0 release tag. |
+| **`browser-harness-js` if [[synthex]] / Nexus needs TS browser-drive** | 2 d install + pilot | $0 | [[synthex]] / Nexus dev | Triggered only if a Wave-3 ticket actually requires TS-native browser drive. |
 
 ### Wave 4 — Watchlist only (no commitment)
 
@@ -572,11 +572,11 @@ These are the YES/NO calls the Board needs before any of the Wave-1 items above 
 - **NO** = Defer all bubus work to Q3 2026 or later; live with ad-hoc event plumbing.
 - **Recommendation: YES (limited pilot)** — minimum 1-day risk, enables L3+ autonomy maturity per [[autonomy-gap-audit-2026-05-14]].
 
-### Fork 3 — Pilot `video-use` on Synthex or RestoreAssist first?
+### Fork 3 — Pilot `video-use` on [[synthex]] or RestoreAssist first?
 
-- **SYNTHEX-FIRST** = Volume play (5+ edits/week) tests the self-eval loop fast.
+- **[[synthex]]-FIRST** = Volume play (5+ edits/week) tests the self-eval loop fast.
 - **RA-FIRST** = Strategic play — IICRC case studies as the ATIA content moat.
-- **Recommendation: SYNTHEX-FIRST** for technical de-risk (high volume, low stakes), THEN RA. Per [[master-plan-2b-by-2028-v3]] Synthex distribution is the wedge, RA is the moat. Test on the wedge, ship on the moat.
+- **Recommendation: [[synthex]]-FIRST** for technical de-risk (high volume, low stakes), THEN RA. Per [[master-plan-2b-by-2028-v3]] [[synthex]] distribution is the wedge, RA is the moat. Test on the wedge, ship on the moat.
 
 ### Fork 4 — Read `bux/install.sh` and adopt its 2FA-live-view pattern in [[agency-bot-design-2026-05-14]] Phase 2?
 

@@ -3,9 +3,9 @@ type: wiki
 updated: 2026-05-19
 ---
 
-# Synthex Pipedream Planning Mode
+# [[synthex]] Pipedream Planning Mode
 
-The Synthex Pipedream is the full autonomous operating pipeline connecting [[synthex]], [[unite-crm]], [[margot-conversation-os]], [[aip-architecture]], Hermes, Brain-1/Wiki, Command Centre, Gen Media, and human approval gates.
+The [[synthex]] Pipedream is the full autonomous operating pipeline connecting [[synthex]], [[unite-crm]], [[margot-conversation-os]], [[aip-architecture]], Hermes, Brain-1/Wiki, Command Centre, Gen Media, and human approval gates.
 
 ## Current decision
 
@@ -27,11 +27,11 @@ Telegram / Plaud / Meeting Notes / Command Centre Input
 
 ## Confirmed assets
 
-- Synthex Command Centre has authenticated org-scoped APIs for status, activity, pending approvals, performance, stats, and autopilot.
+- [[synthex]] Command Centre has authenticated org-scoped APIs for status, activity, pending approvals, performance, stats, and autopilot.
 - Hermes Agent is installed and running locally.
 - Hermes Telegram is configured.
 - Hermes Unite-Group plugin exists.
-- Brain-1 contains the Synthex, Unite-CRM, Margot, and Command Center authority pages.
+- Brain-1 contains the [[synthex]], Unite-CRM, Margot, and Command Center authority pages.
 - Pipedream is useful as an optional adapter, not the core brain.
 
 ## Current blockers
@@ -56,7 +56,7 @@ Telegram / Plaud / Meeting Notes / Command Centre Input
 
 ## Research Council Upgrade
 
-The current Synthex sandbox now treats Karpathy-style research as a first-class
+The current [[synthex]] sandbox [[now]] treats Karpathy-style research as a first-class
 command-center packet:
 
 ```text
@@ -70,7 +70,7 @@ References:
 - [[margot-conversation-os]]
 
 Hermes stays always-on as an operator and researcher. Publishing, spend,
-deployment, and public output remain behind Synthex/Unite-Group approval gates.
+deployment, and public output remain behind [[synthex]]/Unite-Group approval gates.
 
 ## Linked pages
 

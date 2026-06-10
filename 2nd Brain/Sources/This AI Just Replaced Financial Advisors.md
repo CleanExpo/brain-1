@@ -3,6 +3,7 @@ title: "This AI Just Replaced Financial Advisors"
 source: "https://www.youtube.com/watch?v=DaAN8OS6KNM"
 author:
   - "[[Zubair Trabzada | AI Workshop]]"
+channel: "Zubair Trabzada | AI Workshop"
 published: 2026-05-20
 created: 2026-05-21
 description: "🔗 One line installation + Unlimited tech support 👉 https://skool.com/aiworkshop📂 Download the skills zip file for free 👉 https://www.skool.com/aiworkshop-lite💼 Work with us to implement AI in"

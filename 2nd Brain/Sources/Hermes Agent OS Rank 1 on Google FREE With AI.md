@@ -3,6 +3,7 @@ title: "Hermes Agent OS: Rank #1 on Google FREE With AI"
 source: "https://www.youtube.com/watch?v=3YxfdxpT_P8"
 author:
   - "[[Julian Goldie SEO]]"
+channel: "Julian Goldie SEO"
 published: 2026-05-18
 created: 2026-05-18
 description: "Get the Agent OS: https://www.skool.com/ai-profit-lab-7462/aboutWant to make money and save time with AI? Join here: https://www.skool.com/ai-profit-lab-7462/aboutFree SEO Strategy Session 👉 https"

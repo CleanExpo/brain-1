@@ -3,7 +3,7 @@ title: "carsi Tech Stack"
 source: "https://github.com/CleanExpo/carsi"
 repo: "CleanExpo/carsi"
 file_type: "tech-stack"
-captured: "2026-05-21"
+captured: "2026-06-10"
 tags:
   - clippings
   - github
@@ -17,7 +17,7 @@ tags:
 {
   "name": "CARSI",
   "version": "1.0.0",
-  "description": "CARSI — learning platform for courses, enrollments, and progress. Next.js, Prisma, PostgreSQL, and Stripe.",
+  "description": "CARSI \u2014 learning platform for courses, enrollments, and progress. Next.js, Prisma, PostgreSQL, and Stripe.",
   "author": "Philip McGurk",
   "contributors": [
     "Rana Muzamil (Technical Lead & Manager)"
@@ -32,12 +32,16 @@ tags:
   "scripts": {
     "postinstall": "prisma generate",
     "build": "prisma generate && next build",
-    "dev": "next dev",
+    "dev": "prisma generate && next dev",
+    "dev:with-migrate": "prisma generate && prisma migrate deploy && next dev",
     "start": "prisma migrate deploy && next start",
     "start:with-course-seed": "prisma migrate deploy && npm run db:seed-courses && next start",
     "db:export-courses": "npx tsx scripts/export-courses-catalog.ts",
     "db:seed-courses": "npx tsx scripts/seed-courses-catalog.ts",
+    "db:seed-admin": "npx tsx scripts/seed-admin-credentials.ts",
     "db:seed-wp-export": "npx tsx scripts/seed-wordpress-export-courses.ts",
+    "db:enrich-wp-export-cec": "npx tsx scripts/enrich-wp-export-cec.ts",
+    "db:seed-cec-hours": "npx tsx scripts/seed-course-cec-hours.ts",
     "db:seed-wp-lessons": "npx tsx scripts/seed-wordpress-lessons-wxr.ts",
     "db:set-wp-export-draft": "npx tsx scripts/set-wp-export-courses-draft.ts",
     "db:export-draft-courses-wp": "npx tsx scripts/export-draft-courses-wp-dump.ts",
@@ -56,6 +60,7 @@ tags:
     "type-check": "tsc --noEmit",
     "db:seed-phase2": "npx tsx scripts/seed-phase2-pathways-quizzes.ts",
     "test:a11y": "playwright test tests/accessibility",
+    "test:e2e": "playwright test",
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate deploy",
     "db:studio": "prisma studio",
@@ -63,7 +68,8 @@ tags:
     "db:list-low-module-courses": "npx tsx scripts/list-courses-under-module-count.ts",
     "db:analyze-module-mismatch": "npx tsx scripts/analyze-module-title-mismatch.ts",
     "db:sync-specialty-modules": "npx tsx scripts/sync-specialty-modules-from-collection-txt.ts",
-    "db:seed-specialty-collection-txt": "npx tsx scripts/seed-carsi-specialty-courses-collection-txt.ts"
+    "db:seed-specialty-collection-txt": "npx tsx scripts/seed-carsi-specialty-courses-collection-txt.ts",
+    "db:strip-ai-vendor-refs": "npx tsx scripts/strip-ai-vendor-references-from-lms.ts"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.11.3",
@@ -88,10 +94,4 @@ tags:
     "tailwindcss": "^4.1.18",
     "ts-node": "^10.9.2",
     "typescript": "^5.7.2"
-  },
-  "overrides": {
-    "react": "19.2.4",
-    "react-dom": "19.2.4"
-  },
-  "lint-staged": {
 ```

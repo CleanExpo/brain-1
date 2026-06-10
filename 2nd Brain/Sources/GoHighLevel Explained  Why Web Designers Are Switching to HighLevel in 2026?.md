@@ -3,6 +3,7 @@ title: "GoHighLevel Explained | Why Web Designers Are Switching to HighLevel in 
 source: "https://www.youtube.com/watch?v=rM8FEiLV52U"
 author:
   - "[[Paige Battcher]]"
+channel: "Paige Battcher"
 published: 2026-05-19
 created: 2026-05-19
 description: "Discover how this crm software can help grow your business and streamline your digital marketing efforts.  Are you wondering whether the HighLevel CRM is just hype? In this video, I’m walking you th"

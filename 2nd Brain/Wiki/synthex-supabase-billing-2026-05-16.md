@@ -1,8 +1,8 @@
-# Synthex Supabase Billing — Real Paying-User State
+# [[synthex]] Supabase Billing — Real Paying-User State
 
 **Date:** 2026-05-16
 **Phase:** Finalisation Arc — Phase 1b (re-run)
-**Source of truth:** Supabase project `znyjoyjsvjotlzjppzal` (Synthex), `public.subscriptions`
+**Source of truth:** Supabase project `znyjoyjsvjotlzjppzal` ([[synthex]]), `public.subscriptions`
 **Method:** Read-only `SELECT` via Supabase MCP. No mutations.
 **Window:** 2026-02-15 → 2026-05-16 (last 90 days)
 
@@ -52,7 +52,7 @@ Schema reference: `prisma/schema.prisma` lines 1419–1454. Plan enum-by-convent
 | `past_due` today | 0 | |
 | Hard-deleted cancellations | **Unmeasurable** — no audit trail |
 
-**90-day "churn" approximation:** indeterminate. With zero `cancelled_at` rows and no audit trail of deletions, voluntary cancellation rate over the window can only be stated as `≥ 0` (a useless bound). Recommend: introduce a `subscription_events` append-only table OR Honcho/event-log mirror so future windows are reconstructible.
+**90-day "churn" approximation:** indeterminate. With zero `cancelled_at` rows and no audit trail of deletions, voluntary cancellation rate over the window can only be stated as `≥ 0` (a useless bound). Recommend: introduce a `subscription_events` append-only table OR Honcho/event-[[log]] mirror so future windows are reconstructible.
 
 ## Direct-invoice revenue
 
@@ -60,7 +60,7 @@ Schema reference: `prisma/schema.prisma` lines 1419–1454. Plan enum-by-convent
 |---|---|---|
 | `invoices` | 0 | n/a |
 | `invoice_line_items` | 0 | n/a |
-| `revenue_entries` | 0 | n/a (and `revenue_entries` is a creator-tracking model for end-users logging sponsorship/ad income — NOT Synthex SaaS revenue) |
+| `revenue_entries` | 0 | n/a (and `revenue_entries` is a creator-tracking model for end-users logging sponsorship/ad income — NOT [[synthex]] SaaS revenue) |
 
 **Direct-invoice gross AUD across the window: $0.** No invoices have ever been written to the prod `invoices` table.
 
@@ -68,7 +68,7 @@ Schema reference: `prisma/schema.prisma` lines 1419–1454. Plan enum-by-convent
 
 The `subscriptions` table still carries `stripe_customer_id`, `stripe_subscription_id`, `stripe_price_id` columns even though Phill confirmed 2026-05-16 that Stripe is NOT the billing rail. One row currently has `has_stripe = true` (id `mm2kf7ve4731514fb9c60ea5`, plan=custom, period 2026-02-25 → 2036-02-25). Either:
 
-1. Synthex DID briefly run a Stripe customer for that one row (and the row was migrated to direct-invoice afterwards), OR
+1. [[synthex]] DID briefly run a Stripe customer for that one row (and the row was migrated to direct-invoice afterwards), OR
 2. The `stripe_customer_id` is a leftover from copy-paste; not actually mapped to a live Stripe customer.
 
 Either way, **2-of-2 paying customers** is the real number. The Stripe-shaped schema is misleading and should either be wired up or columns dropped.
@@ -137,4 +137,4 @@ SELECT COUNT(*) FROM revenue_entries;      -- 0 (and wrong table — creator inc
 
 - **DID:** queried prod Supabase project `znyjoyjsvjotlzjppzal` via MCP `execute_sql`. Pulled `subscriptions` (5 rows, full dump), `invoices` (0), `invoice_line_items` (0), `revenue_entries` (0). Probed `audit_logs` for billing-shaped actions — 0 matches. Read schema (`prisma/schema.prisma:1419-1494, 5098-5146`).
 - **VERIFIED WITH CITATION:** prod row count == 5, paying == 2 (both plan='custom'), all 5 rows created on/after 2026-02-19 (inside 90-day window), zero `cancelled_at` populated, zero `past_due`, zero `cancelled`. Invoices table never written.
-- **CHANGE-MY-MIND:** if Synthex has a separate billing system (Xero / bank-transfer / Stripe-direct outside this schema) whose state is NOT mirrored to `subscriptions`. Production reality could then have more paying customers that this DB doesn't know about. The 1,000 claim would still need its own evidence — direct-invoice ledger, bank statements, Xero export, or Stripe dashboard.
+- **CHANGE-MY-MIND:** if [[synthex]] has a separate billing system (Xero / bank-transfer / Stripe-direct outside this schema) whose state is NOT mirrored to `subscriptions`. Production reality could then have more paying customers that this DB doesn't know about. The 1,000 claim would still need its own evidence — direct-invoice ledger, bank statements, Xero export, or Stripe dashboard.

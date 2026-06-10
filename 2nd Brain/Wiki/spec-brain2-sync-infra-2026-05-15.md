@@ -18,7 +18,7 @@ Brain-2 (`~/Synthex-Brain-2/`) has no Margot sync code. The `margot-align` skill
 
 | # | Decision | Board-locked recommendation | Why |
 |---|---|---|---|
-| **D1** | Index shape — flat `index.md` overlay, per-folder `index.md`, or README + folders as-is? | **README + folders as-is** | Brain-2's PARA structure is deliberate per its `_meta/` setup. Forcing a flat Brain-1-style index breaks Obsidian graph view + Synthex Vision Board symlink. Sync script walks the folder tree; no overlay needed. |
+| **D1** | Index shape — flat `index.md` overlay, per-folder `index.md`, or README + folders as-is? | **README + folders as-is** | Brain-2's PARA structure is deliberate per its `_meta/` setup. Forcing a flat Brain-1-style index breaks Obsidian graph view + [[synthex]] Vision Board symlink. Sync script walks the folder tree; no overlay needed. |
 | **D2** | Supabase target — extend `wiki_pages` with a `brain` column, or new `portfolio_ops_pages` table in a separate project? | **Extend `wiki_pages` with `brain` text column** | Lower friction. Adds 1 column + 1 migration. Margot's existing read path stays single-table. ID collisions resolved by composite `(brain, relative_path)` unique constraint. New separate project means another auth surface + another sync job + another row count to track. |
 | **D3** | Sync script shape — copy Brain-1's flat `glob("*.md")` walker, or recursive walker keyed by relative path? | **Recursive walker, keyed by `(brain, relative_path)`** | Brain-2 has 4+ levels of nesting (`02-Projects/RA-2026-05-AppStore-Launch/runbook.md`). Flat glob misses everything. Relative path is the natural unique key — survives moves better than filename + parent. |
 
@@ -58,7 +58,7 @@ Brain-2 (`~/Synthex-Brain-2/`) has no Margot sync code. The `margot-align` skill
 ## Sequencing
 
 **NOT urgent.** Sequence AFTER:
-- Mon 18 May 10:00 AEST CCW demo (sprint-window discipline per `[[feedback-substrate-change-discipline]]` #5)
+- Mon 18 May 10:00 AEST [[ccw]] demo (sprint-window discipline per `[[feedback-substrate-change-discipline]]` #5)
 - W1B cutover Tue 19 May 18:00 AEST
 - Skills cleanup Phase 2 (Tue 19 May 18:00 AEST gate)
 

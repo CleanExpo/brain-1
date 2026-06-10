@@ -2,16 +2,16 @@
 type: wiki
 updated: 2026-05-22
 linear: SYN-968
-project: Synthex
+project: [[synthex]]
 ---
 
-# Synthex Governed Signal Ledger M12
+# [[synthex]] Governed Signal Ledger M12
 
 This is the next implementation loop after [[synthex-health-loop-command-centre-2026-05-21]].
 
 ## Purpose
 
-Make Synthex convert live market, search, social, client, and creative inputs into governed intelligence objects before they become campaign recommendations.
+Make [[synthex]] convert live market, search, social, client, and creative inputs into governed intelligence objects before they become campaign recommendations.
 
 M12 follows the pattern from [[omni-governed-analytics-model-2026-05-21]]:
 
@@ -23,23 +23,23 @@ Source Data -> Ontology Object -> Linked Evidence -> Signal Score -> Agent Actio
 
 - Linear issue: SYN-968
 - Branch: `feat/syn-968-signal-persistence`
-- Synthex service file: `lib/marketing-agency/intelligence/signal-ledger.ts`
-- Synthex Apify adapter: `lib/marketing-agency/intelligence/apify-signal-adapter.ts`
-- Synthex test file: `tests/unit/marketing-agency/signal-ledger.test.ts`
-- Synthex Apify test file: `tests/unit/marketing-agency/apify-signal-adapter.test.ts`
-- Synthex persistence service: `lib/marketing-agency/intelligence/signal-persistence.ts`
-- Synthex persistence test file: `tests/unit/marketing-agency/signal-persistence.test.ts`
-- Synthex opportunity reader: `lib/marketing-agency/intelligence/opportunity-reader.ts`
-- Synthex opportunity API: `app/api/marketing-agency/opportunities/route.ts`
-- Synthex dashboard panel: `components/marketing-agency/GovernedOpportunitiesPanel.tsx`
-- Synthex opportunity tests: `tests/unit/marketing-agency/opportunity-reader.test.ts`, `tests/unit/api/marketing-agency-opportunities.test.ts`
-- Synthex Health Loop service: `lib/close-loop/health.ts`
-- Synthex Command Centre status API: `app/api/command-centre/status/route.ts`
-- Synthex Health Loop UI: `components/command-centre/HealthLoopCard.tsx`
-- Synthex Health Loop types: `components/command-centre/types.ts`
-- Synthex Health Loop test file: `__tests__/unit/close-loop/health.test.ts`
-- Synthex script: `scripts/marketing-agency-apify-intelligence.ts`
-- Synthex migration: `prisma/migrations/20260522_add_marketing_agency_signal_persistence/migration.sql`
+- [[synthex]] service file: `lib/marketing-agency/intelligence/signal-ledger.ts`
+- [[synthex]] Apify adapter: `lib/marketing-agency/intelligence/apify-signal-adapter.ts`
+- [[synthex]] test file: `tests/unit/marketing-agency/signal-ledger.test.ts`
+- [[synthex]] Apify test file: `tests/unit/marketing-agency/apify-signal-adapter.test.ts`
+- [[synthex]] persistence service: `lib/marketing-agency/intelligence/signal-persistence.ts`
+- [[synthex]] persistence test file: `tests/unit/marketing-agency/signal-persistence.test.ts`
+- [[synthex]] opportunity reader: `lib/marketing-agency/intelligence/opportunity-reader.ts`
+- [[synthex]] opportunity API: `app/api/marketing-agency/opportunities/route.ts`
+- [[synthex]] dashboard panel: `components/marketing-agency/GovernedOpportunitiesPanel.tsx`
+- [[synthex]] opportunity tests: `tests/unit/marketing-agency/opportunity-reader.test.ts`, `tests/unit/api/marketing-agency-opportunities.test.ts`
+- [[synthex]] Health Loop service: `lib/close-loop/health.ts`
+- [[synthex]] Command Centre status API: `app/api/command-centre/status/route.ts`
+- [[synthex]] Health Loop UI: `components/command-centre/HealthLoopCard.tsx`
+- [[synthex]] Health Loop types: `components/command-centre/types.ts`
+- [[synthex]] Health Loop test file: `__tests__/unit/close-loop/health.test.ts`
+- [[synthex]] script: `scripts/marketing-agency-apify-intelligence.ts`
+- [[synthex]] migration: `prisma/migrations/20260522_add_marketing_agency_signal_persistence/migration.sql`
 
 ## What Changed
 
@@ -54,7 +54,7 @@ Source Data -> Ontology Object -> Linked Evidence -> Signal Score -> Agent Actio
 - Added an authenticated, organization-scoped opportunities read API and Marketing Agency dashboard panel.
 - Added Marketing Agency outcome events to the Command Centre Health Loop as optional learning signals.
 - Kept missing or stale outcome events separate from required CI/Wiki/semantic pipeline health so new organizations do not fail the core loop before campaigns have outcomes.
-- Addressed PR #285 review gates: malformed signal timestamps now fail fast, outcome events reject missing or cross-signal opportunities, stale outcome learning is observable, composite tenant-scoped signal/opportunity relations are enforced, Apify persistence failures stay structured JSON, and the opportunity panel uses the shared API hook.
+- Addressed PR #285 review gates: malformed signal timestamps [[now]] fail fast, outcome events reject missing or cross-signal opportunities, stale outcome learning is observable, composite tenant-scoped signal/opportunity relations are enforced, Apify persistence failures stay structured JSON, and the opportunity panel uses the shared API hook.
 - Kept the slice out of execution/publishing: no provider endpoint, action button, publishing, or ad-spend changes.
 
 ## Verification
@@ -107,12 +107,12 @@ Slice 3 adds the durable store for this loop:
 Slice 4 exposes the durable opportunity ledger:
 
 - `GET /api/marketing-agency/opportunities` returns active-organization opportunities with signal source, score, risk, evidence, approval, next action, and outcome metric.
-- `/dashboard/marketing-agency` now renders a passive `Ranked Opportunities` panel backed by that API.
+- `/dashboard/marketing-agency` [[now]] renders a passive `Ranked Opportunities` panel backed by that API.
 - The panel is review-only; it does not create provider execution, publish, or spend controls.
 
 Slice 5 closes the M12 visibility loop:
 
-- `GET /api/command-centre/status` now passes the active organization into `fetchCloseLoopHealth`.
+- `GET /api/command-centre/status` [[now]] passes the active organization into `fetchCloseLoopHealth`.
 - `fetchCloseLoopHealth` reads recent `marketingAgencyOutcomeEvent` rows and emits a `marketing-agency-outcomes` learning snapshot.
 - `HealthLoopCard` displays outcome learning beside required pipeline health.
 - Outcome learning is passive observability only; no campaign execution, provider publishing, or ad-spend controls were added.
@@ -139,10 +139,10 @@ Merge and production closure:
 
 Slice 6 resumes M12 after the merged green gate:
 
-- `/dashboard` now includes a passive Command Centre routing queue beside the existing draft intake.
+- `/dashboard` [[now]] includes a passive Command Centre routing queue beside the existing draft intake.
 - The queue maps each draft packet through Board input, Margot pass, evidence count, risk state, approval gate, and @team dispatch lanes.
 - The panel consumes the existing in-memory draft packet only; it does not persist queue rows, call providers, publish, approve, or create ad-spend controls.
-- Next 16 route contract cleanup continued while validating the branch: `withAuth` now returns handlers with the required route context, content wrapper routes pass an explicit empty context, and `storyIsDeliveryDue` is internal to its route module.
+- Next 16 route contract cleanup continued while validating the branch: `withAuth` [[now]] returns handlers with the required route context, content wrapper routes pass an explicit empty context, and `storyIsDeliveryDue` is internal to its route module.
 
 Slice 6 local verification:
 

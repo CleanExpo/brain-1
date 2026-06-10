@@ -5,12 +5,12 @@ updated: 2026-05-18
 
 ## Update 2026-05-18 evening — Anthropic gateway fully closed out
 
-The Multi-model fallback path is now consumed via the gateway, not bypassed. New helper + 5 consumer migrations + 2 docs PRs landed sequentially:
+The Multi-model fallback path is [[now]] consumed via the gateway, not bypassed. New helper + 5 consumer migrations + 2 docs PRs landed sequentially:
 
-- **#1121** docs: telemetry pattern in `.claude/STANDARDS.md` — services surface `usage` from `Anthropic.Message.usage`; routes log via existing `logAiUsage` / `prisma.usageEvent.create`. Gateway stays telemetry-free.
+- **#1121** docs: telemetry pattern in `.claude/STANDARDS.md` — services surface `usage` from `Anthropic.Message.usage`; routes [[log]] via existing `logAiUsage` / `prisma.usageEvent.create`. Gateway stays telemetry-free.
 - **#1122** feat: `callAnthropicWithFallback` in `lib/services/ai/anthropic-gateway.ts` — wraps `tryClaudeModels` with the same `ServiceResult<Anthropic.Message, AnthropicReason>` envelope `callAnthropic` uses. Accepts `models?`, `agentName?`, `enableCacheMetrics?`. Status 429 → `RATE_LIMITED`, 529 → `MODEL_OVERLOADED`, else `API_ERROR`.
 - **#1123–#1127** refactor: all 5 fallback consumers migrated to the new helper (`generate-interview-question`, `suggest-next-interview-question`, `validate-interview-response`, `analyse-technician-report`, `generate-enhanced-report`). Each PR is one service, ~100 LOC removed, behaviour-preserving, 4–5 tests rewritten to mock the gateway.
-- **#1128** docs: simplified "Multi-model fallback routes" paragraph in STANDARDS.md — removed the "pragmatic deviation" caveat that pointed to future Phase-4 work; that work is now done.
+- **#1128** docs: simplified "Multi-model fallback routes" paragraph in STANDARDS.md — removed the "pragmatic deviation" caveat that pointed to future Phase-4 work; that work is [[now]] done.
 
 **Verified on main at 2026-05-18 05:35 UTC:**
 - 19 task services under `lib/services/ai/**` — 17 in the root + 2 under `lib/services/ai/standards/`.
@@ -26,7 +26,7 @@ The Multi-model fallback path is now consumed via the gateway, not bypassed. New
 
 # Service Layer Architecture (2026-05-18)
 
-Codified pattern for RA's API surface, drawn from David Ondrej's Convex/Next.js content. Substrate-agnostic. Now a portfolio-wide Claude skill at `~/.claude/skills/service-layer-architecture/SKILL.md`.
+Codified pattern for RA's API surface, drawn from David Ondrej's Convex/Next.js content. Substrate-agnostic. [[now]] a portfolio-wide Claude skill at `~/.claude/skills/service-layer-architecture/SKILL.md`.
 
 ## One-sentence definition
 

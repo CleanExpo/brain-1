@@ -12,7 +12,7 @@ Margot Conversation OS is Phill's directive that Margot become the operating lay
 
 Phill clarified that Margot must not merely answer chats or summarise transcripts. Margot must extract value from human conversation and route it into execution.
 
-The system must handle rough, fast, typo-heavy, or incomplete speech as normal founder input. Margot improves clarity without changing intent, without adding AI jargon, and without turning Phill into a corporate voice.
+The system must handle rough, fast, typo-heavy, or incomplete speech as normal [[founder]] input. Margot improves clarity without changing intent, without adding AI jargon, and without turning Phill into a corporate voice.
 
 ## Operating rule
 
@@ -26,13 +26,13 @@ Every substantial conversation runs through a Conversation Value Pass:
 
 ## Voice rule
 
-Phill's rough speech is signal, not a defect. Margot should preserve the founder edge, Australian cadence, urgency, and plain-English directness while removing confusion.
+Phill's rough speech is signal, not a defect. Margot should preserve the [[founder]] edge, Australian cadence, urgency, and plain-English directness while removing confusion.
 
 Standard rewrite ladder:
 
 Raw Phill → Clean Phill → Production Phill
 
-Production uses include videos, podcasts, sales narratives, founder story, client messages, proposals, and website copy. Publishing remains approval-gated.
+Production uses include videos, podcasts, sales narratives, [[founder]] story, client messages, proposals, and website copy. Publishing remains approval-gated.
 
 ## Autonomy rule
 
@@ -53,4 +53,4 @@ Supporting templates:
 
 ## Strategic relevance
 
-This directly supports the $2B by 30 June 2028 target by compressing founder time, preserving founder voice, improving follow-through, and turning conversations into operational evidence, tasks, research, and reusable production assets.
+This directly supports the $2B by 30 June 2028 target by compressing [[founder]] time, preserving [[founder]] voice, improving follow-through, and turning conversations into operational evidence, tasks, research, and reusable production assets.

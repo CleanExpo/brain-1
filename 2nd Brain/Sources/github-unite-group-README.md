@@ -3,7 +3,7 @@ title: "unite-group: Unite Group — Synthex Authority Hub"
 source: "https://github.com/CleanExpo/unite-group/blob/main/README.md"
 repo: "CleanExpo/unite-group"
 file_type: "README"
-captured: "2026-05-21"
+captured: "2026-06-10"
 tags:
   - clippings
   - github
@@ -11,6 +11,8 @@ tags:
 ---
 
 # Unite Group — Empire Command Center
+
+[![CI Gate](https://github.com/CleanExpo/Unite-Group/actions/workflows/ci.yml/badge.svg)](https://github.com/CleanExpo/Unite-Group/actions/workflows/ci.yml)
 
 Executive dashboard and platform layer for the Unite-Group portfolio of businesses.
 

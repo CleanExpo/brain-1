@@ -20,14 +20,14 @@ Results that matter to the field:
 ## Relevance triage for Phill's portfolio
 
 ### 🔴 Direct medical / pharma — SKIP
-Phill has zero pharma, biotech, oncology, or drug-discovery clients. ATIA / NRPG / Bulcs / DR / CCW / RA / CARSI / Synthex have no path to monetise drug discovery. Resist over-fitting.
+Phill has zero pharma, biotech, oncology, or drug-discovery clients. ATIA / NRPG / Bulcs / DR / [[ccw]] / RA / [[carsi]] / [[synthex]] have no path to monetise drug discovery. Resist over-fitting.
 
 ### 🟡 IAQ / building-biology angle (Bulcs Holdings, [[iaq-building-science-initiative]]) — WEAK, do not pursue
 MAMMAL operates at **gene → protein → small-molecule** scale. Indoor air quality operates at **VOC concentration → ventilation rates → mould spore counts → occupant symptoms** scale. The two domains share the word "biology" and nothing else. There is no credible bridge from MAMMAL's antibody-CDR generation to Bulcs' ventilation distribution business or Ivi's IICRC/ASTM IAQ work. Writing an IAQ Magazine piece linking the two would be the exact "AI slop" Phill rejects ([[design-preferences]]). **Decline.**
 
 ### 🟢 Methodology transfer to Phill's swarm — ONE useful lesson
 The MAMMAL result reframes a current swarm-architecture decision: **a multimodal generalist trained across related domains beats a hyper-specialist inside the specialist's own domain**, because the cross-domain relationships are themselves signal. Translated to Pi-CEO:
-- Margot + Pi-CEO Board reading across Brain-1 (founder/strategy) + Brain-2 (portfolio ops) + Linear + Supabase + Hermes simultaneously will likely out-perform per-domain agents that only see one slice — even on per-domain tasks.
+- Margot + Pi-CEO Board reading across Brain-1 ([[founder]]/strategy) + Brain-2 (portfolio ops) + Linear + Supabase + Hermes simultaneously will likely out-perform per-domain agents that only see one slice — even on per-domain tasks.
 - Validates the existing three-layer architecture ([[agency-hierarchy]]) and the wiki-first read pattern.
 - Argues against fragmenting Margot into per-business specialists.
 

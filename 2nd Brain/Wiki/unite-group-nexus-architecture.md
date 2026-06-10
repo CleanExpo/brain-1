@@ -49,7 +49,7 @@ Done means: thoroughly tested, no bloat, no false positives, client can pay for 
 
 ## Revenue Model (updated 2026-05-10)
 
-The Starter/Growth/Pro monthly retainer plans were removed 2026-05-10 — that product is no longer sold. Two real revenue streams now:
+The Starter/Growth/Pro monthly retainer plans were removed 2026-05-10 — that product is no longer sold. Two real revenue streams [[now]]:
 
 1. **Bespoke SaaS contracts.** [[ccw]] pays A$2,750/mo (A$33k/yr ARR) on a 12-month paper SaaS contract signed 2026-05-03. Custom price per client; not tier-shaped.
 2. **ANZ Industry Association memberships** — three annual tiers via [[industry-association-vision-2026]], launching Q3 2026:
@@ -78,7 +78,7 @@ The dominant white-label agency CRM. Nexus competes directly on the agency-platf
 2. **No agent layer.** HighLevel's "AI" is workflow automation + voice calls. Nexus ships an autonomous agency ([[agency-blueprint]], [[pi-ceo-architecture]]) — Margot → Board → 25 agents do the work, not "automate" it. Different category.
 3. **Resale-on-rented-land.** SaaS Mode agencies own no IP — HighLevel can change terms anytime. Nexus offers bespoke SaaS contracts ([[ccw]] $33k/yr) where the client owns their portal data and the agency owns the platform code.
 4. **Webhook-first architecture is replicable.** Their 50+ event webhook surface is a clean template for Nexus's own [[aip-architecture]] Actions layer — adopt the same event names (`contact.created`, `conversation.message_received`, `opportunity.stage_changed`) so agencies migrating off HighLevel get drop-in webhook compatibility.
-5. **Marketplace is a moat we should mimic in Wave 4.** A Nexus marketplace where ANZ industry-association members publish vertical apps (DR site survey, NRPG cert workflow, CCW equipment order) builds the same lock-in HighLevel's marketplace builds — but vertical.
+5. **Marketplace is a moat we should mimic in Wave 4.** A Nexus marketplace where ANZ industry-association members publish vertical apps (DR site survey, NRPG cert workflow, [[ccw]] equipment order) builds the same lock-in HighLevel's marketplace builds — but vertical.
 
 **Action.** Treat HighLevel as the reference horizontal baseline. Nexus must match their integration breadth (Contacts/Conversations/Calendar/Opportunities/Payments/Webhooks/Marketplace) but win on vertical depth + agent autonomy. Quote their pricing in Nexus sales decks: "HighLevel charges $497/mo for generic SaaS-Mode resale; we deliver vertical AI-agency capability per industry."
 

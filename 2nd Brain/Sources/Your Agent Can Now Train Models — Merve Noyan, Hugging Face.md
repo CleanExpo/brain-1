@@ -3,6 +3,7 @@ title: "Your Agent Can Now Train Models — Merve Noyan, Hugging Face"
 source: "https://www.youtube.com/watch?v=OV56RddyFuU"
 author:
   - "[[AI Engineer]]"
+channel: "AI Engineer"
 published: 2026-05-14
 created: 2026-05-14
 description: "Open-source models have caught up. GLM 5.1 is leading the Artificial Analysis intelligence index over closed models, and the gap is closing fast with each release cycle. The practical upside beyond be"

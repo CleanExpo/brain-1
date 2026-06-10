@@ -3,6 +3,7 @@ title: "5 AI CEOs Said the Same Thing About 2026 (Marketing Changes Forever)"
 source: "https://www.youtube.com/watch?v=iKLNxU9RO_E"
 author:
   - "[[Neil Patel]]"
+channel: "Neil Patel"
 published: 2026-05-13
 created: 2026-05-14
 description: "Five of the most powerful AI CEOs in the world said almost the exact same thing about 2026, and most marketers completely missed it.Sam Altman, Jensen Huang, Sundar Pichai, Satya Nadella, and Elon M"

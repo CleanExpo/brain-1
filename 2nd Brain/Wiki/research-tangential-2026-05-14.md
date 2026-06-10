@@ -53,7 +53,7 @@ Six tangential sources + one curiosity, each with 100–200 word summary + Phill
 
 **Phill-fit verdict.** No-fit (operationally) — but signal-worthy for the empire thesis. Unite-Group is not in pharma. Filing under "AI-is-actually-changing-everything" macro evidence.
 
-**If signal: what changes.** Add one-line note to `[[user-profile]]` macro-thesis backing — "drug discovery becomes the next AI-eaten field after software." No skill changes. If `[[project-industry-association]]` (ANZ industry body) ever expands into adjacent property-services verticals like environmental health / mould remediation, MAMMAL-style multimodal generalists become relevant for the science layer; not now.
+**If signal: what changes.** Add one-line note to `[[user-profile]]` macro-thesis backing — "drug discovery becomes the next AI-eaten field after software." No skill changes. If `[[project-industry-association]]` (ANZ industry body) ever expands into adjacent property-services verticals like environmental health / mould remediation, MAMMAL-style multimodal generalists become relevant for the science layer; not [[now]].
 
 ---
 
@@ -76,7 +76,7 @@ One-sentence curiosity. Font files are tiny TrueType-VM programs (not data), and
 ## Top 3 cross-cutting takeaways
 
 1. **`/goal` + autonomous verification is the new shape of agent work.** Goldie's SEO demo and Stenberg's "5 confirmed vulns → 1 actual" both prove the same thing from opposite ends: agents either run with a verifier or they hallucinate confident wrong answers. Wire every autonomous skill in the stack so it has a separate evaluator gate before claiming done. Already aligned with `[[feedback-audit-verification]]` and `[[feedback-quality-over-quantity]]`.
-2. **The "received wisdom" SEO playbook has at least two empirically-busted line items now.** Schema-for-AI-citations is dead (Ahrefs), and FAQ schema is being deprecated by Google (Edward Sturm episode, referenced `:144–148`). Audit every SEO skill + every portfolio SEO doc for both claims and strip them. Replace with: relevance + authority + low pogo-sticking + CWV fixes (including the font-swap one).
+2. **The "received wisdom" SEO playbook has at least two empirically-busted line items [[now]].** Schema-for-AI-citations is dead (Ahrefs), and FAQ schema is being deprecated by Google (Edward Sturm episode, referenced `:144–148`). Audit every SEO skill + every portfolio SEO doc for both claims and strip them. Replace with: relevance + authority + low pogo-sticking + CWV fixes (including the font-swap one).
 3. **Generalist multimodal foundation models beat specialists in their own domain.** MAMMAL beating MolFormer on chemistry while *also* knowing genes and proteins is the same lesson as Claude Sonnet 4.6 outperforming most coding-specific models — multimodal context is leverage, not noise. Translates directly to Unite-Group's video agency: one generalist model with brand-context inputs beats a stack of single-purpose tools.
 
 ---

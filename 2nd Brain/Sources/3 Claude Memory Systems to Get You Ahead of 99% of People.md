@@ -3,6 +3,7 @@ title: "3 Claude Memory Systems to Get You Ahead of 99% of People"
 source: "https://www.youtube.com/watch?v=rFWxRZ5D-lM"
 author:
   - "[[Simon Scrapes]]"
+channel: "Simon Scrapes"
 published: 2026-05-17
 created: 2026-05-18
 description: "🚀 Build agentic systems that run your business: https://skool.com/scrapes Don't miss the next build - https://www.youtube.com/@simonscrapes?sub_confirmation=1Grab the implementation plan: https://s"

@@ -3,6 +3,7 @@ title: "The Old SEO System Is Collapsing. Here's What Replaces It."
 source: "https://www.youtube.com/watch?v=7WrRTq2hkKk"
 author:
   - "[[Neil Patel]]"
+channel: "Neil Patel"
 published: 2026-05-20
 created: 2026-05-21
 description: "I've been watching organic traffic drop across hundreds of client accounts while rankings stay perfectly stable, and I need to tell you exactly what's happening and why it won't reverse.Google is no"

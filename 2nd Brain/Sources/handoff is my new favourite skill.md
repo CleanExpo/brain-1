@@ -3,6 +3,7 @@ title: "/handoff is my new favourite skill"
 source: "https://www.youtube.com/watch?v=dtAJ2dOd3ko"
 author:
   - "[[Matt Pocock]]"
+channel: "Matt Pocock"
 published: 2026-05-21
 created: 2026-05-21
 description: "Learn how to hand off your AI coding sessions to separate agents using the /handoff skill. In this deep dive, I explain why I built this skill, how it differs from /compact, and show real-world patter"

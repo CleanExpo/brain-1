@@ -1,6 +1,8 @@
 ---
 type: wiki
-updated: 2026-05-13
+updated: 2026-06-09
+last_review_by: Margot overnight-prep 2026-06-09
+last_delta: SOW v1.2 drafted 2026-06-09 (3 files in Wiki/) — rate $280 AUD/hour resolved from v1.1 `<TBD>`. Client-facing + email variants in place. Toby Bredhauer first weekly cadence call still pending (holiday window 11–25 May 2026).
 ---
 
 # CCW — Carpet Cleaners Warehouse
@@ -64,7 +66,7 @@ CCW is the first business with full Pi-CEO observability + priority surfacing:
 - Every Toby email persists to `ccw_support_tickets` (Unite-Group Supabase) within 5 minutes of receipt via the Hermes-fired `toby-watch.py` cron.
 - Single-shot Telegram alert on first sight; no repeats per `~/.hermes/state/toby_watch.json` dedup.
 - Daily 6-pager surfaces `ccw-crm ⭐` row FIRST in the CS section every morning with NPS / FCR / GRR / avg-first-response.
-- Escalations (`state='escalated'`) trip the CS critical-alert threshold for founder visibility.
+- Escalations (`state='escalated'`) trip the CS critical-alert threshold for [[founder]] visibility.
 
 See [[pi-ceo-architecture]] §"CCW First-Client Treatment" for the full data path.
 

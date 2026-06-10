@@ -1,6 +1,6 @@
-# Synthex Cold-Start Latency Baseline — 2026-05-16
+# [[synthex]] Cold-Start Latency Baseline — 2026-05-16
 
-> Phase 1c of the Synthex Finalisation Arc. Captured against production (`synthex.social`) on 2026-05-16 09:54–09:55 AEST.
+> Phase 1c of the [[synthex]] Finalisation Arc. Captured against production (`synthex.social`) on 2026-05-16 09:54–09:55 AEST.
 >
 > **Verdict: PASS** — p50 632ms < 800ms target · p95 1443ms < 2500ms target.
 

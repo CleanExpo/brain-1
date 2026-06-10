@@ -3,7 +3,7 @@ title: "synthex Tech Stack"
 source: "https://github.com/CleanExpo/Synthex"
 repo: "CleanExpo/Synthex"
 file_type: "tech-stack"
-captured: "2026-05-21"
+captured: "2026-06-10"
 tags:
   - clippings
   - github
@@ -29,10 +29,17 @@ tags:
     "type-check": "tsc --noEmit",
     "dev:next": "next dev --port 3008",
     "validate:env": "node scripts/validate-env.js",
+    "verify:prod-env": "node scripts/verify-vercel-production-env.js",
+    "env:audit": "node scripts/audit-env-inventory.js",
+    "shipit:status": "node scripts/shipit-status.js",
+    "shipit:status:live": "node scripts/shipit-status.js --live",
     "validate:claude": "node scripts/validate-claude-settings.js",
     "validate:all": "npm run validate:env && npm run validate:claude",
     "validate:google": "npx tsx scripts/validate-google-config.ts",
-    "build:vercel": "npx prisma@7.5.0 generate && NODE_OPTIONS=--max-old-space-size=7680 next build --webpack && npx tsx scripts/validate-schema.ts",
+    "connections:google:audit": "npx tsx scripts/google-connections-orchestrator.ts --write-report docs/marketing-agency/google-authority-packets/latest.md",
+    "connections:google:audit:json": "npx tsx scripts/google-connections-orchestrator.ts --json",
+    "connections:google:apply": "npx tsx scripts/google-connections-orchestrator.ts --apply --write-report docs/marketing-agency/google-authority-packets/latest.md",
+    "build:vercel": "npx prisma@7.5.0 generate && NODE_OPTIONS=--max-old-space-size=8192 next build --webpack && npx tsx scripts/validate-schema.ts",
     "vercel-build": "prisma generate && next build",
     "start": "next start",
     "format": "prettier --write \"**/*.{js,jsx,ts,tsx,json,css,md}\"",
@@ -46,6 +53,8 @@ tags:
     "db:migrate:deploy": "prisma migrate deploy",
     "db:migrate:dry-run": "node scripts/db/migrate.js up --dry-run",
     "db:migrate:production": "node scripts/db/migrate.js up --backup",
+    "db:migration-history:reconcile": "node scripts/db/reconcile-migration-history.js",
+    "db:migration-history:reconcile:strict": "node scripts/db/reconcile-migration-history.js --strict",
     "db:status": "node scripts/db/migrate.js status --verbose",
     "db:rollback": "node scripts/db/migrate.js rollback",
     "db:backup": "node scripts/db/migrate.js backup",
@@ -67,7 +76,7 @@ tags:
     "test:integration:verbose": "node scripts/run-integration-tests.js --verbose",
     "test:integration:health": "RUN_INTEGRATION_TESTS=true jest tests/integration/health-check.test.ts --runInBand",
     "test:integration:quotes": "RUN_INTEGRATION_TESTS=true jest tests/integration/quotes-api.test.ts --runInBand",
-    "check:env": "node -e \"console.log(Object.keys(process.env).filter(k => k.includes('SUPABASE') || k.includes('OPENROUTER')))\"",
+    "check:env": "node scripts/check-env.mjs",
     "deploy:prod": "vercel --prod --yes",
     "ws:dev": "npx tsx scripts/websocket-server.ts",
     "ws:prod": "NODE_ENV=production npx tsx scripts/websocket-server.ts",
@@ -75,23 +84,14 @@ tags:
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
     "e2e": "playwright test",
-    "e2e:prod:critical:bash": "PW_SKIP_WEBSERVER=1 BASE_URL=https://synthex.social playwright test tests/e2e/production-critical-paths.spec.ts",
-    "e2e:prod:critical:cmd": "set PW_SKIP_WEBSERVER=1&& set BASE_URL=https://synthex.social&& playwright test tests/e2e/production-critical-paths.spec.ts",
-    "e2e:prod:critical:ps": "powershell -NoProfile -Command \"$env:PW_SKIP_WEBSERVER='1'; $env:BASE_URL='https://synthex.social'; npx playwright test tests/e2e/production-critical-paths.spec.ts\"",
+    "e2e:prod:public:bash": "PW_SKIP_WEBSERVER=1 BASE_URL=https://synthex.social playwright test tests/e2e/production-critical-paths.spec.ts --grep \"@production Security Headers|Signup\" --project=chromium",
+    "e2e:prod:critical:bash": "PW_SKIP_WEBSERVER=1 PW_REQUIRE_PROD_CREDS=1 BASE_URL=https://synthex.social playwright test tests/e2e/production-critical-paths.spec.ts",
+    "e2e:prod:critical:cmd": "set PW_SKIP_WEBSERVER=1&& set PW_REQUIRE_PROD_CREDS=1&& set BASE_URL=https://synthex.social&& playwright test tests/e2e/production-critical-paths.spec.ts",
+    "e2e:prod:critical:ps": "powershell -NoProfile -Command \"$env:PW_SKIP_WEBSERVER='1'; $env:PW_REQUIRE_PROD_CREDS='1'; $env:BASE_URL='https://synthex.social'; npx playwright test tests/e2e/production-critical-paths.spec.ts\"",
     "e2e:ui": "playwright test --ui",
     "test:e2e:staging": "BASE_URL=${STAGING_URL:-http://localhost:3008} npm run e2e",
     "audit": "npm audit --omit=dev",
     "release:check": "npm run db:verify && npm run type-check && npm run lint && npm test && npm run e2e && npm run build",
     "validate:env:enhanced": "node scripts/validate-env-enhanced.js",
     "env:generate": "node scripts/generate-env-docs.js",
-    "security:audit": "npm run env:generate && npm run validate:env:enhanced && npm audit",
-    "security:check": "node scripts/validate-env-enhanced.js",
-    "build:production": "NODE_ENV=production next build",
-    "db:validate": "npx prisma validate && npx prisma generate",
-    "seed:templates": "npx tsx scripts/seed-templates.ts",
-    "backup:verify": "node scripts/backup-verification.js verify",
-    "backup:verify-all": "node scripts/backup-verification.js verify-all",
-    "backup:run-verification": "node scripts/run-backup-verification.js",
-    "backup:checksum": "node scripts/generate-backup-checksum.js",
-    "backup:checksum-all": "node scripts/generate-backup-checksum.js generate-all",
 ```

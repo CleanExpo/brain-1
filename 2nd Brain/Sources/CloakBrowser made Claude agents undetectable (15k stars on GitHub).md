@@ -3,6 +3,7 @@ title: "CloakBrowser made Claude agents undetectable (15k stars on GitHub)"
 source: "https://www.youtube.com/watch?v=kVcOA5txllM"
 author:
   - "[[Bitwise AI]]"
+channel: "Bitwise AI"
 published: 2026-05-19
 created: 2026-05-19
 description: "Claude computer-use, OpenAI Operator, browser-use, Skyvern — every AI agent stack dies the second it hits Cloudflare, DataDome or Turnstile. Because the browser underneath (Chromium + Playwright) was"

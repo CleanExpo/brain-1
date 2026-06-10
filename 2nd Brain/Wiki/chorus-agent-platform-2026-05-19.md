@@ -9,8 +9,8 @@ updated: 2026-05-19
 
 [[synthex|Synthex]] should treat Chorus as a possible operator cockpit for
 agent-assisted engineering, research, marketing execution, and creative support,
-not as a production dependency inside the Synthex runtime. The integration path
-is adapter-gated: keep Synthex policy in `lib/marketing-agency/*` services and
+not as a production dependency inside the [[synthex]] runtime. The integration path
+is adapter-gated: keep [[synthex]] policy in `lib/marketing-agency/*` services and
 use Chorus only as an external agent workspace unless a verified API or MCP
 endpoint is explicitly configured.
 
@@ -42,7 +42,7 @@ Official Chorus docs checked live on 2026-05-19:
 
 ## Agent And Skill Capture
 
-Chorus capabilities relevant to the [[synthex-marketing-agency-runtime-lifecycle-2026-05-19|Synthex Marketing Agency lifecycle]]:
+Chorus capabilities relevant to the [[synthex-marketing-agency-runtime-lifecycle-2026-05-19|[[synthex]] Marketing Agency lifecycle]]:
 
 - Engineering agent: codebase-aware debugging, auth/session repairs, rate-limit
   implementation, PR-oriented GitHub work, terminal/file/browser use.
@@ -55,11 +55,11 @@ Chorus capabilities relevant to the [[synthex-marketing-agency-runtime-lifecycle
   explanations.
 - Mobile agent: iOS build/signing support that can return a phone-install link.
 
-Use these as role prompts or external operator sessions before adding Synthex
+Use these as role prompts or external operator sessions before adding [[synthex]]
 code. Do not let Chorus own evidence, approval, licence, consent, publish, or
 spend policy.
 
-## Synthex Usage Pattern
+## [[synthex]] Usage Pattern
 
 1. Create a Chorus project named `Synthex Marketing Agency`.
 2. Add project context pointing at `/Users/phill-mac/Documents/Synthex`,
@@ -88,13 +88,13 @@ Important distinction:
   do not send it to an MCP or API endpoint until the matching Chorus URL and
   auth contract are verified.
 
-## Fit For Synthex
+## Fit For [[synthex]]
 
-Adopt now:
+Adopt [[now]]:
 
 - Use Chorus as a research and operator cockpit for campaign planning, source
   digestion, agent comparison, and creative/diagram ideation.
-- Use Chorus project context to keep the Synthex build brief, service-layer
+- Use Chorus project context to keep the [[synthex]] build brief, service-layer
   boundaries, and ADLC lifecycle visible across chats.
 - Use built-in `Web`, `Terminal`, and `GitHub` tools for exploratory work when
   the user is driving the Chorus app directly.
@@ -104,7 +104,7 @@ Blocked until verified:
 - Direct MCP wiring into Codex or Claude using the saved key.
 - Any autonomous publish/spend action through Slack, HubSpot, Stripe, Meta, or
   analytics systems.
-- Any credential sync from Chorus project memory into Synthex or the wiki.
+- Any credential sync from Chorus project memory into [[synthex]] or the wiki.
 
 ## Links
 

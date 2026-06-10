@@ -3,6 +3,7 @@ title: "New FREE Hermes Agent Update is CRAZY!"
 source: "https://www.youtube.com/watch?v=GUTCVUm02Oo"
 author:
   - "[[Julian Goldie SEO]]"
+channel: "Julian Goldie SEO"
 published: 2026-05-19
 created: 2026-05-19
 description: "Get the Hermes Agent OS: https://www.skool.com/ai-profit-lab-7462/aboutWant to make money and save time with AI? Join here: https://www.skool.com/ai-profit-lab-7462/aboutVideo notes + links to the"

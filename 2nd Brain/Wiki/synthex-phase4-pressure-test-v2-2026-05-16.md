@@ -1,4 +1,4 @@
-# Synthex Phase 4 Pipeline Spec v2 — Opus 4.7 Re-Pressure-Test
+# [[synthex]] Phase 4 Pipeline Spec v2 — Opus 4.7 Re-Pressure-Test
 
 **Date:** 2026-05-16 (PM, second pass)
 **Reviewer:** Claude Opus 4.7 (`design-pressure-test` skill, round 2)
@@ -10,10 +10,10 @@
 
 ## TL;DR
 
-- v1 P0 (Stage 5 data-store gap) is now ADDRESSED via ADR-6 (bridge contract). The bridge surface is sound.
+- v1 P0 (Stage 5 data-store gap) is [[now]] ADDRESSED via ADR-6 (bridge contract). The bridge surface is sound.
 - v2's 3 self-flagged risks are genuinely surfaced and partially mitigated, but **risk #1 (bridge atomicity)** still doesn't name the recovery path explicitly, and **risk #2 (webhook ordering race)** is half-addressed (the bot/email reorder is in ADR-6 but the AgencyIntake column-write race between provisioner-callback and Linear webhook is not addressed).
 - 3 NEW risks v2 introduced (revisions create surface): a `normalizedDomain` backfill collision risk on existing `Lead` rows, an unspecified country-detection mechanism at Stage 4, and a `tmp-{intakeId}` BrandConfig slug that the codify skill is not documented to accept.
-- Checklist item #15 references a `CustomerInquiry` table that **does not exist in Synthex Prisma**. Confirmed by grep against `prisma/schema.prisma` — only `Lead` exists in the prospect-data surface.
+- Checklist item #15 references a `CustomerInquiry` table that **does not exist in [[synthex]] Prisma**. Confirmed by grep against `prisma/schema.prisma` — only `Lead` exists in the prospect-data surface.
 
 ---
 
@@ -73,7 +73,7 @@ ADR-6 addresses the *intra-provisioner* ordering (bot binding before welcome ema
 
 Grep against `/Users/phill-mac/Synthex/prisma/schema.prisma`:
 - `Lead` model exists at line 6046 — does NOT have a `normalizedDomain` column; it has `organizationId` FK + `rawPayload Json` (with the source URL nested). Stage = enum `{enquiry, qualified, converted}` (lowercase).
-- `CustomerInquiry` model does **NOT exist** in Synthex. Checklist item #15 names a phantom table.
+- `CustomerInquiry` model does **NOT exist** in [[synthex]]. Checklist item #15 names a phantom table.
 
 Spec gives no resolution rule for the case where an `AgencyIntake.normalizedDomain` collides with an existing `Lead`. Options the spec must commit to:
 - **Link** (`AgencyIntake.relatedLeadId` FK)
@@ -101,7 +101,7 @@ The migration adds a UNIQUE constraint on `(normalizedDomain, brandSlug)`. v1 us
 
 §5 Stage 4: "country == AU → AU GST 10%; NZ → 15%; OTHER → manual triage." Stage 1 schema: "includes `country: 'AU' | 'NZ' | 'OTHER'` default `AU`."
 
-**Problem:** A default of `AU` means **every form submitter is treated as AU unless they explicitly toggle a dropdown.** An NZ prospect who misses the dropdown gets billed AU GST (10%) instead of NZ GST (15%) — that's a **tax compliance issue for Synthex**, not just a UX nit. Conversely, defaulting to OTHER would force every AU prospect to triage.
+**Problem:** A default of `AU` means **every form submitter is treated as AU unless they explicitly toggle a dropdown.** An NZ prospect who misses the dropdown gets billed AU GST (10%) instead of NZ GST (15%) — that's a **tax compliance issue for [[synthex]]**, not just a UX nit. Conversely, defaulting to OTHER would force every AU prospect to triage.
 
 Three resolution mechanisms the spec must commit to:
 1. **Explicit form field, no default** (radio buttons, required) — pushes the cognitive load to the user but tax-safe.
@@ -118,7 +118,7 @@ Three resolution mechanisms the spec must commit to:
 
 **Problem:** The `remotion-brand-codify` skill writes to `Synthex/packages/brand-config/src/brands/{slug}.ts`. There is no documented behaviour for transient slugs — does codify happily write `tmp-cm3xy7abc.ts` to the brand-config package? Does it commit that file to git? Is there a cleanup path when promotion happens?
 
-Looking at the skill description (from system reminder): "Converts a BrandResearch dossier into THREE artifacts — (1) typed BrandConfig TypeScript at Synthex/packages/brand-config/src/brands/{slug}.ts ...". The skill is brand-research → codify. **Stage 3 doesn't need a real BrandConfig — it needs SOW inputs.** The spec's chicken-and-egg solve is over-engineered: Stage 3 (`sow-draft`) takes a Markdown SOW with milestones — it reads `intake.brandSlug` (the hint), `intake.companyName`, `intake.monthlyBudgetAud`, NOT a BrandConfig object.
+Looking at the skill description (from system reminder): "Converts a BrandResearch dossier into THREE artifacts — (1) typed BrandConfig TypeScript at [[synthex]]/packages/brand-config/src/brands/{slug}.ts ...". The skill is brand-research → codify. **Stage 3 doesn't need a real BrandConfig — it needs SOW inputs.** The spec's chicken-and-egg solve is over-engineered: Stage 3 (`sow-draft`) takes a Markdown SOW with milestones — it reads `intake.brandSlug` (the hint), `intake.companyName`, `intake.monthlyBudgetAud`, NOT a BrandConfig object.
 
 **Required revision (v3):**
 - Remove the `tmp-{intakeId}` mechanic entirely. Stage 3 reads from intake fields directly. Stage 6 mints the BrandConfig from scratch using `remotion-brand-research` + `remotion-brand-codify`, no promotion step.
@@ -149,7 +149,7 @@ Even after spec v3 is approved, these 3 gates must close in any implementation P
 
 1. **Synthetic Stage 5 bridge end-to-end on sandbox.** Seed AgencyIntake at `DEPOSIT_PAID` → bridge enqueues → `provisioner.py` runs against sandbox Supabase → completion webhook flips AgencyIntake to `PROVISIONED`. Assert: `linearProjectId` populated, Telegram bot bound, no duplicate `nexus_clients` row on re-run, no orphan nexus_clients with empty queue.
 2. **`StageArtefactsSchema` round-trip test across all 10 stages.** Full lifecycle write→read against canonical schema; any drift fails Vitest.
-3. **CCW re-entry regression.** Re-submit CCW through new form against sandbox; assert zero duplicate Stripe customer (`cus_UWDwsApzrB6Yjd`), zero duplicate Linear project, zero duplicate `nexus_clients` row.
+3. **[[ccw]] re-entry regression.** Re-submit [[ccw]] through new form against sandbox; assert zero duplicate Stripe customer (`cus_UWDwsApzrB6Yjd`), zero duplicate Linear project, zero duplicate `nexus_clients` row.
 
 ---
 
@@ -161,8 +161,8 @@ Even after spec v3 is approved, these 3 gates must close in any implementation P
 - Provisioner.py:413 confirms it polls `/stripe_provisioning_queue?status=eq.pending` — the spec's ADR-6 substrate choice is correct.
 - Provisioner.py:329-339 confirms `_provision_one` loads `nexus_clients` by slug — the bridge must INSERT this row OR the provisioner must be modified to create it.
 - Provisioner.py:399-406 confirms current order is: Linear → ContextBot enqueue → portal_content → welcome email → Telegram. **The bot binding here is `_enqueue_context_bot` (line 367) which is non-blocking row insertion, NOT actual BotFather mint** — the welcome email contains a bot link that may not be mintable yet. ADR-6's "bot binding BEFORE welcome email" is half-correct: the *queue insertion* is before, but the *actual bot URL* may still be invalid. v3 should clarify.
-- Synthex schema.prisma:6046-6069 confirms `Lead` exists with `organizationId` FK + `rawPayload Json` semantics. No `normalizedDomain` column.
-- Synthex schema.prisma: grep for "CustomerInquiry" returns ZERO matches. **Checklist item #15 references a non-existent table.**
+- [[synthex]] schema.prisma:6046-6069 confirms `Lead` exists with `organizationId` FK + `rawPayload Json` semantics. No `normalizedDomain` column.
+- [[synthex]] schema.prisma: grep for "CustomerInquiry" returns ZERO matches. **Checklist item #15 references a non-existent table.**
 - `client-portal-provision` SKILL.md does NOT have an `AgencyIntake`-aware shim. ADR-6's bridge cannot be collapsed to a skill rename.
 
 **CHANGE-MY-MIND:** Three signals that would shift the verdict to SPEC_READY_FOR_IMPL:

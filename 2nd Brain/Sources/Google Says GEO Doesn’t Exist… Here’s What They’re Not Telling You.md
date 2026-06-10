@@ -3,6 +3,7 @@ title: "Google Says GEO Doesn’t Exist… Here’s What They’re Not Telling Y
 source: "https://www.youtube.com/watch?v=7KxY5Z9tFCo&t=611s"
 author:
   - "[[Edward Sturm]]"
+channel: "Edward Sturm"
 published: 2026-05-18
 created: 2026-05-18
 description: "E1047: Google just released official guidance on how to show up in generative AI search features like AI Overviews and AI Mode. And according to them?GEO (Generative Engine Optimization) is just S"

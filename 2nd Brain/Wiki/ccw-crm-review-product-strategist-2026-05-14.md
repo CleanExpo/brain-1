@@ -3,16 +3,16 @@ type: wiki
 updated: 2026-05-14
 ---
 
-# CCW-CRM Product Strategist Review — 2026-05-14
+# [[ccw]]-CRM Product Strategist Review — 2026-05-14
 
-Companion to [[ccw-crm-discovery-audit-2026-05-14]]. CCW-CRM = the internal operations spine for [[ccw]] (Toby Carstairs, Sydney). The CRM is NOT a SaaS product; it is one business's ERP. Many "product surfaces" found in code are aspirational SaaS scaffolding, not CCW workflow.
+Companion to [[ccw-crm-discovery-audit-2026-05-14]]. [[ccw]]-CRM = the internal operations spine for [[ccw]] (Toby Carstairs, Sydney). The CRM is NOT a SaaS product; it is one business's ERP. Many "product surfaces" found in code are aspirational SaaS scaffolding, not [[ccw]] workflow.
 
 ## 1. User journey trace
 
-There are two distinct "users" who matter for CCW:
+There are two distinct "users" who matter for [[ccw]]:
 
-**A. CCW staff (Toby + team) — the actual operators.**
-**B. CCW's wholesale customers (restoration contractors) — the buyers.**
+**A. [[ccw]] staff (Toby + team) — the actual operators.**
+**B. [[ccw]]'s wholesale customers (restoration contractors) — the buyers.**
 
 ### A. Staff journey
 
@@ -34,7 +34,7 @@ There are two distinct "users" who matter for CCW:
 | 1. Discover via landing page | Working. | `src/app/page.tsx`, `src/components/landing/*` |
 | 2. View pricing | Working UI. **CTA is wrong**: "Get started" button on pricing tiers links to `/login` (not `/register`). | `src/components/landing/pages/pricing-public-page.tsx:126` |
 | 3. Sign up / book demo | Demo request form works; signup goes to staff registration (no customer-vs-staff distinction). | `src/app/api/demo-requests/route.ts` |
-| 4. Place an order (mobile photo flow) | **Live but isolated.** `/order/new` lets a customer photograph a product and submit → CCW staff approve. Genuinely shipped. | `/(mobile)/order/new/page.tsx`, `src/lib/api/mobile.ts` |
+| 4. Place an order (mobile photo flow) | **Live but isolated.** `/order/new` lets a customer photograph a product and submit → [[ccw]] staff approve. Genuinely shipped. | `/(mobile)/order/new/page.tsx`, `src/lib/api/mobile.ts` |
 | 5. Approve order via token link | Working. | `/(guest)/order/[token]/page.tsx` |
 | 6. Customer portal (orders, invoices, certs, service) | **UI EXISTS, BACKEND DOES NOT.** Portal page calls `/api/portal/profile`, `/api/portal/orders`, `/api/portal/invoices`, `/api/portal/certifications`, `/api/portal/service-requests`. **None of these routes exist** — `find src/app/api -type d -name "portal"` returns empty. Page silently fails (try/catch `// silently ignore — demo mode`). | `/(portal)/portal/*` (5 pages) |
 | 7. Reorder | No reorder button on the portal. |  |
@@ -45,28 +45,28 @@ There are two distinct "users" who matter for CCW:
 
 | Feature | Lives at | Missing | Time | MVP? |
 |---|---|---|---|---|
-| **Customer portal** (5 pages: orders/invoices/certs/service/home) | `/(portal)/portal/*` | Entire `/api/portal/*` backend — 5 GET routes + 1 POST. Currently silently swallows errors and shows blank cards. | 1w | **YES for CCW** — its wholesale buyers genuinely need order/invoice self-service. This is the highest-leverage half-finished surface. |
-| **Supplier portal** (2 pages) | `/(supplier)/supplier/*` | `/api/supplier-portal/profile`, `/api/supplier-portal/purchase-orders` — directory does not exist. | 1d | Probably yes — CCW manages real suppliers. |
-| **Billing surface** | `/(dashboard)/settings/billing/page.tsx` | 7 backend routes called by `billingApi`: `/api/billing/{subscription,subscribe,payment-methods,invoices}`. None exist. No Stripe SDK in `package.json`. | unknown | **NO** — this is SaaS-customer billing for a hypothetical paying tenant. CCW is the only tenant; it doesn't bill itself. Cut. |
+| **Customer portal** (5 pages: orders/invoices/certs/service/home) | `/(portal)/portal/*` | Entire `/api/portal/*` backend — 5 GET routes + 1 POST. Currently silently swallows errors and shows blank cards. | 1w | **YES for [[ccw]]** — its wholesale buyers genuinely need order/invoice self-service. This is the highest-leverage half-finished surface. |
+| **Supplier portal** (2 pages) | `/(supplier)/supplier/*` | `/api/supplier-portal/profile`, `/api/supplier-portal/purchase-orders` — directory does not exist. | 1d | Probably yes — [[ccw]] manages real suppliers. |
+| **Billing surface** | `/(dashboard)/settings/billing/page.tsx` | 7 backend routes called by `billingApi`: `/api/billing/{subscription,subscribe,payment-methods,invoices}`. None exist. No Stripe SDK in `package.json`. | unknown | **NO** — this is SaaS-customer billing for a hypothetical paying tenant. [[ccw]] is the only tenant; it doesn't bill itself. Cut. |
 | **Marketplace dashboard** | `/(dashboard)/marketplace/page.tsx` (747 lines) | `/api/marketplace/*` — 10 routes called (channels, sync, products, orders). Zero exist. | 2w | Maybe — Shopify is already wired separately. Cut unless Toby wants Amazon/eBay channels. |
 | **Marketing campaign generator** | `/(dashboard)/marketing/page.tsx` (627 lines) | `/api/marketing/*` — none exist. | unknown | NO — out of scope for ERP. Cut. |
-| **Workshop / equipment service** | `/(dashboard)/workshop/*` + `/dashboard/workshop/*` (6 pages) | `/api/workshop/{equipment,templates,bookings,reminders}` — none exist. | 1w | Maybe — CCW services cleaning equipment. Confirm with Toby (post-26 May). |
+| **Workshop / equipment service** | `/(dashboard)/workshop/*` + `/dashboard/workshop/*` (6 pages) | `/api/workshop/{equipment,templates,bookings,reminders}` — none exist. | 1w | Maybe — [[ccw]] services cleaning equipment. Confirm with Toby (post-26 May). |
 | **Service requests / contractors** | `/(dashboard)/service-requests`, `/(dashboard)/contractors` | `/api/service-requests`, `/api/contractors` — none exist. | unknown | NO — looks like leakage from RestoreAssist. Cut. |
 | **Autonomous ops** | `/(dashboard)/autonomous`, `/(dashboard)/autonomous-dev` | `/api/autonomous/*` — none exist. `/api/autonomy/*` exists but is different (health/anomalies only). | unknown | NO — Pi-CEO scope creep. Cut. |
 | **PRD generator** | `/(dashboard)/prd/{generate,[id]}` | `/api/prd/*` — none exist. | unknown | NO. Cut. |
 | **Tasks** | `/(dashboard)/tasks/page.tsx` | `/api/tasks` — does not exist. | unknown | NO unless Toby asks. |
 | **Sample data step** in onboarding | `SampleDataStep.tsx:80` | `/api/test-data/generate` — does not exist. Step "succeeds" silently via `.catch(() => undefined)`. | 4h | YES if onboarding is kept. |
 | **HeyGen video** | 5 stub routes | All return 501. No `HEYGEN_API_KEY` integration. | 1w | NO — no business case. Cut. |
-| **AP2 voice payments** | 10 stub routes + `/settings/integrations/ap2` page (full UI with mandates table, voice session creation) | All 10 backend routes return 501. UI is rich (50KB+ page). | 2-4w | NO — out of scope for CCW MVP. Cut entire `/integrations/ap2` UI + routes. |
+| **AP2 voice payments** | 10 stub routes + `/settings/integrations/ap2` page (full UI with mandates table, voice session creation) | All 10 backend routes return 501. UI is rich (50KB+ page). | 2-4w | NO — out of scope for [[ccw]] MVP. Cut entire `/integrations/ap2` UI + routes. |
 | **Anthropic Claude** | UI tile only (`/settings/integrations` shows status) | `@anthropic-ai/sdk` not in `package.json`, no API routes, just a status badge. | 2d to wire one feature | Defer — OpenAI is already wired for quote copilot. |
 | **Gemini** | Not started | No code references. | n/a | NO. |
-| **Stripe** | Not started; only mentioned in privacy-policy text and SaaS billing page | No SDK, no env, no code path. The pricing-public-page CTAs go to `/login`, not Stripe Checkout. | 2w | NO for CCW (it's not a SaaS). |
+| **Stripe** | Not started; only mentioned in privacy-policy text and SaaS billing page | No SDK, no env, no code path. The pricing-public-page CTAs go to `/login`, not Stripe Checkout. | 2w | NO for [[ccw]] (it's not a SaaS). |
 | **Cancel transfer** | `/inventory/transfers/page.tsx:162` TODO | One DELETE endpoint. | 4h | YES. |
 | **View order from reservation** | `/inventory/reservations/page.tsx:203` TODO | Just need `/dashboard/operations/orders/[id]/page.tsx` (which is also the missing order-detail page from Section 1). | 1d | YES. |
 | **Webhook signature validation** | `/api/webhooks/route.ts:14` | Validation logic stubbed in comment. | 2h | YES (security). |
 | **Health-check alerting** | `/api/cron/health-check/route.ts:42` | "Send alert to monitoring service". | 2h | YES. |
 
-**Count: ~18 half-finished features.** Of those, only ~6 are in MVP scope for CCW.
+**Count: ~18 half-finished features.** Of those, only ~6 are in MVP scope for [[ccw]].
 
 ## 3. Dead UI elements
 
@@ -97,7 +97,7 @@ There are **two parallel onboarding flows**, and the wrong one is reachable:
 1. **`/(auth)/onboarding/page.tsx`** — a proper 5-step `OnboardingWizard` (Company Setup → Shopify Connect → Sample Data → Team Invite → First Quote). Well-designed, optional steps, progress bar. **Never reached** — nothing in the auth flow redirects here.
 2. **`/dashboard/settings/welcome`** — what `register-form.tsx:61` actually redirects to after sign-up. Likely a single welcome screen, not a wizard.
 
-A brand-new CCW user signs up, lands on `/dashboard/settings/welcome`, then the global dashboard at `/dashboard` which auto-shows demo data. They never see:
+A brand-new [[ccw]] user signs up, lands on `/dashboard/settings/welcome`, then the global dashboard at `/dashboard` which auto-shows demo data. They never see:
 - Company info capture
 - Shopify connect prompt (yet Shopify is wired and ready)
 - Sample data offer
@@ -108,15 +108,15 @@ This is the single biggest first-value gap. **Either delete the unreached `Onboa
 
 ## 6. Five product questions Phill needs to answer
 
-1. **Is this a CCW-only ERP, or a multi-tenant SaaS?** The code is schizophrenic — `AppUser.workspaceId`, multi-tenant data scoping, a `/settings/billing` page with Stripe subscriptions, "Sign up" CTAs on a public pricing page all imply SaaS. But CCW is one Sydney business owned by one person. If it's CCW-only: cut the billing/pricing/marketing-pages/register flow entirely and ship a single-tenant ERP. If it's SaaS: half the code is missing (Stripe, billing routes, plan gating) and Toby's not the customer. **Pick one.**
+1. **Is this a [[ccw]]-only ERP, or a multi-tenant SaaS?** The code is schizophrenic — `AppUser.workspaceId`, multi-tenant data scoping, a `/settings/billing` page with Stripe subscriptions, "Sign up" CTAs on a public pricing page all imply SaaS. But [[ccw]] is one Sydney business owned by one person. If it's [[ccw]]-only: cut the billing/pricing/marketing-pages/register flow entirely and ship a single-tenant ERP. If it's SaaS: half the code is missing (Stripe, billing routes, plan gating) and Toby's not the customer. **Pick one.**
 
 2. **Which IA tree is canonical: `/inventory/*` or `/dashboard/inventory/*`?** Both render the same component via re-export. Toby's team is one click off whichever URL they land on. Pick one, 301 the other, and update the sidebar + quick-actions to be consistent.
 
-3. **Customer portal — finish or cut?** This is genuinely valuable for CCW (wholesale customers want to see their orders + invoices). It's also the most complete-looking half-finished feature: 5 polished pages, all backed by missing routes. ~1 week to ship the `/api/portal/*` backend on top of the existing Customer/Order/Invoice Prisma models. **If kept, this is the single highest-ROI product unblocker.**
+3. **Customer portal — finish or cut?** This is genuinely valuable for [[ccw]] (wholesale customers want to see their orders + invoices). It's also the most complete-looking half-finished feature: 5 polished pages, all backed by missing routes. ~1 week to ship the `/api/portal/*` backend on top of the existing Customer/Order/Invoice Prisma models. **If kept, this is the single highest-ROI product unblocker.**
 
-4. **What's the deal with `marketplace/marketing/workshop/service-requests/contractors/autonomous/prd/tasks`?** These are 8 page surfaces (~3000 LOC) with zero backend. They smell like leakage from a sister product (RestoreAssist? a Unite-Group internal tool?) or from an earlier ambition. None of them serve CCW's carpet-cleaning-supplies workflow. **Recommend cutting all 8 plus their UI code before Toby returns.** Cuts surface area by ~25%.
+4. **What's the deal with `marketplace/marketing/workshop/service-requests/contractors/autonomous/prd/tasks`?** These are 8 page surfaces (~3000 LOC) with zero backend. They smell like leakage from a sister product (RestoreAssist? a Unite-Group internal tool?) or from an earlier ambition. None of them serve [[ccw]]'s carpet-cleaning-supplies workflow. **Recommend cutting all 8 plus their UI code before Toby returns.** Cuts surface area by ~25%.
 
-5. **AP2 voice payments and HeyGen video — keep the dream or kill it?** 15 stub routes + 2 settings UIs (one of them rich) for features with no business case at CCW. They make the codebase look more ambitious than it is and consume audit attention every cycle. **Default: kill.** Keep the spec docs, delete the routes/UIs, revisit in 6 months if there's evidence of demand.
+5. **AP2 voice payments and HeyGen video — keep the dream or kill it?** 15 stub routes + 2 settings UIs (one of them rich) for features with no business case at [[ccw]]. They make the codebase look more ambitious than it is and consume audit attention every cycle. **Default: kill.** Keep the spec docs, delete the routes/UIs, revisit in 6 months if there's evidence of demand.
 
 ---
 
@@ -125,7 +125,7 @@ This is the single biggest first-value gap. **Either delete the unreached `Onboa
 - **Half-finished features:** 18 (6 in MVP scope, 12 out of scope and should be cut)
 - **Dead UI elements:** 10
 - **Top-3 product unblockers (in order):**
-  1. **Wire the customer portal backend** (`/api/portal/*`, ~1w) — highest leverage; CCW's wholesale buyers will use this.
+  1. **Wire the customer portal backend** (`/api/portal/*`, ~1w) — highest leverage; [[ccw]]'s wholesale buyers will use this.
   2. **Decide and unify the onboarding flow** — pick the wizard OR the welcome page, redirect register correctly, kill the other. ~4h once decided.
   3. **Cut scope: delete `marketplace`/`marketing`/`workshop`/`service-requests`/`contractors`/`autonomous`/`prd`/`tasks` pages + `/settings/billing` + `/settings/integrations/ap2` + HeyGen stubs.** ~1d of careful deletes; massive surface-area reduction and removes ~40 of the 91 unauthenticated routes flagged in the audit.
 

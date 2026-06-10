@@ -76,7 +76,7 @@ route — it does not execute.** Execution lives at the caller layer
 (Margot, an orchestrator hook, or a senior agent), which calls
 `screen_dispatch` itself.
 
-## Audit log
+## Audit [[log]]
 
 Path: `~/.hermes/screen_audit.jsonl` (override via `TAO_SCREEN_AUDIT_LOG`
 env var; tests do this).
@@ -113,7 +113,7 @@ Environment variable: `TAO_SCREEN_DISABLED=1`.
 
 When set, `screen_dispatch` short-circuits before the subprocess —
 returns `ScreenResult(disabled=True, ok=False, ...)`, writes a
-`screen_dispatch_disabled` row to the audit log, and Margot's reply
+`screen_dispatch_disabled` row to the audit [[log]], and Margot's reply
 shows *"🖥️ Screen action skipped (kill-switch): ..."*. Required by the
 kill-switch policy in [[pathway-to-2b-2026-2028]].
 

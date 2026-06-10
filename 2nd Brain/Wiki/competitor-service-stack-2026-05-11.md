@@ -62,7 +62,7 @@ To prevent clients from leaving once the retainer ends, you need proprietary "IP
 ### 3. Refine the Sales Narrative (The Pitch)
 When speaking to a contractor, do not lead with "We do X, Y, and Z." Lead with:
 
-> *"Right now, you are managing your business using a collection of disconnected tools and reactive marketing. We don't just fix your website; **we build you a predictable, automated pipeline that ensures you never have a slow quarter again.** We act as your outsourced COO for marketing and operations."*
+> *"Right [[now]], you are managing your business using a collection of disconnected tools and reactive marketing. We don't just fix your website; **we build you a predictable, automated pipeline that ensures you never have a slow quarter again.** We act as your outsourced COO for marketing and operations."*
 
 ---
 ## 🌟 Final Verdict

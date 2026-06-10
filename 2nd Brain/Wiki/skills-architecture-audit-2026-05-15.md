@@ -9,7 +9,7 @@ Senior-PM audit of the 76-skill `~/.claude/skills/` ecosystem against the Matt P
 
 Memory rules honoured: [[feedback-no-slack]] · [[feedback-secrets-handling]] · [[feedback-make-calls-not-questions]] · [[feedback-quality-over-quantity]] · [[feedback-substrate-change-discipline]] · [[feedback-botfather-hardwire-2026-05-15]].
 
-Anti-scope respected: no new skills proposed; no skill code touched (design + plan only); no video-skill changes per Phill's explicit "no more videos for now"; no Pilot / agency-tinder-game changes.
+Anti-scope respected: no new skills proposed; no skill code touched (design + plan only); no video-skill changes per Phill's explicit "no more videos for [[now]]"; no Pilot / agency-tinder-game changes.
 
 Method note: I counted SKILL.md frontmatter + body line totals only — never read skill bodies, per the audit brief. Counts are `wc -l` of `<skill>/SKILL.md`.
 
@@ -114,7 +114,7 @@ Verdict: **KEEP** · **CONSOLIDATE → target** · **DELETE** · **SUNSET-30d** 
 | client-portal-provision | 73 | HIGH | 2026-05-14 | KEEP |
 | remotion-composition-builder | 73 | HIGH | 2026-05-10 | KEEP |
 | remotion-brand-research | 72 | HIGH | 2026-05-05 | KEEP |
-| aura | 67 | LOW | 2026-05-07 | SUNSET-30d (0 log refs; description not in frontmatter list above) |
+| aura | 67 | LOW | 2026-05-07 | SUNSET-30d (0 [[log]] refs; description not in frontmatter list above) |
 | supabase-postgres-best-practices | 64 | MED | 2026-05-14 | CONSOLIDATE → supabase (sub-aspect of one canonical Supabase skill) |
 | seo-gbp-audit | 63 | HIGH | 2026-05-14 | KEEP |
 | remotion-screen-storyteller | 62 | HIGH | 2026-05-03 | KEEP |
@@ -122,10 +122,10 @@ Verdict: **KEEP** · **CONSOLIDATE → target** · **DELETE** · **SUNSET-30d** 
 | remotion-marketing-strategist | 59 | MED | 2026-05-03 | CONSOLIDATE → marketing-channel-strategist (channel = aspect ratio + duration) |
 | empire-status | 56 | HIGH | 2026-05-09 | KEEP |
 | remotion-motion-language | 54 | MED | 2026-05-03 | CONSOLIDATE → remotion-designer (overlap) |
-| empire-ignite | 53 | LOW | 2026-05-09 | SUNSET-30d (0 log refs; description unclear vs empire-status) |
+| empire-ignite | 53 | LOW | 2026-05-09 | SUNSET-30d (0 [[log]] refs; description unclear vs empire-status) |
 | production-gate | 40 | HIGH | 2026-05-09 | KEEP |
-| margot-align | 33 | LOW | 2026-05-09 | SUNSET-30d (0 log refs; description vague) |
-| agent-shopping-safe-checkout | 32 | LOW | 2026-05-15 | DELETE (32-line stub; never referenced in 30d log; no portfolio use case) |
+| margot-align | 33 | LOW | 2026-05-09 | SUNSET-30d (0 [[log]] refs; description vague) |
+| agent-shopping-safe-checkout | 32 | LOW | 2026-05-15 | DELETE (32-line stub; never referenced in 30d [[log]]; no portfolio use case) |
 
 **Tallies:** 76 total — **KEEP 51** (3 of which rename to drop `-unknown`) · **CONSOLIDATE 12** · **DELETE 1** · **SUNSET-30d 3** · **anti-scope flagged but unchanged 9** (all `video-*` + `remotion-orchestrator` that overlaps video-director).
 
@@ -139,12 +139,12 @@ Ranked by leverage (highest first).
 - **`video-director` + `video-orchestrator` + `remotion-orchestrator`** all fire on "make a video / I need a video / explainer / promo / social cut". Three skill names match the same intent phrase. Per [[research-agentic-os-critique-2026-05-14]] L48 ("Claude — and Phill — can't easily find the right one"), this is exactly the "awesome claude skills" sprawl Pocock's repo avoids. **Anti-scope holds: do not change in this audit**, but flag for the next video-skill housekeeping pass.
 - **`brand-guardian` + `video-brand-guardian`**: same trigger surface (brand voice + factual gate), one is video-scoped. Pocock would have one `brand-guardian` with a `--scope=video` flag, not two skills. **Flagged anti-scope.**
 - **`seo` + `semrush` + `seo-quick` + `seo-compare`** all fire on "seo / domain check / rank check / compare domains". `seo` is the entry that dispatches sub-skills; `semrush` overlaps with `seo-keywords`+`seo-rankings`+`seo-content` (all use DataForSEO); `seo-quick` is a 60-second variant of `seo`; `seo-compare` is a sub-mode. Merge target: keep `seo` as single entry, fold `semrush` + `seo-quick` + `seo-compare` + `seo-report-pdf` + `seo-content-gap` in as flags/modes.
-- **`opus-adversary` + `design-pressure-test` + `codex-adversarial`** all spawn a higher-tier adversarial subagent. `opus-adversary` is post-implementation Opus review; `design-pressure-test` is pre-implementation Opus review; `codex-adversarial` is Codex (now redundant per [[feedback-model-routing-max-first]] — Claude Max is the routed default). Merge to one `opus-adversary` with `--phase=design|review`.
+- **`opus-adversary` + `design-pressure-test` + `codex-adversarial`** all spawn a higher-tier adversarial subagent. `opus-adversary` is post-implementation Opus review; `design-pressure-test` is pre-implementation Opus review; `codex-adversarial` is Codex ([[now]] redundant per [[feedback-model-routing-max-first]] — Claude Max is the routed default). Merge to one `opus-adversary` with `--phase=design|review`.
 
-### 3.2 Single-use skills (zero log refs in 30 days)
+### 3.2 Single-use skills (zero [[log]] refs in 30 days)
 Grepped `Wiki/log.md` (439 lines, full history): 14 of 17 audited standalone skills have **0** occurrences. Most-cited skills are `ceo-board` (24 — counting "ceo-architecture" hits skews), `brand-guardian` (4), `qa-lead` (2), `marketing-copywriter` (2). 
 - **Zero-ref:** aura · codex-adversarial · composio-cloud-routine · connector-routing · cua-driver · design-pressure-test · empire-ignite · empire-status · margot-align · nlm-skill · notebooklm-overlay · parallel-delegate · production-gate · wiki-ingest.
-- **Important caveat:** zero log-ref does **not** mean zero usage — most skill invocations happen in sessions that don't generate a wiki log line. So this list is a triage filter, not a death warrant. Used in this audit only for the SUNSET-30d marking when paired with a LOW/MED trigger and a duplicated lane.
+- **Important caveat:** zero [[log]]-ref does **not** mean zero usage — most skill invocations happen in sessions that don't generate a wiki [[log]] line. So this list is a triage filter, not a death warrant. Used in this audit only for the SUNSET-30d marking when paired with a LOW/MED trigger and a duplicated lane.
 
 ### 3.3 Over-abstracted / orchestrator-on-orchestrator
 - **`marketing-seo-researcher`** is the cleanest example: it lives in the marketing pack but defers to the `seo-*` family for actual SEO work. Per Pocock's "one skill, one job" rule, this is a thin glue wrapper. Merge target: have `marketing-copywriter` call `seo` directly for keyword work; delete the glue.
@@ -160,10 +160,10 @@ Grepped `Wiki/log.md` (439 lines, full history): 14 of 17 audited standalone ski
 All three are real, high-value skills with HIGH-clarity triggers — but the **name carries `-unknown`** and the frontmatter still says `status: proposed`. Pocock has no equivalent: every skill in his repo is shipped. **Rename to drop `-unknown`, flip status to active, move on.** This is the single cheapest cleanup in the audit (3 files, ≤5 minutes each).
 
 ### 3.5 Stale / orphan skills (referenced in old wiki, not in recent sessions)
-- **`agent-shopping-safe-checkout`** (32 lines, last touched 2026-05-15 — but the body is a 32-line stub that's been the same shape since creation). No portfolio use case fits; not the cua-driver lane, not the Synthex creator lane, not the SEO lane. **DELETE.**
+- **`agent-shopping-safe-checkout`** (32 lines, last touched 2026-05-15 — but the body is a 32-line stub that's been the same shape since creation). No portfolio use case fits; not the cua-driver lane, not the [[synthex]] creator lane, not the SEO lane. **DELETE.**
 - **`aura`** (67 lines, LOW trigger clarity). Description not surfaced in any system reminder. Likely an experiment that never landed. **SUNSET-30d.**
 - **`empire-ignite` vs `empire-status`** — two empire-* skills, only one has a clear unique trigger (status snapshot). `empire-ignite` reads like a sibling that doesn't differentiate enough. **SUNSET-30d the ignite variant.**
-- **`margot-align`** (33 lines, LOW). Margot context-refresh is a real operation, but a 33-line skill is either right-sized or under-documented; given 0 log refs and a vague description, it reads as under-documented. **SUNSET-30d** (revisit after Wave-1 Margot work confirms it's used).
+- **`margot-align`** (33 lines, LOW). Margot context-refresh is a real operation, but a 33-line skill is either right-sized or under-documented; given 0 [[log]] refs and a vague description, it reads as under-documented. **SUNSET-30d** (revisit after Wave-1 Margot work confirms it's used).
 
 ### 3.6 The Pocock bar — where we don't match
 Pocock has 19 skills, we have 76. Even after this audit's deletions + consolidations, we'd land at **≈62**. That's still 3.2× Pocock. The honest answer: we run a portfolio of 6 businesses + ATIA + a video agency + a marketing pack + an SEO pack, and Pocock runs one consulting practice. The bar isn't "match 19" — the bar is **"every skill earns its slot."** This audit makes 16 skills argue for their slot; 4 lose.
@@ -187,7 +187,7 @@ Capped at 12 merges. Each row reduces the surface area without losing capability
 | `remotion-marketing-strategist` → `marketing-channel-strategist` | `marketing-channel-strategist` | Channel choice sets ratio + duration; already in the marketing pack's lane. | ~45 |
 | `supabase-postgres-best-practices` → `supabase` | `supabase` | One Supabase substrate, one skill, "Performance" section. | ~50 |
 | `design-pressure-test` → `opus-adversary` | `opus-adversary` | Same Opus subagent pattern, different phase. Add `--phase=design\|review`. | ~75 |
-| `codex-adversarial` → `opus-adversary` | `opus-adversary` | Codex routing is now redundant per [[feedback-model-routing-max-first]] (Claude Max = $0 marginal). | ~85 |
+| `codex-adversarial` → `opus-adversary` | `opus-adversary` | Codex routing is [[now]] redundant per [[feedback-model-routing-max-first]] (Claude Max = $0 marginal). | ~85 |
 
 **Total estimated reduction: ~770 lines + 12 directory entries removed.** Discoverability gain: 76 → 64 visible skills.
 
@@ -220,7 +220,7 @@ Per [[feedback-make-calls-not-questions]] — binary forks with Board-recommende
 - **Recommendation: YES, soft only — no hard cap yet.** Pocock doesn't publish a cap rule; we shouldn't invent one without seeing it bite. Soft cap at 200 (median is 99, p75 is ~150) catches the next over-build before it ships.
 
 ### Fork 5 — Schedule a quarterly skills lint (the same way Wiki gets weekly lint)?
-- **YES** = Every 90 days, re-run this audit's method (line counts + log-ref counts + frontmatter clarity) and produce a `skills-architecture-audit-YYYY-MM-DD.md` page. ~1 hour of agent time per quarter.
+- **YES** = Every 90 days, re-run this audit's method (line counts + [[log]]-ref counts + frontmatter clarity) and produce a `skills-architecture-audit-YYYY-MM-DD.md` page. ~1 hour of agent time per quarter.
 - **NO** = One-off audit; let entropy creep back.
 - **Recommendation: YES.** The decay rule from Brain-1 wiki LINT applies to skills too. Cron candidate: 1st Saturday of each quarter.
 

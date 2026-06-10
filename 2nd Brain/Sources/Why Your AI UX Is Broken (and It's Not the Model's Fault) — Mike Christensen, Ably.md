@@ -3,6 +3,7 @@ title: "Why Your AI UX Is Broken (and It's Not the Model's Fault) — Mike Chris
 source: "https://www.youtube.com/watch?v=YNJvm7t3yq8"
 author:
   - "[[AI Engineer]]"
+channel: "AI Engineer"
 published: 2026-05-18
 created: 2026-05-19
 description: "SSE ties a response stream to a single connection. The user refreshes the page, walks out of WiFi range, or opens a second tab and the in-progress response is gone. Abort and resume are mutually exclu"

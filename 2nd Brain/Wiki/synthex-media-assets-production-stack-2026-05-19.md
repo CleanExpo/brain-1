@@ -3,11 +3,11 @@ type: wiki
 updated: 2026-05-19
 ---
 
-# Synthex Media Assets Production Stack
+# [[synthex]] Media Assets Production Stack
 
 ## Technical Translation Blueprint
 
-**User Intent:** Turn Synthex and the Unite-Group Nexus into a stronger media
+**User Intent:** Turn [[synthex]] and the Unite-Group Nexus into a stronger media
 asset machine: launch videos, overlays, thumbnails, source media, licensed music
 and mini-app production tools, while keeping spend, publishing and licensing
 controlled.
@@ -31,7 +31,7 @@ capabilities behind stable service contracts, not as logic inside UI routes.
 
 ## Board Decision
 
-Synthex should adopt a three-layer media production stack:
+[[synthex]] should adopt a three-layer media production stack:
 
 1. **Deterministic composition layer:** Remotion for React-coded videos,
    branded overlays, captions, launch videos, proof animations, product
@@ -52,17 +52,17 @@ client approval, licence evidence and budget estimates pass.
 
 ### Remotion
 
-Remotion is the strongest fit for Synthex-owned launch videos and overlay
+Remotion is the strongest fit for [[synthex]]-owned launch videos and overlay
 systems because it creates real MP4 videos with React, supports dynamic
 parameterized content, and can render locally, server-side or serverless.
 The `@remotion/renderer` `renderMedia()` API renders video or audio
-programmatically and exposes progress callbacks, browser log capture, audio
-download callbacks and encoding options. This maps cleanly to a Synthex
+programmatically and exposes progress callbacks, browser [[log]] capture, audio
+download callbacks and encoding options. This maps cleanly to a [[synthex]]
 `overlayRenderService` and `remotionRenderAdapter`.
 
 Current official docs also show a commercial/licensing boundary: small teams
 can use the free license, while larger company/collaboration and automation
-use cases require Remotion commercial licensing. Synthex must treat render
+use cases require Remotion commercial licensing. [[synthex]] must treat render
 volume, team size and SaaS automation as budget-gated.
 
 ### HyperFrames
@@ -74,7 +74,7 @@ MP4. Timing is deterministic: the renderer advances a seek clock per frame
 instead of relying on wall-clock time. The docs also describe frame adapters
 for GSAP, Lottie, Three.js, Rive, Anime.js, WAAPI and D3.
 
-Synthex should use HyperFrames for source-to-video demos, docs-to-video
+[[synthex]] should use HyperFrames for source-to-video demos, docs-to-video
 explainers, HTML thumbnails, animated charts, UI walkthroughs and bulk
 variants where a simple HTML composition is cheaper than full React video
 project setup.
@@ -110,12 +110,12 @@ duration, watch time and views as core measures. The YouTube Data API can fetch
 video metadata/statistics via `videos.list`, and the Analytics API can return
 owned-channel reports, but it is not a magic live algorithm feed.
 
-Synthex's performance loop should therefore optimize against observable
+[[synthex]]'s performance loop should therefore optimize against observable
 viewer behaviour: retention moments, click-through, traffic source, comments,
 saves, profile clicks, product page clicks, leads, revenue and hypothesis
 result.
 
-## Missing Pieces Across Synthex + Unite-Group Nexus
+## Missing Pieces Across [[synthex]] + Unite-Group Nexus
 
 - `mediaAssetPlanningService`: converts voice briefs and wiki research into
   required media assets by channel, aspect ratio, duration and approval gate.
@@ -124,7 +124,7 @@ result.
   time and final export operations.
 - `overlayRenderService`: canonical service for captions, lower-thirds,
   diagrams, logo-safe frames, end cards and thumbnail variants.
-- `remotionRenderAdapter`: Synthex-owned React video rendering with local,
+- `remotionRenderAdapter`: [[synthex]]-owned React video rendering with local,
   queue, server and later cloud render paths.
 - `hyperframesRenderAdapter`: HTML-to-video workflow for fast demos,
   documentation videos, animated UI flows, GIFs and thumbnails.
@@ -142,7 +142,7 @@ result.
 
 ## Gen Media Mini Apps
 
-These mini apps should sit inside Synthex as internal/client workflow surfaces:
+These mini apps should sit inside [[synthex]] as internal/client workflow surfaces:
 
 - Storyboard Builder: frame, voiceover, product proof, risk and approval state.
 - Overlay Pack Generator: lower-thirds, captions, diagrams, logo reveals,
@@ -160,7 +160,7 @@ These mini apps should sit inside Synthex as internal/client workflow surfaces:
 
 ## Runtime Reconciliation Lifecycle
 
-- **Assess:** Pull wiki, current Synthex repo state, credentials present/absent,
+- **Assess:** Pull wiki, current [[synthex]] repo state, credentials present/absent,
   docs refresh and client objective.
 - **Design:** Choose deterministic render first, licensed media second, AI
   source generation only when justified.

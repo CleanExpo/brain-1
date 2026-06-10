@@ -3,6 +3,7 @@ title: "How to Get Backlinks for a Brand New Website (Even With Zero Authority)"
 source: "https://www.youtube.com/watch?v=5TE2mXQxuTU"
 author:
   - "[[Edward Sturm]]"
+channel: "Edward Sturm"
 published: 2026-05-19
 created: 2026-05-19
 description: "E1048: How do you get backlinks when your website is brand new and has almost no authority?We break down a real question from a founder who launched an AI tools directory and is stuck in the classic"

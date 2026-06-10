@@ -3,6 +3,7 @@ title: "5 FREE Upgrades to Makes Herme Agent 10X Better!"
 source: "https://www.youtube.com/watch?v=qupPHvKoeqM"
 author:
   - "[[Julian Goldie SEO]]"
+channel: "Julian Goldie SEO"
 published: 2026-05-21
 created: 2026-05-21
 description: "Get Hermes Agent Masterclass: https://www.skool.com/ai-profit-lab-7462/aboutWant to make money and save time with AI? Join here: https://www.skool.com/ai-profit-lab-7462/aboutVideo notes + links t"

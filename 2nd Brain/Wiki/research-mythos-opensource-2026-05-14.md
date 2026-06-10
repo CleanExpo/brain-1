@@ -1,12 +1,14 @@
 ---
 type: wiki
-updated: 2026-05-14
+updated: 2026-06-10
 researcher: Mythos
 source: "[[Sources/Mythos unleashed on Opensource]]"
 tags: [research, model-routing, security, anthropic]
 ---
 
 # Mythos research — 2026-05-14
+
+> **2026-06-10 update:** access question resolved. Anthropic GA'd the Mythos tier on 2026-06-09 — Claude Fable 5 (`claude-fable-5`) is the generally-available Mythos-class model (same weights, safety classifiers on); Claude Mythos 5 remains Glasswing-gated. See [[claude-fable-5-launch-2026-06-10]].
 
 ## Brief contains a factual error — flagging before anything else
 

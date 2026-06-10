@@ -1,4 +1,4 @@
-# Synthex Phase 4 Pipeline Spec — Opus 4.7 Pressure-Test
+# [[synthex]] Phase 4 Pipeline Spec — Opus 4.7 Pressure-Test
 
 **Date:** 2026-05-16
 **Reviewer:** Claude Opus 4.7 (design-pressure-test skill)
@@ -9,7 +9,7 @@
 
 ## TL;DR — Show-stoppers
 
-1. **Stage 5 data-store mismatch (P0).** The spec says `client-portal-provision` wraps `Pi-Dev-Ops/swarm/inbox/provisioner.py`. The provisioner reads from `nexus_clients` + `stripe_provisioning_queue` tables in **Supabase**, not from `AgencyIntake` in **Synthex Prisma**. The spec assumes a wrapper exists. It doesn't. This is a 2–4 day data-bridging gap, not a "thin dispatcher".
+1. **Stage 5 data-store mismatch (P0).** The spec says `client-portal-provision` wraps `Pi-Dev-Ops/swarm/inbox/provisioner.py`. The provisioner reads from `nexus_clients` + `stripe_provisioning_queue` tables in **Supabase**, not from `AgencyIntake` in **[[synthex]] Prisma**. The spec assumes a wrapper exists. It doesn't. This is a 2–4 day data-bridging gap, not a "thin dispatcher".
 2. **ADR-1 partially wrong** — Stripe is the customer-visible system of record for billing; ADR-1's claim that AgencyIntake is canonical is correct for *pipeline state* but the spec doesn't separate "pipeline state" from "billing state", and webhook reconciliation is unspecified.
 3. **No observability whatsoever** — operator has no way to know Stage 7 ran but produced 0 outputs, or that the provisioner failed halfway. Spec mentions Telegram ping but nothing structured.
 
@@ -21,7 +21,7 @@
 
 The spec frames AgencyIntake as canonical pipeline state but conflates that with billing state. Stripe IS the system of record for billing — `checkout.session.completed`, invoice status, dunning, refunds. AgencyIntake holds *pointers* into Stripe (customer id, invoice ids) but those pointers can rot:
 
-- Stripe customer deleted in dashboard → `stageArtefacts.stripe.customerId` is now a dangling reference.
+- Stripe customer deleted in dashboard → `stageArtefacts.stripe.customerId` is [[now]] a dangling reference.
 - Invoice voided in Stripe → AgencyIntake still thinks BILLING is healthy.
 - Webhook delivery fails → AgencyIntake.stage stays at `STRIPE_LINKED` even though deposit cleared.
 
@@ -33,7 +33,7 @@ The spec frames AgencyIntake as canonical pipeline state but conflates that with
 
 ### ADR-2 — JSON `stageArtefacts` column — **REVISE (downgrade scope)**
 
-Zod-per-handler mitigates write-time drift but NOT cross-stage read drift. Concrete failure: Stage 6 (`onboard.ts`) reads `stageArtefacts.sow.brandSlug` to feed brand-codify. Stage 3 (`sow.ts`) was edited 6 weeks ago and now writes `stageArtefacts.sow.brand_slug` (typo / rename). Zod inside Stage 3 passes (its own schema is consistent with itself). Zod inside Stage 6 throws at runtime when an intake reaches that stage. Test won't catch it because the Vitest tests in `__tests__/idempotency.test.ts` test the *handler* in isolation.
+Zod-per-handler mitigates write-time drift but NOT cross-stage read drift. Concrete failure: Stage 6 (`onboard.ts`) reads `stageArtefacts.sow.brandSlug` to feed brand-codify. Stage 3 (`sow.ts`) was edited 6 weeks ago and [[now]] writes `stageArtefacts.sow.brand_slug` (typo / rename). Zod inside Stage 3 passes (its own schema is consistent with itself). Zod inside Stage 6 throws at runtime when an intake reaches that stage. Test won't catch it because the Vitest tests in `__tests__/idempotency.test.ts` test the *handler* in isolation.
 
 **Revision:**
 - Define a single canonical `StageArtefactsSchema` Zod object in `lib/agency-pipeline/types.ts` covering ALL stage outputs.
@@ -52,7 +52,7 @@ The spec's stated pattern is the Stripe webhook handler enqueues + the provision
 ### ADR-4 — `(contactEmail, brandSlug)` composite — **REVISE**
 
 Two valid criticisms:
-- **Same person re-pitching under same brand from a different email** (e.g. switches from gmail to corporate) creates a new row. Now you have 2 intakes for "Toby @ CCW" with no link.
+- **Same person re-pitching under same brand from a different email** (e.g. switches from gmail to corporate) creates a new row. [[now]] you have 2 intakes for "Toby @ [[ccw]]" with no link.
 - **Domain-based identity is stronger.** An agency-fit decision is fundamentally about the *brand* + its *domain*, not the inbox of the operator who happened to fill the form.
 
 **Revision:**
@@ -81,9 +81,9 @@ Concrete drift scenario:
 
 Stage 5 requires async-worker pattern at N=1. The spec implicitly relies on the existing `stripe_provisioning_queue` table + cron tick but never names it. Add an explicit section "Async stages and how they're driven" mapping each stage to sync-in-route vs cron-driven worker.
 
-### Risk 3 — CCW re-entry as only idempotency test — **CONFIRMED, propose 3**
+### Risk 3 — [[ccw]] re-entry as only idempotency test — **CONFIRMED, propose 3**
 
-CCW re-entry is necessary but insufficient. Three synthetic intakes the spec must replay-clean before flag-flip:
+[[ccw]] re-entry is necessary but insufficient. Three synthetic intakes the spec must replay-clean before flag-flip:
 
 1. **Mid-stage death:** Submit fake intake → ceo-board ACCEPT → run Stage 3 → kill process during `stripe-milestone-invoice` API call (after Stripe customer created, before AgencyIntake.stageArtefacts.stripe persisted). Re-run; assert no duplicate Stripe customer, AgencyIntake row reflects Stripe truth.
 2. **Webhook arrives before stage row exists** (race): Stripe webhook fires `checkout.session.completed` for a `(intakeId, stageKey)` that was never written because Stage 4 crashed pre-persist. Webhook handler must gracefully no-op + alert, not crash.
@@ -95,7 +95,7 @@ CCW re-entry is necessary but insufficient. Three synthetic intakes the spec mus
 
 ### 1. P0 — Stage 5 data-store gap
 
-`provisioner.py` reads `nexus_clients` + `stripe_provisioning_queue` in **Supabase** (project `znyjoyjsvjotlzjppzal`). `AgencyIntake` lives in **Synthex Prisma Postgres** (the app DB). These are different stores. The spec's "thin dispatcher" assumption is wrong — a bridge is required:
+`provisioner.py` reads `nexus_clients` + `stripe_provisioning_queue` in **Supabase** (project `znyjoyjsvjotlzjppzal`). `AgencyIntake` lives in **[[synthex]] Prisma Postgres** (the app DB). These are different stores. The spec's "thin dispatcher" assumption is wrong — a bridge is required:
 
 - Either `AgencyIntake` row mirrors itself to `nexus_clients` on PROVISIONED transition, OR
 - `provisioner.py` is refactored to read from `AgencyIntake` directly (via app-level read API).
@@ -116,7 +116,7 @@ Spec mentions Zod + rate-limit (5/min/IP) but no:
 - Honeypot field (zero-CSS hidden input that real users never fill).
 - `Origin` header check (form posts from your own domain only).
 
-**Mitigation:** Add Cloudflare Turnstile (already on synthex domain) + honeypot + disposable-email blocklist. Without these, public form ships a DoS vector.
+**Mitigation:** Add Cloudflare Turnstile (already on [[synthex]] domain) + honeypot + disposable-email blocklist. Without these, public form ships a DoS vector.
 
 ### 4. P1 — Stage 7 silent zero-output mode
 
@@ -146,7 +146,7 @@ Spec says "modify `CONSTITUTION.md`: +5 lines on idempotency invariants." Per Ma
 ### 7. P2 — AU-only assumption (ABN, GST)
 
 Spec assumes AU. What about:
-- NZ entity wanting Synthex agency services (no ABN, has NZBN, GST is 15% not 10%).
+- NZ entity wanting [[synthex]] agency services (no ABN, has NZBN, GST is 15% not 10%).
 - AU sole-trader without ABN (legal but rare).
 - AU not-yet-GST-registered (turnover < $75k threshold).
 
@@ -163,7 +163,7 @@ Stage 3 (SOW) "Input: `AgencyIntake` accepted + `BrandConfig` slug + ICP." Stage
 - Run a lightweight pre-brand-research step at Stage 3.
 - Defer Stage 3 until after Stage 6 (which means Stripe link comes after onboarding — fine, but reorders the pipeline).
 
-The spec doesn't address this. As written, Stage 3 will throw on first run because `brand-config/src/brands/{ccw}.ts` style file doesn't exist yet for new prospects. CCW happens to already have one — every new prospect won't.
+The spec doesn't address this. As written, Stage 3 will throw on first run because `brand-config/src/brands/{ccw}.ts` style file doesn't exist yet for new prospects. [[ccw]] happens to already have one — every new prospect won't.
 
 **Mitigation:** Add Stage 2.5 "preliminary brand sketch" using only the form-captured `websiteUrl` to produce a 1-page BrandConfig stub. OR explicitly accept that Stage 3 reads from intake fields directly without a BrandConfig dependency. The current spec is ambiguous.
 
@@ -206,6 +206,6 @@ The spec's 12 items are good. Add these 8 to make 20:
 
 ## Verification Ledger
 
-- **DID:** Read spec (382 LoC), maximum-everything plan §4 + §5, billing reality wiki, CCW SOW JSON, Synthex `prisma/schema.prisma` model list (160+ models incl. existing `Lead` model at line 6046 — overlapping but distinct purpose), and `Pi-Dev-Ops/swarm/inbox/provisioner.py` (462 lines, particularly the `_provision_one` function at line 329). Produced this report.
-- **VERIFIED WITH CITATION:** Provisioner.py:334-339 reads `nexus_clients` via Supabase REST (`_sb_request("GET", "/nexus_clients", ...)`) — distinct data store from AgencyIntake. Existing `Lead` model (schema.prisma:6046) carries different semantics (`organizationId` FK, `stage` ∈ {enquiry, qualified, converted}, `rawPayload Json`) and won't collide. CCW SOW already minted in Stripe (customer `cus_UWDwsApzrB6Yjd`, product `prod_UWfKxu3oyCrcYW`, deposit `plink_1TXbznGib5mMf28djW9jzBAH`); CCW re-entry test against this state is the strongest regression.
-- **CHANGE-MY-MIND:** If `client-portal-provision` skill (not provisioner.py — the wrapping skill) already has an `AgencyIntake`-aware shim that bridges to nexus_clients (I did not find one in this review), then Risk #1 reduces from P0 to P2 (skill exists, just rename it). If Stage 7 `marketing-orchestrator` already enforces a minimum-items contract internally (not visible from the spec or skill descriptions), Risk #4 reduces from P1 to P3. If Cloudflare Turnstile is already wired site-wide on synthex.social (unlikely but possible — wasn't grep'd), Risk #3 reduces from P1 to P2.
+- **DID:** Read spec (382 LoC), maximum-everything plan §4 + §5, billing reality wiki, [[ccw]] SOW JSON, [[synthex]] `prisma/schema.prisma` model list (160+ models incl. existing `Lead` model at line 6046 — overlapping but distinct purpose), and `Pi-Dev-Ops/swarm/inbox/provisioner.py` (462 lines, particularly the `_provision_one` function at line 329). Produced this report.
+- **VERIFIED WITH CITATION:** Provisioner.py:334-339 reads `nexus_clients` via Supabase REST (`_sb_request("GET", "/nexus_clients", ...)`) — distinct data store from AgencyIntake. Existing `Lead` model (schema.prisma:6046) carries different semantics (`organizationId` FK, `stage` ∈ {enquiry, qualified, converted}, `rawPayload Json`) and won't collide. [[ccw]] SOW already minted in Stripe (customer `cus_UWDwsApzrB6Yjd`, product `prod_UWfKxu3oyCrcYW`, deposit `plink_1TXbznGib5mMf28djW9jzBAH`); [[ccw]] re-entry test against this state is the strongest regression.
+- **CHANGE-MY-MIND:** If `client-portal-provision` skill (not provisioner.py — the wrapping skill) already has an `AgencyIntake`-aware shim that bridges to nexus_clients (I did not find one in this review), then Risk #1 reduces from P0 to P2 (skill exists, just rename it). If Stage 7 `marketing-orchestrator` already enforces a minimum-items contract internally (not visible from the spec or skill descriptions), Risk #4 reduces from P1 to P3. If Cloudflare Turnstile is already wired site-wide on [[synthex]].social (unlikely but possible — wasn't grep'd), Risk #3 reduces from P1 to P2.

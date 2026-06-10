@@ -9,7 +9,7 @@ Productized multi-tenant version of Magnus Mueller's "Agency" swipe-tinder patte
 
 ## 1. Headline
 
-Pillar 2 of `[[master-plan-2b-by-2028-v3]]` (Synthex/agency-retainer revenue) needs a productized retainer-lever. The Agency Tinder Game is that lever: a swipe-yes/no Telegram bot, white-labeled per client, that runs 24/7 on the client's connected services and prompts the *client* with ranked suggestions toward their stated business goal. Same 6-button UX as the internal Pilot. Different goal-seed (captured Stage 3 Discovery). Different tenant (RLS-isolated in Supabase). Different cadence (per-client timezone). Bundled into the Synthex retainer tier or sold standalone. The 14-day demo-reel ([[duncan-perkins-playbook-2026-05-14]]) becomes a swipe-yes-no live demo. The Hour-1 provisioner per `[[metric-hour1-provisioner-sla]]` provisions the bot row (mint deferred per Phase 2). The first three tenants are Phill (client-0 dogfood), Duncan (Otto), and CCW (Toby). At $400/mo blended ARPU on the standalone tier × 50 tenants by Q4 2026 = $240K/yr ARR — a real Pillar-2 contribution, not noise.
+Pillar 2 of `[[master-plan-2b-by-2028-v3]]` ([[synthex]]/agency-retainer revenue) needs a productized retainer-lever. The Agency Tinder Game is that lever: a swipe-yes/no Telegram bot, white-labeled per client, that runs 24/7 on the client's connected services and prompts the *client* with ranked suggestions toward their stated business goal. Same 6-button UX as the internal Pilot. Different goal-seed (captured Stage 3 Discovery). Different tenant (RLS-isolated in Supabase). Different cadence (per-client timezone). Bundled into the [[synthex]] retainer tier or sold standalone. The 14-day demo-reel ([[duncan-perkins-playbook-2026-05-14]]) becomes a swipe-yes-no live demo. The Hour-1 provisioner per `[[metric-hour1-provisioner-sla]]` provisions the bot row (mint deferred per Phase 2). The first three tenants are Phill (client-0 dogfood), Duncan (Otto), and [[ccw]] (Toby). At $400/mo blended ARPU on the standalone tier × 50 tenants by Q4 2026 = $240K/yr ARR — a real Pillar-2 contribution, not noise.
 
 ## 2. Magnus pattern extraction (verbatim, with line citations)
 
@@ -19,7 +19,7 @@ All quotes verbatim from `Sources/Browser Harness, Clearly Explained (and how it
 
 `L78-79`: *"the interface is just like Tinder basically just like swiping. Okay. Yes, do this for me. No, don't do this. It's it's it's very magical."*
 
-Tenant adaptation: white-labeled inline-keyboard preserves the 6 buttons (✅ Do it · 🎯 Why this · 🔄 More context · 📝 Modify · ❌ Not now · 🚫 Never). Bot footer reads "Powered by Unite-Group" — the bot identity is the client's brand.
+Tenant adaptation: white-labeled inline-keyboard preserves the 6 buttons (✅ Do it · 🎯 Why this · 🔄 More context · 📝 Modify · ❌ Not [[now]] · 🚫 Never). Bot footer reads "Powered by Unite-Group" — the bot identity is the client's brand.
 
 ### 2.2 Parallel sessions via Telegram forum topics
 
@@ -35,7 +35,7 @@ Tenant adaptation: the goal-seed is **client-supplied** during Stage 3 Discovery
 
 ### 2.4 Sell-to-me loop — agent must convince why
 
-`L96-99`: *"now I need to prompt my agent that it should try to convince me why its idea is important. So it needs to tell me how much impact will this have on my goal and it kind of needs to try to negotiate with me and it its goal is that I click accept, right? So it tries to sell and make it super easy for me to understand."*
+`L96-99`: *"[[now]] I need to prompt my agent that it should try to convince me why its idea is important. So it needs to tell me how much impact will this have on my goal and it kind of needs to try to negotiate with me and it its goal is that I click accept, right? So it tries to sell and make it super easy for me to understand."*
 
 Reinforced `L290-292`: *"It needs to convince me that its idea is useful. And like it if a friend of you or if I pitch you my here my next idea, you just don't care. You don't give a except if I manage to tell it to you in a way that you actually care about it."*
 
@@ -61,7 +61,7 @@ Tenant adaptation: halt-gate at **3 pending unanswered per tenant**. ≤80-char 
 
 ### 2.8 Codex rename anecdote — autonomous suggest → act loop
 
-`L84-92`: *"my co-founder complained in Slack that Codeex uses browser use as a name inside Codex. It's confusing. Okay. Now agency here it's BC monitors my Slack and everything. So it suggested me, hey, I just saw that your co-ounder complained. Should I DM the Codex team on on X and on on email if they can change your name? Yes, let's do it. … Two days later, he he sends back, oh yeah, let me let me talk to the team."*
+`L84-92`: *"my co-[[founder]] complained in Slack that Codeex uses browser use as a name inside Codex. It's confusing. Okay. [[now]] agency here it's BC monitors my Slack and everything. So it suggested me, hey, I just saw that your co-ounder complained. Should I DM the Codex team on on X and on on email if they can change your name? Yes, let's do it. … Two days later, he he sends back, oh yeah, let me let me talk to the team."*
 
 Tenant adaptation: per-tenant cross-source linkage. For Duncan/Otto: bot sees a Gmail thread about a competitor name collision and suggests an outreach action. For a Sydney accountancy firm: bot sees a Linear ticket sitting 5 days untouched and suggests a status check with the assignee. Side-effect actions follow the burrito pattern — preview artifact attached, second-swipe confirmation required.
 
@@ -74,7 +74,7 @@ Tenant adaptation: per-tenant cross-source linkage. For Duncan/Otto: bot sees a 
 | Data sources | Phill's Gmail/Linear/GitHub/wiki/Margot | Per-client services they connect via OAuth — Gmail, GHL, Stripe, Linear, GitHub, calendar |
 | Cadence | 30-min, 08:00–22:00 AEST | Configurable per client, default 30-min, off-hours quiet per client timezone |
 | Halt-gate | 3 pending | 3 pending **per tenant** |
-| Cost allocation | Phill bears | Bundled in retainer (Synthex tier) or standalone SKU |
+| Cost allocation | Phill bears | Bundled in retainer ([[synthex]] tier) or standalone SKU |
 | Privacy | Phill's data | Client data — RLS-isolated per tenant per `[[supabase-postgres-best-practices]]` |
 | Branding | `@PiPilotBot` Unite-Group internal | White-labeled per client (e.g. `@CCWAgencyBot` "Toby's Agency"); Unite-Group in footer only |
 | Suggestion taxonomy | Phill's portfolio (Revenue/Build/Distribution/Ops/Strategic) | Client-specific (next outreach, next product test, next content piece, next ops fix) |
@@ -227,7 +227,7 @@ Stage-by-stage mapping to `[[playbook-client-onboarding-7stage]]`:
 | Stage | Tinder-game touchpoint |
 |---|---|
 | 1 Qualify | None — Tinder game is a Stage-3 artefact |
-| 2 Scope | SOW line item: "Agency Tinder bot — standalone $400/mo or bundled in Synthex tier" |
+| 2 Scope | SOW line item: "Agency Tinder bot — standalone $400/mo or bundled in [[synthex]] tier" |
 | 3 Kickoff | Stripe deposit clears → Hour-1 provisioner enqueues `context_bots` row + creates `client_goals` row (goal_seed blank) + sends welcome email with bot link **once token minted post-14:00 AEST per `[[feedback-botfather-hardwire-2026-05-15]]`** |
 | 4 Discovery | Discovery 12-Q includes goal-seed prompt → fills `client_goals.goal_seed` + KPI target. `tinder_enabled` flipped `true` only AFTER goal_seed populated AND shadow-run ≥50 suggestions complete per `[[feedback-substrate-change-discipline]]` |
 | 5 Build sprints | Tinder game runs alongside sprint work; surfaces "approve PR-X" suggestions referencing the client's portal |
@@ -240,21 +240,21 @@ Stage-by-stage mapping to `[[playbook-client-onboarding-7stage]]`:
 
 | Option | Price | Pros | Cons | Board recommendation |
 |---|---|---|---|---|
-| Bundled in Synthex tier | $0 marginal (Synthex is $2-5K/mo) | Highest attach rate; sells the retainer | Doesn't show up as separate ARR line; no signal on willingness-to-pay | Default for existing Synthex customers |
-| Unite-Group standalone | **$400/mo** per tenant | Clean ARR line; tests willingness-to-pay; low-friction upsell to non-Synthex clients | Risk of cannibalising Synthex bundle | **RECOMMEND for new pilots** — Duncan + CCW + Coastline-type firms |
+| Bundled in [[synthex]] tier | $0 marginal ([[synthex]] is $2-5K/mo) | Highest attach rate; sells the retainer | Doesn't show up as separate ARR line; no signal on willingness-to-pay | Default for existing [[synthex]] customers |
+| Unite-Group standalone | **$400/mo** per tenant | Clean ARR line; tests willingness-to-pay; low-friction upsell to non-[[synthex]] clients | Risk of cannibalising [[synthex]] bundle | **RECOMMEND for new pilots** — Duncan + [[ccw]] + Coastline-type firms |
 | Free 30-day trial | $0 trial → $400/mo | Maximises pilot count; lowers Discovery friction | Free-trial trap: low-conversion, expensive Hermes credits during trial | Available only on direct Phill approval |
 
-**Board recommendation: Unite-Group standalone at $400/mo, bundle-credit applied automatically for active Synthex retainers (zero double-bill).**
+**Board recommendation: Unite-Group standalone at $400/mo, bundle-credit applied automatically for active [[synthex]] retainers (zero double-bill).**
 
 ## 8. Five forks for Phill
 
 | # | Fork | Options | Board-recommended |
 |---|---|---|---|
 | F1 | Productization speed | (a) Ship Phase 1 multi-tenant scaffold this week (no client mints) (b) Wait until 2nd internal-Pilot week of telemetry first | **(a)** — multi-tenant scaffold is design-and-migration work, zero new BotFather risk. Telemetry on internal Pilot continues in parallel. |
-| F2 | First external tenant | (a) Duncan (Otto) (b) CCW (Toby) (c) Both simultaneously | **(a) Duncan** — fresh onboarding starting Day-14 demo reel; CCW is in retainer-mode (no fresh goal-seed capture window); both-simultaneously violates `[[feedback-substrate-change-discipline]]` shadow-run discipline |
-| F3 | Pricing surface | (a) Add to Synthex tier silently (b) Publish standalone $400/mo SKU on unite-group.in (c) White-label invisibly per-client first, then publish | **(c)** — invisible-first matches `[[feedback-unite-group-only]]` (Unite-Group is internal-operator-tooling, not marketed) and the Synthex public surface stays focused on its current proposition |
+| F2 | First external tenant | (a) Duncan (Otto) (b) [[ccw]] (Toby) (c) Both simultaneously | **(a) Duncan** — fresh onboarding starting Day-14 demo reel; [[ccw]] is in retainer-mode (no fresh goal-seed capture window); both-simultaneously violates `[[feedback-substrate-change-discipline]]` shadow-run discipline |
+| F3 | Pricing surface | (a) Add to [[synthex]] tier silently (b) Publish standalone $400/mo SKU on unite-group.in (c) White-label invisibly per-client first, then publish | **(c)** — invisible-first matches `[[feedback-unite-group-only]]` (Unite-Group is internal-operator-tooling, not marketed) and the [[synthex]] public surface stays focused on its current proposition |
 | F4 | Goal-seed elicitation | (a) Free-text from Discovery 12-Q (b) Structured template (succeeds-when / measured-by / by-when) (c) Conversational bot-led elicitation in first 3 days | **(b)** — structured template forces specificity; conversational adds Hermes cost and ContextBot dev burden; free-text gives blurry goals and bad suggestions |
-| F5 | Shadow-run scope | (a) 50 suggestions log-only per tenant before live (b) 50 suggestions OR 7 days, whichever first (c) 200 suggestions before live | **(b)** — matches `[[feedback-substrate-change-discipline]]` shadow-run discipline + bounds wall-clock so we don't park a tenant forever |
+| F5 | Shadow-run scope | (a) 50 suggestions [[log]]-only per tenant before live (b) 50 suggestions OR 7 days, whichever first (c) 200 suggestions before live | **(b)** — matches `[[feedback-substrate-change-discipline]]` shadow-run discipline + bounds wall-clock so we don't park a tenant forever |
 
 ## 9. Cross-refs
 

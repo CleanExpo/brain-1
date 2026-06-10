@@ -3,6 +3,7 @@ title: "Image SEO Secrets: 241,000 Impressions from Optimizing Alt Text"
 source: "https://www.youtube.com/watch?v=hkmGyAtvKvM"
 author:
   - "[[Edward Sturm]]"
+channel: "Edward Sturm"
 published: 2026-05-17
 created: 2026-05-19
 description: "E1046: Most websites ignore image SEO.They upload files named IMG_9283.jpg.They leave alt text blank.They use stock images with no context.Then they wonder why they are not getting traffic from"

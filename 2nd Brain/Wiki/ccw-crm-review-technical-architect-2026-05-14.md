@@ -3,7 +3,7 @@ type: wiki
 updated: 2026-05-14
 ---
 
-# CCW-CRM — Technical Architect Review
+# [[ccw]]-CRM — Technical Architect Review
 
 Reviewer: Technical Architect persona, [[pi-ceo-architecture]] Board. Audit source: `[[ccw-crm-discovery-audit-2026-05-14]]`. Repo: `/Users/phill-mac/pi-seo-workspace/CCW-CRM/` ([[ccw]]).
 
@@ -23,7 +23,7 @@ This is a prototype that grew an enterprise-shaped skin. The repo has 223 API ro
 ### P0-2 Webhook signature validation is a stub
 - **File:line:** `src/app/api/webhooks/route.ts:11-15` — `if (webhookSecret && signature) { /* Add your signature validation logic here */ }`. The endpoint then trusts `body.event` and dispatches.
 - **Problem:** Any internet-reachable POST to `/api/webhooks` executes the `logger.info('Task completed', { data })` / `task.failed` branches and writes attacker-controlled payloads to logs. No HMAC verification.
-- **Blast radius:** Log injection, denial-of-service via unbounded log volume, future trust-on-first-use confusion if this endpoint is wired to Cin7/Shopify webhooks (currently it's not, but the Settings → Integrations UI implies it will be).
+- **Blast radius:** [[log]] injection, denial-of-service via unbounded [[log]] volume, future trust-on-first-use confusion if this endpoint is wired to Cin7/Shopify webhooks (currently it's not, but the Settings → Integrations UI implies it will be).
 - **Suggested fix shape:** Either (a) delete the route (it's dead — no provider points at it) or (b) require `WEBHOOK_SECRET` to be set, reject with 401 if missing, validate `x-webhook-signature` as `HMAC-SHA256(WEBHOOK_SECRET, rawBody)`. Use `crypto.timingSafeEqual`.
 - **Acceptance criteria:** Returns 401 when signature header missing or mismatched. Unit test covers valid + invalid signatures + missing secret.
 
@@ -156,7 +156,7 @@ For each integration in Audit Section 10 marked "started but broken" or "referen
 
 ### Supabase — commented stub only
 - **Missing:** `@supabase/supabase-js`, `SUPABASE_URL` / `SUPABASE_ANON_KEY` env. The only mention is commented-out at `src/app/api/cron/health-check/route.ts:27-28`.
-- **Smallest wire-live fix:** Honestly, **don't**. CCW-CRM is a Prisma+Postgres app. The Brain-2 portfolio uses Supabase for portal_content but CCW-CRM has no need. Recommend deleting the commented stub and removing `**.supabase.co` from `next.config.ts:104` CSP `remotePatterns` if no Supabase storage is used.
+- **Smallest wire-live fix:** Honestly, **don't**. [[ccw]]-CRM is a Prisma+Postgres app. The Brain-2 portfolio uses Supabase for portal_content but [[ccw]]-CRM has no need. Recommend deleting the commented stub and removing `**.supabase.co` from `next.config.ts:104` CSP `remotePatterns` if no Supabase storage is used.
 - **Tests:** N/A (recommend removal not wiring).
 
 ### Linear — `mcp-linear` declared, zero imports
@@ -245,7 +245,7 @@ The 3 most recent migrations (`20260510120000_product_location_stock_and_transfe
 
 7. **Cron CRON_SECRET enforcement** — Confirmed in the source but not tested. **Risk:** a refactor accidentally removes the check and nobody notices.
 
-8. **CSRF** — `next.config.ts:130-144` sets `Access-Control-Allow-Origin: *` from env. No test verifies the value of `NEXT_PUBLIC_FRONTEND_URL` in prod is the canonical CCW origin. **Risk:** if env is unset, `Access-Control-Allow-Origin: http://localhost:3000` ships to prod, breaking real users.
+8. **CSRF** — `next.config.ts:130-144` sets `Access-Control-Allow-Origin: *` from env. No test verifies the value of `NEXT_PUBLIC_FRONTEND_URL` in prod is the canonical [[ccw]] origin. **Risk:** if env is unset, `Access-Control-Allow-Origin: http://localhost:3000` ships to prod, breaking real users.
 
 9. **CSP regression** — `next.config.ts:165-188` defines CSP. No test that pages actually load under the declared CSP. **Risk:** a new dependency adds an inline script and breaks prod.
 
@@ -256,12 +256,12 @@ The 3 most recent migrations (`20260510120000_product_location_stock_and_transfe
 ## 8. The five questions Phill needs to answer to unblock
 
 ### Q1 — Monorepo or single-app? **PICK ONE**
-- **Option A (recommended):** Delete `apps/web/`, `apps/backend/`, `packages/*/`. CCW-CRM is one Next.js app. Saves ~50MB of orphan `node_modules` and removes the "where is the real code" tax for every new contributor.
+- **Option A (recommended):** Delete `apps/web/`, `apps/backend/`, `packages/*/`. [[ccw]]-CRM is one Next.js app. Saves ~50MB of orphan `node_modules` and removes the "where is the real code" tax for every new contributor.
 - **Option B:** Commit to the monorepo split. Add `turbo.json`, `pnpm-workspace.yaml`, move Next.js app into `apps/web/`, port the Python backend into `apps/backend/` with real `pyproject.toml`. ~1 week of work.
 - **Implication:** Until decided, every new file added at the root deepens the contradiction. P1-7 blocks on this.
 
 ### Q2 — Stripe or no Stripe in v1? **YES / NO**
-- **YES:** Adds ~3 days of work for Checkout Session + webhook + subscription model + billing UI. Required if CCW will charge customers from the CRM (not just bill them via Xero).
+- **YES:** Adds ~3 days of work for Checkout Session + webhook + subscription model + billing UI. Required if [[ccw]] will charge customers from the CRM (not just bill them via Xero).
 - **NO:** Remove the `/settings/billing` page from the UI; document that billing is Xero-only; remove `STRIPE_*` placeholders.
 - **Implication:** P0-2 / Section 5 / Settings → Billing all hinge on this. Per `[[project-ccw-holiday-window]]` Toby is back 26 May — if billing is a "demo to Toby" requirement, YES is forced.
 
@@ -273,7 +273,7 @@ The 3 most recent migrations (`20260510120000_product_location_stock_and_transfe
 ### Q4 — Cin7 numeric fields as `String` (current) or `Decimal`? **PICK ONE**
 - **`String` (current):** Preserves Cin7's exact wire format. Aggregation requires casts. Reports get expensive at scale.
 - **`Decimal @db.Decimal(14,4)`:** SQL-native math, exact-precision arithmetic, but a one-way migration with downtime risk if existing data has values that don't round-trip.
-- **Implication:** P1-2 + Section 6 hinge on this. If Cin7 is the system of record, keeping `String` is defensible. If CCW becomes the system of record for production-run cost reporting, `Decimal` is needed.
+- **Implication:** P1-2 + Section 6 hinge on this. If Cin7 is the system of record, keeping `String` is defensible. If [[ccw]] becomes the system of record for production-run cost reporting, `Decimal` is needed.
 
 ### Q5 — Anthropic / Gemini in the AI surface? **JUST OPENAI / ADD CLAUDE / ADD BOTH**
 - **JUST OPENAI (current):** Remove the Anthropic UI tile, drop `ANTHROPIC_API_KEY` from `.env.example`. One model, one bill.

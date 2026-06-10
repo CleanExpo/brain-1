@@ -18,7 +18,7 @@ The current `/ceo` + `/empire` build is honest, no-mock, hydrated from 12 real e
 
 ## North Star (the target aesthetic — one sentence per anchor)
 
-- **Astro UXDS** (Rocket Communications / US Space Force) — production C2 design system; mirror its Mission Clock + Global Status Bar + Log primitives.
+- **Astro UXDS** (Rocket Communications / US Space Force) — production C2 design system; mirror its Mission Clock + Global Status Bar + [[log]] primitives.
 - **The Expanse / Rocinante UI** (Rhys Yorke) — closest cinematic palette match; red-primary on deep-black is already on-brand.
 - **Jayse Hansen's Iron Man HUD** — radial-expander + "graphics serve the operator, never distract" benchmark; this is the wow-factor reference.
 - **Linear's information density** — taken as the SaaS-grade hygiene floor; we should never look LESS dense than Linear's project view.
@@ -26,7 +26,7 @@ The current `/ceo` + `/empire` build is honest, no-mock, hydrated from 12 real e
 ## Three rules locked across every reference
 
 1. **Single-accent on near-black.** Gun Metal `#1a1a1a` ground + Candy Red `#dc143c` as SIGNAL ONLY (live, escalated, blocked-on-you). Everything else is greyscale + monospace.
-2. **KPI-strip top, log-ticker bottom, working canvas in the middle.** Every reference (Bloomberg, Datadog, Astro UXDS, Linear) converges on this. Stop centering an h1.
+2. **KPI-strip top, [[log]]-ticker bottom, working canvas in the middle.** Every reference (Bloomberg, Datadog, Astro UXDS, Linear) converges on this. Stop centering an h1.
 3. **Three universal states at every level**: **running** (greyscale, calm), **blocked-on-you** (Candy Red, breathing pulse), **done** (Gun Metal fade, archived). Same vocabulary on agents, projects, businesses, clients — so the eye learns it once.
 
 ## Component bundle (final pick, ~130KB gzipped)
@@ -74,7 +74,7 @@ Plus zero-install copy-paste primitives (Magic UI Animated Beam, Aceternity Back
 - **Breathing pulse** on every `running` node (1.5s easing in/out, 5% scale, monochrome).
 - **Edge flow** on `@xyflow/react` edges when a real call happens (~200-400ms animated stroke-dashoffset, Candy Red).
 - **Counter rolls** on KPI numbers when they change — animated counter, no abrupt swap.
-- **Typewriter** for the log ticker — character-by-character at 20ms/char so "agents speaking" feels real.
+- **Typewriter** for the [[log]] ticker — character-by-character at 20ms/char so "agents speaking" feels real.
 - **Glow-on-state-change** — when a tile flips from running→blocked, 800ms Candy Red glow + then steady state.
 - **NEVER**: parallax hero, gradient backgrounds, glass-morphism, page-load splash, animated emojis.
 
@@ -85,7 +85,7 @@ From the audit: 7 endpoints are built and unused. The redesign should bind these
 - `/api/empire/developers` → Zone 4 tile (who's-shipping density)
 - `/api/empire/integrations` → Zone 3 edges
 - `/api/pi-ceo/health` → Zone 1 global status
-- `/api/pi-ceo/activity` → Zone 5 log ticker
+- `/api/pi-ceo/activity` → Zone 5 [[log]] ticker
 - `/api/pi-ceo/history` → Zone 4 sparkline series
 
 The data is there. Surfacing it visually is the entire job.
@@ -120,7 +120,7 @@ The data is there. Surfacing it visually is the entire job.
 
 ### PR-3 — Activity stream + Business 360 + polish (1 day)
 - Zone 4 Business 360 — sparkline rows with `@visx/sparkline`, per-brand state + Linear-style row hover detail
-- Zone 5 Live Activity Log — virtualised reverse-chron, typewriter animation, severity colour, auto-scroll-pin-to-bottom unless user scrolls up
+- Zone 5 Live Activity [[log]] — virtualised reverse-chron, typewriter animation, severity colour, auto-scroll-pin-to-bottom unless user scrolls up
 - Keyboard navigation — `/` focus search, `1-5` jump-to-zone
 - A11y: every animation respects `prefers-reduced-motion`
 - brand-guardian skill review before merge

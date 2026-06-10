@@ -34,7 +34,7 @@ Source: `Sources/I stopped using grill-me for coding. Here's what I use instead.
 > "[T]he first thing it has done is it said 'Ooh, context.md is rich. Standalone video is already defined as a video with lesson ID equals null.' And it says before going further, I want to surface attention with the glossary." (L101)
 > "It says there's cardinality between pitch and standalone video. It's asking whether one pitch holds many standalone videos or one pitch corresponds to exactly one standalone video." (L103)
 > "[T]here's a terminology collision with the standalone video. So it's saying that you have a standalone video that are either totally standalone or they can be related to pitches." (L103-105)
-> "It's now saying, 'Okay, we need some status semantics here.' So, each pitch can be idle or scheduled or shipped here." (L107)
+> "It's [[now]] saying, 'Okay, we need some status semantics here.' So, each pitch can be idle or scheduled or shipped here." (L107)
 > "I'm just going to say, 'Could you save what we have into context.md so far?' If there's anything we haven't figured out, grill me about that before you make the adjustments." (L115)
 
 **Benefits + verdict** (L123-137):
@@ -54,11 +54,11 @@ Notes: `/goal` (per `[[research-claude-code-update-2026-05-14]]`) is a queue-and
 
 ## 4. Portfolio fit — top 3 first-fires
 
-1. **Pilot bot Phase 2 spec** (`[[ccw-crm-discovery-audit-2026-05-14]]` — adjacent). Status semantics + cardinality + idempotency boundaries are dense; shared language compounds across CCW + Pilot + Hour-1 provisioner.
+1. **Pilot bot Phase 2 spec** (`[[ccw-crm-discovery-audit-2026-05-14]]` — adjacent). Status semantics + cardinality + idempotency boundaries are dense; shared language compounds across [[ccw]] + Pilot + Hour-1 provisioner.
 2. **Agency Tinder game design** (`[[agency-tinder-game-design-2026-05-15]]`). Pre-implementation. New entity layer (swipe / match / brief / dispatch) — perfect language-establishment moment per Pocock L137 ("really early on a project").
-3. **CARSI sprint review** (`[[carsi-discovery-audit-2026-05-14]]`). 6 P0 / 10 P1 / 8 P2 surfaced unresolved entity ambiguities — grill-with-docs would surface what `context.md` should hold before the next planning round.
+3. **[[carsi]] sprint review** (`[[carsi-discovery-audit-2026-05-14]]`). 6 P0 / 10 P1 / 8 P2 surfaced unresolved entity ambiguities — grill-with-docs would surface what `context.md` should hold before the next planning round.
 
-Not Mon-18 CCW review (Toby on holidays per `[[project-ccw-holiday-window]]`).
+Not Mon-18 [[ccw]] review (Toby on holidays per `[[project-ccw-holiday-window]]`).
 
 ## 5. Anti-scope — what `/grill-with-docs` should NOT do
 

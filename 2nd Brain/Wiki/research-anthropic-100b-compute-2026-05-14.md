@@ -16,7 +16,7 @@ verdict: SUPPORTS the $2B-by-2028 master plan with caveats. Anthropic trajectory
 |---|---|---|
 | Q1 2026 ARR jump | **$9B → $30B+ run-rate in one quarter** | "We started the year with about $9 billion of run rate revenue and we ended the quarter with… north of $30 billion of run rate revenue." (14:17) |
 | Net dollar retention | **>500% annualised** | "Our net dollar retention rate is over 500% on an annualized basis." (54:28) |
-| Enterprise penetration | **9 of Fortune 10** | "We now sell to nine of the Fortune 10." (49:00) |
+| Enterprise penetration | **9 of Fortune 10** | "We [[now]] sell to nine of the Fortune 10." (49:00) |
 | Capital raised (Rao tenure, 2 yrs) | **$75B** | "We've raised… $75 billion since I joined the company." (49:49) |
 | Additional capital committed | **+$50B from Amazon + Google** | "Another $50 billion that'll come in into the future from the Amazon and Google deals we inked last month." (49:49) |
 | Compute commitment scale | **>$100B** | "It was an over hundred billion dollar commitment." (23:30) |
@@ -35,7 +35,7 @@ verdict: SUPPORTS the $2B-by-2028 master plan with caveats. Anthropic trajectory
 
 ### 🟢 LOAD-BEARING — Phill's autonomy thesis depends on these
 
-1. **Inference efficiency is compounding per Opus generation.** Rao: "going from Opus 4 to 4.5, 4.6, and now 4.7… each one of those leaps has a multiplier in terms of how much more efficient it is at processing tokens." (9:10) → Pi-CEO swarm cost per agentic loop is dropping inside Anthropic's pricing, not just at API level. **Implication:** the agency unit economics underwriting $200M ARR get easier each model gen, not harder.
+1. **Inference efficiency is compounding per Opus generation.** Rao: "going from Opus 4 to 4.5, 4.6, and [[now]] 4.7… each one of those leaps has a multiplier in terms of how much more efficient it is at processing tokens." (9:10) → Pi-CEO swarm cost per agentic loop is dropping inside Anthropic's pricing, not just at API level. **Implication:** the agency unit economics underwriting $200M ARR get easier each model gen, not harder.
 
 2. **Pricing is stable, not falling-and-volatile.** "Our pricing has been relatively stable across Haiku, Sonnet and Opus… we made very few pricing changes." (33:39) The only meaningful change was a **cut to Opus 4.5** that triggered Jevons paradox. → No surprise price hikes are coming. Hermes [[gemma4-cost-strategy|cost model]] can plan with confidence on the current $/MTok ladder.
 
@@ -49,7 +49,7 @@ verdict: SUPPORTS the $2B-by-2028 master plan with caveats. Anthropic trajectory
 
 6. **"Virtual collaborator" is Anthropic's stated north star** (1:08:27) — context-rich, tool-using, long-horizon, learns from mistakes. That is exactly the [[pi-ceo-board-deliberation|Pi-CEO Board]] + Senior PM swarm pattern. Phill is building what Anthropic believes the next 24 months looks like. Co-aligned.
 
-7. **Co-work is now a named Anthropic product line** descended from Claude Code: "co-work… start[s] to unlock that co-working faster than claude code was if you index them to the same point in time." (1:10:01) → Worth re-reading [[hermes-agent|Hermes]] design against co-work primitives before next Hermes minor.
+7. **Co-work is [[now]] a named Anthropic product line** descended from Claude Code: "co-work… start[s] to unlock that co-working faster than claude code was if you index them to the same point in time." (1:10:01) → Worth re-reading [[hermes-agent|Hermes]] design against co-work primitives before next Hermes minor.
 
 8. **Mythos phased release = template for government/safety gate on future capabilities.** (1:00:36) Pi-CEO should expect that the **most capable** Anthropic models may release behind a gated rollout. Plan: don't architect a critical-path dependency on day-zero access to a new frontier model.
 

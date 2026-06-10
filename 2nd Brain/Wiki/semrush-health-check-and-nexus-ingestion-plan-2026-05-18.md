@@ -8,11 +8,11 @@ updated: 2026-05-18
 Objective: run a reliable, budget-aware search-health program across the full Unite portfolio and persist evidence into Nexus for ARR-linked decisioning.
 
 ## Scope (all active domains)
-- synthex.social
+- [[synthex]].social
 - restoreassist.app
 - disasterrecovery.com.au
 - nrpg.com.au
-- carsi.com.au
+- [[carsi]].com.au
 - carpetcleanerswarehouse.com.au
 
 ## A) Semrush Health-Check Execution Plan
@@ -88,7 +88,7 @@ Pass
 ### Update frequency
 - Daily: ingest + anomaly detection
 - Weekly: reconciliation against Master Generator priorities
-- Fortnightly: founder/board summary outputs
+- Fortnightly: [[founder]]/board summary outputs
 
 ### Exception handling
 - API/transient failure: exponential backoff (3 attempts), then degraded state
@@ -107,7 +107,7 @@ Pass
 - drift event -> re-score queue
 - high-impact drift -> immediate priority mandate
 - low-impact drift -> weekly batch cycle
-- unresolved critical drift > 72h -> escalation to founder brief
+- unresolved critical drift > 72h -> escalation to [[founder]] brief
 
 ## D) Success Criteria
 - 100% domain coverage at scheduled cadence

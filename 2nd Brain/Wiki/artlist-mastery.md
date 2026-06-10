@@ -17,16 +17,16 @@ Synthesised from Pi-CEO Board 2026-05-15 deliberation (3 parallel agents — CFO
 | Brand | Primary | Secondary | Accent | Family |
 |---|---|---|---|---|
 | **Unite-Group** | `#E55A2B` candy orange dark | `#1E293B` dark slate | `#FBBF24` amber | industrial |
-| **CCW** | `#D62828` red | `#003049` deep blue | `#F77F00` orange | trades |
+| **[[ccw]]** | `#D62828` red | `#003049` deep blue | `#F77F00` orange | trades |
 | **RestoreAssist** | `#1C2E47` navy | `#8A6B4E` warm earth | `#D4A574` light tan | restoration |
 | **Disaster Recovery** | `#0B2545` deep navy | `#13315C` | `#FF8A00` orange | response |
 | **NRPG** | `#059669` emerald | `#2A3D5F` | `#F2B33D` gold | association |
-| **CARSI** | `#2563EB` blue | `#2D2A26` | `#F2E8D5` cream | education |
-| **Synthex** | `#FF6B35` candy orange | `#0F172A` slate | `#22D3EE` cyan | SaaS |
+| **[[carsi]]** | `#2563EB` blue | `#2D2A26` | `#F2E8D5` cream | education |
+| **[[synthex]]** | `#FF6B35` candy orange | `#0F172A` slate | `#22D3EE` cyan | SaaS |
 | **John Coutis** | `#1A1A1A` charcoal | `#3A2E1F` warm umber | `#D4A437` Australian gold | speaker |
 | **ATIA** | TBD (BrandConfig pending) | — | — | association |
 
-- **Target throughput:** 50 finished videos/week across CCW, Duncan-Perkins (Dimitri/ATO-APP), RestoreAssist, Disaster Recovery, NRPG, CARSI, ATIA, Unite-Group.
+- **Target throughput:** 50 finished videos/week across [[ccw]], Duncan-Perkins (Dimitri/ATO-APP), RestoreAssist, Disaster Recovery, NRPG, [[carsi]], ATIA, Unite-Group.
 - **API surface (verified):** No public Studio / AI Toolkit / image-gen / video-gen API. Only Enterprise Music API ([developer.artlist.io](https://developer.artlist.io/use-cases)) exists — gated by account manager. **Swarm autonomy requires browser-harness against the Studio UI.**
 - **2026-05-14 credit reduction:** Artlist cut credit costs **up to 80% across 46 model variants** ([announcement](https://artlist.io/blog/artlist-credits-reduction/)). All numbers below reflect post-reduction tier. Verify each model's price-pill in Studio before sustained use.
 
@@ -34,7 +34,7 @@ Synthesised from Pi-CEO Board 2026-05-15 deliberation (3 parallel agents — CFO
 
 | Plan | Annual rate | Credits / cycle | $/credit | When |
 |---|---|---|---|---|
-| AI Starter | $11.99/mo | 16,500 | $0.000727 | **Now** — 14-day validation sprint |
+| AI Starter | $11.99/mo | 16,500 | $0.000727 | **[[now]]** — 14-day validation sprint |
 | AI Professional | $89.99/mo | 180,000 | $0.000500 (-31%) | **2026-05-29** — flip target |
 | Artlist Max | $39.99/mo | 7,500 + full stock catalog + Music & SFX + LUTs + Premiere plugins | n/a (stock is the value) | **Add alongside Pro** — stock displaces 25-40% of weekly credit burn |
 | **Combined: AI Pro + Max** | **$129.99/mo** | **187,500/cycle + stock** | best mix | **Recommended steady-state by Wave 1** |
@@ -81,7 +81,7 @@ Per [[decision-video-substrate-openai-offload-2026-05-15]]:
 | Imagen 4 Ultra | ~120 [UNVERIFIED] | image | Max photoreal |
 | Nano Banana 2 | 150 | image | **Storyboard default** — cheap, sharp, fast |
 | Flux Kontext | 200 | image-to-image | Edit / restyle |
-| Nano Banana Pro | 400 (1K/2K) / 700 (4K) | image | Print-ready (CARSI posters, ATIA event collateral) |
+| Nano Banana Pro | 400 (1K/2K) / 700 (4K) | image | Print-ready ([[carsi]] posters, ATIA event collateral) |
 | Eleven v3 | 1 cr / 10 chars (~10/sec speech) | VO | Dramatic narration |
 | Eleven Multilingual v2 | 1 cr / 10 chars | VO | 32-lang voiceover |
 | MiniMax Speech 02 HD / Cartesia Sonic 2 | 1 cr / 10 chars | VO | Backup voice |
@@ -144,12 +144,12 @@ Default loading factor is 2.5× (first-shot acceptance 30-50%). Investments belo
 | Business | Primary channel | Secondary | Model |
 |---|---|---|---|
 | Unite-Group | LinkedIn organic | YouTube explainer | Veo 3.1 — CEO-POV thought leadership |
-| CCW | Facebook Reels | TikTok | Seedance 2.0 — local trades engagement |
+| [[ccw]] | Facebook Reels | TikTok | Seedance 2.0 — local trades engagement |
 | Duncan-Perkins / Dimitri / ATO-APP | LinkedIn organic | YouTube Shorts | Veo 3.1 — broker/fintech credibility |
 | RestoreAssist | YouTube Shorts | LinkedIn ads | Sora 2 — iOS UI multi-screen |
 | Disaster Recovery | Facebook organic | LinkedIn organic | Seedance 2.0 — operational restoration footage ([[project-disaster-recovery-positioning]] — internal only) |
 | NRPG | LinkedIn organic | YouTube explainer | Veo 3.1 — association authority |
-| CARSI | LinkedIn ads | YouTube explainer | Sora 2 Pro — course-preview narrative |
+| [[carsi]] | LinkedIn ads | YouTube explainer | Sora 2 Pro — course-preview narrative |
 | ATIA | LinkedIn organic | YouTube explainer | Veo 3.1 — founding-body gravitas ([[industry-association-vision-2026]]) |
 
 ## Artboard discipline
@@ -162,7 +162,7 @@ Default loading factor is 2.5× (first-shot acceptance 30-50%). Investments belo
 - Archive Artboards 14d after final delivery — export to `~/Pi-CEO/video-vault/archive/{slug}/` then delete from Artlist.
 - 8 always-on brand Artboards (one per portfolio business) hold ONLY brand-token reference plates: logos, hex swatches, font specimens, hero stills. Never campaign output.
 
-Existing artboard: **CCW Clean Trust** (created pre-2026-05-15) — re-purpose under new naming convention as `CCW-CleanTrust-202604`.
+Existing artboard: **[[ccw]] Clean Trust** (created pre-2026-05-15) — re-purpose under new naming convention as `CCW-CleanTrust-202604`.
 
 ## Brief → finished asset workflow
 
@@ -190,10 +190,10 @@ Linear ticket (label: video-brief)
 
 ## Prompt patterns library
 
-All examples below show **CCW Clean Trust** brand tokens (`#D62828` red primary, `#003049` deep blue secondary, `#F77F00` orange accent — verified BrandConfig 2026-05-15). For other businesses, substitute the per-brand canonical hex from the table at the top of this page. **Brand-token enforcement rule across all prompts:** declare the hex ONCE, reinforce *where the colour lives* (surface, fabric, light source, signage). Never ask the model to "use a brand palette of X and Y" — triggers swatch-demo failure mode. Reserve the accent colour for a SINGLE accent object per frame.
+All examples below show **[[ccw]] Clean Trust** brand tokens (`#D62828` red primary, `#003049` deep blue secondary, `#F77F00` orange accent — verified BrandConfig 2026-05-15). For other businesses, substitute the per-brand canonical hex from the table at the top of this page. **Brand-token enforcement rule across all prompts:** declare the hex ONCE, reinforce *where the colour lives* (surface, fabric, light source, signage). Never ask the model to "use a brand palette of X and Y" — triggers swatch-demo failure mode. Reserve the accent colour for a SINGLE accent object per frame.
 
 1. **30s social hook (Veo 3.1 / Kling 2.6 Pro):**
-   > "Cinematic 9:16 vertical, 30s. Open on tight close-up of {action} at 0.5s. Cut to wide reveal at 3s showing {emotional payoff}. End on deep blue #003049 background with single CCW red #D62828 accent object. Shallow DoF, anamorphic lens, golden-hour rim light. No on-screen text, no watermarks."
+   > "Cinematic 9:16 vertical, 30s. Open on tight close-up of {action} at 0.5s. Cut to wide reveal at 3s showing {emotional payoff}. End on deep blue #003049 background with single [[ccw]] red #D62828 accent object. Shallow DoF, anamorphic lens, golden-hour rim light. No on-screen text, no watermarks."
    > *Negative:* "neon, oversaturated gradients, purple, teal, generic SaaS office, stock-photo people, fake logos, AI-generated text."
 
 2. **60s explainer (multi-model):** Beat 1 (0-10s) pain state, desaturated grade. Beat 2 (10-40s) solution sequence, colour returns. Beat 3 (40-60s) hero outcome shot + CTA card. Editorial pacing.
@@ -201,7 +201,7 @@ All examples below show **CCW Clean Trust** brand tokens (`#D62828` red primary,
 3. **Talking-head substitute (Kling 3.0 Motion Control):**
    > "Studio Character tab, 'match exactly' mode. Reference: {stand_in_plate}. Generate 5 angles. Lip-sync target: ElevenLabs VO file {path}. Neutral background deep blue #003049. Eye line direct to camera. Audio-driven lip sync."
 
-4. **Branded title card** — **Render in Hyperframes**, not Artlist. CCW deep blue #003049 background, Candy Red horizontal rule (2px, lower-third), Inter Bold 64pt white text, kerning -10.
+4. **Branded title card** — **Render in Hyperframes**, not Artlist. [[ccw]] deep blue #003049 background, Candy Red horizontal rule (2px, lower-third), Inter Bold 64pt white text, kerning -10.
 
 5. **Cinematic establishing shot (Veo 3.1):**
    > "Wide aerial 16:9, dawn light, Sydney Eastern Suburbs residential street, fog low to ground, slow dolly forward 8s. ARRI Alexa LF look, 35mm anamorphic, T2.8. Colour grade: cool shadows, warm highlights, halation on practicals."
@@ -212,17 +212,17 @@ All examples below show **CCW Clean Trust** brand tokens (`#D62828` red primary,
 
 8. **Lower-third** — **Hyperframes**: bottom-left, 80px margin, Candy Red 2px rule, Inter Bold 28pt name + Inter Regular 18pt title, fade in/out 300ms cubic.
 
-9. **End card** — **Hyperframes**: CCW deep blue #003049 background, centred wordmark + Candy Red rule + URL Inter Regular 24pt, hold 3s.
+9. **End card** — **Hyperframes**: [[ccw]] deep blue #003049 background, centred wordmark + Candy Red rule + URL Inter Regular 24pt, hold 3s.
 
 10. **Loop-able B-roll music video (Kling 3.0):**
-    > "Seamless 8s loop, 16:9, abstract deep blue #003049 liquid texture with CCW red #D62828 ink dispersing, slow-motion 240fps look, last frame matches first frame exactly."
+    > "Seamless 8s loop, 16:9, abstract deep blue #003049 liquid texture with [[ccw]] red #D62828 ink dispersing, slow-motion 240fps look, last frame matches first frame exactly."
 
 11. **Image-to-video product/scene plate (Kling 2.6 Pro img-to-video):**
     > "Source: {static_plate.png}. Motion: slow 5% push-in over 6s, subtle parallax on background, foreground locked. Preserve all brand markings, no text drift."
 
 12. **Voice-clone CEO narration (Eleven v3 LICENSED VOICE, NOT Phill):**
     > Voice: "Unite-Group Stand-in Male AU" (audition from [ElevenLabs Voice Library](https://elevenlabs.io/docs/eleven-creative/voices/voice-library) — filter Accent: Australian, Gender: Male, Use Case: Narration/Corporate). Tone: confident, warm, mid-tempo. Reference style: Apple keynote VO. 48kHz.
-    > **Hard rule:** Phill's voice clone is locked to manual approval only. Founder energy lives in script structure (`video-script-writer`), not voice identity.
+    > **Hard rule:** Phill's voice clone is locked to manual approval only. [[founder]] energy lives in script structure (`video-script-writer`), not voice identity.
 
 13. **Music bed (Lyria 3, NOT Pro unless full-length):**
     > "Sparse cinematic underscore, single sustained low piano note, distant felt-percussion pulse at 72 BPM, no melody, no build, no drop. Charcoal mood. Cinema-spec mix."
@@ -245,7 +245,7 @@ Frame-sample every 1s. Reject on **≥2 hits**:
 3. Oversaturated gradient backgrounds (purple→teal, orange→pink sunset). If it looks like a 2023 Midjourney wallpaper, kill it.
 4. Six-finger / seven-finger hands — still happens on fast-motion Seedance + Kling. Crop or re-roll.
 5. Floating logos / fake brand marks. Negative-prompt "fake logos, generated branding."
-6. Physics tells — water that doesn't pool, cloth that doesn't drape, shadows misaligned. Disqualifies for CCW / Disaster Recovery (restoration audience reads physics).
+6. Physics tells — water that doesn't pool, cloth that doesn't drape, shadows misaligned. Disqualifies for [[ccw]] / Disaster Recovery (restoration audience reads physics).
 7. Generic-office tropes — exposed-brick coworking, MacBook on round wood table, beige plant. Disqualifies LinkedIn / Unite-Group frames.
 
 ## Stock catalogue supplementation (post-Max)
@@ -253,7 +253,7 @@ Frame-sample every 1s. Reject on **≥2 hits**:
 | Scenario | Use |
 |---|---|
 | Real-world physics matters (water, fire, restoration, cleaning, broker handshake) | **Stock alone** — Artlist Pro 4K. AI-gen physics fails restoration audiences. |
-| Talking-head + b-roll explainer (Unite-Group, NRPG, ATIA, CARSI) | **Stock b-roll + AI-gen establishing shots.** AI handles abstract; stock handles human. |
+| Talking-head + b-roll explainer (Unite-Group, NRPG, ATIA, [[carsi]]) | **Stock b-roll + AI-gen establishing shots.** AI handles abstract; stock handles human. |
 | iOS / UI / abstract concept (RestoreAssist, Dimitri/ATO-APP) | **AI-gen alone** (Sora 2 / Kling 3.0 MC). |
 | Bumper / sting / motion-graphic insert | **AI-gen alone** (Seedance 2.0). Composite over brand-primary card. |
 | Hero brand film (any business, >60s) | **Hybrid:** stock anchor shots + AI-gen for impossible-to-shoot frames + real embedded logos + Lyria 3 score + Pro SFX. |
@@ -267,8 +267,8 @@ Lock one Eleven v3 licensed voice per brand cluster (audition this week, bind vo
 | Cluster | Voice spec |
 |---|---|
 | Unite-Group + NRPG + ATIA | Australian male, 35-45, low-mid register, decision-maker |
-| RestoreAssist + CARSI | Neutral Australian, 30-40, instructional |
-| CCW + Disaster Recovery | Grounded tradesperson, Australian, 40-50 |
+| RestoreAssist + [[carsi]] | Neutral Australian, 30-40, instructional |
+| [[ccw]] + Disaster Recovery | Grounded tradesperson, Australian, 40-50 |
 | Duncan-Perkins + Dimitri | Australian male, 35-45, broker-credibility tone |
 
 Eleven v3 audio tags: `[confident]`, `[measured]` only. **Never** `[excited]` — kills CEO-POV. Layer Pro stock SFX (footsteps, water, fabric) on top of Lyria — AI music alone reads thin.
@@ -302,7 +302,7 @@ No public Studio API. **Browser-harness against the Studio UI is mandatory.**
 **Models to avoid:**
 - **Sora 2 Pro for B-roll** — 4-6× the cost of Kling 2.6 for marginal lift. Reserve for ONE hero shot/video, max. Also flagged as winding down ([Somake review](https://www.somake.ai/blog/artlist-review)).
 - **Veo 3.1 for silent shots** — Veo's premium is lip-sync + native audio. No dialogue? Kling 2.6 Pro at 22% the credits.
-- **Nano Banana Pro 4K when 1K is the deliverable** — 700 vs 400 credits. Only pay 4K for print-bound (CARSI posters, ATIA events).
+- **Nano Banana Pro 4K when 1K is the deliverable** — 700 vs 400 credits. Only pay 4K for print-bound ([[carsi]] posters, ATIA events).
 - **AI Text-to-Image @ tier-120 for thumbnails** — use z-Image Turbo (~10 credits).
 - **GPT Image 1.5 if FLUX.2 Pro available** — both nail text-in-image; FLUX cheaper.
 
@@ -325,7 +325,7 @@ No public Studio API. **Browser-harness against the Studio UI is mandatory.**
 - [[feedback-design-preferences]] — Gun Metal + Candy Red token canon
 - [[feedback-no-repeating-alerts]] — single-shot Telegram on credit lockout / FAIL
 - [[feedback-substrate-change-discipline]] — D5 sprint window respected; execution Wed 2026-05-21 post Pilot V1 cutover
-- [[project-ccw-legal-entity]] — first paying client; existing "CCW Clean Trust" artboard
+- [[project-[[ccw]]-legal-entity]] — first paying client; existing "[[ccw]] Clean Trust" artboard
 - [[project-duncan-perkins]] — Day-14 Demo Reel first real client deliverable on substrate
 - Plan: `~/pi-seo-workspace/unite-group/docs/superpowers/plans/2026-05-21-video-hybrid-bd-launch.md`
 

@@ -1,9 +1,9 @@
-# Synthex Stripe Churn-Mix Analysis — 90-day window (2026-02-15 → 2026-05-16)
+# [[synthex]] Stripe Churn-Mix Analysis — 90-day window (2026-02-15 → 2026-05-16)
 
-**Phase:** 1b of Synthex Finalisation Arc
+**Phase:** 1b of [[synthex]] Finalisation Arc
 **Run date:** 2026-05-16 (UTC)
 **Source of truth:** Stripe live API (`api.stripe.com/v1/*`) using `sk_live_*` from `~/.hermes/.env`
-**Account:** `acct_1SzE5KGib5mMf28d` — Synthex (Unite Group), country `AU`, default currency `aud`
+**Account:** `acct_1SzE5KGib5mMf28d` — [[synthex]] (Unite Group), country `AU`, default currency `aud`
 **Window unix:** `created[gte]=1771113600` `created[lte]=1778889600`
 **Mode:** Read-only. No mutations issued.
 
@@ -13,7 +13,7 @@
 
 **DATA_GAP — the population the brief assumes does not exist in this Stripe live account.**
 
-The brief framed the work as a churn analysis over "~1,000 paying users on Pro / Growth / Scale AUD tiers, live since 2026-03-13 / v8.0." The live Stripe account holds **4 customers total and 3 subscriptions total** (all 3 created today, 2026-05-15 UTC). No subscriptions exist that reference any Synthex product. No charges occurred in the 90-day window. No payment failures, no dunning events, no involuntary cancellations.
+The brief framed the work as a churn analysis over "~1,000 paying users on Pro / Growth / Scale AUD tiers, live since 2026-03-13 / v8.0." The live Stripe account holds **4 customers total and 3 subscriptions total** (all 3 created today, 2026-05-15 UTC). No subscriptions exist that reference any [[synthex]] product. No charges occurred in the 90-day window. No payment failures, no dunning events, no involuntary cancellations.
 
 You cannot compute churn against a denominator of zero. Reporting a "0% / 0%" churn rate would be misleading — the correct answer is that the premise is wrong and needs reconciling before churn is a meaningful question.
 
@@ -23,8 +23,8 @@ You cannot compute churn against a denominator of zero. Reporting a "0% / 0%" ch
 
 | Metric | Value | Source |
 | --- | --- | --- |
-| Active Synthex subscriptions at period start (2026-02-15) | **0** | `/v1/subscriptions?status=all` paginated; 0 created prior to window |
-| Active Synthex subscriptions at period end (2026-05-16) | **0** | No active subs reference any Synthex product |
+| Active [[synthex]] subscriptions at period start (2026-02-15) | **0** | `/v1/subscriptions?status=all` paginated; 0 created prior to window |
+| Active [[synthex]] subscriptions at period end (2026-05-16) | **0** | No active subs reference any [[synthex]] product |
 | Total subscriptions in account (any product, any status) | **3** | `/v1/subscriptions?status=all` — all created 2026-05-15 |
 | Total customers in account | **4** | `/v1/customers` paginated |
 | Subscription deletions in window | **1** | `/v1/events?type=customer.subscription.deleted` — a same-minute create→cancel test artifact |
@@ -35,23 +35,23 @@ You cannot compute churn against a denominator of zero. Reporting a "0% / 0%" ch
 | Involuntary churn % | **N/A** (denominator = 0) | — |
 | Net subscriber change | **0** | start 0 → end 0 |
 | MRR start | **A$0** | — |
-| MRR end | **A$0** (no Synthex subs); A$2,500 / mo of CCW-CRM | — |
+| MRR end | **A$0** (no [[synthex]] subs); A$2,500 / mo of [[ccw]]-CRM | — |
 
 ---
 
 ## By-tier breakdown (Pro / Growth / Scale)
 
-The brief assumes Pro / Growth / Scale AUD tiers. **No products with those names exist.** The closest match in the Stripe product catalogue is the legacy Synthex tier set Starter / Professional / Enterprise.
+The brief assumes Pro / Growth / Scale AUD tiers. **No products with those names exist.** The closest match in the Stripe product catalogue is the legacy [[synthex]] tier set Starter / Professional / Enterprise.
 
 | Brief-named tier | Closest live product | Live product status | Subs in window |
 | --- | --- | --- | --- |
-| Pro | `prod_Tx8cWpkBV5RP5X` "SYNTHEX - Professional" (introductory A$99) and `prod_UAk1z3GAsL47Qd` "SYNTHEX Professional" (A$249) | active | **0** |
+| Pro | `prod_Tx8cWpkBV5RP5X` "[[synthex]] - Professional" (introductory A$99) and `prod_UAk1z3GAsL47Qd` "[[synthex]] Professional" (A$249) | active | **0** |
 | Growth | no product matches "Growth" by name | n/a | **0** |
 | Scale | no product matches "Scale" by name | n/a | **0** |
-| (Starter, for completeness) | `prod_Tx8gdIuaNqDMVS` "SYNTHEX-Starter" (A$49 / A$399) | active | **0** |
+| (Starter, for completeness) | `prod_Tx8gdIuaNqDMVS` "[[synthex]]-Starter" (A$49 / A$399) | active | **0** |
 | (Enterprise, for completeness) | `prod_UAjvfjO00z094P` and `prod_Tx8jZd59rVws68` (A$99 / A$249 / A$1,499) | active | **0** |
 
-**Finding:** either the brief's tier naming (Pro / Growth / Scale) is from a planned v8.0 catalogue that has not yet been provisioned in live Stripe, or the live tiers have been renamed Starter / Professional / Enterprise and the brief is using stale names. Either way, no live customer is paying for any Synthex tier today.
+**Finding:** either the brief's tier naming (Pro / Growth / Scale) is from a planned v8.0 catalogue that has not yet been provisioned in live Stripe, or the live tiers have been renamed Starter / Professional / Enterprise and the brief is using stale names. Either way, no live customer is paying for any [[synthex]] tier today.
 
 ---
 
@@ -78,7 +78,7 @@ Single deletion event in window: `evt_1TXBVjGib5mMf28dzSoTDp8Z` at 2026-05-15T02
 | 2026-04 | 0 | 0 | 0 |
 | 2026-05 (to 16th) | 3 | 1 | +2 |
 
-**Direction:** flat at zero for the first 75 days of the window; trace activity only in the last 24 hours, and that activity is internal Stripe-product setup (CCW-CRM products, not Synthex). No mix-shift signal to report.
+**Direction:** flat at zero for the first 75 days of the window; trace activity only in the last 24 hours, and that activity is internal Stripe-product setup ([[ccw]]-CRM products, not [[synthex]]). No mix-shift signal to report.
 
 ---
 
@@ -95,18 +95,18 @@ Single deletion event in window: `evt_1TXBVjGib5mMf28dzSoTDp8Z` at 2026-05-15T02
 
 These are hypotheses for Phase 2 / brief-author reconciliation. Phase 1b is read-only and does not act on them.
 
-1. **synthex.social v8.0 may not be billing through this Stripe account.** Possibilities: a separate Stripe account, a separate processor, a Supabase-only entitlement layer, or pre-revenue (free beta with no Stripe touch yet).
+1. **[[synthex]].social v8.0 may not be billing through this Stripe account.** Possibilities: a separate Stripe account, a separate processor, a Supabase-only entitlement layer, or pre-revenue (free beta with no Stripe touch yet).
 2. **The "~1,000 paying users" figure may live somewhere other than Stripe** — e.g. Supabase `auth.users` count, an analytics dashboard, a CRM, or a pre-launch waitlist.
-3. **Pro / Growth / Scale naming may be from a planned v8.x catalogue that has not been pushed to Stripe live.** The live Synthex products use Starter / Professional / Enterprise.
-4. **The 4 customers and 3 subs in this account are all non-Synthex setup activity** — 2 customers from CCW-CRM SaaS product setup today, 1 from Dimitri ITR setup yesterday, and 1 older customer (`cus_Tx8zwttkOowcCB`, created 2026-02-10) with no subscription.
+3. **Pro / Growth / Scale naming may be from a planned v8.x catalogue that has not been pushed to Stripe live.** The live [[synthex]] products use Starter / Professional / Enterprise.
+4. **The 4 customers and 3 subs in this account are all non-[[synthex]] setup activity** — 2 customers from [[ccw]]-CRM SaaS product setup today, 1 from Dimitri ITR setup yesterday, and 1 older customer (`cus_Tx8zwttkOowcCB`, created 2026-02-10) with no subscription.
 
 ---
 
 ## Verification ledger
 
-- **DID:** Pulled live Stripe data via REST API for the window 2026-02-15 → 2026-05-16 UTC. Listed all customers (paginated to has_more=False), all subscriptions (status=all), events of types `customer.subscription.deleted`, `customer.subscription.updated`, `invoice.payment_failed`, and charges in window. Identified Synthex products vs non-Synthex products in the catalogue. Wrote findings + raw CSV to this wiki page.
-- **VERIFIED:** Authenticated against `acct_1SzE5KGib5mMf28d` (Synthex, AU, AUD) — confirmed via `/v1/account` response. Paginated `/v1/subscriptions?status=all` to has_more=False → 3 records total. Paginated `/v1/customers` to has_more=False → 4 records total. Event-type queries returned 1, 0, 0, 0 respectively in window. Charges in window: 0. None of the 3 subscriptions reference a Synthex product (their `product` is `prod_UWDwOiE8VWA7Yf` "CCW-CRM" or `prod_UWCTIrPvuhwLRe` "Dimitri ITR"). Citations: `/v1/subscriptions` response (3 rows below), `/v1/events?type=customer.subscription.deleted&created[gte]=…` (1 row below), `/v1/customers` (4 rows below). Stripe key value never written to chat or to this file; only the `sk_live` prefix and length 107 logged.
-- **CHANGE-MY-MIND:** I would revise from DATA_GAP to a real churn-rate finding if any of the following is shown: (a) a different Stripe account ID holds the 1,000 Synthex subscribers (please supply the account ID — re-run takes ~5 min), (b) Synthex v8.0 entitlements are tracked in Supabase / non-Stripe and "churn" should be measured from auth.users + entitlement status instead (different skill — Postgres pull, not Stripe pull), (c) the Pro / Growth / Scale tiers were recently renamed to Starter / Professional / Enterprise — but no subscriptions reference them either, so this alone wouldn't change the verdict, (d) the run window is wrong (e.g. you meant FY-to-date or last 30 days), (e) test-mode data was intended (current pull is live; test-mode would need `sk_test_…`).
+- **DID:** Pulled live Stripe data via REST API for the window 2026-02-15 → 2026-05-16 UTC. Listed all customers (paginated to has_more=False), all subscriptions (status=all), events of types `customer.subscription.deleted`, `customer.subscription.updated`, `invoice.payment_failed`, and charges in window. Identified [[synthex]] products vs non-[[synthex]] products in the catalogue. Wrote findings + raw CSV to this wiki page.
+- **VERIFIED:** Authenticated against `acct_1SzE5KGib5mMf28d` ([[synthex]], AU, AUD) — confirmed via `/v1/account` response. Paginated `/v1/subscriptions?status=all` to has_more=False → 3 records total. Paginated `/v1/customers` to has_more=False → 4 records total. Event-type queries returned 1, 0, 0, 0 respectively in window. Charges in window: 0. None of the 3 subscriptions reference a [[synthex]] product (their `product` is `prod_UWDwOiE8VWA7Yf` "[[ccw]]-CRM" or `prod_UWCTIrPvuhwLRe` "Dimitri ITR"). Citations: `/v1/subscriptions` response (3 rows below), `/v1/events?type=customer.subscription.deleted&created[gte]=…` (1 row below), `/v1/customers` (4 rows below). Stripe key value never written to chat or to this file; only the `sk_live` prefix and length 107 logged.
+- **CHANGE-MY-MIND:** I would revise from DATA_GAP to a real churn-rate finding if any of the following is shown: (a) a different Stripe account ID holds the 1,000 [[synthex]] subscribers (please supply the account ID — re-run takes ~5 min), (b) [[synthex]] v8.0 entitlements are tracked in Supabase / non-Stripe and "churn" should be measured from auth.users + entitlement status instead (different skill — Postgres pull, not Stripe pull), (c) the Pro / Growth / Scale tiers were recently renamed to Starter / Professional / Enterprise — but no subscriptions reference them either, so this alone wouldn't change the verdict, (d) the run window is wrong (e.g. you meant FY-to-date or last 30 days), (e) test-mode data was intended (current pull is live; test-mode would need `sk_test_…`).
 
 ---
 
@@ -159,7 +159,7 @@ cus_U4RBpzXcXJgIMf,1772403488,2026-03-01T22:18:08Z,yes,no,false
 cus_Tx8zwttkOowcCB,1770721332,2026-02-10T11:02:12Z,yes,yes,false
 ```
 
-### A.7 Catalogue — recurring AUD prices on Synthex-branded products
+### A.7 Catalogue — recurring AUD prices on [[synthex]]-branded products
 
 ```csv
 price_id,product_id,product_name,unit_amount_aud_cents,interval,nickname

@@ -3,7 +3,7 @@ type: wiki
 updated: 2026-05-14
 ---
 
-# CARSI Review — Market Strategist — 2026-05-14
+# [[carsi]] Review — Market Strategist — 2026-05-14
 
 Inputs: [[carsi-discovery-audit-2026-05-14]] + `/Users/phill-mac/pi-seo-workspace/carsi/`.
 Brand: [[carsi]] — [[iicrc-content-initiative]] CEC platform, Forest Lake QLD SAB, ANZ ~5,000-learner niche.
@@ -28,7 +28,7 @@ Persona: 20+y SaaS GTM (Stripe/Vercel/Pipedrive growth).
 | `/about`, `/contact`, `/privacy`, `/terms` | Trust / legal | Form submit → contact | `app/api/contact/route.ts` is a no-op (audit §10). Form submissions go to /dev/null. |
 | `/submit`, `/submit/[type]`, `/submit/[type]/success` | UGC submission | Submit content | `app/api/submit/route.ts` has no auth and no documented downstream. |
 | `/subscribe`, `/subscribe/success` | Newsletter | Email capture | No Resend/SMTP wired (audit §10) — newsletter signups have no destination. |
-| `/credentials/[credentialId]` | Public credential view | Verifier confidence | This is the social-proof primitive (a learner shares a CARSI credential URL on LinkedIn → traffic). Good — wired. |
+| `/credentials/[credentialId]` | Public credential view | Verifier confidence | This is the social-proof primitive (a learner shares a [[carsi]] credential URL on LinkedIn → traffic). Good — wired. |
 | `/verify/training-record` | Verifier landing | Compliance check | Wired via `ccw-training/verify/route.ts`. |
 
 **Headline read:** the public surface is **bigger than the content actually populating it**. 23 industry pages + 8 thin-content shells (news/research/podcast/youtube/calendar/jobs/ideas/testimonials) + a "coming soon" directory dilute crawl budget and pollute the brand. The catalogue itself is the only conversion-real surface, and its detail pages render with **WordPress legacy HTML** as the primary on-page description.
@@ -43,7 +43,7 @@ Persona: 20+y SaaS GTM (Stripe/Vercel/Pipedrive growth).
 | Per-route `generateMetadata` | **Partial** | Course detail (`/courses/[slug]/page.tsx:104-161`) generates dynamic title/desc/keywords/OG/Twitter/canonical from DB or WP export — excellent. Catalogue (`app/(public)/courses/page.tsx:20`) generates a fact-derived description. **18 of 23 industry pages have no `generateMetadata` export** (`grep generateMetadata app/(public)/industries/`); they inherit the root title template, so all 23 ship as `Industries | CARSI` variants with no per-industry description override. |
 | `sitemap.xml` (`app/sitemap.ts`) | **Wired, has issues** | Lists 32 static URLs + dynamic `/courses/[slug]` + `/pathways/[slug]`. Issues: (a) `dynamic = 'force-dynamic'` on the sitemap itself (line 5) — every Googlebot fetch hits the backend; under outage the sitemap returns static-only and de-indexes the catalogue. (b) Pulls courses via `fetch(${backendUrl}/api/lms/courses?limit=500)` not the local export — if backend is down, sitemap loses 150+ URLs. (c) Eight thin-content routes (`/news`, `/research`, `/podcast`, `/youtube`, `/calendar`, `/jobs`, `/ideas`, `/testimonials`) are **not** in the sitemap — appropriate, but `robots.ts` doesn't disallow them either, so they're still crawlable but unranked. |
 | `robots.txt` / `app/robots.ts` | **Wired, redundant** | Two sources of truth: `public/robots.txt` (static, lists Googlebot + 5 AI crawlers, disallows `/admin/`, `/api/`, `/student/`, `/instructor/`) **and** `app/robots.ts` (Next.js dynamic, narrower list — adds `/dashboard/`, `/login`, `/register`, `/forgot-password`). Next.js dynamic robots wins over the static file at request time, so `public/robots.txt` is dead weight but inconsistent (`/dashboard/` only in the dynamic one). |
-| JSON-LD structured data | **Strong** | `src/components/seo/JsonLd.tsx` — Organization (EducationalOrganization + LocalBusiness w/ areaServed for all 8 AU states), Website (w/ SearchAction), **Course** (price, duration, teaches, educationalLevel, courseInstance), Breadcrumb, FAQ, Event, JobPosting, Article, NewsArticle, PodcastSeries, VideoObject. Course schema is **rendered on every course detail page** (`app/(public)/courses/[slug]/page.tsx:9` imports `CourseSchema, BreadcrumbSchema`). This is the single biggest SEO asset CARSI has. |
+| JSON-LD structured data | **Strong** | `src/components/seo/JsonLd.tsx` — Organization (EducationalOrganization + LocalBusiness w/ areaServed for all 8 AU states), Website (w/ SearchAction), **Course** (price, duration, teaches, educationalLevel, courseInstance), Breadcrumb, FAQ, Event, JobPosting, Article, NewsArticle, PodcastSeries, VideoObject. Course schema is **rendered on every course detail page** (`app/(public)/courses/[slug]/page.tsx:9` imports `CourseSchema, BreadcrumbSchema`). This is the single biggest SEO asset [[carsi]] has. |
 | `llms.txt` | **Wired, stale** | `public/llms.txt` exists — explicitly written for AI crawlers, "Last updated: 2026-03-05" — 70 days old. Mentions 7 disciplines, pricing ($20 entry, $795/yr subscription), industries served. This is the GEO play; needs a quarterly refresh job. |
 | `opengraph-image.tsx`, `twitter-image.tsx` | **Wired** | Top-level dynamic OG generation at `app/opengraph-image.tsx` + `app/twitter-image.tsx`. |
 | Per-course canonicals | **Wired** | `app/(public)/courses/[slug]/page.tsx:158` — `alternates.canonical: ${siteUrl}/courses/${slug}` per course. |
@@ -80,7 +80,7 @@ What exists:
 
 What's missing or broken:
 - **No first-lesson auto-redirect.** Payment-success drops the learner on `/dashboard/student`, not on the first lesson of the course they just bought. Highest-intent moment of their entire lifecycle — wasted. Should be `/dashboard/courses/[slug]/lessons/[firstLessonId]`.
-- **No price on cold-load.** `EnrolButton.tsx:60-72` fetches `/api/lms/courses/[slug]/pricing` in a `useEffect` — anonymous users see fallback `priceAud` prop only if the parent passed one; otherwise the button text resolves async. Stripe-style instant CTAs are the bar; CARSI's flashes.
+- **No price on cold-load.** `EnrolButton.tsx:60-72` fetches `/api/lms/courses/[slug]/pricing` in a `useEffect` — anonymous users see fallback `priceAud` prop only if the parent passed one; otherwise the button text resolves async. Stripe-style instant CTAs are the bar; [[carsi]]'s flashes.
 - **`register` then `checkout` is a 2-redirect detour.** `EnrolButton.tsx:96` sends unauthed users to `/register?next=...`. The competitor pattern (Stripe-Checkout-led, lazy-account-create) is one-click: capture email at Stripe, create the account from the webhook. No friction during purchase intent.
 - **Habit loop = none.** There is no email digest, no SMS reminder ("delivery not yet wired for sms" — `prisma/schema.prisma:40`), no streak mechanic in production code, no resume nudge job. Leaderboard + XP exist (`lms/gamification/leaderboard`, `lms/gamification/me/renewal-summary`) but no engagement-loop trigger fires them.
 - **No price-discount surfacing on the catalogue.** Discounts resolve only at the `/api/lms/courses/[slug]/pricing` call on the detail page. The catalogue grid shows list price — even when a logged-in learner has a discount waiting.
@@ -112,7 +112,7 @@ What this means concretely — for each funnel event:
 
 There is an `app/api/analytics/metrics/overview/route.ts` route but it's a **proxy** to an upstream backend — `getUpstreamBaseUrl()` (line 6); if the upstream isn't configured, it returns `upstreamNotConfigured()`. It's a consumer of analytics, not a producer.
 
-**Implication:** CARSI cannot answer (1) what % of `/courses/[slug]` viewers enrol, (2) which industry page converts best, (3) which discipline filter has the highest CTR, (4) where the funnel leaks. It cannot run an A/B test. It cannot prove SEO ROI to a board. This is the single biggest market-side blocker — every other recommendation below is unmeasurable without it.
+**Implication:** [[carsi]] cannot answer (1) what % of `/courses/[slug]` viewers enrol, (2) which industry page converts best, (3) which discipline filter has the highest CTR, (4) where the funnel leaks. It cannot run an A/B test. It cannot prove SEO ROI to a board. This is the single biggest market-side blocker — every other recommendation below is unmeasurable without it.
 
 ---
 

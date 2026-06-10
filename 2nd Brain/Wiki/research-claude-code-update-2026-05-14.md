@@ -16,7 +16,7 @@ Source ingest of three documents added 2026-05-14:
 
 `/goal` is a new Claude Code (and Codex CLI) slash command that **sets a completion condition** and then keeps Claude looping turn-after-turn until that condition holds. Per the official docs paraphrased on the source: "the `/goal` command sets a completion condition and Claude keeps working with it without you prompting each step. After each turn, a small fast model checks whether the condition holds and if not, Claude starts another turn instead of returning control to you. The goal clears automatically once the condition is met" (`Claude Code goal…md` L68). Anthropic copied the design directly from OpenAI's Codex CLI `/goal` — same mechanic, same lifecycle, same sub-commands (`Claude Code goal…md` L18, L46, L62). It composes with **auto mode**, which grants the agent permission to call tools without per-call human approval (L74), enabling 30-min to multi-hour autonomous runs.
 
-How it differs from regular Claude Code prompting: regular prompting is **turn-based** — Claude completes one response and waits for the next human prompt. `/goal` inverts that: a small fast checker model evaluates the goal condition between turns and the agent self-continues. This is "an evolution of the Ralph loop" (L70) — what Phill and others have been bolting on manually via wrapper scripts is now first-class. The shift: you stop prompting individual features and instead define a **measurable end state** the agent drives toward unattended ("instead of just prompting back and forth, we're allowing the AI agent to decide what all of these different tasks are based on a longer-running goal" — L208).
+How it differs from regular Claude Code prompting: regular prompting is **turn-based** — Claude completes one response and waits for the next human prompt. `/goal` inverts that: a small fast checker model evaluates the goal condition between turns and the agent self-continues. This is "an evolution of the Ralph loop" (L70) — what Phill and others have been bolting on manually via wrapper scripts is [[now]] first-class. The shift: you stop prompting individual features and instead define a **measurable end state** the agent drives toward unattended ("instead of just prompting back and forth, we're allowing the AI agent to decide what all of these different tasks are based on a longer-running goal" — L208).
 
 ## 2. `/goal` — best-practice writing pattern
 
@@ -55,9 +55,9 @@ Optional but recommended:
 
 Phill's queued work (all four streams):
 
-- CCW + CARSI audit Waves B–E (plan at `/Users/phill-mac/pi-seo-workspace/unite-group/docs/superpowers/plans/2026-05-14-ccw-carsi-overnight-rana-handoff.md`; Wave A discovery already running)
+- [[ccw]] + [[carsi]] audit Waves B–E (plan at `/Users/phill-mac/pi-seo-workspace/unite-group/docs/superpowers/plans/2026-05-14-ccw-carsi-overnight-rana-handoff.md`; Wave A discovery already running)
 - Command Center PR-2 (Zone 3 agent topology)
-- Command Center PR-3 (Zones 4 + 5 — Business 360 + activity log)
+- Command Center PR-3 (Zones 4 + 5 — Business 360 + activity [[log]])
 - Rollup Cluster 1 (cost-migration commits from `feat/internal-pivot-2026-05-11` → clean PR to `main`)
 
 Literal command Phill types in his next Claude Code session:
@@ -66,7 +66,7 @@ Literal command Phill types in his next Claude Code session:
 /goal Complete all four queued workstreams in /Users/phill-mac/pi-seo-workspace/unite-group and /Users/phill-mac/Pi-CEO. Definition of done: (1) CCW+CARSI audit Waves B-E executed per docs/superpowers/plans/2026-05-14-ccw-carsi-overnight-rana-handoff.md with each wave's artefacts committed to wiki/audits/ and a Linear ticket opened per finding; (2) Command Center PR-2 Zone 3 agent topology merged-ready — branch pushed, CI green, PR opened, design.md zone-3 checkboxes all flipped to [x]; (3) Command Center PR-3 Zones 4+5 Business 360 + activity log merged-ready — same gates as PR-2, all checkboxes in zones 4 and 5 of design.md flipped to [x]; (4) Rollup Cluster 1 — extract cost-migration commits from feat/internal-pivot-2026-05-11 into a new branch chore/cost-migration-rollup, rebased on main, CI green, PR opened with clean conventional-commit history. Validation between waves: run npm test and tsc --noEmit; do not advance to the next workstream until the previous wave's CI passes. Constraints — do NOT touch the /empire route or any file under app/empire/**; do NOT merge any PR without CI green (opening the PR is the stop, human review is the merge gate); do NOT bypass 2FA in Stripe — if a Stripe flow requires 2FA, pause and write a wiki/log.md entry instead; do NOT delete pre-existing dead code; surgical changes only per CLAUDE.md rule 3. Stop condition: all four workstreams report PR-open or wave-complete to wiki/log.md AND CI is green on every opened PR AND there are no uncommitted changes anywhere. Persist progress every wave to wiki/log.md so the run is resumable if interrupted.
 ```
 
-Character count: ~2050 (well under the 4000 limit). All five rules from Section 2 honoured: measurable end state (PRs open + CI green + checkboxes flipped + log entries), constraints explicit (empire route, CI, 2FA, dead code, surgical-only), validation cadence defined (between waves), stop condition unambiguous.
+Character count: ~2050 (well under the 4000 limit). All five rules from Section 2 honoured: measurable end state (PRs open + CI green + checkboxes flipped + [[log]] entries), constraints explicit (empire route, CI, 2FA, dead code, surgical-only), validation cadence defined (between waves), stop condition unambiguous.
 
 ## 5. Claude Cowork — what's new
 
@@ -77,7 +77,7 @@ From `Claude Cowork Deep Dive…md`:
 - **Dispatch** (L174-L190) — send commands to your always-on desktop from your phone. Phone connects via Anthropic relay to a daemon on the desktop; the desktop executes against whatever it's locally connected to (Slack, browser, files). Requires the desktop to stay awake (L186-L190). No history available on mobile (L210-L214).
 - **Scheduled Routines** (L168-L172) — cron-like recurring prompts. Name, description, prompt, project context, cadence (hourly / daily / weekdays / weekly). Example: "every morning give me an update of what happened in the customer support channel" (L170).
 - **Remote Control (`/rc`)** (L252-L268) — share a running Claude Code instance across devices via SSH + tmux. Run `/rc` inside a Claude Code session, then attach from your laptop/phone elsewhere on the same VPN (ZeroTier in Dom's setup). Combined with tmux it survives laptop closure (L264-L268).
-- **Computer Use in desktop app** (L74-L82) — now available on Windows + macOS desktop apps, not just browser. Lets Claude drive the OS, click into proprietary apps, fix OS-level issues. Token-heavy because every step screenshots+analyses (L320-L322).
+- **Computer Use in desktop app** (L74-L82) — [[now]] available on Windows + macOS desktop apps, not just browser. Lets Claude drive the OS, click into proprietary apps, fix OS-level issues. Token-heavy because every step screenshots+analyses (L320-L322).
 
 How each lands in Pi-CEO swarm at `/Users/phill-mac/Pi-CEO/Pi-Dev-Ops/swarm/`:
 

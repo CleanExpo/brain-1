@@ -33,7 +33,7 @@ The video title is misleading. **Vercel did not ship a platform feature.** `verc
 
 ## Direct integration points to Phill's stack
 
-1. **Hour-1 portal provisioner** (`swarm/inbox/provisioner.py`) — every new client portal that gets generated should run a deepsec scan before the welcome email fires. The provisioner just shipped; baking deepsec in now is cheap.
+1. **Hour-1 portal provisioner** (`swarm/inbox/provisioner.py`) — every new client portal that gets generated should run a deepsec scan before the welcome email fires. The provisioner just shipped; baking deepsec in [[now]] is cheap.
 2. **Pi-CEO swarm CI/CD** — wedge deepsec into the LaunchAgent that polls Linear `agent-ready` PRs (`pm-core`). Block PR merge if any `critical` or `high` finding is unresolved. Hooks into existing [[qa-lead]] rubric.
 3. **Stripe webhook routes** — `app/api/stripe/webhook/route.ts` is highest blast-radius surface in the empire. Should be in deepsec's first scan target list. Top-3 OWASP risks for that file: insecure design (signature-verification bypass), logging failures (PII in console), mishandling exceptions (fail-open on invalid event).
 4. **ContextBot platform** — Telegram inbound + magic-link approvals = injection + broken-access-control surface. Schedule weekly scan.
@@ -43,7 +43,7 @@ The video title is misleading. **Vercel did not ship a platform feature.** `verc
 | Item | Priority | Concrete step |
 |---|---|---|
 | Add deepsec to `Pi-CEO/Pi-Dev-Ops/.github/workflows/security.yml` (new file) as a manual-dispatch + weekly cron workflow | 🟡 EVALUATE | Spike in sandbox first; confirm Opus-4.7 cost doesn't blow inference cap per [[budget-constraints]] |
-| Run one-off deepsec scan against `unite-group` Vercel project (Stripe webhook + magic-link routes) | 🟢 ADOPT NOW | `cd ~/Pi-CEO/unite-group && npx deepsec init && pnpm deepsec scan` — manually, this week, ~$20 |
+| Run one-off deepsec scan against `unite-group` Vercel project (Stripe webhook + magic-link routes) | 🟢 ADOPT [[now]] | `cd ~/Pi-CEO/unite-group && npx deepsec init && pnpm deepsec scan` — manually, this week, ~$20 |
 | Wire revalidate step into [[qa-lead]] rubric | 🟡 EVALUATE | Add `deepsec_clean: bool` to `board_mandates.ci_status` schema |
 | Bake into Hour-1 provisioner | 🟡 EVALUATE | After first manual scan proves signal-to-noise; don't add latency to onboarding until validated |
 | Replace existing security tooling | 🔴 SKIP | Static-only; doesn't replace Supabase advisor sweep ([[unite-group-rls-audit-2026-05-12]]) or auth tests |

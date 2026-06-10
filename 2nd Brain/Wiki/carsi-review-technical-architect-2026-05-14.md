@@ -3,7 +3,7 @@ type: wiki
 updated: 2026-05-14
 ---
 
-# CARSI — Technical Architect Review (2026-05-14)
+# [[carsi]] — Technical Architect Review (2026-05-14)
 
 Reviewer persona: Technical Architect ([[pi-ceo-architecture]] Board).
 Source audit: [[carsi-discovery-audit-2026-05-14]].
@@ -11,7 +11,7 @@ Repo: `/Users/phill-mac/pi-seo-workspace/carsi/` ([[carsi]] — branch unspecifi
 
 ## 1. Headline assessment
 
-CARSI is a real, well-architected Next.js 16 + Prisma 7 LMS — Stripe checkout wired correctly (raw body + `stripe.webhooks.constructEvent`), pdf-lib certificate generation working, 11 Prisma models with proper FK + unique constraints, 33 Playwright e2e tests covering learner journeys. **But it is currently un-shippable.** An unresolved Git merge conflict in `package.json:35-45` and `package-lock.json` makes `npm` refuse to parse — every build, install, lint, test, and CI step is blocked at line 1. On top of that, the Prisma generated client at `src/generated/prisma/` was last regenerated 2026-04-15 (before three column-adding migrations landed on 2026-04-16/19/20), producing all 78 `tsc` errors. The branch hasn't moved in 28 days, sits **131 commits behind `origin/main`** (which already contains the CI fixes this branch is duplicating — e.g. `04d2f08` upstream is the same lint-script change attempted in the conflict here), has **110 uncommitted modified files**, and ships a `.env.example` that leaks a real-looking WooCommerce consumer key + secret in plaintext at lines 1–3. The right read is not "the LMS is broken" — it's "the LMS is a stale branch on a long-running rebase the original author abandoned." Unblocking is mechanical, not architectural; the architecture is sound.
+[[carsi]] is a real, well-architected Next.js 16 + Prisma 7 LMS — Stripe checkout wired correctly (raw body + `stripe.webhooks.constructEvent`), pdf-lib certificate generation working, 11 Prisma models with proper FK + unique constraints, 33 Playwright e2e tests covering learner journeys. **But it is currently un-shippable.** An unresolved Git merge conflict in `package.json:35-45` and `package-lock.json` makes `npm` refuse to parse — every build, install, lint, test, and CI step is blocked at line 1. On top of that, the Prisma generated client at `src/generated/prisma/` was last regenerated 2026-04-15 (before three column-adding migrations landed on 2026-04-16/19/20), producing all 78 `tsc` errors. The branch hasn't moved in 28 days, sits **131 commits behind `origin/main`** (which already contains the CI fixes this branch is duplicating — e.g. `04d2f08` upstream is the same lint-script change attempted in the conflict here), has **110 uncommitted modified files**, and ships a `.env.example` that leaks a real-looking WooCommerce consumer key + secret in plaintext at lines 1–3. The right read is not "the LMS is broken" — it's "the LMS is a stale branch on a long-running rebase the original author abandoned." Unblocking is mechanical, not architectural; the architecture is sound.
 
 ## 2. Architectural debt — P0 (blocks shipping)
 
@@ -43,8 +43,8 @@ CARSI is a real, well-architected Next.js 16 + Prisma 7 LMS — Stripe checkout 
   Consumer secret cs_a21ea53e00bf32c21d52047715551618c61fa6c5
   ```
   These are not placeholders — the format and entropy match a production WooCommerce REST API key pair. They are committed to `.env.example`, which is tracked in git and visible to anyone with repo read access (per [[feedback-secrets-handling]]: secrets never go in tracked files). Even if the live key has since been rotated, the precedent — copying a real value into the example template — means the next env will be re-pasted from this file.
-- **Blast radius:** If carsi.com.au WooCommerce still recognises this pair, an attacker has full WC REST access — read customers, read orders, mutate products. Even if rotated, the secret is on every clone of this repo, every fork, every CI runner cache.
-- **Fix shape:** (1) Rotate the WooCommerce key pair at carsi.com.au immediately. (2) Replace lines 1–3 with the placeholder block already present at lines 115–116 (`WC_CONSUMER_KEY=ck_xxx`). (3) Add a pre-commit guard in `.husky/pre-commit` that greps staged files for `ck_[a-f0-9]{32,}` / `cs_[a-f0-9]{32,}` and blocks commit on match. (4) Run `git log -p -- .env.example` to confirm how long this has been in history; if >7 days, treat as a compromised credential regardless of rotation status.
+- **Blast radius:** If [[carsi]].com.au WooCommerce still recognises this pair, an attacker has full WC REST access — read customers, read orders, mutate products. Even if rotated, the secret is on every clone of this repo, every fork, every CI runner cache.
+- **Fix shape:** (1) Rotate the WooCommerce key pair at [[carsi]].com.au immediately. (2) Replace lines 1–3 with the placeholder block already present at lines 115–116 (`WC_CONSUMER_KEY=ck_xxx`). (3) Add a pre-commit guard in `.husky/pre-commit` that greps staged files for `ck_[a-f0-9]{32,}` / `cs_[a-f0-9]{32,}` and blocks commit on match. (4) Run `git log -p -- .env.example` to confirm how long this has been in history; if >7 days, treat as a compromised credential regardless of rotation status.
 - **Acceptance criteria:** `.env.example` contains no entries matching `/(ck|cs|sk|pk|whsec|rk)_[a-zA-Z0-9]{16,}/` outside the canonical `_xxx` placeholder pattern.
 
 ### P0-4 — Branch is 131 commits behind `origin/main` with no commits in 28 days
@@ -72,9 +72,9 @@ CARSI is a real, well-architected Next.js 16 + Prisma 7 LMS — Stripe checkout 
 
 ### P1-3 — Stripe webhook has no event-ID idempotency table
 - **File:** `/Users/phill-mac/pi-seo-workspace/carsi/app/api/lms/webhooks/stripe/route.ts:15-80`.
-- **Problem:** Signature verification is correct (raw body via `request.text()` + `stripe.webhooks.constructEvent` at line 28 — constant-time HMAC, confirmed). Idempotency is **partially** handled: `enrollStudentInCourse` returns `'already_enrolled'` if a `(studentId, courseId)` row exists (`src/lib/server/enrollment-service.ts:25`). But Stripe retries on 5xx, and there's no record of `event.id` → so a delayed second delivery after an enrollment is deleted (admin action) would silently re-enrol. Acceptable for now; needs a `stripe_webhook_events` table before scale.
+- **Problem:** Signature verification is correct (raw body via `request.text()` + `stripe.webhooks.constructEvent` at line 28 — constant-time HMAC, confirmed). Idempotency is **partially** handled: `enrollStudentInCourse` returns `'already_enrolled'` if a `(studentId, courseId)` row exists (`src/lib/server/enrollment-service.ts:25`). But Stripe retries on 5xx, and there's no record of `event.id` → so a delayed second delivery after an enrollment is deleted (admin action) would silently re-enrol. Acceptable for [[now]]; needs a `stripe_webhook_events` table before scale.
 - **Fix shape:** Add model `StripeWebhookEvent { id String @id; type String; processedAt DateTime }`. Insert at line 33; skip processing if `event.id` already exists.
-- **Acceptance:** Replaying the same Stripe event twice produces one log line "duplicate event, skipped" on the second call.
+- **Acceptance:** Replaying the same Stripe event twice produces one [[log]] line "duplicate event, skipped" on the second call.
 
 ### P1-4 — `auth_token` cookie not visible at the chat-proxy authz gate
 - **File:** `/Users/phill-mac/pi-seo-workspace/carsi/app/api/chat/route.ts:11-18`.
@@ -139,10 +139,10 @@ CARSI is a real, well-architected Next.js 16 + Prisma 7 LMS — Stripe checkout 
 | **IICRC API or webhook** | not started | No outbound integration exists — schema columns (`iicrcMemberNumber`, `iicrcExpiryDate`, `iicrcCardImageUrl`, `iicrcCertifications`) only capture self-reported data. To verify a member's IICRC status programmatically, would need to scrape iicrc.org (no public API) or licensing-board integration. Decision needed: ship un-verified self-attestation, or block this feature. |
 | **NRPG points push** | not started | Zero code. `professional-directory/page.tsx:193` "Directory powered by NRPG. Full live listing coming soon." is the only mention. Per CLAUDE.md / [[project-ato-app]], NRPG is one of the portfolio brands — internal integration could go through Pi-CEO API or direct Supabase, not a public NRPG endpoint. Needs an architectural decision on the connector substrate (per [[connector-routing]]). |
 | **Resend/SMTP** | not started | `app/api/contact/route.ts:20` literally documents itself as a no-op. `OnboardingWizard.tsx:424` "SMS reminders — coming soon" + schema `resume_reminder_opt_in` field. Recommend Resend (already standard in this empire) + add `RESEND_API_KEY` to `.env.example`. |
-| **Supabase** | not started | CARSI uses plain Postgres + Prisma + `@prisma/adapter-pg`. This is **fine** — not every brand needs Supabase. But it makes CARSI the odd one out: ATO-APP / Synthex / Pi-CEO portal_content all run Supabase. If the Pi-CEO board wants single-pane-of-glass on user data, CARSI needs a Supabase or a Pi-CEO-API ingress shim. |
+| **Supabase** | not started | [[carsi]] uses plain Postgres + Prisma + `@prisma/adapter-pg`. This is **fine** — not every brand needs Supabase. But it makes [[carsi]] the odd one out: ATO-APP / [[synthex]] / Pi-CEO portal_content all run Supabase. If the Pi-CEO board wants single-pane-of-glass on user data, [[carsi]] needs a Supabase or a Pi-CEO-API ingress shim. |
 | **Linear** | env documented, no code | `LINEAR_API_KEY` is in `.env.example:108`. Zero consumers in `app/` or `src/`. Either wire Linear (e.g. create an issue when a course completion fails, or sync the agent-runs board) or delete the env var from the example to stop confusing fresh devs. |
 | **Telegram** | not started | No code. If the goal is failure-alerting for the build pipeline, route via Hermes (per [[project-hermes-mcp-state]]) — don't add a second Telegram client to this repo. |
-| **Pi-CEO API** | not started | Zero references. If CARSI is meant to publish enrollment events into the Pi-CEO board (`PI_CEO_API_KEY`), the wire is missing. |
+| **Pi-CEO API** | not started | Zero references. If [[carsi]] is meant to publish enrollment events into the Pi-CEO board (`PI_CEO_API_KEY`), the wire is missing. |
 | **UNITE_GROUP_* internal API** | not started | Zero references. Same as above — wire missing. |
 
 ## 6. Schema / migration safety
@@ -152,7 +152,7 @@ CARSI is a real, well-architected Next.js 16 + Prisma 7 LMS — Stripe checkout 
 **Migration safety review:**
 - `20260416120000_lms_user_iicrc` — 4 `ADD COLUMN IF NOT EXISTS` on `lms_users`. All nullable. **Safe to replay.** Hot-deploy safe.
 - `20260419190000_lms_user_onboarding_resume` — 3 `ADD COLUMN IF NOT EXISTS`. All nullable. **Safe.**
-- `20260420120000_leaderboard_privacy` — 1 `ADD COLUMN NOT NULL DEFAULT false` + 1 nullable. The `NOT NULL DEFAULT false` is a Postgres **table rewrite** on versions <11; on 11+ it's a fast metadata-only operation. CARSI's `pg@^8.14.1` driver + assumed Postgres 14+ on Vercel/Neon = fast. **Safe** assuming PG ≥ 11. Verify the production Postgres version before running.
+- `20260420120000_leaderboard_privacy` — 1 `ADD COLUMN NOT NULL DEFAULT false` + 1 nullable. The `NOT NULL DEFAULT false` is a Postgres **table rewrite** on versions <11; on 11+ it's a fast metadata-only operation. [[carsi]]'s `pg@^8.14.1` driver + assumed Postgres 14+ on Vercel/Neon = fast. **Safe** assuming PG ≥ 11. Verify the production Postgres version before running.
 
 **Missing indexes (covered in P2-1 + below):**
 - `LmsLesson.moduleId` — no index → curriculum-list scan.
@@ -189,8 +189,8 @@ Recommended ratio: ship ~30 unit tests covering the 8 surfaces above (3-4 tests 
 ## 8. The five questions Phill needs to answer to unblock
 
 1. **Merge or abandon the 28-day-old branch?** (P0-4) — 131 commits behind. PM-Core has already shipped the lint/CI fixes upstream. Recommendation: **abandon the branch**. Cherry-pick the 4 unique seed-script commits (`db:seed-contents-specialty-drying-courses-txt`, `db:seed-specialty-courses-resources-txt`, `db:seed-technology-inspection-tools-txt`, `db:seed-odour-smoke-psychro-drying-docx`) onto a fresh branch off `origin/main` and PR. Burn the rest.
-2. **Rotate the leaked WC consumer key now, before or after P0-4?** (P0-3) — Rotation is independent of the branch decision. Phill (or admin) needs to open carsi.com.au WordPress > WooCommerce > Settings > Advanced > REST API and revoke + reissue. Should happen **today**.
-3. **Who owns the technical leadership of CARSI going forward?** Rana Muzamil is listed as Technical Lead in `package.json:7`. The 28-day silence and 131-behind state suggests either Rana has off-ramped or wasn't given clear deliverables. Either re-engage with explicit scope or transfer ownership to PM-Core + a senior agent.
+2. **Rotate the leaked WC consumer key [[now]], before or after P0-4?** (P0-3) — Rotation is independent of the branch decision. Phill (or admin) needs to open [[carsi]].com.au WordPress > WooCommerce > Settings > Advanced > REST API and revoke + reissue. Should happen **today**.
+3. **Who owns the technical leadership of [[carsi]] going forward?** Rana Muzamil is listed as Technical Lead in `package.json:7`. The 28-day silence and 131-behind state suggests either Rana has off-ramped or wasn't given clear deliverables. Either re-engage with explicit scope or transfer ownership to PM-Core + a senior agent.
 4. **Is IICRC verification real or self-attested?** The schema captures `iicrcMemberNumber` + `iicrcExpiryDate` + `iicrcCardImageUrl` as self-reported. No outbound API to iicrc.org. Either (a) commit to self-attestation + a clear UI disclaimer, (b) build a manual admin-review queue where Phill or a moderator verifies card images, or (c) scrape iicrc.org's directory (legally fragile). This decision blocks the entire credential-trust narrative.
 5. **What's the canonical "course published" flag — `status` or `isPublished`?** (P1-2) — One field needs to go. Pick one. Then write the deprecation migration. Pick `status` — it's already the dominant convention in the query layer and is more expressive.
 
@@ -204,7 +204,7 @@ Recommended ratio: ship ~30 unit tests covering the 8 surfaces above (3-4 tests 
 
 **Top-3 unblocking questions:**
 1. Abandon or merge the 131-behind branch? *(architectural — pick abandon)*
-2. Who owns CARSI's technical leadership going forward?
+2. Who owns [[carsi]]'s technical leadership going forward?
 3. Self-attested IICRC vs verified — which trust model are we shipping?
 
 ## Cross-refs

@@ -17,7 +17,7 @@ The deepest line: **"rediscovery" can eat up to 85% of agent compute** — agent
 
 ## Scored against Phill's stack
 
-### Green — apply now
+### Green — apply [[now]]
 
 - **Phill's preamble files ARE the bundle pattern.** `swarm/inbox/preamble_trainer.py` already does exactly what the industry is converging on: pre-compile *operating context* per entity (context_id) so downstream agents don't rediscover it every run. The architecture is correct; the *shape* needs upgrading.
 - **The preamble should emit STRUCTURED ENTITIES, not just narrative Markdown.** Today it produces five Markdown sections (Vocabulary / Recurring topics / Style / Active commitments / Red flags). Agents reading this still have to parse prose. Augment with a sibling `preamble.json` containing typed entities: `people[]`, `decisions[]`, `deadlines[]`, `blockers[]`, `commitments[]`, each with `{id, text, source_message_id, confirmed: bool, freshness_date}`. Narrative stays for humans; JSON feeds agents.

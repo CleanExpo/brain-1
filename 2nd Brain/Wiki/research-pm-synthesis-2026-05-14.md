@@ -7,7 +7,7 @@ updated: 2026-05-14
 
 ## 1. Executive summary
 
-Four parallel research streams converge on a single headline: **`/goal` + auto-mode is the right substrate for tonight's overnight queue, and the four queued workstreams (CCW+CARSI Waves B-E, Command Center PR-2, PR-3, Cluster 1 rollup) are well-sized for it**. Cluster A drafted a ~2050-char `/goal` spec that honours all five Karpathy/Ashby rules and the autonomous mandate; Cluster D's SEO-Goals brief independently arrives at the same verifier-loop pattern from the opposite end (Stenberg's `5 vulns → 1 real` shows agents without verifiers hallucinate confidence). Clusters B and C add three non-blocking adoptions for this week: personalise the global `CLAUDE.md` above the Karpathy floor, install Mobbin MCP scoped to the PR-50 redesign, and pilot Deepsec weekly on the 4 high-risk Vercel repos.
+Four parallel research streams converge on a single headline: **`/goal` + auto-mode is the right substrate for tonight's overnight queue, and the four queued workstreams ([[ccw]]+[[carsi]] Waves B-E, Command Center PR-2, PR-3, Cluster 1 rollup) are well-sized for it**. Cluster A drafted a ~2050-char `/goal` spec that honours all five Karpathy/Ashby rules and the autonomous mandate; Cluster D's SEO-Goals brief independently arrives at the same verifier-loop pattern from the opposite end (Stenberg's `5 vulns → 1 real` shows agents without verifiers hallucinate confidence). Clusters B and C add three non-blocking adoptions for this week: personalise the global `CLAUDE.md` above the Karpathy floor, install Mobbin MCP scoped to the PR-50 redesign, and pilot Deepsec weekly on the 4 high-risk Vercel repos.
 
 **Biggest unblock:** Cluster A's `/goal` spec references `docs/product-roadmap.md` checkboxes as the binary completion signal, but that file **does not exist at `/Users/phill-mac/pi-seo-workspace/unite-group/docs/`** — only `superpowers/plans/2026-05-14-ccw-carsi-overnight-rana-handoff.md` exists. The locked spec in §4 fixes this by pointing the verifier at the plan's existing `- [ ]` checkboxes instead of a missing roadmap file.
 
@@ -24,7 +24,7 @@ Ranked by strategic leverage × inverse cost. All 12 actions traced to a source 
 | 5 | Build `~/.claude/skills/index.md` intent→skill map (73 skills past discoverability threshold) | B §7 rec 2 L82-85 | 2 hrs | Claude | Wrong-skill invocations continue; skill-sprawl tax compounds | SHIP-THIS-WEEK |
 | 6 | Install Mobbin MCP, scope strictly to PR-50 command-center redesign, $120/yr | B §7 rec 4 L92-95 | 30 min | Phill (1Password key) | PR-50 designs from prose descriptions instead of real FUI references | SHIP-THIS-WEEK |
 | 7 | Pilot Deepsec weekly cron on `ccw-crm-web`, `unite-group`, `restoreassist`, active client portal | C §7 #1 L113-117 | 2 hrs total | Claude | Static-analysis blind spot on 4 customer-PII repos remains | SHIP-THIS-WEEK |
-| 8 | Pre-build CCW returns/CS managed-agent pilot for 26 May Toby kickoff | C §7 #2 L119-123 | 4 hrs pre, 30 min activation | Claude | Day-1-back demo to Toby misses; retainer expansion delayed | SHIP-THIS-WEEK |
+| 8 | Pre-build [[ccw]] returns/CS managed-agent pilot for 26 May Toby kickoff | C §7 #2 L119-123 | 4 hrs pre, 30 min activation | Claude | Day-1-back demo to Toby misses; retainer expansion delayed | SHIP-THIS-WEEK |
 | 9 | Strip "schema-boosts-AI-citations" claim from SEO playbooks; update `[[ai-citation-frequency]]` metric methodology | D §Schema verdict L24-27 | 1 hr | Claude | Margot quotes a busted tactic externally; client trust hit | SHIP-THIS-WEEK |
 | 10 | Build `portfolio_health` MCP exposing Supabase live state (board_mandates, ci_status, hour-1 SLA) | A §5 L84 | 2-3 hrs | Claude | Margot manual `margot-align` cycle continues; Board re-queries state each session | DEFER |
 | 11 | Run skill-creator AB benchmarks on top-10 skills | B §7 rec 3 L87-90 | 1 day (parallel) | Claude | Some skills may be net-negative drag, untested | DEFER |
@@ -62,7 +62,7 @@ Weaknesses:
 3. **No "schema-stripping" instruction** despite Cluster D's busted-tactic finding — not in scope tonight (tonight is execution of in-flight workstreams, not SEO-playbook hygiene). **Fix:** none — defer to SHIP-THIS-WEEK #9.
 4. **No design-preferences guard** — Command Center PR-2/PR-3 are design-heavy and `[[feedback-design-preferences]]` is load-bearing. **Fix:** add no-Lucide / no-AI-slop / Gun-Metal+Candy-Red token constraint.
 5. **No secrets-handling guard** — Stripe/Supabase touched in some workstreams. **Fix:** add `[[feedback-secrets-handling]]` constraint (op CLI or .env.local, never paste-in-chat).
-6. **Escalation route unspecified** — autonomous mandate says escalate to Board, not Phill. **Fix:** add "on blocker, write to wiki/log.md and dispatch ceo-board skill, do not stall."
+6. **Escalation route unspecified** — autonomous mandate says escalate to Board, not Phill. **Fix:** add "on blocker, write to wiki/[[log]].md and dispatch ceo-board skill, do not stall."
 
 ### Locked `/goal` spec (final, char-counted)
 
@@ -92,7 +92,7 @@ Machine-checkable. Verifier model (small fast checker between turns) runs these 
 2. **PRs open:** `gh pr list --state open --search "PR-2 OR PR-3 OR chore/cost-migration-rollup"` returns ≥3 matching rows across the relevant repos.
 3. **CI green on all three PRs:** for each PR number from #2, `gh pr checks <num>` returns exit 0 with no `fail` lines.
 4. **Clean working trees:** `git -C /Users/phill-mac/pi-seo-workspace/unite-group status --porcelain` AND `git -C /Users/phill-mac/Pi-CEO status --porcelain` both return empty.
-5. **Wiki log finalised:** `grep -c "^2026-05-14 | wave" /Users/phill-mac/2nd Brain/2nd Brain/Wiki/log.md` returns ≥4 (one per wave B/C/D/E) AND `grep -c "RUN-COMPLETE" /Users/phill-mac/2nd Brain/2nd Brain/Wiki/log.md` returns ≥1.
+5. **Wiki [[log]] finalised:** `grep -c "^2026-05-14 | wave" /Users/phill-mac/2nd Brain/2nd Brain/Wiki/log.md` returns ≥4 (one per wave B/C/D/E) AND `grep -c "RUN-COMPLETE" /Users/phill-mac/2nd Brain/2nd Brain/Wiki/log.md` returns ≥1.
 
 When all five hold, one Telegram single-shot fires with `wave-count`, `pr-count`, `ci-status`, `log-entries`. No mid-run pings, no Slack.
 

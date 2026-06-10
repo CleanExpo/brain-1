@@ -1,7 +1,27 @@
 ---
 type: wiki
-updated: 2026-05-11
+updated: 2026-06-09
+status: build-blocked-as-of-2026-05-14
+refreshed_by: Margot overnight-prep 2026-06-09
 ---
+
+> ⚠️ **BUILD STATE — 2026-05-14 AUDIT, refreshed 2026-06-09**
+>
+> This page presents CARSI in healthy product-terms (Next.js 16 / Prisma 7 / Stripe), and that is the design intent. However, the **actual repo is currently unbuildable** per [[carsi-discovery-audit-2026-05-14]] and the CEO-ranked action register in [[carsi-board-synthesis-2026-05-14]].
+>
+> **Concrete blockers as of 2026-05-14 (still open on 2026-06-09, no commit to `carsi/.` in the intervening 26 days):**
+> - Unresolved git merge conflict in `carsi/package.json:35-45` and `carsi/package-lock.json` blocks every `npm` command (`EJSONPARSE`).
+> - `npx tsc --noEmit` fails with **78 TypeScript errors** — root cause: stale Prisma client at `src/generated/prisma/` (60+ of 78 errors), plus 2 cosmetic (`loading`/`level` rename) and 2 readonly-cast issues.
+> - Working tree is **12 local commits ahead, 131 behind `origin/main`, 110 modified files** (per the same audit). 28 days of zero commits to CARSI repo on 2026-05-14; 26 days on the 2026-06-09 check.
+> - Leaked WooCommerce REST credentials in `carsi/.env.example:1-3` — `[ROTATE TODAY]` per P0-1.
+> - QuizPlayer (`src/components/lms/QuizPlayer.tsx`) is orphaned — the **IICRC CEC moat is non-functional** without it.
+> - WordPress legacy "Already Purchased This Course?" HTML leaks into every course hero (150 records).
+>
+> **CEO verdict from the board synthesis:** "Architecturally sound and operationally stalled." 1 sprint to first ship if the P0-1 → P0-6 register is executed. **Recommended path is to abandon the 131-behind branch and cherry-pick the 4 unique seed-script commits onto fresh `origin/main`**, not a mechanical rebase.
+>
+> **Overnight-prep 2026-06-09:** No P0 actions were executed — these all touch the build, the WooCommerce credentials, and require a named tech-lead and a merge to `main`. Each is a [[founder]] decision and a deployment-grade action. Surfaced for the morning board.
+>
+> **Do not treat the marketing copy below as evidence the repo builds or runs.** Treat the audit documents as ground truth until the build state is restored.
 
 # CARSI — Online Training LMS
 
@@ -19,7 +39,7 @@ CARSI is a modern LMS for restoration and cleaning professionals. Public course 
 
 ## Certification Integration
 
-CARSI is the **mandatory platform component (25 points)** within the NRPG 100-point certification system. All NRPG-certified specialists must complete CARSI education beyond IICRC credentials. NRPG onboarding framework (now archived at CleanExpo/NRPG-Onboarding-Framework) referenced CARSI as core educational infrastructure.
+CARSI is the **mandatory platform component (25 points)** within the NRPG 100-point certification system. All NRPG-certified specialists must complete CARSI education beyond IICRC credentials. NRPG onboarding framework ([[now]] archived at CleanExpo/NRPG-Onboarding-Framework) referenced CARSI as core educational infrastructure.
 
 ## Tech Stack
 
@@ -50,7 +70,7 @@ CARSI is the **mandatory platform component (25 points)** within the NRPG 100-po
 
 ## Course Pillars (May 2026)
 
-CARSI's IICRC-aligned catalogue is now joined by a new **IAQ + Building Science** pillar (see [[iaq-building-science-initiative]]). Candidate course modules drawn from the AU/global IAQ source base:
+CARSI's IICRC-aligned catalogue is [[now]] joined by a new **IAQ + Building Science** pillar (see [[iaq-building-science-initiative]]). Candidate course modules drawn from the AU/global IAQ source base:
 
 - **Wildfire smoke assessment & restoration** — Dr Joe Spurgeon protocol (sampling, soot/char/aldehyde, persistence)
 - **Mould inspection & detection** — including canine detection (Hank Nolan IAQAA ep6), mould in underground environments (Ash Boss-Handley)

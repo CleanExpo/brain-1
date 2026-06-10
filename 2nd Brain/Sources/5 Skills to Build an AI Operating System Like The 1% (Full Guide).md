@@ -3,6 +3,7 @@ title: "5 Skills to Build an AI Operating System Like The 1% (Full Guide)"
 source: "https://www.youtube.com/watch?v=zElKhlFkqU4"
 author:
   - "[[Ben AI]]"
+channel: "Ben AI"
 published: 2026-05-16
 created: 2026-05-18
 description: "Get the Free OS Setup skills & resources mentioned in this video ⤵️https://c.benai.co/htbu-freeJoin my AI Accelerator to get all my templates & tech help ⤵️https://c.benai.co/htbu-acceleratorGet"

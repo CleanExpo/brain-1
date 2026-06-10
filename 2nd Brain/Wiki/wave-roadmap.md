@@ -2,7 +2,7 @@
 type: wiki
 updated: 2026-05-13
 ---
-<!-- 2026-05-13 morning: Plan 4 marketing live + Wave 5.2 CCW + Margot voice -->
+<!-- 2026-05-13 morning: Plan 4 marketing live + Wave 5.2 [[ccw]] + Margot voice -->
 
 
 # Wave Roadmap
@@ -26,9 +26,9 @@ Primary: [[ccw]] client success + Margot as real PA.
 | 5.1+ | Plan 3 Developer Activity View — `developer_profile` + `developer_branch_map` schema, repository, API, UI pages, branch-map seeder, E2E test; visually verified on prod 2026-05-13 (Rana snapshot rendering) | ✅ done 2026-05-13 |
 | 5.1+ | Plan 4 Voice Landing Rewrite — public marketing pages live at `/en/*`, brand-guardian 0 violations, middleware + layout split, og: inheritance | ✅ done 2026-05-13 |
 | 5.1+ | Margot ElevenLabs voice — `compose_margot_voice_reply` wired via `MARGOT_VOICE_REPLY_ENABLED` + `ELEVENLABS_VOICE_ID` | ✅ done 2026-05-13 |
-| 5.2 | [[ccw]] first-client treatment in CS-tier1 + 6-pager — `ccw_support_tickets` table, toby-watch persistence, `ccw_supabase.py` provider, CCW pinned first in 6-pager | ✅ done 2026-05-13 |
-| 5.1+ | Agent Empowerment + Pathway Alignment (plan `docs/superpowers/plans/2026-05-13-agent-empowerment-pathway-alignment.md`) — T1 Margot model bump + T2 pathway hot-pin + T3 decision-rights tables + T4 Scout→Synthex bridge + T5 NotebookLM audit cron + T6 Pi-CEO Board scaffold | ✅ done 2026-05-13 (T6 scaffold only; Phase B = LLM-per-persona wiring queued) |
-| 5.1+ | CMO no-ad-spend gate (`TAO_NO_AD_SPEND=1` default) — per founder directive 2026-05-13, Synthex is the in-house marketing engine | ✅ done 2026-05-13 |
+| 5.2 | [[ccw]] first-client treatment in CS-tier1 + 6-pager — `ccw_support_tickets` table, toby-watch persistence, `ccw_supabase.py` provider, [[ccw]] pinned first in 6-pager | ✅ done 2026-05-13 |
+| 5.1+ | Agent Empowerment + Pathway Alignment (plan `docs/superpowers/plans/2026-05-13-agent-empowerment-pathway-alignment.md`) — T1 Margot model bump + T2 pathway hot-pin + T3 decision-rights tables + T4 Scout→[[synthex]] bridge + T5 NotebookLM audit cron + T6 Pi-CEO Board scaffold | ✅ done 2026-05-13 (T6 scaffold only; Phase B = LLM-per-persona wiring queued) |
+| 5.1+ | CMO no-ad-spend gate (`TAO_NO_AD_SPEND=1` default) — per [[founder]] directive 2026-05-13, [[synthex]] is the in-house marketing engine | ✅ done 2026-05-13 |
 | 5.1+ | 6-pager silent-on-clean (`SIX_PAGER_SILENT_ON_CLEAN=1` default) — Telegram only fires on 🔴/🚨 markers | ✅ done 2026-05-13 |
 | 5.1+ | GitHub seeder daily-cadence gate — `shouldRunBranchSeeder()` saves 24× GitHub API quota | ✅ done 2026-05-13 |
 | 5.4 | Pi-CEO Board (9-persona) wiring — Phase A scaffold shipped 2026-05-13 (`swarm/board/`), Phase B (LLM call per persona) queued | Phase A ✅ · Phase B queued |

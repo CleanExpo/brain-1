@@ -7,9 +7,9 @@ updated: 2026-05-15
 
 Pi-CEO Board deliberation on the [[pm-synthesis-code-patterns-2026-05-15]] (37 patterns from Matt Pocock + Magnus Mueller). Input: 5 forks, all PM-recommended YES.
 
-## Verdict (1 word): **SHIP-4-NOW**
+## Verdict (1 word): **SHIP-4-[[now]]**
 
-Fire 4 W-NOW patterns sequentially today (single agent, PR-by-PR). F2 + F3 deferred per substrate-change discipline. F5 narrowed.
+Fire 4 W-[[now]] patterns sequentially today (single agent, PR-by-PR). F2 + F3 deferred per substrate-change discipline. F5 narrowed.
 
 ## Locked decisions
 
@@ -34,7 +34,7 @@ Moonshot's "ship F3 immediately" pivot — would have force-fitted the editable-
 
 | # | Question | Locked answer | Sequencing |
 |---|----------|---------------|------------|
-| F1 | Ship W-NOW four PRs today? | **YES** | Sequential, today, ~3.5h total |
+| F1 | Ship W-[[now]] four PRs today? | **YES** | Sequential, today, ~3.5h total |
 | F2 | Hermes if-chain → dict-lookup with shadow-dispatch ≥50? | **YES** | Author harness this weekend, cutover Tue 19 May+ |
 | F3 | Frozen-core + editable-sibling into agent-shopping retailers? | **YES** | Wave-2 (post autonomy-gap #1-3 close) |
 | F4 | Ship `Pi-Dev-Ops/CONTEXT.md` glossary as no-code PR? | **YES** | Ship today as PR5 (no code change) |

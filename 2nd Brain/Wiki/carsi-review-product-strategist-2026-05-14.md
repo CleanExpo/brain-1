@@ -3,11 +3,11 @@ type: wiki
 updated: 2026-05-14
 ---
 
-# CARSI Review — Product Strategist (2026-05-14)
+# [[carsi]] Review — Product Strategist (2026-05-14)
 
 Repo: `/Users/phill-mac/pi-seo-workspace/carsi/` ([[carsi]]). Discovery audit: [[carsi-discovery-audit-2026-05-14]].
 
-CARSI is an [[iicrc-content-initiative]]-aligned CEC training LMS targeting ~5,000 ANZ restoration/cleaning pros. Journey on paper: discover course (SEO) → enrol via Stripe → complete lessons → earn certificate → claim CECs → share to LinkedIn/portfolio → loop into [[dr-nrpg]]. In code, ~80% of that journey ships; the IICRC-credit moat and the post-completion social loop are the weakest links.
+[[carsi]] is an [[iicrc-content-initiative]]-aligned CEC training LMS targeting ~5,000 ANZ restoration/cleaning pros. Journey on paper: discover course (SEO) → enrol via Stripe → complete lessons → earn certificate → claim CECs → share to LinkedIn/portfolio → loop into [[dr-nrpg]]. In code, ~80% of that journey ships; the IICRC-credit moat and the post-completion social loop are the weakest links.
 
 ## 1. User journey trace
 
@@ -37,7 +37,7 @@ CARSI is an [[iicrc-content-initiative]]-aligned CEC training LMS targeting ~5,0
 | 2 | **Prisma client regen** | `src/generated/prisma/` | Run `prisma generate` against the 3 latest migrations (IICRC / onboarding-resume / leaderboard-privacy). Fixes ~60 of the 78 TS errors. | 5 min | YES — gate |
 | 3 | **package.json merge conflict** | `package.json:35-45`, `package-lock.json` | Resolve HEAD vs `feat/design-md-adoption`. Blocks every npm command. | 15 min | YES — gate |
 | 4 | **Quiz system** | `src/components/lms/QuizPlayer.tsx` (orphan), `app/(dashboard)/.../quiz/[quizId]/page.tsx` (redirect stub), no API | Wire QuizPlayer into LearnCourseShell on lesson completion; add `LmsQuiz` + `LmsQuestion` Prisma models; build `/api/lms/quizzes/[id]` + submission endpoint; hook to CEC award. | 2-3 days | YES — IICRC CEC integrity requires assessed completion, not just lesson tick-throughs |
-| 5 | **Subscription billing** | `/api/lms/[[...path]]/route.ts:74-103` (stub), `/pricing` page (live) | Real Stripe subscription product, `subscription/checkout` + `subscription/portal` routes, plan→catalogue gating on EnrolButton, dashboard billing widget. | 4-5 days | YES — pricing page is live and lying right now |
+| 5 | **Subscription billing** | `/api/lms/[[...path]]/route.ts:74-103` (stub), `/pricing` page (live) | Real Stripe subscription product, `subscription/checkout` + `subscription/portal` routes, plan→catalogue gating on EnrolButton, dashboard billing widget. | 4-5 days | YES — pricing page is live and lying right [[now]] |
 | 6 | **RPL portfolio** | `/dashboard/student/rpl/page.tsx`, no API | Build `/api/lms/rpl/units` + `/api/lms/rpl/portfolio/me` + admin review surface. CPP unit catalogue seed. | 3-4 days | NO — push to v2 (most learners don't need RPL) |
 | 7 | **NRPG points sync** | (none) | NRPG API contract + outbound award call on certificate issuance + UI points badge. Toby/NRPG must publish the API first. | Blocked on NRPG side | YES — this is the strategic moat |
 | 8 | **AI LinkedIn draft** | `LinkedInShareButton.tsx:54-58` | Build `/api/lms/credentials/[credentialId]/linkedin-draft` (Anthropic-backed). | 1 day | YES — fastest "wow" moment for shareability |
@@ -83,7 +83,7 @@ Skeletons (`PlaceholderCard`, `CourseCardSkeleton`) exist for the loading branch
 
 ## 5. Onboarding gap
 
-A brand-new CARSI learner's first 60 seconds:
+A brand-new [[carsi]] learner's first 60 seconds:
 
 1. Registers at `/register` (`app/(auth)/register/page.tsx`). No email verification gate.
 2. Lands at `/dashboard` or wherever `next` query param points (default `/dashboard/student`).
@@ -97,7 +97,7 @@ A brand-new CARSI learner's first 60 seconds:
 - **No "first course" recommendation step.** Wizard collects discipline data but doesn't pipe it into a "We recommend you start with X" screen. `RecommendationWidget` exists but lives on the dashboard, not the onboarding tail.
 - **No empty-dashboard CTA.** New learner with zero enrolments lands on a stats screen full of dashes (`—`) and no obvious "Browse free courses" path beyond the small "Browse all" link.
 - **Email verification absent.** Wizard saves to a non-verified account; Stripe receipts go to whatever was typed.
-- **IICRC card upload is post-onboarding** (lives in `/dashboard/student/profile`). The IICRC integration is the strategic moat and the strongest selling point — capturing the member number in onboarding (or right after first enrolment) would let CARSI claim CEC tracking from day 1.
+- **IICRC card upload is post-onboarding** (lives in `/dashboard/student/profile`). The IICRC integration is the strategic moat and the strongest selling point — capturing the member number in onboarding (or right after first enrolment) would let [[carsi]] claim CEC tracking from day 1.
 - **The 7-day free trial advertised on `/pricing`** has no onboarding entry. New learner cannot start a trial; they can only buy individual courses.
 
 ## 6. Five product questions Phill needs to answer
@@ -106,7 +106,7 @@ A brand-new CARSI learner's first 60 seconds:
 
 2. **Are quizzes required for CEC credit?** IICRC CEC integrity normally requires assessed completion, not lesson tick-throughs. `QuizPlayer` is a fully-built orphan. If CECs award on "all lessons marked complete" without assessment, IICRC could revoke the CEC approval — that breaks the strategic moat. **Decision:** ship quizzes before scaling, or get written confirmation from IICRC that lesson-only completion counts.
 
-3. **NRPG points integration — who blocks whom?** NRPG-side API contract is the blocker. The marketing copy on `app/page.tsx` already claims "CARSI is a core pillar of the NRPG onboarding pathway" — buyers expect it. **Decision:** when does NRPG ship `POST /api/awardPoints`? If >30 days, replace the NRPG copy with "coming Q3" so we stop overpromising.
+3. **NRPG points integration — who blocks whom?** NRPG-side API contract is the blocker. The marketing copy on `app/page.tsx` already claims "[[carsi]] is a core pillar of the NRPG onboarding pathway" — buyers expect it. **Decision:** when does NRPG ship `POST /api/awardPoints`? If >30 days, replace the NRPG copy with "coming Q3" so we stop overpromising.
 
 4. **What does "free trial" mean operationally?** No code path supports trials. Stripe Checkout is one-shot. Trial state would need: trial-start timestamp on user, gated access by `trial_end > now`, dunning email at day 6. **Decision:** is the 7-day trial language on `/pricing` aspirational? If so, remove. If real, it's part of the subscription build.
 

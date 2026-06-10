@@ -17,19 +17,19 @@ Patterns lifted directly from the transcript with line citations. All quotes ver
 
 ### 2.1 The 24/7 box
 
-`Sources/Browser Harness…md:64-66`: *"the interface is telegram okay so I can message it from my phone and now I just tell it like my higher level goal for example make my startup successful how it looks like here basically the the flow is you first kind of connect some of your services okay with one click for some Gmail or Slack or notion linear GitHub wherever you have your contacts and your data and then you get like one of those boxes okay this is like just a machine which runs 24/7 for you."*
+`Sources/Browser Harness…md:64-66`: *"the interface is telegram okay so I can message it from my phone and [[now]] I just tell it like my higher level goal for example make my startup successful how it looks like here basically the the flow is you first kind of connect some of your services okay with one click for some Gmail or Slack or notion linear GitHub wherever you have your contacts and your data and then you get like one of those boxes okay this is like just a machine which runs 24/7 for you."*
 
 Pilot adaptation: the "24/7 box" is the existing Pi-CEO Mac Mini continuous compute loop per [[master-plan-2b-by-2028-v3]] §4.2 + Hermes cron substrate per [[hermes-agent]]. No new box required.
 
 ### 2.2 Connected services
 
-`Sources/Browser Harness…md:66-68`: *"In here you can log in with with codeex or with cloud code. Then you connect telegram and then you can message your own cloud code instance or whatever harness you use from here."*
+`Sources/Browser Harness…md:66-68`: *"In here you can [[log]] in with with codeex or with cloud code. Then you connect telegram and then you can message your own cloud code instance or whatever harness you use from here."*
 
 Pilot adaptation: Phill's stack does NOT replicate Magnus's external service list. Pilot connects to Gmail (Composio, `phill.mcgurk@gmail.com` per memory `[[reference-composio-connections]]`), Linear (Composio + MCP), GitHub (gh CLI + MCP), Supabase Pi-CEO corpus tables (`wiki_pages`, `telegram_messages`, board mandates), wiki at `~/2nd Brain/2nd Brain/Wiki/`, and the Margot deep-research queue. **NO Slack** per [[feedback-no-slack]] — Magnus's Slack reference is the one part of the pattern that does not transfer.
 
 ### 2.3 Loop trigger cadence
 
-`Sources/Browser Harness…md:66-68`: *"now that I have everything connected, I basically just tell this agent run in a in a loop for me. Check every half an hour and make me suggestions what you should do for me."*
+`Sources/Browser Harness…md:66-68`: *"[[now]] that I have everything connected, I basically just tell this agent run in a in a loop for me. Check every half an hour and make me suggestions what you should do for me."*
 
 Pilot adaptation: 30-minute loop, 08:00–22:00 AEST, off-hours quiet per [[feedback-no-repeating-alerts]] + Phill's don't-pressure-bedtime preference. Hermes cron entry, single-shot per cycle, halt-gate enforced before send.
 
@@ -49,7 +49,7 @@ Pilot adaptation: Telegram inline-keyboard with 6 buttons (Magnus showed 2; Phil
 
 ### 2.6 Sell-to-me loop
 
-`Sources/Browser Harness…md:96-99`: *"now I need to prompt my agent that it should try to convince me why its idea is important. So it needs to tell me how much impact will this have on my goal and it kind of needs to try to negotiate with me and it its goal is that I click accept, right? So it tries to sell and make it super easy for me to understand."*
+`Sources/Browser Harness…md:96-99`: *"[[now]] I need to prompt my agent that it should try to convince me why its idea is important. So it needs to tell me how much impact will this have on my goal and it kind of needs to try to negotiate with me and it its goal is that I click accept, right? So it tries to sell and make it super easy for me to understand."*
 
 Reinforced at `Sources/Browser Harness…md:290-292`: *"It needs to convince me that its idea is useful. And like it if a friend of you or if I pitch you my here my next idea, you just don't care."*
 
@@ -69,9 +69,9 @@ Pilot adaptation: Supabase-backed `pilot_preferences` table — every button pre
 
 ### 2.9 Codex rename anecdote — proof of autonomous suggest → act loop
 
-`Sources/Browser Harness…md:84-92`: *"my co-founder complained in Slack that Codeex uses browser use as a name inside Codex. It's confusing. Okay. Now agency here it's BC monitors my Slack and everything. So it suggested me, hey, I just saw that your co-ounder complained. Should I DM the Codex team on on X and on on email if they can change your name? Yes, let's do it. Right. So it found out, oh this pyite person who worked on pyite before um is now in the codex team and and send him an email. Hey, this is like a little bit confusing. Can you rename? Two days later, he he sends back, oh yeah, let me let me talk to the team."*
+`Sources/Browser Harness…md:84-92`: *"my co-[[founder]] complained in Slack that Codeex uses browser use as a name inside Codex. It's confusing. Okay. [[now]] agency here it's BC monitors my Slack and everything. So it suggested me, hey, I just saw that your co-ounder complained. Should I DM the Codex team on on X and on on email if they can change your name? Yes, let's do it. Right. So it found out, oh this pyite person who worked on pyite before um is [[now]] in the codex team and and send him an email. Hey, this is like a little bit confusing. Can you rename? Two days later, he he sends back, oh yeah, let me let me talk to the team."*
 
-Pilot adaptation: the analogous Pilot move is "PR #226 (cherry-pick worker-introductions) has been green 18h, no merges yet — should I merge?" or "Toby returns from holiday in 4 days; should I draft the CCW Mon 26 May 10am AEST agenda from his last 3 message threads?" — agent surfaces the connection, Phill swipes yes.
+Pilot adaptation: the analogous Pilot move is "PR #226 (cherry-pick worker-introductions) has been green 18h, no merges yet — should I merge?" or "Toby returns from holiday in 4 days; should I draft the [[ccw]] Mon 26 May 10am AEST agenda from his last 3 message threads?" — agent surfaces the connection, Phill swipes yes.
 
 ### 2.10 Burrito anecdote — purchase-with-screenshot-then-swipe
 
@@ -128,14 +128,14 @@ Cross-refs added: `[[board-deliberation-browser-use-org-2026-05-15]]` · `[[rese
 Each suggestion message ends with this keyboard, two rows of three:
 
 | Row 1 | ✅ Do it | 🎯 Why this | 🔄 More context |
-| Row 2 | 📝 Modify | ❌ Not now | 🚫 Never |
+| Row 2 | 📝 Modify | ❌ Not [[now]] | 🚫 Never |
 
 Semantics:
-- **✅ Do it** — Pilot executes the action. For non-side-effect actions (post a wiki page, log a Linear comment) Pilot runs directly. For side-effect actions (send email, merge PR, dispatch a Senior Agent, draft a Stripe invoice) Pilot dispatches to the responsible bot (PM-* / Margot / Board) per the dispatch table in [[pi-ceo-architecture]] and emits a follow-up Telegram message with the artifact for Phill's second-swipe confirmation per the burrito pattern (§2.10).
+- **✅ Do it** — Pilot executes the action. For non-side-effect actions (post a wiki page, [[log]] a Linear comment) Pilot runs directly. For side-effect actions (send email, merge PR, dispatch a Senior Agent, draft a Stripe invoice) Pilot dispatches to the responsible bot (PM-* / Margot / Board) per the dispatch table in [[pi-ceo-architecture]] and emits a follow-up Telegram message with the artifact for Phill's second-swipe confirmation per the burrito pattern (§2.10).
 - **🎯 Why this** — Pilot replies inline with the $2B-impact analysis: which pillar of [[master-plan-2b-by-2028-v3]] this advances, the wiki line refs, and the projected delta on the current quarter's OKRs from §9.
 - **🔄 More context** — Pilot replies inline with the suggestion provenance: which wiki page / Linear ticket / Margot research / Gmail thread it originated from, with verbatim quotes ≤200 chars.
-- **📝 Modify** — Pilot opens a free-text reply prompt; Phill types an adjustment ("scope to CCW only", "defer to next week", "draft for Toby not Coutis"); Pilot re-spins and re-sends.
-- **❌ Not now** — defers 24h. Re-surfaces with a `(re-surfaced)` badge.
+- **📝 Modify** — Pilot opens a free-text reply prompt; Phill types an adjustment ("scope to [[ccw]] only", "defer to next week", "draft for Toby not Coutis"); Pilot re-spins and re-sends.
+- **❌ Not [[now]]** — defers 24h. Re-surfaces with a `(re-surfaced)` badge.
 - **🚫 Never** — blocks the suggestion class permanently (fingerprint by category + source pattern); learned to `pilot_preferences`; never suggested again.
 
 ### 3.2 Suggestion message format

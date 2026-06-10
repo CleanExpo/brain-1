@@ -1,6 +1,6 @@
-# Synthex RLS Adversarial Baseline — 2026-05-16
+# [[synthex]] RLS Adversarial Baseline — 2026-05-16
 
-**Phase**: 1a of Synthex Finalisation Arc
+**Phase**: 1a of [[synthex]] Finalisation Arc
 **Source of truth**: live PROD Supabase project `znyjoyjsvjotlzjppzal` (`Synthex`, ap-southeast-1)
 **Method**: read-only pg_class + pg_policy enumeration + transaction-scoped `SET LOCAL ROLE anon` probe
 **Validator referenced**: `Synthex/scripts/validate-rls-coverage.ts` (RA-3021, static schema check — NOT a runtime probe)
@@ -69,7 +69,7 @@ The 11 service-role-policy tables below were flagged by my initial broad heurist
 
 ### Project identification
 
-`mcp__claude_ai_Supabase__list_projects` → project `znyjoyjsvjotlzjppzal` named "Synthex", region ap-southeast-1, status ACTIVE_HEALTHY, created 2025-08-04.
+`mcp__claude_ai_Supabase__list_projects` → project `znyjoyjsvjotlzjppzal` named "[[synthex]]", region ap-southeast-1, status ACTIVE_HEALTHY, created 2025-08-04.
 
 ### Raw SQL run #1 — table & RLS enumeration
 
@@ -148,7 +148,7 @@ Confirms RLS is the only defence — no GRANT-layer protection.
 
 ### Hard constraints honoured
 
-- No Synthex source files modified.
+- No [[synthex]] source files modified.
 - No migrations applied.
 - No code pushed.
 - No secrets / connection strings leaked to chat — used MCP project_id only.

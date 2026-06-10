@@ -3,7 +3,7 @@ type: wiki
 updated: 2026-05-14
 ---
 
-# CCW-CRM Discovery Audit — 2026-05-14
+# [[ccw]]-CRM Discovery Audit — 2026-05-14
 
 Audit of `/Users/phill-mac/pi-seo-workspace/CCW-CRM/` ([[ccw]] CRM, Next.js 15.x / 16.x monorepo). Tech Lead: see [[rana-handoff-2026-05-14]]. Read-only observation only. No fixes proposed here.
 
@@ -250,7 +250,7 @@ Routes are listed in topical groups below. Each group entry summarises HTTP meth
 - `backorders/route.ts` — **no auth gate**.
 - `bank-feeds/accounts/[id]/route.ts`, `bank-feeds/accounts/route.ts`, `bank-feeds/alerts`, `bulk-reconcile`, `export`, `reconcile`, `stats`, `sync`, `unreconciled` — gated.
 
-### boardroom, ccw, cin7
+### boardroom, [[ccw]], cin7
 - `boardroom/cron/route.ts` — GET; gated by `Authorization: Bearer ${CRON_SECRET}`; POSTs to `/api/boardroom/session` upstream. Optional **Slack** webhook via `SLACK_WEBHOOK_URL`.
 - `ccw/products/route.ts` — proxies **Shopify**-style product feed. **No auth gate**.
 - `ccw/summary/route.ts` — **no auth gate**.

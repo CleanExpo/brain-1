@@ -3,6 +3,7 @@ title: "I stopped using /grill-me for coding. Here’s what I use instead:"
 source: "https://www.youtube.com/watch?v=6BB6exR8Zd8&t=312s"
 author:
   - "[[Matt Pocock]]"
+channel: "Matt Pocock"
 published: 2026-05-15
 created: 2026-05-15
 description: "Introducing /grill-with-docs: the evolution of /grill-me. This skill combines conversational AI interviewing with domain-driven design to help you establish shared language with your AI coding partner"

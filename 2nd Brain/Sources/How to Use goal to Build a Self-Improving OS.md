@@ -3,6 +3,7 @@ title: "How to Use /goal to Build a Self-Improving OS"
 source: "https://www.youtube.com/watch?v=5xrjO38WUYY"
 author:
   - "[[Mark Kashef]]"
+channel: "Mark Kashef"
 published: 2026-05-18
 created: 2026-05-18
 description: "Master Your Agentic OS: https://www.skool.com/earlyaidopters/aboutGet the Prompts FREE: https://markkashef.gumroad.com/l/goal-cookbook-self-improving-agentic-osMeet with Me: https://calendly.com/d/c"

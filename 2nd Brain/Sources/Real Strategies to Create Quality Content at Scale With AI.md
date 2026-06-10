@@ -3,6 +3,7 @@ title: "Real Strategies to Create Quality Content at Scale With AI"
 source: "https://www.youtube.com/watch?v=uAEx22ph9CE"
 author:
   - "[[A. Lee Judge]]"
+channel: "A. Lee Judge"
 published: 2026-05-19
 created: 2026-05-19
 description: "Work with Content Monsta https://ContentMonsta.comUnlock both quality and quantity in your content using AI—without flooding your market with noise. This video breaks down a simple, practical system"

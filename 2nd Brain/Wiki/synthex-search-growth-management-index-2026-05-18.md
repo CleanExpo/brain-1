@@ -3,7 +3,7 @@ type: wiki
 updated: 2026-05-18
 ---
 
-# Synthex Search Growth — Founder/Board Management Index
+# [[synthex]] Search Growth — [[founder]]/Board Management Index
 
 Single-page control view for the SEO/AEO/GEO execution stream.
 
@@ -18,7 +18,7 @@ Single-page control view for the SEO/AEO/GEO execution stream.
 Schema is an enabling layer, not the growth engine.
 Growth engine = retrievable authority + crawl/index integrity + conversion-linked iteration.
 
-## Read order (founder/board)
+## Read order ([[founder]]/board)
 1. [[exit-thesis]]
 2. [[operational-priorities-q2-2026]]
 3. [[synthex]]

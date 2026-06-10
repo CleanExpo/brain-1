@@ -120,7 +120,7 @@ Audit command expectations:
 
 - `show <task_id>` displays the card body, dependency links, comments, and event history.
 - `runs <task_id> --json` returns attempt history; starter cards return `[]` until a worker has run.
-- `log <task_id> --tail 4000` returns worker output after execution; starter cards correctly report no log because they have not spawned.
+- `log <task_id> --tail 4000` returns worker output after execution; starter cards correctly report no [[log]] because they have not spawned.
 - `tail <task_id>` is for live following a running task, not a required starter-card check.
 
 ## Starter card pattern
@@ -149,7 +149,7 @@ No worker merges to main, pushes production branches, deploys live environments,
 
 When Phill says `approve PR-[number]`, Margot verifies CI, confirms the exact merge target, merges only after the final yes, then checks deployment status.
 
-## Verification log — 17/05/2026 04:17 AEST
+## Verification [[log]] — 17/05/2026 04:17 AEST
 
 Verified commands:
 

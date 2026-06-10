@@ -3,6 +3,7 @@ title: "Stop Vibe Coding, Start Agentic Engineering – Micky"
 source: "https://www.youtube.com/watch?v=PzVV4X37ihg&t=561s"
 author:
   - "[[David Ondrej]]"
+channel: "David Ondrej"
 published: 2026-05-18
 created: 2026-05-18
 description: "Wanna learn how to code with AI? Go here: https://www.skool.com/new-societyWe're hiring: https://www.scalesoftware.ai/Follow me on Instagram - https://www.instagram.com/davidondrej1/Follow me on"

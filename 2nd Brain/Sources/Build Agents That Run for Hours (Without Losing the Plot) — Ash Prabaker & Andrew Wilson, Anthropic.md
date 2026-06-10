@@ -3,6 +3,7 @@ title: "Build Agents That Run for Hours (Without Losing the Plot) — Ash Prabak
 source: "https://www.youtube.com/watch?v=mR-WAvEPRwE"
 author:
   - "[[AI Engineer]]"
+channel: "AI Engineer"
 published: 2026-05-18
 created: 2026-05-19
 description: "Why self-evaluation is a trap and adversarial evaluator agents work better; why context compaction doesn't cure coherence drift but structured handoffs do; how to decompose work into testable sprint c"

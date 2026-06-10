@@ -3,6 +3,7 @@ title: "Google's NEW AI Agent LEAKS are WILD!"
 source: "https://www.youtube.com/watch?v=LyBcgVxZcoI"
 author:
   - "[[Julian Goldie SEO]]"
+channel: "Julian Goldie SEO"
 published: 2026-05-15
 created: 2026-05-15
 description: "Want to make money and save time with AI? Join here: https://www.skool.com/ai-profit-lab-7462/aboutVideo notes + links to the tools 👉 https://www.skool.com/ai-profit-lab-7462/aboutGet a FREE AI C"

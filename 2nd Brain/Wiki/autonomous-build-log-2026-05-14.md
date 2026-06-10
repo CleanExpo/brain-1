@@ -5,7 +5,7 @@ updated: 2026-05-14
 
 > **2026-05-14 16:35 AEST — deepsec P0 PR shipped.** See [Security P0 Build](#security-p0-build--1630-aest) section at end. Cost-strategy memory locked at [[feedback-model-routing-max-first]] per Phill's "lock it into memory" directive.
 
-# Autonomous Build Log — ContextBot Platform — 2026-05-14
+# Autonomous Build [[log]] — ContextBot Platform — 2026-05-14
 
 **Mandate:** Phill granted 12-hour autonomous mandate at ~13:54 AEST Thu 14 May 2026. Build the ContextBot platform end-to-end. Escalate to Board, not Phill. Single-shot Telegram pings per phase.
 
@@ -38,7 +38,7 @@ ContextBot = `(bot_identity, context, routing_rules)`. Bot identity carries the 
 - Unite-Group: 630 lines (2 migrations, API route, admin UI)
 - **= 1,628 lines, 19 tests, all green, 2 production cron jobs running**
 
-**What's running right now in production:**
+**What's running right [[now]] in production:**
 - `context_bots` + `context_bot_messages` tables live in UG Supabase
 - `ai.pidev.intake-router` LaunchAgent — polling every 60s
 - `ai.pidev.preamble-trainer` LaunchAgent — fires daily 02:00 AEST
@@ -47,7 +47,7 @@ ContextBot = `(bot_identity, context, routing_rules)`. Bot identity carries the 
 
 **Resume conditions for the 8 remaining bots:**
 - Tomorrow ~13:20 AEST: BotFather rate-limit clears
-- Then: mint 5 portfolio bots (RA, DR, NRPG, CARSI, ATIA) + 3 client bots (CCW, Duncan, Ivi)
+- Then: mint 5 portfolio bots (RA, DR, NRPG, [[carsi]], ATIA) + 3 client bots ([[ccw]], Duncan, Ivi)
 - Insert each into registry as same flow
 - /start each via Chrome MCP search → click START
 - For client bots: emit t.me/<bot> link to client_email via Resend
@@ -59,11 +59,11 @@ ContextBot = `(bot_identity, context, routing_rules)`. Bot identity carries the 
 - `@PiCeoRestoreAssistBot` → Linear team RA
 - `@PiCeoDRBot` → Linear team DR (Disaster Recovery)
 - `@PiCeoNRPGBot` → Linear team NRPG
-- `@PiCeoCARSIBot` → Linear team GP (CARSI)
+- `@PiCeoCARSIBot` → Linear team GP ([[carsi]])
 - `@PiCeoATIABot` → Linear team UNI / project:ATIA
 
 ### Client (Unite-Group branded, client-inbound)
-- `@UniteGroupCCWBot` → context: CCW (Toby Carstairs)
+- `@UniteGroupCCWBot` → context: [[ccw]] (Toby Carstairs)
 - `@UniteGroupDuncanBot` → context: Dimitri ITR / Bulcs Holdings (Duncan Perkins)
 - `@UniteGroupIviBot` → context: Ivi (new)
 
@@ -74,14 +74,14 @@ ContextBot = `(bot_identity, context, routing_rules)`. Bot identity carries the 
 - `@PiCeoOpsBot` — token in env
 - `@PiCeoMarketingBot` — PENDING (BotFather timed out earlier today, retry as part of Phase 1 housekeeping)
 
-## Decision Log
+## Decision [[log]]
 
 ### 2026-05-14 13:58 — Supabase MCP & Management API both blocked
 - Supabase MCP returning "Server not found" on every call (3 retries)
 - Management API returning HTTP 403 Cloudflare error 1010 on every DDL (rate limit triggered)
 - 1Password CLI not signed in (interactive only); psql can't auth without DB password
 - **Decision:** Use Chrome MCP → Supabase Dashboard SQL Editor (Phill is auth'd via GitHub OAuth in this Chrome profile per [[feedback-authorization-scope]]). Path validated; migration applied successfully.
-- **Future:** If Cloudflare/MCP recover, prefer Management API for atomicity. Dashboard path is fine for one-offs and is a documented fallback now.
+- **Future:** If Cloudflare/MCP recover, prefer Management API for atomicity. Dashboard path is fine for one-offs and is a documented fallback [[now]].
 
 ### 2026-05-14 13:58 — Function dollar-quote → string-quote
 - Trigger function rewritten from `AS $$ ... $$` to `AS '...'` for WAF-resilience and SQL-editor compatibility. Functionally identical for one-statement bodies.
@@ -106,7 +106,7 @@ ContextBot = `(bot_identity, context, routing_rules)`. Bot identity carries the 
 ### P1.c — DEFERRED — 5 portfolio + 3 client bots blocked on BotFather rate-limit
 - **BotFather rate-limit:** `Sorry, too many attempts. Please try again in 83989 seconds.` ⇒ ~23h ⇒ clears Fri 15 May ~13:20 AEST
 - **Decision rationale:** Not a sticky/hallucinating problem (no Board deliberation needed). Architecture is registry-driven; further bots can be added later without disturbing anything live. Task #148 captures the resume path.
-- **Bots still to mint:** RA, DR, NRPG, CARSI, ATIA (portfolio); CCW, Duncan, Ivi (client)
+- **Bots still to mint:** RA, DR, NRPG, [[carsi]], ATIA (portfolio); [[ccw]], Duncan, Ivi (client)
 
 ### P1.d — Migration `20260514141500_context_bots_provisioning.sql` applied
 - Added: `provision_status` (default 'live'), `provision_error`, `client_email`, `client_display_name`, `provisioned_at`
@@ -134,7 +134,7 @@ ContextBot = `(bot_identity, context, routing_rules)`. Bot identity carries the 
 - **TS errors in my new code:** 0 (2 pre-existing errors in unrelated files)
 - **UI live state shown on the page:** form on top, real-time registry table below (refresh button + auto-load on mount)
 
-## Escalation Log
+## Escalation [[log]]
 
 (Entries only if a Board deliberation is triggered.)
 
@@ -218,7 +218,7 @@ Duncan's deposit lands tomorrow. The Stripe webhook is the trigger for Hour-1 po
 TAO_TOP_USE_CLAUDE_PRINT=1
 ```
 
-Every top-tier role going through `run_via_provider` now routes via `claude --print` ($0 marginal under Max) UNLESS it has a per-role override. Sonar / Perplexity / explicit OpenRouter pins are untouched.
+Every top-tier role going through `run_via_provider` [[now]] routes via `claude --print` ($0 marginal under Max) UNLESS it has a per-role override. Sonar / Perplexity / explicit OpenRouter pins are untouched.
 
 ### Top-tier roles affected (per ROLE_TIER in provider_router.py)
 
@@ -266,7 +266,7 @@ TAO_MODEL_RESEARCH_REALTIME=openrouter:perplexity/sonar-deep-research
 
 ### meta_curator migration (continued)
 
-`swarm/meta_curator.py` was the last swarm-side worker calling Anthropic API direct (via `claude_agent_sdk`). Cascade now: `claude --print` ($0) → SDK (paid) → template stub. 11 new tests added (no prior test file existed). Commit `5d22a01`.
+`swarm/meta_curator.py` was the last swarm-side worker calling Anthropic API direct (via `claude_agent_sdk`). Cascade [[now]]: `claude --print` ($0) → SDK (paid) → template stub. 11 new tests added (no prior test file existed). Commit `5d22a01`.
 
 ### Deferred — caching-aware paths kept on Anthropic API
 
@@ -323,7 +323,7 @@ Triggered by Phill: "go with C, audit hermes". Findings:
 | Telegram polling conflict warnings | Cleared post-restart — 0 conflicts since 18:44 AEST. Was a stale long-poll from a previous PID |
 | Task #160 "GOOGLE_API_KEY invalid" | Resolved by alias path. Hermes treats `GOOGLE_API_KEY` and `GEMINI_API_KEY` as interchangeable (verified in `tts_tool.py`, `setup.py`, `model-providers/gemini/__init__.py`). `GEMINI_API_KEY` is set and **validated against live Gemini API → returned PONG** |
 
-**Plus PR #225** (`feat(hermes): mirror local plugins/ into git + sync script`) — squash-merged as commit `22646f8`. Adds `Pi-Dev-Ops/hermes-plugins/unite-group/` + `scripts/sync-hermes-plugins.sh` with pull/push/diff modes. The UG handler fix that was previously ONLY at `~/.hermes/plugins/unite-group/tools.py` (untracked) is now git-mirrored. Survives any future Hermes reinstall.
+**Plus PR #225** (`feat(hermes): mirror local plugins/ into git + sync script`) — squash-merged as commit `22646f8`. Adds `Pi-Dev-Ops/hermes-plugins/unite-group/` + `scripts/sync-hermes-plugins.sh` with pull/push/diff modes. The UG handler fix that was previously ONLY at `~/.hermes/plugins/unite-group/tools.py` (untracked) is [[now]] git-mirrored. Survives any future Hermes reinstall.
 
 ### Vercel environment audit
 
@@ -334,7 +334,7 @@ Triggered by Phill: "Search the Vercel Environment for the missing Environment v
 | `NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY` | `ML2bZDmkRcbwcjeC` | Fetched from Stripe Dashboard via Chrome MCP DOM eval. 107-char `pk_live_51SzE5K…LN4`. StripePaymentForm.tsx no longer breaks on client-side init. |
 | `INTERNAL_API_SECRET` | `DND8FqSwWCtNluzX` | Generated 64-hex via openssl. Unblocks `/api/internal/sync-post-performance` + `/process-publish-queue` which were returning 401 always |
 | `SUPABASE_MANAGEMENT_TOKEN` | `0UKox3bmGS7jjxKJ` | Copied from local `SUPABASE_ACCESS_TOKEN` (same value, different name convention used in code) |
-| `ADMIN_EMAIL` | `T8e0f6i0mPNWdV7i` | `contact@unite-group.in` — used by `src/lib/email/sendEmail.ts` for founder-Bcc + from-default |
+| `ADMIN_EMAIL` | `T8e0f6i0mPNWdV7i` | `contact@unite-group.in` — used by `src/lib/email/sendEmail.ts` for [[founder]]-Bcc + from-default |
 | `DEFAULT_FROM` | `otKH7RZWIntaTswk` | `Unite-Group <noreply@unite-group.in>` |
 | `GEMINI_API_KEY` (scope) | (patched existing) | Extended target from `preview` to `development + preview` so local dev runs work |
 

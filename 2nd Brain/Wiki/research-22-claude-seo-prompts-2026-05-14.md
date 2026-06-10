@@ -21,7 +21,7 @@ updated: 2026-05-14
 | 4 | Competitor Review Velocity & Mentions | Competitor GBP URLs | Reviews per 30/60/90 days, service & location mentions | 🟢 NEW |
 | 5 | Review Response Strategy Teardown | Competitor reviews | Response speed, tone, apology/resolution patterns | 🟢 NEW |
 | 6 | Star-Rating Distribution Audit | Competitor GBP | 5★/4★/3★ ratios, complaint themes | 🟢 NEW |
-| 7 | GBP Post Audit + 8-Week Plan | Competitor GBP posts 90d | Post frequency, image %, CTA %, 8-week calendar | 🟢 NEW (Synthex can produce posts; planning layer is new) |
+| 7 | GBP Post Audit + 8-Week Plan | Competitor GBP posts 90d | Post frequency, image %, CTA %, 8-week calendar | 🟢 NEW ([[synthex]] can produce posts; planning layer is new) |
 | 8 | GBP Services Section Audit | Competitor services section | Missing services, descriptions, keyword density | 🟢 NEW |
 | 9 | GBP Description Optimisation | Own + competitor descriptions | Rewritten 750-char description | 🟢 NEW |
 | 10 | GBP Photo Audit | Competitor photo grids | Team / job-site / before-after %, upload frequency, gap plan | 🟢 NEW |
@@ -59,7 +59,7 @@ Collapsing the 11 🟢 prompts into **3 new skills** + **1 playbook memory** rat
 - **Covers:** prompts #2, #3, #4, #5, #6, #8, #9, #10 (eight GBP audit prompts → one skill, one report)
 - **Input:** target keyword + own GBP URL + competitor GBP URLs (auto-pulled via `seo-rankings` map-pack lookup)
 - **Output:** consolidated GBP audit MD + PDF — categories, attributes, reviews velocity/response/stars, services, description, photos
-- **Trigger:** "gbp audit", "google business audit", "local audit", any local-business onboarding (CCW, Adee, Duncan Perkins, Bulcs)
+- **Trigger:** "gbp audit", "google business audit", "local audit", any local-business onboarding ([[ccw]], Adee, Duncan Perkins, Bulcs)
 
 ### NEW SKILL — `seo-page-fix`
 - **Path:** `~/.claude/skills/seo-page-fix/SKILL.md`
@@ -73,7 +73,7 @@ Collapsing the 11 🟢 prompts into **3 new skills** + **1 playbook memory** rat
 - **Path:** `~/.claude/skills/seo-gbp-posting/SKILL.md`
 - **Covers:** prompt #7 (the 8-week competitive GBP post calendar) — pulled out of `seo-gbp-audit` because it's a recurring cadence skill, not one-shot
 - **Trigger:** "gbp posting plan", weekly GBP cadence cron
-- **Output:** 8-week calendar JSON consumed by Synthex content scheduler
+- **Output:** 8-week calendar JSON consumed by [[synthex]] content scheduler
 
 ### NEW PLAYBOOK MEMORY — `playbook_local_seo_gsc_review.md`
 - **Path:** `~/.claude/projects/-Users-phill-mac-2nd-Brain/memory/playbook_local_seo_gsc_review.md`
@@ -98,7 +98,7 @@ Collapsing the 11 🟢 prompts into **3 new skills** + **1 playbook memory** rat
 5. **Phase 4: Page fix loop** — `seo-page-fix` per money page, iterated until score ≥ 8/10
 6. **Phase 5: Ongoing cadence** — `seo-gbp-posting` weekly + `seo-watchlist` monthly + `seo-rankings` map-pack monthly
 7. **Phase 6: Fact-check + ship** — `--fact-check` flag, client-ready PDF, WordPress hand-off
-8. **Portfolio applications** — CCW · Adee · Bulcs (US + AU) · Duncan Perkins · RestoreAssist locations · NRPG
+8. **Portfolio applications** — [[ccw]] · Adee · Bulcs (US + AU) · Duncan Perkins · RestoreAssist locations · NRPG
 9. **Cross-refs** — [[seo-public-skill-diff-2026-05-11]] · [[duncan-perkins-playbook-2026-05-14]] · [[ccw]] · [[seo-linkable-assets]]
 
 ---
@@ -106,14 +106,14 @@ Collapsing the 11 🟢 prompts into **3 new skills** + **1 playbook memory** rat
 ## 5. Top-3 highest-leverage prompts
 
 1. **Prompt #2 — GBP Category Audit.** Cheapest, fastest, biggest map-pack lever. Wrong primary category = invisible in local pack. Every portfolio brand and Duncan needs this verified once.
-2. **Prompt #14 — On-Page SEO Audit PDF (per money page).** Closes our biggest stack gap (data-rich, implementation-poor). Becomes the deliverable Synthex sells. One-shot from URL → client-ready fix PDF.
-3. **Prompt #7 — 8-Week GBP Posting Plan.** Recurring revenue / retention asset. Once built, runs forever per client via Synthex scheduler.
+2. **Prompt #14 — On-Page SEO Audit PDF (per money page).** Closes our biggest stack gap (data-rich, implementation-poor). Becomes the deliverable [[synthex]] sells. One-shot from URL → client-ready fix PDF.
+3. **Prompt #7 — 8-Week GBP Posting Plan.** Recurring revenue / retention asset. Once built, runs forever per client via [[synthex]] scheduler.
 
 ---
 
 ## Verdict — single highest-leverage to test THIS WEEK
 
-**Run Prompt #14 (`seo-page-fix` precursor) on CCW's `/carpet-cleaning-melbourne` money page.** Reason: CCW is paying, the page exists today, and Toby is on holiday until 26 May — perfect zero-disruption window to ship a polished fix-PDF that lands on his desk Monday 26th. If it works, it becomes the Synthex flagship deliverable and the template for Duncan Perkins + every Bulcs landing page.
+**Run Prompt #14 (`seo-page-fix` precursor) on [[ccw]]'s `/carpet-cleaning-melbourne` money page.** Reason: [[ccw]] is paying, the page exists today, and Toby is on holiday until 26 May — perfect zero-disruption window to ship a polished fix-PDF that lands on his desk Monday 26th. If it works, it becomes the [[synthex]] flagship deliverable and the template for Duncan Perkins + every Bulcs landing page.
 
 ---
 

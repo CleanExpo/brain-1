@@ -3,6 +3,7 @@ title: "8 Critical Questions To Stop Your AI Agents From Lying To You"
 source: "https://www.youtube.com/watch?v=jMHawg6qpps"
 author:
   - "[[AI Founders]]"
+channel: "AI Founders"
 published: 2026-05-18
 created: 2026-05-19
 description: "💥 Check out Zapier SBA and MCP here: https://bit.ly/4wBFE3sThis video is sponsored by Zapier and may include affiliate links. This means that if you sign up or make a purchase through the links, I"

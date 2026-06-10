@@ -3,7 +3,7 @@ type: wiki
 updated: 2026-05-14
 ---
 
-# CARSI Discovery Audit — 2026-05-14
+# [[carsi]] Discovery Audit — 2026-05-14
 
 Repo: `/Users/phill-mac/pi-seo-workspace/carsi/` (CleanExpo/[[carsi]] LMS).
 Technical Lead: see [[rana-handoff-2026-05-14]]. Working tree has 110 modified files and an in-progress merge state.
@@ -215,7 +215,7 @@ migration_lock.toml
 ### Public misc
 - `public/proof-pack/route.ts` — GET — public proof-pack lookup by share token.
 - `public/proof-pack/pdf/route.ts` — GET — public PDF.
-- `ccw-training/verify/route.ts` — POST — CCW training verification.
+- `ccw-training/verify/route.ts` — POST — [[ccw]] training verification.
 - `contact/route.ts` — POST — no-op (returns ok; nothing wired to email/CRM, see §10 Resend/SMTP).
 - `submit/route.ts` — POST.
 - `chat/route.ts` — POST — Anthropic-backed chat.
@@ -266,7 +266,7 @@ Routes **WITHOUT auth gates** (publicly invokable):
 - `/` (`app/page.tsx`) — homepage.
 - `/about` (`app/(public)/about/page.tsx`).
 - `/calendar` and `/calendar/[id]`.
-- `/ccw-materials`, `/ccw-training` — CCW partner pages.
+- `/ccw-materials`, `/ccw-training` — [[ccw]] partner pages.
 - `/contact`.
 - `/courses` — catalogue.
 - `/courses/[slug]` — course detail.
@@ -477,7 +477,7 @@ Flagged commits: no `wip:`, `checkpoint`, `broken`, or `revert` strings in the h
 
 **Summary**
 
-CARSI is a Next.js 16 + Prisma 7 + Postgres LMS sized at **59 API routes, 101 pages, 11 Prisma models, 7 migrations, 33 Playwright e2e tests, and 0 unit tests**, with Stripe checkout + pdf-lib certificates + WordPress-export seed pipeline + Gemini/Anthropic/OpenAI LLM surfaces wired in. The repo is **currently un-buildable**: an unresolved Git merge conflict in `package.json:35-45` and `package-lock.json` between `HEAD` and `feat/design-md-adoption` breaks `npm run build`; on top of that, 78 `tsc` errors and 1 ESLint error indicate the Prisma generated client at `src/generated/prisma/` is stale relative to the [[iicrc-content-initiative]] + onboarding + leaderboard schema columns added in the three most recent migrations (Apr 16–20). The branch is **12 ahead / 131 behind origin/main** with **110 modified files** uncommitted and **no new commits in 28 days**. Real comment-tagged TODOs are **3** (one TypeScript TODO, two "coming soon" UI labels). **Broken or missing integrations: 7** (Resend/SMTP, Supabase, Linear, Telegram, [[pi-ceo-architecture]] API, UNITE_GROUP_*, IICRC API, [[dr-nrpg]] points — all "not started"; WordPress/WooCommerce pipeline classified "started but broken" via the package.json conflict; live consumer-key + secret committed in `.env.example:1-3` — violates [[feedback-secrets-handling]]).
+[[carsi]] is a Next.js 16 + Prisma 7 + Postgres LMS sized at **59 API routes, 101 pages, 11 Prisma models, 7 migrations, 33 Playwright e2e tests, and 0 unit tests**, with Stripe checkout + pdf-lib certificates + WordPress-export seed pipeline + Gemini/Anthropic/OpenAI LLM surfaces wired in. The repo is **currently un-buildable**: an unresolved Git merge conflict in `package.json:35-45` and `package-lock.json` between `HEAD` and `feat/design-md-adoption` breaks `npm run build`; on top of that, 78 `tsc` errors and 1 ESLint error indicate the Prisma generated client at `src/generated/prisma/` is stale relative to the [[iicrc-content-initiative]] + onboarding + leaderboard schema columns added in the three most recent migrations (Apr 16–20). The branch is **12 ahead / 131 behind origin/main** with **110 modified files** uncommitted and **no new commits in 28 days**. Real comment-tagged TODOs are **3** (one TypeScript TODO, two "coming soon" UI labels). **Broken or missing integrations: 7** (Resend/SMTP, Supabase, Linear, Telegram, [[pi-ceo-architecture]] API, UNITE_GROUP_*, IICRC API, [[dr-nrpg]] points — all "not started"; WordPress/WooCommerce pipeline classified "started but broken" via the package.json conflict; live consumer-key + secret committed in `.env.example:1-3` — violates [[feedback-secrets-handling]]).
 
 ## Cross-refs
 

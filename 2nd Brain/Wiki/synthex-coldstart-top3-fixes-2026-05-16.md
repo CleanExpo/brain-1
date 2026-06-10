@@ -1,7 +1,7 @@
-# Synthex Cold-Start Top-3 Fixes — Phase 1h Proposal
+# [[synthex]] Cold-Start Top-3 Fixes — Phase 1h Proposal
 
 **Date:** 2026-05-16
-**Phase:** 1h (Synthex Finalisation Arc)
+**Phase:** 1h ([[synthex]] Finalisation Arc)
 **Status:** PROPOSAL — Phill approval required before code lands
 **Baseline source:** `synthex-cold-start-baseline-2026-05-16.md` (Phase 1c)
 **Repo touched (READ-ONLY this phase):** `/Users/phill-mac/Synthex`
@@ -33,7 +33,7 @@
 3. That API route (`app/api/workspaces/[parentSlug]/route.ts`) runs `APISecurityChecker.check()` then **two sequential Prisma queries** (`findUnique` on `organization` + `findMany` for children) before returning 401/403 for an unauthenticated visitor
 4. Page receives the null, **then** issues `redirect('/login?next=/unite-group')` → 307
 
-Unauthenticated visitors (which is what cold-start probes are) pay the full DB-roundtrip cost just to be told to log in. A 307 redirect for an auth gate should be < 150 ms — this is taking **~14× that** because we're doing the auth check via a self-HTTP-and-DB chain when we should be doing it at the session layer.
+Unauthenticated visitors (which is what cold-start probes are) pay the full DB-roundtrip cost just to be told to [[log]] in. A 307 redirect for an auth gate should be < 150 ms — this is taking **~14× that** because we're doing the auth check via a self-HTTP-and-DB chain when we should be doing it at the session layer.
 
 ### SURGICAL FIX
 

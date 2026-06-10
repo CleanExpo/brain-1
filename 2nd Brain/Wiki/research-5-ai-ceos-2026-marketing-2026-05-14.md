@@ -22,7 +22,7 @@ The hard data Patel published: AI platforms drive <1% traffic but **9.7% of B2B 
 
 ## Verdict Scoring
 
-### 🟢 GENUINELY shifting — bake into Unite-Group now
+### 🟢 GENUINELY shifting — bake into Unite-Group [[now]]
 
 - **Citation-first content structure** — direct answers up front, clear attribution, machine-readable surfaces. Patel's lead-with-answer pattern is concrete and testable. (JSON-LD/Schema.org remains essential for rich snippets in classic SERPs, but **does not measurably lift AI citation frequency** per the Ahrefs 2026-05 controlled study — see [[research-tangential-2026-05-14]]. The lever is the visible answer block + authority + low pogo-sticking, not the markup.)
 - **AI visibility tracking as a KPI** — measure citation frequency in ChatGPT / Perplexity / Claude / Gemini answers, not just Google rank. New deliverable line for clients.
@@ -55,7 +55,7 @@ The hard data Patel published: AI platforms drive <1% traffic but **9.7% of B2B 
 ## Client Engagement Sequencing
 
 1. **Duncan Perkins** — first to receive the AEO/GEO restructure. Proof-video + landing-page lead-with-answer rewrite. Citation probe baseline this week.
-2. **CCW (post-26-May)** — Toby's first call now includes the AEO pitch; cleaning-industry queries on ChatGPT are an untapped surface.
+2. **[[ccw]] (post-26-May)** — Toby's first call [[now]] includes the AEO pitch; cleaning-industry queries on ChatGPT are an untapped surface.
 3. **Bulcs Holdings** — mortgage broker queries on AI platforms are high-intent, low-competition. Strong fit for citation-first content.
 
 ## Wiki Page Updates Needed

@@ -2,16 +2,16 @@
 type: wiki
 updated: 2026-05-21
 linear: UNI-2046
-project: Synthex
+project: [[synthex]]
 ---
 
-# Synthex Close the Loop Phase 1 Stabilisation
+# [[synthex]] Close the Loop Phase 1 Stabilisation
 
-Synthex Phase 1 now has a concrete implementation path for the [[mandatory-close-the-loop-protocol]].
+[[synthex]] Phase 1 [[now]] has a concrete implementation path for the [[mandatory-close-the-loop-protocol]].
 
 ## Implemented Surface
 
-- Synthex PR: https://github.com/CleanExpo/Synthex/pull/282
+- [[synthex]] PR: https://github.com/CleanExpo/[[synthex]]/pull/282
 - Branch: `feat/uni-2046-semantic-observability`
 - Commit: `2790f28f`
 
@@ -24,7 +24,7 @@ Synthex Phase 1 now has a concrete implementation path for the [[mandatory-close
   - `ai-advisor`
   - `content-profile`
   - `content-score`
-- Added the ingestion and learning-loop pipelines to Synthex pipeline health visibility.
+- Added the ingestion and learning-loop pipelines to [[synthex]] pipeline health visibility.
 - Added focused unit tests for the tool registry and health evaluation.
 
 ## Verification
@@ -37,7 +37,7 @@ Synthex Phase 1 now has a concrete implementation path for the [[mandatory-close
 
 State: Closed
 
-PR #282 is merged to Synthex `main` and local `main` is synced to `origin/main`.
+PR #282 is merged to [[synthex]] `main` and local `main` is synced to `origin/main`.
 
 Final merge commit on main: `50994dd8`
 

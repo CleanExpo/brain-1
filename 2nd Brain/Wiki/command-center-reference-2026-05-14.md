@@ -49,7 +49,7 @@ Visual reference for the Unite-Group CEO Command Center redesign. Pure visual re
 - Accessibility colour palette: https://www.bloomberg.com/company/stories/designing-the-terminal-for-color-accessibility/
 - HN deep thread (operator perspective): https://news.ycombinator.com/item?id=19153875
 - VS Code "Berg" theme port: https://github.com/jx22/berg
-- Visual primitives: amber-on-black + cyan-on-black heritage palette; Matthew Carter-commissioned proprietary monospace with finance-specific glyphs (1/64 fraction marks, basis-point sigils); 4-panel grid heritage now tabbed; the four-letter command bar (`EQS<GO>`, `TOP<GO>`) is the navigation — UI is text-first, mouse-second. Sub-second click-to-data latency is the design KPI.
+- Visual primitives: amber-on-black + cyan-on-black heritage palette; Matthew Carter-commissioned proprietary monospace with finance-specific glyphs (1/64 fraction marks, basis-point sigils); 4-panel grid heritage [[now]] tabbed; the four-letter command bar (`EQS<GO>`, `TOP<GO>`) is the navigation — UI is text-first, mouse-second. Sub-second click-to-data latency is the design KPI.
 - Unite-Group remix: command-palette FIRST (Cmd-K) — keyboard always faster than mouse; monospace tabular numerals everywhere a number lives; tile colour is information, never decoration.
 
 ### 2.2 Refinitiv Eikon / LSEG Workspace
@@ -71,7 +71,7 @@ Visual reference for the Unite-Group CEO Command Center redesign. Pure visual re
 ### 3.1 Datadog (dark-mode dashboards)
 - Dark-mode launch: https://www.datadoghq.com/blog/introducing-datadog-darkmode/
 - Navigation redesign: https://www.datadoghq.com/blog/datadog-navigation-redesign/
-- Visual primitives: high-contrast left rail, hue-encoded service tiles, dense small-multiples on the same time axis, "live tail" log ticker pinned to the bottom of every screen. Failure mode: default rainbow service-colour palette = visual noise.
+- Visual primitives: high-contrast left rail, hue-encoded service tiles, dense small-multiples on the same time axis, "live tail" [[log]] ticker pinned to the bottom of every screen. Failure mode: default rainbow service-colour palette = visual noise.
 - Unite-Group remix: ADOPT the time-axis-aligned small-multiples + the bottom live ticker. REJECT the rainbow palette — single accent only.
 
 ### 3.2 Splunk Enterprise Security 8 — SOC Operations
@@ -98,7 +98,7 @@ Visual reference for the Unite-Group CEO Command Center redesign. Pure visual re
 ### 3.5 Grafana custom dashboards + Astro UXDS theme
 - Astro UXDS Grafana theme plugin: https://github.com/RocketCommunicationsInc/grafana-theme
 - Astro Grafana plugin (marketplace): https://grafana.com/grafana/plugins/rocketcom-astrotheme-panel/
-- Visual primitives: composable panel grid with per-panel time-range overrides, alert annotations rendered as vertical "now / event" lines across every time series simultaneously, threshold bands shaded behind line charts.
+- Visual primitives: composable panel grid with per-panel time-range overrides, alert annotations rendered as vertical "[[now]] / event" lines across every time series simultaneously, threshold bands shaded behind line charts.
 - Unite-Group remix: "annotation lines" across the top-level KPI strip — a stripe drops vertically through every chart at the moment of a board decision, deploy, or incident.
 
 ---
@@ -120,7 +120,7 @@ Visual reference for the Unite-Group CEO Command Center redesign. Pure visual re
 - Unite-Group remix: every Business tile carries an encircled health score + trend arrow. Roll-up: Empire health = weighted business healths. Drill: click the score → which measure caused the move.
 
 ### 4.3 Linear (modern ops-ish CRM aesthetic)
-- Redesign retrospective: https://linear.app/now/how-we-redesigned-the-linear-ui
+- Redesign retrospective: https://linear.app/[[now]]/how-we-redesigned-the-linear-ui
 - Linear-style design analysis: https://blog.logrocket.com/ux-design/linear-design/
 - Theme system: https://linear.app/changelog/2020-12-04-themes
 - Visual primitives: near-black background, Inter sans, three-variable theme (base / accent / contrast) generated in LCH; status-pill + assignee-avatar + cycle-bar as the canonical row primitive; `Cmd-K` everywhere; micro-motion only — never decorative animation. Information density via tight 14-15px text and 1-line rows.
@@ -221,8 +221,8 @@ Visual reference for the Unite-Group CEO Command Center redesign. Pure visual re
 ### 6.5 Astro UXDS (US Space Force / Rocket Communications)
 - Astro UXDS home: https://www.astrouxds.com/
 - GitHub: https://github.com/RocketCommunicationsInc/astro
-- Visual primitives: explicit component library for mission ops — Status Symbol, Classification Markings, Mission Clock, Timeline, Global Status Bar, Application State, Log, Notification Banner. MIL-STD 1472H compliant. This is the closest open design system to a "real" command center for an autonomous agency.
-- Unite-Group remix: borrow the COMPONENT VOCABULARY directly — every CEO surface ships a Mission Clock (UTC + AEST), Global Status Bar, Log tail, Notification Banner. Don't copy the visual style (too military-grey) — borrow the taxonomy.
+- Visual primitives: explicit component library for mission ops — Status Symbol, Classification Markings, Mission Clock, Timeline, Global Status Bar, Application State, [[log]], Notification Banner. MIL-STD 1472H compliant. This is the closest open design system to a "real" command center for an autonomous agency.
+- Unite-Group remix: borrow the COMPONENT VOCABULARY directly — every CEO surface ships a Mission Clock (UTC + AEST), Global Status Bar, [[log]] tail, Notification Banner. Don't copy the visual style (too military-grey) — borrow the taxonomy.
 
 ---
 
@@ -230,7 +230,7 @@ Visual reference for the Unite-Group CEO Command Center redesign. Pure visual re
 
 1. **Single accent, near-black base.** Vercel + Linear + The Expanse all agree. Gun Metal #1a1a1a + Candy Red #dc143c is already on-brand. Reject the Datadog rainbow tile default.
 
-2. **KPI strip at the top, log ticker at the bottom — always.** Splunk SOC + Datadog + Bloomberg all converge here. Five fixed slots: Pipeline / Cash / Bots-Up / Empire-Health / Burn. Bottom ticker streams every cron heartbeat + Board decision.
+2. **KPI strip at the top, [[log]] ticker at the bottom — always.** Splunk SOC + Datadog + Bloomberg all converge here. Five fixed slots: Pipeline / Cash / Bots-Up / Empire-Health / Burn. Bottom ticker streams every cron heartbeat + Board decision.
 
 3. **Encircled health score + trend arrow as the canonical "business tile".** Gainsight's primitive. Pair RYG colour with shape redundancy (circle / triangle / diamond) for accessibility.
 
@@ -279,7 +279,7 @@ Visual reference for the Unite-Group CEO Command Center redesign. Pure visual re
 - **John Underkoffler / Oblong** — https://www.ted.com/speakers/john_underkoffler — data-as-physical-object metaphor.
 - **Rocket Communications / Astro UXDS** — https://www.astrouxds.com/ — the only open mission-control design system for autonomous space ops; component taxonomy to mirror.
 - **Bloomberg LP Design** — https://www.bloomberg.com/company/stories/how-bloomberg-terminal-ux-designers-conceal-complexity/ — the world's most-used dense-data professional UI; keyboard-first benchmark.
-- **Linear design team (Karri Saarinen)** — https://linear.app/now/how-we-redesigned-the-linear-ui — modern dark-mode + LCH theme generation.
+- **Linear design team (Karri Saarinen)** — https://linear.app/[[now]]/how-we-redesigned-the-linear-ui — modern dark-mode + LCH theme generation.
 - **Vercel / Geist (Rauno Freiberg, Evil Rabbit)** — https://vercel.com/geist — pure black baseline + skeleton-not-spinner rule.
 
 **Real C2 / mission-control with public images**

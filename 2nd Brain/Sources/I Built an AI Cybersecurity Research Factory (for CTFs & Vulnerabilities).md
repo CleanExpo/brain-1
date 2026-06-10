@@ -3,6 +3,7 @@ title: "I Built an AI Cybersecurity Research Factory (for CTFs & Vulnerabilities
 source: "https://www.youtube.com/watch?v=j7GpjcyJYtU"
 author:
   - "[[John Hammond]]"
+channel: "John Hammond"
 published: 2026-05-18
 created: 2026-05-19
 description: "https://jh.live/wiz-secures-ai || Secure every layer of AI applications, and move at the speed of AI with Wiz! https://jh.live/wiz-secures-aiLearn Cybersecurity and more with Just Hacking Training:"

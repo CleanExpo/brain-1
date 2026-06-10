@@ -18,7 +18,7 @@ Adversarial SAST pass on 4 routes merged to `unite-group.in` today. All paths un
 **🟠 P1:**
 
 - **L156–195 — Activation race on concurrent first payments.** `isFirstPayment` check + status update are separate ops. Parallel `checkout.session.completed` + `payment_intent.succeeded` both observe `onboarding` and both enqueue. **Fix:** conditional update `.update({status:'active'}).eq('stripe_customer_id', id).eq('status','onboarding').select()` — enqueue only if 1 row returned.
-- **L103 — Error detail leak via `detail: err.message`.** Stripe SDK errors can include keys, emails, schema. Drop `detail`; log server-side only.
+- **L103 — Error detail leak via `detail: err.message`.** Stripe SDK errors can include keys, emails, schema. Drop `detail`; [[log]] server-side only.
 - **L34 — `'2026-04-22.dahlia' as any`** defeats SDK type guard. Drop the cast.
 
 **🟡 P2:**
@@ -49,7 +49,7 @@ Adversarial SAST pass on 4 routes merged to `unite-group.in` today. All paths un
 
 **🟠 P1:**
 
-- **L104 — `detail` leaks Supabase errors** (schema, constraint names, RLS hints). Return generic `{ error: 'unexpected' }`; log server-side.
+- **L104 — `detail` leaks Supabase errors** (schema, constraint names, RLS hints). Return generic `{ error: 'unexpected' }`; [[log]] server-side.
 - **L94 — `magic_link_url` returned in JSON.** Logged responses → live tokens in Vercel logs. Return `id + expires_at` only; callers reconstruct.
 - **L93 — fallback to hardcoded `'https://unite-group.in'`** mints production links from preview deploys → tokens never resolve. Fail closed: throw if `NEXT_PUBLIC_APP_URL` missing.
 
@@ -90,7 +90,7 @@ Adversarial SAST pass on 4 routes merged to `unite-group.in` today. All paths un
 
 - **L78–84 — `changes_requested_body` unbounded length.** Storage XSS risk if rendered as HTML in admin portal. Cap 10KB; document text-only rendering.
 - **L129 — `detail` leakage** as other routes.
-- **L46/L73 — length bounds 32–128** vs minted 64-char tokens — fine now, future rotation could silently break. Tie to a single constant.
+- **L46/L73 — length bounds 32–128** vs minted 64-char tokens — fine [[now]], future rotation could silently break. Tie to a single constant.
 
 **🟢 GOOD:**
 
@@ -128,7 +128,7 @@ Adversarial SAST pass on 4 routes merged to `unite-group.in` today. All paths un
 ## Cross-cutting findings
 
 1. **No rate limiting anywhere.** Webhook routes partially HMAC-protected; approval routes wide open. Single shared `src/lib/ratelimit.ts` (Upstash) called from every public route.
-2. **Error leakage via `detail: err.message`** in 4/4 routes. Standardise a `safeError()` helper — log full error, return `{ error, request_id }`.
+2. **Error leakage via `detail: err.message`** in 4/4 routes. Standardise a `safeError()` helper — [[log]] full error, return `{ error, request_id }`.
 3. **`@ts-nocheck` on all 4 files.** Disables compile-time guarantees. Drop on each; fix the type errors. ~30 min cost; catches regressions on every PR.
 4. **Idempotency inconsistent.** Stripe attempts it (with TOCTOU bug); GitHub omits it. Standardise via UNIQUE-constraint-driven dedupe.
 5. **Service role bearer is the highest-blast-radius surface.** Add bearer-rotation runbook + timing-safe compare.

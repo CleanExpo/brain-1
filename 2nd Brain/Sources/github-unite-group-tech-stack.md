@@ -3,7 +3,7 @@ title: "unite-group Tech Stack"
 source: "https://github.com/CleanExpo/unite-group"
 repo: "CleanExpo/unite-group"
 file_type: "tech-stack"
-captured: "2026-05-21"
+captured: "2026-06-10"
 tags:
   - clippings
   - github
@@ -24,7 +24,7 @@ tags:
     "npm": ">=10.9.0"
   },
   "dependencies": {
-    "@hookform/resolvers": "^5.0.1",
+    "@hookform/resolvers": "^5.4.0",
     "@octokit/graphql": "^9.0.3",
     "@octokit/rest": "^22.0.1",
     "@radix-ui/react-accordion": "^1.2.11",
@@ -48,13 +48,14 @@ tags:
     "@radix-ui/react-select": "^2.2.5",
     "@radix-ui/react-separator": "^1.1.7",
     "@radix-ui/react-slider": "^1.3.5",
-    "@radix-ui/react-slot": "^1.2.3",
+    "@radix-ui/react-slot": "^1.2.4",
     "@radix-ui/react-switch": "^1.2.5",
     "@radix-ui/react-tabs": "^1.1.12",
     "@radix-ui/react-toast": "^1.2.14",
     "@radix-ui/react-toggle": "^1.1.10",
     "@radix-ui/react-toggle-group": "^1.1.10",
     "@radix-ui/react-tooltip": "^1.2.7",
+    "@sentry/nextjs": "^10.55.0",
     "@supabase/ssr": "^0.6.1",
     "@supabase/supabase-js": "^2.49.8",
     "@swc/helpers": "^0.5.21",
@@ -83,15 +84,14 @@ tags:
     "jszip": "^3.10.1",
     "mdast-util-to-string": "^4.0.0",
     "nanoid": "^5.1.11",
-    "next": "^15.5.15",
-    "next-intl": "^4.9.1",
+    "next": "^16.2.6",
+    "next-intl": "^4.13.0",
     "next-themes": "^0.4.6",
     "nodemailer": "^8.0.5",
     "qrcode.react": "^4.2.0",
-    "react": "18.2.0",
+    "react": "^19.2.6",
     "react-day-picker": "^9.7.0",
-    "react-dom": "18.2.0",
-    "react-hook-form": "^7.56.4",
+    "react-dom": "^19.2.6",
+    "react-hook-form": "^7.76.1",
     "react-resizable-panels": "^3.0.2",
-    "reading-time": "^1.5.0",
 ```

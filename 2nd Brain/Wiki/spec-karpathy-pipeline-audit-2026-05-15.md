@@ -15,8 +15,8 @@ Phill already runs ~85% of the Karpathy-style pipeline. **L2 + L3 + L4 are SHIPP
 |---|---|---|---|
 | **L1 — Data Collection** | VPS scraper auto-pulls YouTube + X + LinkedIn on a schedule into raw storage | **NONE.** `ls ~/.hermes/scripts/` returns 9 scripts (linear, margot-weekly, notebooklm, seo-brief, toby-watch, health-check, 1password sync, lint, skills-lint) — zero scrape patterns. `grep -i "scrape\|youtube\|twitter\|linkedin\|x\.com" ~/.hermes/cron/jobs.json` → 0 hits. Sources land via manual Obsidian Clippings + ad-hoc paste. | **GAP** |
 | **L2 — Raw Storage** | NAS raw folder, untouched | `/Users/phill-mac/2nd Brain/2nd Brain/Sources/` exists with 15 active items + `Sources/Completed/` archive holding **247 ingested files**. Convention enforced by `2nd Brain/CLAUDE.md` L43: "`Sources/` files are immutable — never edit them, only ingest from them." | **HAVE** |
-| **L3 — Local AI Processing** | Local model organises raw → wiki pages | `2nd Brain/CLAUDE.md` defines **3 named ops**: INGEST (read → edit pages → log), QUERY (Margot pre-research), LINT (weekly cron, Sat). Backed by `wiki-ingest` skill + `sync_wiki_to_supabase.py` (137 wiki_pages synced to Supabase `lksfwktwtmyznckodsau` this morning per log.md 2026-05-15). | **HAVE** |
-| **L4 — Frontier Triage** | Daily Opus executive summary | **3 cron jobs already firing:** `e27b7d7b60f7` Pi-CEO Daily Briefing 6am AEST (74 runs, last_status=ok) reads ZTE + portfolio health + wiki log tail + urgent Linear; `e06a95deac75` NotebookLM Video 7am AEST (22 runs, last_status=ok); `087896dda594` Margot Week-in-Review Friday 4pm (5 runs). Plus `ceo-board` skill for ad-hoc strategic triage. | **HAVE** |
+| **L3 — Local AI Processing** | Local model organises raw → wiki pages | `2nd Brain/CLAUDE.md` defines **3 named ops**: INGEST (read → edit pages → [[log]]), QUERY (Margot pre-research), LINT (weekly cron, Sat). Backed by `wiki-ingest` skill + `sync_wiki_to_supabase.py` (137 wiki_pages synced to Supabase `lksfwktwtmyznckodsau` this morning per [[log]].md 2026-05-15). | **HAVE** |
+| **L4 — Frontier Triage** | Daily Opus executive summary | **3 cron jobs already firing:** `e27b7d7b60f7` Pi-CEO Daily Briefing 6am AEST (74 runs, last_status=ok) reads ZTE + portfolio health + wiki [[log]] tail + urgent Linear; `e06a95deac75` NotebookLM Video 7am AEST (22 runs, last_status=ok); `087896dda594` Margot Week-in-Review Friday 4pm (5 runs). Plus `ceo-board` skill for ad-hoc strategic triage. | **HAVE** |
 
 ## 3. Gap register
 
@@ -57,7 +57,7 @@ That's it. The audit surfaces **one real build** and **one zero-code schema lock
 **Verification gate before promote:**
 1. 50 shadow runs complete.
 2. 5 hand-picked items show URL → transcript → frontmatter parity.
-3. Log file shows zero unhandled exceptions across the 50.
+3. [[log]] file shows zero unhandled exceptions across the 50.
 4. `~/.hermes/state/sources_scrape_state.json` consistent across runs.
 5. Phill greenlight in Telegram.
 
@@ -111,5 +111,5 @@ Backfill optional — manual clippings can catch up over time. Auto-scrape Wave 
 - `[[reference-composio-connections]]` — Twitter slug already connected.
 - `[[project-hermes-mcp-state]]` — Hermes cron substrate.
 - `[[incident-botfather-rate-limit-2026-05-14]]` — no BotFather mints until 14:00 AEST today.
-- `[[ccw-holiday-window]]` — no CCW-facing changes during Toby holiday; demo Mon 18 May.
+- `[[ccw-holiday-window]]` — no [[ccw]]-facing changes during Toby holiday; demo Mon 18 May.
 - `[[research-agentic-os-critique-2026-05-14]]` — adjacent: Mobbin's MCP critique covers a different surface, not Sources.

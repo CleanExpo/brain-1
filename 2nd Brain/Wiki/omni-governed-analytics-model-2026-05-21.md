@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Capture the useful parts of the Omni and Google model research packet for Unite-Group Nexus, Synthex, and future portfolio intelligence work.
+Capture the useful parts of the Omni and Google model research packet for Unite-Group Nexus, [[synthex]], and future portfolio intelligence work.
 
 This is not a decision to buy or migrate to Omni, AlloyDB Omni, Gemini Omni, or any new Google product. It is an architecture reference: use governed semantic models, permission-aware AI, traceable analysis, and model-backed creative generation instead of loose dashboard prompts over raw tables.
 
@@ -29,9 +29,9 @@ For Unite-Group Nexus this maps directly to the Palantir-style ontology mandate:
 - Every answer should carry source links, confidence, permission context, and next-action state.
 - Repeated ad hoc calculations that prove useful should be promoted into shared model/service logic.
 
-## Synthex Application Implications
+## [[synthex]] Application Implications
 
-Synthex should continue to keep domain policy in service modules and routes thin. The Omni packet reinforces the need for:
+[[synthex]] should continue to keep domain policy in service modules and routes thin. The Omni packet reinforces the need for:
 
 - A shared campaign ontology before advanced dashboard AI.
 - Saved metric definitions for leads, approvals, spend readiness, content throughput, asset licensing, and outcome learning.
@@ -46,7 +46,7 @@ The command center should behave more like an intelligence workspace than a pile
 - Board members and operators ask questions in plain language.
 - The system answers against governed objects, not scattered notes.
 - Useful workbook-style explorations can become reusable dashboards or service checks.
-- Source packets from Obsidian, Plaud, Linear, GitHub, Supabase, and Synthex should reconcile into one evidence graph.
+- Source packets from Obsidian, Plaud, Linear, GitHub, Supabase, and [[synthex]] should reconcile into one evidence graph.
 - Health Loop and Close the Loop outputs should be visible as current state, blockers, confidence, owner, and next action.
 
 ## Creative / Gen Media Lesson
@@ -59,17 +59,17 @@ Gemini Omni is useful as a reference for what high-end multimodal generation is 
 - Text and on-screen action staying synchronized.
 - Safety review, watermarking, and content credentials as first-class release signals.
 
-For Synthex, this strengthens the Gen Media direction already captured in [[synthex-command-center-gen-media-build-2026-05-19]]: build an approval-gated campaign studio that can move from voice idea to storyboard, assets, captions, overlays, audio, and publishing package, without treating generation as a one-shot prompt.
+For [[synthex]], this strengthens the Gen Media direction already captured in [[synthex-command-center-gen-media-build-2026-05-19]]: build an approval-gated campaign studio that can move from voice idea to storyboard, assets, captions, overlays, audio, and publishing package, without treating generation as a one-shot prompt.
 
 ## Vertical App Lesson
 
 The Omni 2 competition example is useful because it shows a narrow Gemini-powered vertical app, not a generic chatbot. The transferable structure is: collect domain documents, retrieve the right evidence, generate a personalized report, detect gaps, recommend interventions, and keep the output usable for non-technical operators.
 
-For Unite-Group businesses, this pattern should be reused for client onboarding, contractor onboarding, campaign diagnosis, restoration claim support, and board reporting. Each product should have its own domain objects and evidence model; Synthex can then provide the automation layer across them.
+For Unite-Group businesses, this pattern should be reused for client onboarding, contractor onboarding, campaign diagnosis, restoration claim support, and board reporting. Each product should have its own domain objects and evidence model; [[synthex]] can then provide the automation layer across them.
 
 ## Data Substrate Note
 
-AlloyDB Omni is a portable PostgreSQL-compatible reference point. It may matter later if Unite-Group needs a local or edge analytics substrate with Postgres compatibility and vector search. It is not a near-term migration target while Synthex is already on Supabase/Postgres.
+AlloyDB Omni is a portable PostgreSQL-compatible reference point. It may matter later if Unite-Group needs a local or edge analytics substrate with Postgres compatibility and vector search. It is not a near-term migration target while [[synthex]] is already on Supabase/Postgres.
 
 Near-term rule: improve the existing Supabase/Postgres ontology and service layer first. Consider AlloyDB Omni only if there is a documented requirement for portable self-hosted database performance, local edge execution, or Google Cloud-specific analytics.
 

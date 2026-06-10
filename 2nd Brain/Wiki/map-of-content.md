@@ -5,7 +5,7 @@ updated: 2026-05-11
 
 # Map of Content — The Empire's Narrative Arc
 
-Thesis-shaped index. Reads top-to-bottom as the story of why Unite-Group exists, how it executes, and what's firing right now. For the alphabetical catalog see [[index]]; for append-only history see [[log]].
+Thesis-shaped index. Reads top-to-bottom as the story of why Unite-Group exists, how it executes, and what's firing right [[now]]. For the alphabetical catalog see [[index]]; for append-only history see [[log]].
 
 ## Why we exist
 
@@ -48,14 +48,14 @@ Quality gates sit above the execution layer:
 
 [[voice-klark-brown]] is the contractor-first, anti-managed-repair construct that powers [[restore-assist]] and [[dr-nrpg]] copy. [[restoration-industry-context]] is the ANZ managed-repair ecosystem map — the problem the restoration cluster solves. [[loss-adjusters]] is the demand side; [[iicrc-content-initiative]] is the E.E.A.T. content programme that captures search demand.
 
-## What's firing now
+## What's firing [[now]]
 
 [[now]] — today's active epics, PRs, Margot research jobs, holiday windows, production status. Updated frequently.
 
 Active workstreams to know about:
 
 - [[floor-plan-workstream]] — RA-2947 epic + RA-2970 LiDAR + GPS-stitch sub-epic
-- [[iicrc-content-initiative]] — IICRC + CARSI binding, E.E.A.T. 100% in AU restoration
+- [[iicrc-content-initiative]] — IICRC + [[carsi]] binding, E.E.A.T. 100% in AU restoration
 
 ## What's queued next
 
@@ -66,8 +66,8 @@ Active workstreams to know about:
 
 ## Intelligence
 
-- [[swot-restoration-cluster-2026]] — DR, NRPG, RestoreAssist, CARSI
-- [[swot-saas-cluster-2026]] — Synthex, Unite-Group Nexus, CCW
+- [[swot-restoration-cluster-2026]] — DR, NRPG, RestoreAssist, [[carsi]]
+- [[swot-saas-cluster-2026]] — [[synthex]], Unite-Group Nexus, [[ccw]]
 - [[swot-infrastructure-2026]] — Pi-Dev-Ops, NodeJS-Starter, ATO integration
 - [[autonomous-operations-2026]] — state of autonomous AI ops, competitive landscape
 - [[creator-radar]] — who Phill watches, mapped to each business

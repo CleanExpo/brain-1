@@ -20,17 +20,17 @@ Senior PM ranked install order across the 43-repo browser-use sweep. Consumes [[
 | Wave | Repo | What it unlocks | Effort | $-value capture | Risk | Sequencing dep |
 |---|---|---|---|---|---|---|
 | 1 | `browser-harness` (pre-locked) | Stealth CDP drive for RA restricted portals | 5 d PILOT-ONE | $4-7k/mo (research §4 #4) | MED — SaaS funnel knife per [[board-deliberation-browser-harness-2026-05-14]] §Knife 4 | None — Pilot is approved |
-| 1 | `vibetest-use` (MCP) | Multi-agent pre-merge QA on CCW + CARSI + Nexus PRs | 30 min install + 6 h portfolio wiring | $6-10k/mo swarm hours (research §4 #1) | LOW — MCP swap-out is one config line | Existing Gemini key in [[reference-1password-index]] |
+| 1 | `vibetest-use` (MCP) | Multi-agent pre-merge QA on [[ccw]] + [[carsi]] + Nexus PRs | 30 min install + 6 h portfolio wiring | $6-10k/mo swarm hours (research §4 #1) | LOW — MCP swap-out is one config line | Existing Gemini key in [[reference-1password-index]] |
 | 1 | `bubus` (pilot — wiring.py only) | Replayable WAL event causality for swarm | 1 d single-module refactor | Indirect — enables L3+ autonomy per [[autonomy-gap-audit-2026-05-14]] | LOW (pilot scope); MED (full swarm later) | Pydantic already in stack; verify Python 3.12+ on Pi-CEO host |
 | 1 | `bux/install.sh` (READ-ONLY) | 2FA-live-view UX pattern for [[agency-bot-design-2026-05-14]] Phase 2 | 90 min read | 1-2 d build time saved (research §4 #5) | NIL — no install | None |
-| 2 | `video-use` (Synthex pilot) | Transcript-driven edit loop, no per-cut human review | 2 d install + 1 d workflow | ~4 h/wk Synthex = $1-1.5k/mo (research §4 #3) | LOW — symlinked skill, ElevenLabs already in [[hermes-agent]]:65 | Autonomy-gap #1-3 closed first |
-| 2 | `video-use` (RA pilot) | IICRC case-study cuts from field video | 1 d wiring | ~6 h/mo RA docs | LOW | Synthex pilot proves loop |
+| 2 | `video-use` ([[synthex]] pilot) | Transcript-driven edit loop, no per-cut human review | 2 d install + 1 d workflow | ~4 h/wk [[synthex]] = $1-1.5k/mo (research §4 #3) | LOW — symlinked skill, ElevenLabs already in [[hermes-agent]]:65 | Autonomy-gap #1-3 closed first |
+| 2 | `video-use` (RA pilot) | IICRC case-study cuts from field video | 1 d wiring | ~6 h/mo RA docs | LOW | [[synthex]] pilot proves loop |
 | 2 | `bubus` (full swarm) | All 318 modules → bubus event flow | 5 d refactor + tests | Audit-loggable autonomy | MED — touches 20+ modules; rollback is real diff | Wiring.py pilot ships clean |
 | 2 | `stress-tests` (fixtures) | Local-host edge-case bench for harness PILOT | 2 h clone + host | $0 — derisks PILOT scaling | NIL | browser-harness PILOT live |
 | 2 | `agent-studio` iframe (READ-ONLY) | Live-view component for Pilot bot UI | 60 min read | Saves 1 d invent-from-scratch | NIL | [[agency-bot-design-2026-05-14]] Phase 2 starts |
 | 3 | `webagents.md` (portfolio adoption) | Each brand publishes `/.well-known/webagents.md` | 6 d (6 brands × 1 d) | Long-tail AI-discoverability moat | LOW — pure publish | Spec must hit Q3 2026 traction signal |
-| 3 | `workflow-use` (re-evaluate) | Deterministic RPA replay for Cin7 / Xero | 2 h read + 1 d pilot IF v1.0 | $1-2k/mo CCW + Duncan | HIGH today — vendor admits "not production" (research §2.4) | Wait for v1.0 tag |
-| 3 | `browser-harness-js` | TS-native browser drive (Synthex / Nexus) | 2 d install + pilot | Conditional | LOW | Only if a TS-native ticket actually appears |
+| 3 | `workflow-use` (re-evaluate) | Deterministic RPA replay for Cin7 / Xero | 2 h read + 1 d pilot IF v1.0 | $1-2k/mo [[ccw]] + Duncan | HIGH today — vendor admits "not production" (research §2.4) | Wait for v1.0 tag |
+| 3 | `browser-harness-js` | TS-native browser drive ([[synthex]] / Nexus) | 2 d install + pilot | Conditional | LOW | Only if a TS-native ticket actually appears |
 
 Wave 1 = 3 install actions + 1 read · Wave 2 = 5 items · Wave 3 = 3 conditional items · Total = 12 rows (cap respected).
 
@@ -84,7 +84,7 @@ Honourable mention: `template-library` carries a Slack template — per [[feedba
 | Wave-1 repo | Audit gap moved | Delta |
 |---|---|---|
 | `browser-harness` PILOT | Gap #6 (browser-attached autonomy lane) | OPEN → IN-FLIGHT |
-| `vibetest-use` | Gap #4 (PM-Senior-Scoper verified PR gate) | OPEN → CLOSED on CCW + CARSI + Nexus |
+| `vibetest-use` | Gap #4 (PM-Senior-Scoper verified PR gate) | OPEN → CLOSED on [[ccw]] + [[carsi]] + Nexus |
 | `bubus` pilot | Gap #5 (observable event flow for L3+ autonomy) | OPEN → PROOF-OF-CONCEPT |
 | `bux/install.sh` read | Gap #2 (Pilot 2FA UX) | OPEN → PATTERN LIFTED |
 
@@ -108,11 +108,11 @@ Format matching [[research-browser-harness-pm-synthesis-2026-05-14]] — binary 
 - **NO** — Defer all bubus work to Q3 2026; live with ad-hoc event plumbing.
 - **LOCKED: YES (pilot scope only).** 1-day risk, enables L3+ autonomy maturity, doesn't touch portfolio repos.
 
-### Fork 3 — Pilot `video-use` on Synthex or RestoreAssist first (Wave 2)?
+### Fork 3 — Pilot `video-use` on [[synthex]] or RestoreAssist first (Wave 2)?
 
-- **SYNTHEX-FIRST** — Volume play (5+ edits/wk) tests the self-eval loop fast.
+- **[[synthex]]-FIRST** — Volume play (5+ edits/wk) tests the self-eval loop fast.
 - **RA-FIRST** — Strategic play — IICRC case studies as ATIA content moat.
-- **LOCKED: SYNTHEX-FIRST.** Per [[master-plan-2b-by-2028-v3]] Synthex distribution is the wedge, RA is the moat — test on the wedge, ship on the moat.
+- **LOCKED: [[synthex]]-FIRST.** Per [[master-plan-2b-by-2028-v3]] [[synthex]] distribution is the wedge, RA is the moat — test on the wedge, ship on the moat.
 
 ### Fork 4 — Read `bux/install.sh` and lift its 2FA-live-view pattern into [[agency-bot-design-2026-05-14]] Phase 2?
 

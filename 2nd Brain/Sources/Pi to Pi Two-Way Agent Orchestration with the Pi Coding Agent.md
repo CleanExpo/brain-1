@@ -3,6 +3,7 @@ title: "Pi to Pi: Two-Way Agent Orchestration with the Pi Coding Agent"
 source: "https://www.youtube.com/watch?v=PIdETjcXNIk"
 author:
   - "[[IndyDevDan]]"
+channel: "IndyDevDan"
 published: 2026-05-18
 created: 2026-05-19
 description: "Subagents are the LOCAL MAXIMUM of multi-agent orchestration and most engineers are still stuck there. What's better?Agents that work together. Specifically, two pi coding agents that can coordinate"

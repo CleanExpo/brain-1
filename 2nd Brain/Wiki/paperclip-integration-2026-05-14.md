@@ -19,7 +19,7 @@ Any board deliberation that hinges on Paperclip's specific behaviour (rate limit
 
 ---
 
-## 1. What Paperclip IS (in 1 page, founder voice)
+## 1. What Paperclip IS (in 1 page, [[founder]] voice)
 
 Per Paperclip Docs landing copy (line 13): "Paperclip is a **control plane for AI-run companies**. Hire agents, delegate tasks, approve the risky ones, and watch the work happen."
 
@@ -36,10 +36,10 @@ In our language: it is **an orchestration + governance layer that sits on top of
 | **Execution Policy** | Power-user rule layer governing what agents may do autonomously vs. what must escalate (line 51) |
 | **Skill** | A reusable capability that can be installed and versioned (line 91, 1 page reference) — Anthropic-Agent-Skills-style mechanic, scope + install pipeline mentioned |
 | **Plugin** | Third-party extension via a published Plugin SDK (line 113) — so Paperclip is positioned as platform, not closed product |
-| **Activity log + Dashboard** | Day-to-day operational surface (line 27) |
+| **Activity [[log]] + Dashboard** | Day-to-day operational surface (line 27) |
 | **Routine** | Recurring scheduled work (line 43 — "Projects, goals, routines, and execution workspaces") |
 
-**Sweet spot:** an operator who wants a turnkey **dashboard + approval queue + budget cap + activity log + multi-agent org chart**, sitting on top of model-agnostic adapters, without writing any of it. Deployment options span laptop, Docker, server, with secrets + Tailscale support (line 117) — so it can run locally or self-hosted. Skills + plugins suggest extensibility ceiling is reasonably high.
+**Sweet spot:** an operator who wants a turnkey **dashboard + approval queue + budget cap + activity [[log]] + multi-agent org chart**, sitting on top of model-agnostic adapters, without writing any of it. Deployment options span laptop, Docker, server, with secrets + Tailscale support (line 117) — so it can run locally or self-hosted. Skills + plugins suggest extensibility ceiling is reasonably high.
 
 **Blind spots (inferred — needs verification):**
 - No surfaced doc on **prompt-cache discipline** — our Margot daily-briefing routine busts cache on every model swap (per [[pi-ceo-architecture]] §"Context Management") and Paperclip's adapter layer would need to preserve cache headers per provider.
@@ -165,7 +165,7 @@ The one place Paperclip *could* contribute: the **approval queue + execution pol
 
 ### 3.4 UI/UX (design assets, component libraries, brand pattern systems)
 
-**Current:** Synthex packages/brand-config + Remotion + brand-guardian + Margot pairing.
+**Current:** [[synthex]] packages/brand-config + Remotion + brand-guardian + Margot pairing.
 
 **Does Paperclip help?** **No.** Nothing in the docs index surfaces a design or generative-image primitive. Adapters could wrap an image-gen API but we have Margot image_generate already. This lane is closed.
 
@@ -173,7 +173,7 @@ The one place Paperclip *could* contribute: the **approval queue + execution pol
 
 ### 3.5 SEO / AEO / GEO
 
-**Current:** Marketing Brain ([[marketing-brain-system]]) — Obsidian + Claude Code SEO skill + DataForSEO + FLOW framework + ULTIMATE BEAST plan + cannibalisation ledger. Already running for CCW. Reads Brain-1 wiki first.
+**Current:** Marketing Brain ([[marketing-brain-system]]) — Obsidian + Claude Code SEO skill + DataForSEO + FLOW framework + ULTIMATE BEAST plan + cannibalisation ledger. Already running for [[ccw]]. Reads Brain-1 wiki first.
 
 **Does Paperclip score for AEO (Answer Engine Optimization) or GEO (Generative Engine Optimization)?** **The docs index does not surface this.** Section titles cover orchestration, agents, issues, approvals — not content-scoring or LLM-search-positioning. Adapters could wrap an AEO-scoring service, but Marketing Brain already does this via Claude Code + DataForSEO without Paperclip in the loop.
 
@@ -181,9 +181,9 @@ The one place Paperclip *could* contribute: the **approval queue + execution pol
 
 **Verdict:** Marketing Brain stays the SEO/AEO/GEO surface. Paperclip is not a substitute. Possible co-existence pattern: Paperclip routine triggers a Marketing Brain run weekly per active vertical.
 
-### 3.6 Blog Posts (long-form content at Synthex)
+### 3.6 Blog Posts (long-form content at [[synthex]])
 
-**Current:** PM-Synthex + brand-guardian + Marketing Brain + claude-blog companion skill (referenced in [[marketing-brain-system]] line 67). Pipeline: Brain-1 wiki idea → Marketing Brain BEAST plan → claude-blog drafts → brand-guardian gate → Synthex publish.
+**Current:** PM-[[synthex]] + brand-guardian + Marketing Brain + claude-blog companion skill (referenced in [[marketing-brain-system]] line 67). Pipeline: Brain-1 wiki idea → Marketing Brain BEAST plan → claude-blog drafts → brand-guardian gate → [[synthex]] publish.
 
 **Does Paperclip add to this pipeline?** **Approval gating, yes. Generation, no.** A Paperclip approval queue could surface "draft ready for Phill review" more cleanly than the current Linear-comment approach. But the generation pipeline is already done — claude-blog produces "fantastic pages" per the source video transcript (`Marketing Brain My AI SEO System Walkthrough` line 166).
 
@@ -197,7 +197,7 @@ The one place Paperclip *could* contribute: the **approval queue + execution pol
 
 **Verdict:** Same as 3.6. Minor lift.
 
-### 3.8 Research Papers (original cert-pathway research for CARSI)
+### 3.8 Research Papers (original cert-pathway research for [[carsi]])
 
 **Current:** Phill personally authors S500 + S520 syllabi by 30 Sep 2026 ([[master-plan-2b-by-2028-v3]] §7 Fork 6). Future certs delivered by contracted IICRC instructors with brand-guardian + peer review.
 
@@ -207,7 +207,7 @@ The one place Paperclip *could* contribute: the **approval queue + execution pol
 
 ### 3.9 Community Building (NRPG / CCPA / NIEPA member engagement, forum moderation)
 
-**Current:** Member-facing portal vision under [[unite-hub-vision]]; CCW-CRM is the production analogue today; NRPG founding-cohort intake in flight.
+**Current:** Member-facing portal vision under [[unite-hub-vision]]; [[ccw]]-CRM is the production analogue today; NRPG founding-cohort intake in flight.
 
 **Does Paperclip help with the relational side?** **Marginal.** A Paperclip "Company" per vertical could expose a member-facing dashboard, but member-facing surfaces are *product*, not internal operator tooling — and Paperclip is positioned as an operator/admin control plane (line 13: "control plane for AI-run companies"). Surfacing it to members would be a misfit. The internal-side (member-engagement orchestration: who needs CPD renewal nudge, whose certification lapses next quarter) is a candidate for Paperclip routines.
 
@@ -261,13 +261,13 @@ The one place Paperclip *could* contribute: the **approval queue + execution pol
 ## 6. Risks & honest limitations
 
 1. **Inferred-not-verified primitives.** The whole architecture above is inferred from section titles. Every concrete behavioural claim must be verified before engineering effort. **Highest risk.**
-2. **Duplication of work PM-Unite-Group already owns.** Dashboard, approval queue, budget cap, activity log — these are scoped to the CEO surface ([[unite-group-nexus-architecture]]). Adopting Paperclip means deciding *not* to build (or to throw away) parts of that work. The opposite is also true — building our own means abandoning Paperclip. The "have both" path is the most expensive and least defensible.
+2. **Duplication of work PM-Unite-Group already owns.** Dashboard, approval queue, budget cap, activity [[log]] — these are scoped to the CEO surface ([[unite-group-nexus-architecture]]). Adopting Paperclip means deciding *not* to build (or to throw away) parts of that work. The opposite is also true — building our own means abandoning Paperclip. The "have both" path is the most expensive and least defensible.
 3. **Linear remains system of record.** Any tool that wants to be the work-tracking surface competes with Linear. We will not migrate. Paperclip must integrate downstream of Linear, not replace it.
 4. **Pricing unknown.** Until we see the pricing tier (free? $20/mo? $500/mo per Company? per Agent?) we cannot cost-justify against the $1,200/mo cap. **See §8.**
 5. **Cache discipline cost.** Per [[pi-ceo-architecture]] §"Context Management" — Margot's prompt-cache discipline is fragile. Routing through a Paperclip adapter layer adds a hop that may bust caches we currently preserve.
 6. **Self-host operational burden.** Mac Mini already runs qwen3 continuous + 27 Hermes cron jobs + Margot + ElevenLabs. Adding Paperclip server + Docker daemon may exceed the 24GB RAM ceiling (already at the edge — see qwen3:14b vs Llama 3.3 70B note in [[pi-ceo-architecture]] §"Margot Model Selection"). Mac Mini RAM upgrade is an open question in [[master-plan-2b-by-2028-v3]] §8.
 7. **Single-vendor dependency.** Paperclip is a private startup (no funding / runway / status visible from the docs index). If they pivot or shut down, we have built integration against a dead surface. Mitigation: keep adoption thin (governance UI only, not work-tracking) so removal costs are bounded to one Python module.
-8. **"Hire agents, delegate tasks" framing collides with our $2B thesis.** Per [[master-plan-2b-by-2028-v3]] operating filter #4: "AGENTS EXECUTE — Phill = think tank; swarm owns execution." Paperclip is positioned at exactly this seam and could either reinforce it (cleaner UI for delegation) or fragment it (Phill ends up with two delegation surfaces — Telegram + Paperclip). Founder-fit risk if voice/Telegram-first remains the canonical interface.
+8. **"Hire agents, delegate tasks" framing collides with our $2B thesis.** Per [[master-plan-2b-by-2028-v3]] operating filter #4: "AGENTS EXECUTE — Phill = think tank; swarm owns execution." Paperclip is positioned at exactly this seam and could either reinforce it (cleaner UI for delegation) or fragment it (Phill ends up with two delegation surfaces — Telegram + Paperclip). [[founder]]-fit risk if voice/Telegram-first remains the canonical interface.
 
 ---
 
@@ -304,8 +304,8 @@ Explicit gaps. The ingested clipping is the docs **index only**; everything belo
 9. **Self-host operational footprint** — RAM / CPU / disk requirements on Mac Mini?
 10. **Tailscale integration depth** — built-in or DIY?
 11. **CLI capabilities** — operator-only or programmatic-from-CI?
-12. **Activity log retention + export** — does data ever leave Paperclip, or do we get vendor lock-in?
-13. **Founder + funding signal** — who runs Paperclip? VC-backed? Solo founder? Risk of disappearance?
+12. **Activity [[log]] retention + export** — does data ever leave Paperclip, or do we get vendor lock-in?
+13. **[[founder]] + funding signal** — who runs Paperclip? VC-backed? Solo [[founder]]? Risk of disappearance?
 14. **Comparable users** — case studies? Who else uses Paperclip in production?
 15. **Roadmap visibility** — is this product mature or rapidly changing under our feet?
 
@@ -322,7 +322,7 @@ This list is the input to the second-pass ingest. Margot deep-research should cr
 3. **Step 3 (Q4 2026):** if POC successful, expand to a Paperclip Company per active vertical (NRPG + CCPA + NIEPA) as the per-vertical operator dashboard.
 4. **Step 4 (Q1 2027):** evaluate continuing Paperclip vs. extending PM-Unite-Group's own dashboard as the per-vertical surface — the decision should be one or the other, not both.
 
-**Founder-voice summary:** Paperclip is an interesting orchestration + governance UI for someone who hasn't already built one. We have already built one (Pi-CEO + dashboard + Margot + approval-via-Telegram). The integration is worth a Margot research hour and a Phill 15-minute read, but it is **not** the leverage point that gets us to $2B. The leverage points are the ATIA + 6 vertical sub-bodies + CARSI delivery. Paperclip is convenience; ATIA is product. Don't confuse the two.
+**[[founder]]-voice summary:** Paperclip is an interesting orchestration + governance UI for someone who hasn't already built one. We have already built one (Pi-CEO + dashboard + Margot + approval-via-Telegram). The integration is worth a Margot research hour and a Phill 15-minute read, but it is **not** the leverage point that gets us to $2B. The leverage points are the ATIA + 6 vertical sub-bodies + [[carsi]] delivery. Paperclip is convenience; ATIA is product. Don't confuse the two.
 
 ---
 

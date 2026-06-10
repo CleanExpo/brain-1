@@ -3,6 +3,7 @@ title: "Master Hermes Agent in 41 mins"
 source: "https://www.youtube.com/watch?v=EmF06O4vOWI&t=1491s"
 author:
   - "[[Keith AI]]"
+channel: "Keith AI"
 published: 2026-04-23
 created: 2026-05-21
 description: "Most Hermes videos show you how to install it.That is not the hard part.The hard part is turning Hermes into something actually useful.In this video, I show you how I use Hermes as the center of"

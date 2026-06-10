@@ -5,9 +5,9 @@ updated: 2026-05-20
 
 # Proactive Optimisation & Gamification Layer — 2nd Brain System
 
-**Purpose**: Turn the reactive brain into a proactive, delightful co-pilot that surfaces high-leverage work the founder might not be thinking about — while making the process genuinely fun.
+**Purpose**: Turn the reactive brain into a proactive, delightful co-pilot that surfaces high-leverage work the [[founder]] might not be thinking about — while making the process genuinely fun.
 
-This is now a core part of the client/user journey and the schema layer.
+This is [[now]] a core part of the client/user journey and the schema layer.
 
 ## Design Philosophy
 
@@ -70,7 +70,7 @@ This is now a core part of the client/user journey and the schema layer.
 **Trigger**: 25th of every month
 
 **Mechanics**:
-- Automatic semantic + Synthex scan produces a living SWOT
+- Automatic semantic + [[synthex]] scan produces a living SWOT
 - User is presented with 3–5 “micro-missions” to strengthen weak areas
 - Example mission: “Add 3 new pieces of evidence to the competitive differentiation claim”
 
@@ -97,7 +97,7 @@ This is now a core part of the client/user journey and the schema layer.
 **Random but valuable**:
 - Weekly “Did you know?” card surfaced in the Command Centre
 - Shows unexpected connections between ideas across different businesses
-- Powered by semantic search (e.g., “Your 2024 disaster recovery positioning has strong overlap with current CARSI compliance work — potential cross-sell angle”)
+- Powered by semantic search (e.g., “Your 2024 disaster recovery positioning has strong overlap with current [[carsi]] compliance work — potential cross-sell angle”)
 
 **Gamification**:
 - Collecting interesting connections earns “Connector” badges
@@ -113,11 +113,11 @@ This is now a core part of the client/user journey and the schema layer.
 - **Fundraise Health Score**
 - **Marketing Freshness Index**
 
-**Tone**: Playful but professional — think “founder operating system” not “game app”.
+**Tone**: Playful but professional — think “[[founder]] operating system” not “game app”.
 
 ## Implementation Roadmap
 
-Phase 1 (Now) – Core loops in Margot + schema update
+Phase 1 ([[now]]) – Core loops in Margot + schema update
 Phase 2 – Add point system + streaks to Command Centre
 Phase 3 – Investor Question Simulator
 Phase 4 – Evidence Quest + Serendipity Engine

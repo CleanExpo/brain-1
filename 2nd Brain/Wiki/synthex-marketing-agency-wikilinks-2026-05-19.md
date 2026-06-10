@@ -3,7 +3,7 @@ type: wiki
 updated: 2026-05-19
 ---
 
-# Synthex Marketing Agency Wikilinks
+# [[synthex]] Marketing Agency Wikilinks
 
 ## Purpose
 
@@ -22,7 +22,7 @@ future agents can enter through one page instead of re-discovering the system.
 - [[marketing-insights-2026]] - social relevance and attention playbook.
 - [[service-layer-architecture-2026-05-18]] - action/service boundary.
 - [[chorus-agent-platform-2026-05-19]] - Chorus agent/tool research and
-  Synthex operator-cockpit rules.
+  [[synthex]] operator-cockpit rules.
 - [[social-media-researcher-platform-stack-2026-05-19]] - Social Media
   Researcher platform-docs gate and research tool stack.
 
@@ -41,7 +41,7 @@ future agents can enter through one page instead of re-discovering the system.
 
 - [[brand-guardian]] - voice and anti-slop gate.
 - [[qa-lead]] - pass/fail QA gate.
-- [[nexus-human-voice-2026-05-11]] - founder voice standard.
+- [[nexus-human-voice-2026-05-11]] - [[founder]] voice standard.
 - [[voice-klark-brown]] - restoration brand voice construct.
 - [[artlist-mastery]] - AI video/audio credit and licensing discipline.
 
@@ -51,7 +51,7 @@ future agents can enter through one page instead of re-discovering the system.
 - [[pathway-to-2b-2026-2028]] - strategic path.
 - [[exit-thesis]] - valuation destination.
 - [[ccw]] - first paying external client.
-- [[ccw-sow-draft-2026-05-16]] - Synthex retainer agreement draft.
+- [[ccw-sow-draft-2026-05-16]] - [[synthex]] retainer agreement draft.
 - [[restore-assist]] - iOS restoration app and launch campaign target.
 - [[dr-nrpg]] - restoration network.
 - [[carsi]] - compliance product.
@@ -61,9 +61,9 @@ future agents can enter through one page instead of re-discovering the system.
 ## Marketing Growth Inputs
 
 - [[seo-linkable-assets]] - organic backlink asset playbook.
-- [[synthex-seo-aeo-geo-master-generator-2026-05-18]] - Synthex search
+- [[synthex-seo-aeo-geo-master-generator-2026-05-18]] - [[synthex]] search
   generator.
-- [[synthex-search-growth-management-index-2026-05-18]] - Synthex search growth
+- [[synthex-search-growth-management-index-2026-05-18]] - [[synthex]] search growth
   management index.
 - [[semrush-health-check-and-nexus-ingestion-plan-2026-05-18]] - Semrush health
   and ingestion plan.
@@ -100,6 +100,6 @@ future agents can enter through one page instead of re-discovering the system.
 
 ## Capture Rule
 
-When a new Synthex Marketing Agency page is created, add it here and link it
+When a new [[synthex]] Marketing Agency page is created, add it here and link it
 from [[synthex]], [[marketing-agency-blueprint-2026]], or the nearest parent
 page. Do not leave new pages orphaned.

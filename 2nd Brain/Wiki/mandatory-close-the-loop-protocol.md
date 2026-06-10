@@ -6,7 +6,7 @@ linear: UNI-2046
 
 # Mandatory Close the Loop Protocol
 
-**Purpose**: Convert a founder idea into a finished, production-ready product without losing the thread between idea, research, build, test, release, learning, and follow-up.
+**Purpose**: Convert a [[founder]] idea into a finished, production-ready product without losing the thread between idea, research, build, test, release, learning, and follow-up.
 
 Source: Linear `UNI-2046` — Production Readiness & Future-Proofing Mandate, Nexus Semantic Layer.
 

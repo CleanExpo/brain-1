@@ -3,6 +3,7 @@ title: "Do THIS To Save Your Pages Now! | Major Google SEO Update"
 source: "https://www.youtube.com/watch?v=RfRs5cgjIGc"
 author:
   - "[[Caleb Ulku]]"
+channel: "Caleb Ulku"
 published: 2026-05-20
 created: 2026-05-21
 description: "👉 Join me on the 21st for a FREE Live Class to learn how AI can do SEO work: https://events.calebulku.com/?utm_source=youtube- 👉 Join our exclusive AI SEO Mastery group for templates and resources"

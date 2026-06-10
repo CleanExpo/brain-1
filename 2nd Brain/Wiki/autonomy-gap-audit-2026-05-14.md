@@ -7,7 +7,7 @@ updated: 2026-05-14
 
 > Pi-CEO Board deliberation. The single question on the table: **what is stopping the swarm from operating fully autonomously, and what is the sequenced fix list to close those gates?**
 >
-> Founder voice. Australian English. AUD. No softening. Every claim cites a specific file, env var, or system.
+> [[founder]] voice. Australian English. AUD. No softening. Every claim cites a specific file, env var, or system.
 
 Cross-refs: [[pi-ceo-architecture]] · [[hermes-agent]] · [[master-plan-2b-by-2028-v3]] · [[computer-use-integration-2026-05-13]] · [[aip-architecture]] · [[autonomous-sdlc]] · [[decision-frameworks]] · [[founder]]
 
@@ -22,12 +22,12 @@ Phill has heard "the swarm is autonomous" for three months. The truthful invento
 - **Daily 6am briefing fires** — `~/.hermes/cron/jobs.json` Pi-CEO Daily Briefing + NotebookLM video render at 7am, audit at 7:15am. Delivered to Telegram chat `8792816988`.
 - **Linear hourly priority sweep** — `~/.hermes/scripts/linear-hourly.py` queries GraphQL for priority ≤ 2 issues updated last hour; `[SILENT]` when nothing matches.
 - **Margot two-way Telegram conversation** — `swarm/margot_bot.py` on `qwen3:14b` Ollama; ElevenLabs voice via `swarm/voice_compose.py:compose_margot_voice_reply()`; gated by `MARGOT_VOICE_REPLY_ENABLED=1`.
-- **CCW ticket ingest** — `~/.hermes/scripts/toby-watch.py` polls Composio Gmail for `from:tobyb@ccwarehouse.com.au`, upserts to `ccw_support_tickets` on Supabase `lksfwktwtmyznckodsau`, alerts on escalation.
+- **[[ccw]] ticket ingest** — `~/.hermes/scripts/toby-watch.py` polls Composio Gmail for `from:tobyb@ccwarehouse.com.au`, upserts to `ccw_support_tickets` on Supabase `lksfwktwtmyznckodsau`, alerts on escalation.
 - **Builder autonomous PRs** — `swarm/bots/builder.py` claims Linear tickets, opens PRs, capped at `TAO_SWARM_MAX_DAILY_PRS=3` until 20 consecutive green merges (`.harness/swarm/green_merge_counter.json`).
 - **Developer cadence observability** — `/en/empire/developers` reads `integration_github_commits` + `integration_github_prs` + `developer_branch_map`. Rana Muzamil's 953 commits/30d is live.
 - **27 scheduled cron jobs** ([[hermes-agent-sprinkle-audit-2026-05-11]]) including SEO daily delta, Margot week-in-review, weekly research × 5, ambition agent every 6h.
 - **Pi-CEO Board 9-persona deliberation** — `swarm/board/personas.py` + `wiring.py`; emits `[DISPATCH-TO: PM-X]` sentinel; Phase B (LLM-per-persona) **queued, not shipped**.
-- **PM-Core ticket claim → branch → PR → merge** — only on tickets that are *already cleanly scoped*. Synthex generators re-filed duplicates for 4 days because no agent re-scopes ambiguous specs.
+- **PM-Core ticket claim → branch → PR → merge** — only on tickets that are *already cleanly scoped*. [[synthex]] generators re-filed duplicates for 4 days because no agent re-scopes ambiguous specs.
 
 ### 1.2 What the swarm CANNOT do without Phill (the failures of the last 72 hours)
 
@@ -39,13 +39,13 @@ These are the moments the autonomy theatre dropped today:
 - **`osascript` keystroke injection silently no-ops** — synthetic `keystroke` events return rc=0 but no key reaches the target app. Suspected: Accessibility permission missing for the controlling process (Terminal / iTerm2 / Cursor / Claude Code CLI / launchd plist). [[computer-use-integration-2026-05-13]] §Permissions documents this requires a per-binary hand-grant; no programmatic path exists in macOS 15.
 - **API-key minting** — every time Vercel / Railway / Stripe / Telegram needs a new token, Phill logs in, Touch-ID-confirms `op`, copies the token, pastes into `~/.hermes/.env` or `.env.local`. Today this happened for: Telegram bot tokens (×4 attempted bots), Vercel env on the dashboard redeploy, an OpenRouter rotation.
 - **macOS permissions resets** — after every OS update or terminal-app swap, Accessibility / Screen Recording / Automation must be re-granted hand. There is no programmatic detection wired today.
-- **Senior-PM ambiguous-spec scoping** — Synthex generators have been re-filing the same 4 duplicate tickets for 4 days because no autonomous agent reads ambiguous specs, asks the right clarifying questions, and rewrites them. PM-Core executes; nothing scopes upstream.
+- **Senior-PM ambiguous-spec scoping** — [[synthex]] generators have been re-filing the same 4 duplicate tickets for 4 days because no autonomous agent reads ambiguous specs, asks the right clarifying questions, and rewrites them. PM-Core executes; nothing scopes upstream.
 - **Hardware autonomy** — Mac mini disk fills, RAM tops out, fans run hot; no agent watches macOS metrics and escalates. The 39.6 GB Llama 3.3 70B OOM (documented in [[pi-ceo-architecture]] §Margot Model Selection) was discovered by Phill, not the swarm.
-- **Financial ops** — Stripe billing scaffold built (PR #203 era), activation deferred to Q3 2026. Xero is read-only. CCW collects via Toby's processor, not us. No autonomous ARR ledger.
+- **Financial ops** — Stripe billing scaffold built (PR #203 era), activation deferred to Q3 2026. Xero is read-only. [[ccw]] collects via Toby's processor, not us. No autonomous ARR ledger.
 - **Meeting capture live-on-mobile** — the < 60 s round trip from spoken idea → NotebookLM bundle is specified in [[master-plan-2b-by-2028-v3]] §4.3, not yet shipped.
 - **Cross-business orchestration across the 6 ATIA verticals** — PM-Restoration / PM-Carpet / PM-IEP exist as files (`swarm/bots/pm_restoration.py`, `pm_carpet.py`, `pm_iep.py`); PM-ATIA exists. PM-Plumbing / PM-HVAC / PM-PressureWashing **do not exist**. Sentinel parser in `swarm/board/wiring.py:_parse_dispatch_target` does not route to them yet.
 
-The honest summary: **today the swarm is L2 (scheduled) with L3 (reactive) wedges on a small number of paths** — CCW Gmail, Builder PRs, Linear hourly. Everywhere else, Phill is the bootstrap.
+The honest summary: **today the swarm is L2 (scheduled) with L3 (reactive) wedges on a small number of paths** — [[ccw]] Gmail, Builder PRs, Linear hourly. Everywhere else, Phill is the bootstrap.
 
 ---
 
@@ -56,7 +56,7 @@ The honest summary: **today the swarm is L2 (scheduled) with L3 (reactive) wedge
 | **L0 — Manual** | Every action requires Phill. No automation present. | The action does not happen unless Phill does it. |
 | **L1 — Triggered** | Phill initiates; the swarm executes end-to-end. | Phill types or taps once; everything downstream is autonomous. |
 | **L2 — Scheduled** | Cron-driven. No per-action initiation. | A `jobs.json` entry fires; the swarm executes; Phill reads the result on Telegram. |
-| **L3 — Reactive autonomous** | The swarm responds to *events* (Linear ticket appearing, PR going red, CCW email landing) without Phill. | An external event lands; an agent claims it within a cycle; an artifact ships within a defined SLA. |
+| **L3 — Reactive autonomous** | The swarm responds to *events* (Linear ticket appearing, PR going red, [[ccw]] email landing) without Phill. | An external event lands; an agent claims it within a cycle; an artifact ships within a defined SLA. |
 | **L4 — Proactive autonomous** | The swarm initiates work based on *goals*. Plans the next move, gathers what it needs, ships. | Without an external trigger, the swarm produces a new artifact aligned to a high-level goal Phill set monthly. |
 | **L5 — Fully autonomous** | The swarm operates the entire portfolio with Phill setting direction monthly (or quarterly) only. | Phill takes a week off. The portfolio still ships work, sells, supports, recovers from incidents. Wiki shows green. |
 
@@ -69,9 +69,9 @@ The honest summary: **today the swarm is L2 (scheduled) with L3 (reactive) wedge
 | 3 | Browser automation (Chrome MCP) | **L2** | L4 | 2 | Chrome DevTools MCP is live but underused. Wire it as the primary route for *any* operator-driven web task (Vercel, Railway, BotFather, web.telegram.org, Stripe). Becomes the substrate that replaces Mac-app keystroke injection. |
 | 4 | Linear ticket triage + scoping | **L2** | L4 | 2 | Scaffold **PM-Senior-Scoper** — a new bot that reads ambiguous Linear tickets, asks 3 clarifying questions back to the wiki, rewrites with a clean spec, only then hands to PM-Core / Builder. Eliminates 4-day duplicate-filing failure. |
 | 5 | Code shipping (Builder + fix orchestrators) | **L3** | L4 | 1 | Builder is L3 today (claims and ships). L4 = it proposes the next ticket from `master-plan-2b-by-2028-v3` §6 weekly OKRs without waiting for Linear filings. Wire a `weekly_pm_planner` cron that emits tickets from the master-plan. |
-| 6 | Content generation (research → publish) | **L2** | L4 | 2 | Margot weekly research × 5 fires (L2) but doesn't publish. Wire `synthex_publisher` to read the research digest and push to Synthex content surfaces (LinkedIn, IAQ Magazine masthead, NRPG site) under brand-guardian + qa-lead gates. |
-| 7 | Financial ops (Stripe + Xero + budgets) | **L0** | L3 | 3 | No autonomous ledger today. Stripe scaffold dormant. Wire `cfo_bot.py` (file exists at `swarm/bots/cfo.py`) to a Supabase `arr_ledger` table reading CCW + Duncan + Bulcs invoices. Auto-pause rules per [[budget-constraints]]. |
-| 8 | Customer support (CCW, Duncan, Bulcs, future) | **L3** | L4 | 1 | CCW Gmail watcher is L3 today. L4 = the swarm proactively drafts a reply for Toby in Telegram for Phill to one-tap-send, instead of just alerting. Reuse `swarm/bots/cs.py` + Composio Gmail draft endpoint. |
+| 6 | Content generation (research → publish) | **L2** | L4 | 2 | Margot weekly research × 5 fires (L2) but doesn't publish. Wire `synthex_publisher` to read the research digest and push to [[synthex]] content surfaces (LinkedIn, IAQ Magazine masthead, NRPG site) under brand-guardian + qa-lead gates. |
+| 7 | Financial ops (Stripe + Xero + budgets) | **L0** | L3 | 3 | No autonomous ledger today. Stripe scaffold dormant. Wire `cfo_bot.py` (file exists at `swarm/bots/cfo.py`) to a Supabase `arr_ledger` table reading [[ccw]] + Duncan + Bulcs invoices. Auto-pause rules per [[budget-constraints]]. |
+| 8 | Customer support ([[ccw]], Duncan, Bulcs, future) | **L3** | L4 | 1 | [[ccw]] Gmail watcher is L3 today. L4 = the swarm proactively drafts a reply for Toby in Telegram for Phill to one-tap-send, instead of just alerting. Reuse `swarm/bots/cs.py` + Composio Gmail draft endpoint. |
 | 9 | Hardware autonomy (Mac mini RAM, disk, fans) | **L0** | L2 | 2 | Wire `mac_mini_health` Hermes cron: disk free, RAM pressure, fan RPM via `osx-cpu-temp` / `iostat`. Alert at 80% / 90% thresholds. **Single-shot** alerts only per [[feedback_no_repeating_alerts]] memory. |
 | 10 | Security + secret management | **L1** | L3 | 2 | Today Phill Touch-ID-confirms `op` on every key rotation. Wire `op` session token cache (8-hour TTL) + auto-rotate playbook for the 12 most-rotated secrets ([[reference_1password_index]] memory). Detect leaked secrets in audit logs before they hit transcript. |
 | 11 | Cross-business orchestration (6 verticals × ATIA) | **L1** | L4 | 3 | Scaffold the missing 3 PM bots (Plumbing / HVAC / PressureWashing stubs); extend `_parse_dispatch_target`; wire PM-ATIA insurance-partner cadence; wire PM-Sales-Funnel. See [[master-plan-2b-by-2028-v3]] §5. |
@@ -87,11 +87,11 @@ Each persona answers ONE question from their lane: *"From your lane, what is THE
 
 ### 3.1 Revenue
 
-The blocker from my lane is that **the swarm cannot collect money or know what's been collected**. CCW's $33K/yr is in Toby's processor, not ours. Duncan's $37.4K is verbal-committed and the signature is still gated on Phill manually chasing a PDF. Bulcs is inbound and the proposal is in flight in Phill's head, not in a queryable record. The cfo bot file `swarm/bots/cfo.py` exists; it does not read a real ledger. I cannot tell you our contracted ARR right now without Phill confirming Duncan signed. That is the autonomy gap that matters for survival: if I can't see ARR, I can't pause the OpenRouter bill when it spikes, can't escalate when CCW SLA drops, can't auto-draft the Duncan chase email when day 14 hits. **One concrete unlock: a Supabase `arr_ledger` table read by cfo bot, written by Stripe webhooks + manual rows for off-Stripe revenue (CCW, Duncan), with a Margot Friday-morning ARR digest.** Without that, every Tier-2 retainer is bus-factor-one on Phill's memory.
+The blocker from my lane is that **the swarm cannot collect money or know what's been collected**. [[ccw]]'s $33K/yr is in Toby's processor, not ours. Duncan's $37.4K is verbal-committed and the signature is still gated on Phill manually chasing a PDF. Bulcs is inbound and the proposal is in flight in Phill's head, not in a queryable record. The cfo bot file `swarm/bots/cfo.py` exists; it does not read a real ledger. I cannot tell you our contracted ARR right [[now]] without Phill confirming Duncan signed. That is the autonomy gap that matters for survival: if I can't see ARR, I can't pause the OpenRouter bill when it spikes, can't escalate when [[ccw]] SLA drops, can't auto-draft the Duncan chase email when day 14 hits. **One concrete unlock: a Supabase `arr_ledger` table read by cfo bot, written by Stripe webhooks + manual rows for off-Stripe revenue ([[ccw]], Duncan), with a Margot Friday-morning ARR digest.** Without that, every Tier-2 retainer is bus-factor-one on Phill's memory.
 
 ### 3.2 Product Strategist
 
-The blocker from my lane is **moat decay through missing per-vertical PM bots**. The ATIA thesis ([[master-plan-2b-by-2028-v3]]) requires 7 Tier-1 PMs. Today: PM-ATIA, PM-Restoration, PM-Carpet, PM-IEP, PM-CARSI exist as files. PM-Plumbing, PM-HVAC, PM-PressureWashing do not. The sentinel parser in `swarm/board/wiring.py:_parse_dispatch_target` therefore cannot route Board decisions to greenfield verticals, which means the Board's deliberations on insurance-partner pipelines, conference scheduling, and cross-vertical CARSI cert architecture have no executor downstream. The moat is the 6-vertical association stack — if 3 of those verticals have no PM bot listening, the moat is theoretical. **One concrete unlock: ship the three stub PM bots this week with a single shared base class extending `swarm/bots/pm_atia.py`'s pattern — they catch inbound signals (Linear ticket, scout event, founder voice memo) and queue against a quarterly "scaffold this vertical" mandate. Stubs are cheap; gaps in routing are expensive.**
+The blocker from my lane is **moat decay through missing per-vertical PM bots**. The ATIA thesis ([[master-plan-2b-by-2028-v3]]) requires 7 Tier-1 PMs. Today: PM-ATIA, PM-Restoration, PM-Carpet, PM-IEP, PM-[[carsi]] exist as files. PM-Plumbing, PM-HVAC, PM-PressureWashing do not. The sentinel parser in `swarm/board/wiring.py:_parse_dispatch_target` therefore cannot route Board decisions to greenfield verticals, which means the Board's deliberations on insurance-partner pipelines, conference scheduling, and cross-vertical [[carsi]] cert architecture have no executor downstream. The moat is the 6-vertical association stack — if 3 of those verticals have no PM bot listening, the moat is theoretical. **One concrete unlock: ship the three stub PM bots this week with a single shared base class extending `swarm/bots/pm_atia.py`'s pattern — they catch inbound signals (Linear ticket, scout event, [[founder]] voice memo) and queue against a quarterly "scaffold this vertical" mandate. Stubs are cheap; gaps in routing are expensive.**
 
 ### 3.3 Technical Architect
 
@@ -107,15 +107,15 @@ The blocker from my lane is **secrets and tokens decay; wiki pages compound; bot
 
 ### 3.6 Custom Oracle (Phill-voice)
 
-I'm tired of being the bottleneck. I'm in the truck, the laundry, a hotel. Every time the swarm pings me to mint a token or tap `/start` or Touch-ID a key, the autonomy promise dies a little. I've said this. I've said it again. **The single thing that locks it in: I want the swarm to drive my Telegram client through web.telegram.org via Chrome MCP, mint the four bots autonomously, fire their `/start`s, and report back. No keystroke injection into Telegram Desktop. No Accessibility hand-grants. Chrome MCP is already in the environment — `mcp__chrome-devtools__*` shows up in every session. Use it.** I don't care that bots can't mint bots — Chrome MCP drives my user account, and my user account can mint bots. After that, give me a PM-Senior-Scoper so Synthex stops re-filing the same 4 tickets for 4 days. Those two unlocks and I'm functionally L3 across the swarm. Everything else is gravy. Ship the unblocks. Stop pinging me.
+I'm tired of being the bottleneck. I'm in the truck, the laundry, a hotel. Every time the swarm pings me to mint a token or tap `/start` or Touch-ID a key, the autonomy promise dies a little. I've said this. I've said it again. **The single thing that locks it in: I want the swarm to drive my Telegram client through web.telegram.org via Chrome MCP, mint the four bots autonomously, fire their `/start`s, and report back. No keystroke injection into Telegram Desktop. No Accessibility hand-grants. Chrome MCP is already in the environment — `mcp__chrome-devtools__*` shows up in every session. Use it.** I don't care that bots can't mint bots — Chrome MCP drives my user account, and my user account can mint bots. After that, give me a PM-Senior-Scoper so [[synthex]] stops re-filing the same 4 tickets for 4 days. Those two unlocks and I'm functionally L3 across the swarm. Everything else is gravy. Ship the unblocks. Stop pinging me.
 
 ### 3.7 Market Strategist
 
-The blocker from my lane is **competitive timing on the ATIA founding window**. The Q3 2026 fragile quarter ([[master-plan-2b-by-2028-v3]] §3.2) requires 50 NRPG founding firms + 20 CCPA founding firms + CARSI v1 live by 30 Sep 2026. That's 18 weeks. The swarm cannot deliver Q3 2026 if it needs Phill to scope every Linear ticket, mint every Telegram bot, and Touch-ID every secret. The market window is real: CORE Restoration leadership is sniffing ANZ, IICRC is moving on ANZ CPD harmonisation, the insurance carriers (IAG, Suncorp) are mid-procurement-cycle for TPA cert-vetting platforms in the next 12 months. If we hit Q3 2026 without ATIA brand identity + NRPG founding cohort + CCPA founding cohort + CARSI S500/S520 shipped, we lose the founder-narrative advantage and become the second mover into our own thesis. **The unlock that protects the window: PM-Senior-Scoper plus PM-Sales-Funnel autonomous — the swarm vets, drafts, sends, follows up on founding-member outreach without Phill manually shepherding each touch.**
+The blocker from my lane is **competitive timing on the ATIA founding window**. The Q3 2026 fragile quarter ([[master-plan-2b-by-2028-v3]] §3.2) requires 50 NRPG founding firms + 20 CCPA founding firms + [[carsi]] v1 live by 30 Sep 2026. That's 18 weeks. The swarm cannot deliver Q3 2026 if it needs Phill to scope every Linear ticket, mint every Telegram bot, and Touch-ID every secret. The market window is real: CORE Restoration leadership is sniffing ANZ, IICRC is moving on ANZ CPD harmonisation, the insurance carriers (IAG, Suncorp) are mid-procurement-cycle for TPA cert-vetting platforms in the next 12 months. If we hit Q3 2026 without ATIA brand identity + NRPG founding cohort + CCPA founding cohort + [[carsi]] S500/S520 shipped, we lose the [[founder]]-narrative advantage and become the second mover into our own thesis. **The unlock that protects the window: PM-Senior-Scoper plus PM-Sales-Funnel autonomous — the swarm vets, drafts, sends, follows up on founding-member outreach without Phill manually shepherding each touch.**
 
 ### 3.8 Senior PM (Product/Implementation sequencing)
 
-The blocker from my lane is **the swarm has no agent that does what I do**. PM-Core claims clean tickets and ships them. The Board deliberates and writes memos. Builder writes code. But the layer between a CEO mandate ("scaffold ATIA brand identity") and a clean Linear ticket — that layer is me, today, manually. Synthex re-filing duplicates for 4 days is the canary: when specs are ambiguous, the swarm executes them ambiguously. We need **PM-Senior-Scoper** as a first-class bot: it reads the master plan, reads the wiki, reads recent founder Telegram messages, identifies what needs scoping next, writes a clean Linear ticket with acceptance tests, then hands to PM-Core. Implementation: `swarm/bots/pm_senior_scoper.py`, runs every 4h cron, reads `Wiki/master-plan-2b-by-2028-v3.md` + `Wiki/now.md` + last 24h Telegram digest, emits 0-3 new Linear tickets per cycle gated by an idempotency check against existing open tickets. **Effort: M (5-7 days). Unlocks: L3 across every domain that today sits at L2 because no upstream agent scopes for it.**
+The blocker from my lane is **the swarm has no agent that does what I do**. PM-Core claims clean tickets and ships them. The Board deliberates and writes memos. Builder writes code. But the layer between a CEO mandate ("scaffold ATIA brand identity") and a clean Linear ticket — that layer is me, today, manually. [[synthex]] re-filing duplicates for 4 days is the canary: when specs are ambiguous, the swarm executes them ambiguously. We need **PM-Senior-Scoper** as a first-class bot: it reads the master plan, reads the wiki, reads recent [[founder]] Telegram messages, identifies what needs scoping next, writes a clean Linear ticket with acceptance tests, then hands to PM-Core. Implementation: `swarm/bots/pm_senior_scoper.py`, runs every 4h cron, reads `Wiki/master-plan-2b-by-2028-v3.md` + `Wiki/now.md` + last 24h Telegram digest, emits 0-3 new Linear tickets per cycle gated by an idempotency check against existing open tickets. **Effort: M (5-7 days). Unlocks: L3 across every domain that today sits at L2 because no upstream agent scopes for it.**
 
 ### 3.9 Senior Researcher
 
@@ -155,9 +155,9 @@ The first 3 unlock the most autonomy per hour of work. Phill executes #1–3 thi
 
 ### #2 — PM-Senior-Scoper bot (M)
 
-**What it is:** New senior agent that reads ambiguous Linear tickets, queries the wiki, asks clarifying questions back into the founder Telegram (when needed), rewrites with clean acceptance tests, then hands to PM-Core.
+**What it is:** New senior agent that reads ambiguous Linear tickets, queries the wiki, asks clarifying questions back into the [[founder]] Telegram (when needed), rewrites with clean acceptance tests, then hands to PM-Core.
 
-**Why it's blocking:** Synthex generators re-filed the same 4 duplicate tickets for 4 days because no agent scopes upstream. The Board emits memos; PM-Core executes clean specs; nothing in between cleans dirty specs.
+**Why it's blocking:** [[synthex]] generators re-filed the same 4 duplicate tickets for 4 days because no agent scopes upstream. The Board emits memos; PM-Core executes clean specs; nothing in between cleans dirty specs.
 
 **Specific fix:** `swarm/bots/pm_senior_scoper.py`. Cron every 4h. Reads `Wiki/master-plan-2b-by-2028-v3.md` §6 + `Wiki/now.md` + open Linear backlog. Idempotency check against open ticket titles. Emits 0–3 new tickets per cycle. Telegram digest at 5pm AEST naming what was scoped. Extends `_parse_dispatch_target` for `[DISPATCH-TO: PM-Senior-Scoper]`.
 
@@ -179,9 +179,9 @@ The first 3 unlock the most autonomy per hour of work. Phill executes #1–3 thi
 
 ### #4 — cfo_bot + arr_ledger Supabase table (M)
 
-**What it is:** `swarm/bots/cfo.py` already exists. Wire it to a new `arr_ledger` table on Supabase `lksfwktwtmyznckodsau` recording CCW $33K + Duncan $37.4K (when signed) + Bulcs (when signed). Friday-morning Margot ARR digest. Auto-pause OpenRouter when monthly burn > $1,200 cap per [[budget-constraints]].
+**What it is:** `swarm/bots/cfo.py` already exists. Wire it to a new `arr_ledger` table on Supabase `lksfwktwtmyznckodsau` recording [[ccw]] $33K + Duncan $37.4K (when signed) + Bulcs (when signed). Friday-morning Margot ARR digest. Auto-pause OpenRouter when monthly burn > $1,200 cap per [[budget-constraints]].
 
-**Why it's blocking:** Revenue persona says we can't see ARR; without ARR visibility we can't gate spending or escalate CCW SLA. Bus-factor-one on Phill's memory.
+**Why it's blocking:** Revenue persona says we can't see ARR; without ARR visibility we can't gate spending or escalate [[ccw]] SLA. Bus-factor-one on Phill's memory.
 
 **Specific fix:** Supabase migration: `arr_ledger(business_id, source, contracted_aud_yr, status, signed_at, next_invoice_due, updated_at)` with RLS service-role only. `cfo.py` reads on Friday 8am AEST cron; emits Telegram digest + Linear `[CFO]` ticket if any value drops or invoice overdue.
 
@@ -191,7 +191,7 @@ The first 3 unlock the most autonomy per hour of work. Phill executes #1–3 thi
 
 ### #5 — PM-Plumbing / PM-HVAC / PM-PressureWashing stubs (S)
 
-**What it is:** Three stub bots extending the shared PM base class. They claim greenfield-vertical tickets, emit `[NOT_READY_YET]` Linear comments with a scoping question back to PM-ATIA, and log signal density for the founder-cohort tracking.
+**What it is:** Three stub bots extending the shared PM base class. They claim greenfield-vertical tickets, emit `[NOT_READY_YET]` Linear comments with a scoping question back to PM-ATIA, and [[log]] signal density for the [[founder]]-cohort tracking.
 
 **Why it's blocking:** [[master-plan-2b-by-2028-v3]] §5.1.5-5.1.7 requires these for the 6-vertical thesis. Sentinel parser doesn't route to them today.
 
@@ -237,7 +237,7 @@ The first 3 unlock the most autonomy per hour of work. Phill executes #1–3 thi
 
 **Unlocks:** L2 → L3 on domain 10 (secret management).
 
-### #9 — CCW autonomous reply drafter (M)
+### #9 — [[ccw]] autonomous reply drafter (M)
 
 **What it is:** When `toby-watch.py` ingests a new Toby Gmail, swarm drafts a proposed reply in Telegram for Phill to one-tap-send. Uses Composio `gmail_create_draft` for the actual draft, Telegram inline button for the send confirmation.
 
@@ -330,7 +330,7 @@ Chrome MCP has no Accessibility dependency. This is the substitution path #1 fro
 
 ### 5.4 Senior PM autonomous scoping of ambiguous-spec tickets
 
-**Failure:** Synthex generators re-filed 4 duplicate tickets for 4 days because no agent scopes upstream of PM-Core.
+**Failure:** [[synthex]] generators re-filed 4 duplicate tickets for 4 days because no agent scopes upstream of PM-Core.
 
 **New bot scaffold path:** `swarm/bots/pm_senior_scoper.py`. Pattern follows `swarm/bots/pm_atia.py` but with a research preflight against `Wiki/index.md` and a clarifying-question emitter that posts to Phill's Telegram with a 24h response window. If Phill doesn't answer, the scoper takes its best guess from the wiki and proceeds with a `low-confidence` Linear label so Phill can override later.
 
@@ -362,7 +362,7 @@ Q3 2026 OKRs in autonomy terms. These run alongside the ATIA-thesis OKRs in [[ma
 |---|---|---|---|
 | W1 | Top-10 #1: Chrome DevTools MCP substitution | PM-Core | 4 Telegram bots minted + `/start`'d via Chrome MCP without Phill keystroke |
 | W1 | Top-10 #3: macOS perms health-check + Hermes timeout fix | PM-Core | `check_macos_perms.py` cron green; `screen_audit.jsonl` shows no false-green; default timeout 600 s respected |
-| W1-2 | Top-10 #2: PM-Senior-Scoper | PM-Core | 5 ambiguous Linear tickets rewritten cleanly in week 2; Synthex duplicate rate < 5% |
+| W1-2 | Top-10 #2: PM-Senior-Scoper | PM-Core | 5 ambiguous Linear tickets rewritten cleanly in week 2; [[synthex]] duplicate rate < 5% |
 | W2 | Top-10 #5: PM-Plumbing/HVAC/PressureWashing stubs | PM-Core | Sentinel parser routes; stubs claim test tickets; `[NOT_READY_YET]` escalations land in PM-ATIA |
 | W2 | Top-10 #7: Mac mini health-watcher | PM-Core | Cron green; test alert fires when disk filled to 80% |
 | **W2 EOW** | **48-hour Phill-absent test** | Phill + Board | Phill closes laptop Friday 6pm AEST → Monday 6am AEST. Builder ships ≥1 PR; PM-Senior-Scoper rewrites ≥3 tickets; zero L0 escalations |
@@ -374,7 +374,7 @@ Q3 2026 OKRs in autonomy terms. These run alongside the ATIA-thesis OKRs in [[ma
 - Top-10 #4: cfo_bot + arr_ledger live; Friday ARR digest fires
 - Top-10 #6: wiki-first preflight in all 8 research crons; duplication rate < 5%
 - Top-10 #8: op session cache + first 4 keys auto-rotated (OpenRouter, Anthropic, Linear, Telegram)
-- Top-10 #9: CCW autonomous reply drafter — Phill one-tap-send replaces draft-from-scratch
+- Top-10 #9: [[ccw]] autonomous reply drafter — Phill one-tap-send replaces draft-from-scratch
 - KR: contracted ARR table updated weekly without Phill input
 
 ### Weeks 5–8 (12 Jun → 9 Jul 2026)
@@ -382,7 +382,7 @@ Q3 2026 OKRs in autonomy terms. These run alongside the ATIA-thesis OKRs in [[ma
 **Target: L3 → L4 on code shipping + content generation.**
 
 - Top-10 #10: weekly OKR ticket emitter live; Linear backlog driven from master-plan
-- Synthex publisher live: research → wiki-vetted → brand-guardian → qa-lead → published (LinkedIn, IAQ Magazine, NRPG site)
+- [[synthex]] publisher live: research → wiki-vetted → brand-guardian → qa-lead → published (LinkedIn, IAQ Magazine, NRPG site)
 - PM-Restoration + PM-Carpet + PM-IEP each autonomously claim and execute end-to-end on real tickets
 - Meeting capture pipeline shipped: phone → faster-whisper → Margot → NotebookLM bundle in < 60 s
 - KR: 3+ Phill-absent days per week with green portfolio status
@@ -392,7 +392,7 @@ Q3 2026 OKRs in autonomy terms. These run alongside the ATIA-thesis OKRs in [[ma
 **Target: L4 on Telegram, Linear, code shipping, content. L3 on financial ops, customer support. Begin L4 on cross-business orchestration.**
 
 - ATIA founding-cohort outreach driven autonomously by PM-Sales-Funnel + PM-ATIA; Phill approves only at one-tap-send
-- CARSI S500/S520 syllabus authoring scaffolded; Phill provides voice + expertise; swarm produces drafts
+- [[carsi]] S500/S520 syllabus authoring scaffolded; Phill provides voice + expertise; swarm produces drafts
 - 6-vertical PMs all active (Restoration/Carpet/IEP live; Plumbing/HVAC/PressureWashing stub-active)
 - Quarterly Phill-week-off test: full week 30 Jul → 6 Aug, portfolio ships, no critical escalations
 
@@ -406,7 +406,7 @@ L4.2 weighted average across all 12 domains. L5 on Telegram, Linear triage, code
 
 - **Not a request for more spec.** The Contrarian's point stands: stop ratifying new master plans; close gates. Items #1–3 ship this week or we revisit the bedrock.
 - **Not infrastructure scope creep.** Every fix names a specific file path. No new substrates, no new SaaS, no new vendors.
-- **Not Phill-replacement.** L5 means Phill sets direction monthly. Phill still owns ATIA brand, insurance carrier negotiations, co-founder hires, and any L4 action that triggers a `[DISPATCH-TO: HUMAN]` escalation.
+- **Not Phill-replacement.** L5 means Phill sets direction monthly. Phill still owns ATIA brand, insurance carrier negotiations, co-[[founder]] hires, and any L4 action that triggers a `[DISPATCH-TO: HUMAN]` escalation.
 
 ---
 
@@ -417,10 +417,10 @@ L4.2 weighted average across all 12 domains. L5 on Telegram, Linear triage, code
 | 90 s timeout failure today | Session transcript 2026-05-14; `~/.hermes/screen_audit.jsonl` |
 | osascript no-op | Session transcript 2026-05-14; `swarm/screen/hermes_dispatch.py` callers |
 | BotFather user-initiated only | Telegram Bot API docs (architectural — not fixable) |
-| Synthex 4-day duplicate filing | Linear backlog + Synthex generator logs |
+| [[synthex]] 4-day duplicate filing | Linear backlog + [[synthex]] generator logs |
 | 27 Hermes cron jobs | [[hermes-agent-sprinkle-audit-2026-05-11]] |
 | 318 Python modules in swarm/ | `find /Users/phill-mac/Pi-CEO/Pi-Dev-Ops/swarm -name "*.py" | wc -l` |
-| PM-Restoration/Carpet/IEP/ATIA/CARSI exist | `ls /Users/phill-mac/Pi-CEO/Pi-Dev-Ops/swarm/bots/` |
+| PM-Restoration/Carpet/IEP/ATIA/[[carsi]] exist | `ls /Users/phill-mac/Pi-CEO/Pi-Dev-Ops/swarm/bots/` |
 | PM-Plumbing/HVAC/PressureWashing missing | Same `ls` — files absent |
 | Chrome DevTools MCP available | System reminder 2026-05-14 — `mcp__chrome-devtools__*` deferred tools |
 | Hermes 0.13.0 computer_use permissions | [[computer-use-integration-2026-05-13]] §Permissions checklist |

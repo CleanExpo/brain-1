@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-05-19
+updated: 2026-06-10
 ---
 
 
@@ -45,6 +45,7 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[4plan-designer]] — Conceptual home interior design / renovation app; not yet a portfolio business
 
 ## System
+- [[claude-fable-5-launch-2026-06-10]] — Claude Fable 5 GA (Mythos tier above Opus 4.8): API surface (adaptive-thinking-only, effort lever), refusal/fallback wiring (`stop_reason: refusal` + `fallbacks` beta), prompting levers for long autonomous runs, and the 2026-06-10 skills prune-pass verdict
 - [[claude-code-guide]] — 27 essential Claude Code concepts, permissions, and best practices for non-technical users
 - [[hermes-agent]] — 7-level setup guide for Hermes agent, including VPS hosting, token-saving curator, and MCP server backend
 - [[hermes-agent-sprinkle-audit-2026-05-11]] — Audit of 27 Hermes cron jobs (memory said 19, was stale) for Cal Rueb "sprinkle in agent" embedding points; top-5 ranked candidates + jobs that should stay deterministic
@@ -194,6 +195,29 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[google-business-profile-portfolio-search-ops-2026-05-20]] — Portfolio GBP/GMB search-ops mandate: official Google rules, Obsidian source ingest, current Synthex OAuth reality, per-business reconnect/editability state, 100% profile checklist, and safe automation gate
 - [[marketing-insights-2026]] — Distilled intelligence from May 2026 Source batch: campaign patterns, app marketing landscape, UA tactics, web monetisation
 - [[marketing-brain-system]] — Obsidian + Claude Code SEO operating system; 6-step DataForSEO pipeline → 30/60/90 BEAST plan; Unichannel SEO + $325M exit validation
+- [[authority-intelligence-engine-template]] — Reusable cross-industry Obsidian authority engine template: stateful learning records, evidence/citation discipline, research council workflow, brand/layout/citation/image rules, content outputs, community growth, ARR-linked prioritisation, cadences, roles, gates, metrics, and 2nd Brain folder scaffold
+
+- [[authority-intelligence/ecosystem-operating-plan-2026-06-09]] — Day-one operating plan for Unite-Group CRM as source-of-truth, Synthex as marketing agency, and NRPG/RestoreAssist/CARSI/Disaster Recovery as authority engines
+- [[authority-intelligence/senior-agent-council-operating-protocol]] — Activation phrase and debate protocol for Senior Agent back-and-forth: first opinions, cross-review, rebuttal, chair synthesis, missing-elements register, top-5 authority requirements map, and approval gates
+- [[authority-intelligence/institutional-authority-benchmark-map-2026-06-09]] — Institutional authority benchmark map: newsroom standards, corrections, Trust Project cues, Wikipedia/notability strategy, church/professional-body cues, awards, peer review, archives, annual reports, and missing institutional assets
+- [[authority-intelligence/authority-alpha-operating-doctrine-2026-06-09]] — Foundational mindset architecture for agentic category creation: authority arbitrage, trend radar, data probability scoring, narrative warfare, public memory hooks, Disaster Recovery language ownership, and first 22 authority mechanisms
+- [[authority-intelligence/deep-self-learning-agent-operating-model-2026-06-09]] — Concrete self-learning agent operating model: stateful mission/source/evidence/claim/learning records, audience ZPD, learning-style transformations, scraping/integration map, Hemingway/Nexus anti-slop gates, SEO/AEO/GEO doctrine, visual lessons, authority product conversion, cadence and first 10 build mandates
+- [[authority-intelligence/industry-world-hub-master-architecture-2026-06-09]] — Master architecture for the manufactured industry operating system: one canonical sector URL, Industry World Hub, CleanExpo247 Virtual Trade World, Learning Intelligence OS, institutional trust/governance, Sector DNA replication factory, Synthex/CARSI/RestoreAssist/DR-NRPG wiring, authority products, ARR surfaces and 30/60/90 execution frame
+- [[authority-intelligence/minimax-max-plan-agent-routing-2026-06-09]] — MiniMax Max Plan agent-routing architecture: developer-docs findings, plan economics, model-routing policy, prompt-caching burst strategy, script-first research watchers, high-model judgement gates, Hermes implementation pattern, usage monitoring, and first 7-day rollout to reduce high-model token waste
+- [[authority-intelligence/nexus-authority-intelligence-wrapper-implementation-2026-06-09]] — Proposed Nexus Command Center wrapper architecture for making Authority Intelligence mandatory across research, content, community, recommendations, learning loops, sector replication, Synthex routing and future product enhancements
+- [[authority-intelligence/daily-opportunity-radar-pilot-implementation-2026-06-09]] — Active 7-day Daily Opportunity Radar pilot implementation: script-first collector, trade-SMB scoring, state file, silent-on-clean no-agent cron, output folder, verification results, known fetch limitations and approval gates
+- [[authority-intelligence/smb-trades-owner-target-profile-2026-06-09]] — Active ICP for Daily Opportunity Radar and Authority Intelligence: small to medium Australian trade business owners under 100 staff nationally or under AUD $10m/year revenue, with pains, success pathway, messaging lens, signal priorities, scoring adjustments, lesson outputs and Synthex/Unite-Hub routing
+- [[authority-intelligence/daily-opportunity-radar-architecture-2026-06-09]] — Architecture for daily-but-silent-on-clean event intelligence: industry events, adjacent business-owner events, teach-skill opportunity lessons, source scoring, sector routing, MiniMax classifier, weekly association agenda, approval gates and 7-day pilot recommendation
+- [[authority-intelligence/daily-opportunity-radar-source-registry-2026-06-09]] — Initial source registry for Daily Opportunity Radar: business.gov.au events/grants, Austrade, DISR, ATO, Fair Work, ACCC, Cyber.gov.au, Standards Australia, ABS/RBA, Eventbrite and Meetup with cadence and sector routing
+- [[authority-intelligence/minimax-research-packet-harness-2026-06-09]] — Implemented MiniMax OAuth research-packet harness: verified model endpoints, M3/M2.7-highspeed smoke tests, script path, output contract, first Disaster Recovery pilot packet, approval gates and next automation layer
+- [[authority-intelligence/source-inventories/2026-06-09-disaster-recovery-authority-engine]] — MiniMax-generated Disaster Recovery source inventory and collection plan: P0/P1 source targets, internal Unite-Group sources, competitor/market sources, collection sequence, and approval gates
+- [[authority-intelligence/evidence-ledgers/2026-06-09-minimax-harness-implementation-evidence]] — MiniMax-generated evidence ledger for the MiniMax harness implementation: operational proof rows, missing citation rows, unsafe claims, content assets, and Margot/Board compression
+- [[authority-intelligence/disaster-recovery/category-design-and-language-war-room]] — Disaster Recovery category design and language war room: replace restoration language, push 'Who do you call? Disaster Recovery', audience translation, flagship formats, and next command packets
+- [[authority-intelligence/unite-group-institution-category-engine-2026-06-09]] — Senior Category/World-Building strategy for manufacturing believable professional organisations across sectors: Industry Commons, CleanExpo247 Trade World, DisasterRecovery.com.au hub, discussion board, monthly rituals, standards chamber, awards, expert panels, trust architecture, growth loops, replication model and first 10 build mandates
+- [[authority-intelligence/nrpg/_index]] — NRPG authority engine: practitioner standards, contractor onboarding, member services, certification, and community intelligence
+- [[authority-intelligence/restoreassist/_index]] — RestoreAssist authority engine: evidence-grade field reporting, inclusion-gap detection, report quality, and SaaS adoption
+- [[authority-intelligence/carsi/_index]] — CARSI authority engine: standards-to-learning, CPD/CEC pathways, course evidence, and certification demand
+- [[authority-intelligence/disaster-recovery/_index]] — Disaster Recovery authority engine: public emergency literacy, service-area authority, intake trust, and contractor routing
 
 ## Intelligence
 - [[swot-saas-cluster-2026]] — Full SWOT + 10x opportunity analysis for Synthex, Unite-Group Nexus, CCW; dashboard overhaul briefs; top 10 priority actions ROI-ranked (May 2026)
@@ -228,3 +252,28 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[client-user-journey]] — End-to-end client and internal agent journey. Must be protected when adding new tools or automation (2026-05-20).
 - [[production-readiness-checklist]] — Mandatory checklist before any Nexus or gamification feature is considered production-ready.
 - [[mandatory-close-the-loop-protocol]] — Mandatory idea-to-production protocol from Linear UNI-2046; prevents partial delivery by requiring capture, grounding, integration, verification, registration, observation, and Linear/Wiki closure.
+
+## Orphaned
+- [[ccw-sow-draft-2026-05-16]] — (orphaned — needs categorisation)
+- [[ccw-sow-v1.2-2026-06-09]] — (orphaned — needs categorisation)
+- [[ccw-sow-v1.2-client]] — (orphaned — needs categorisation)
+- [[ccw-sow-v1.2-email-draft-2026-06-09]] — (orphaned — needs categorisation)
+- [[hermes-ceo-control-layer-v0-build-plan]] — (orphaned — needs categorisation)
+- [[hermes-kanban-lifecycle-audit-operating-guide]] — (orphaned — needs categorisation)
+- [[proactive-gamification-layer]] — (orphaned — needs categorisation)
+- [[semrush-health-check-and-nexus-ingestion-plan-2026-05-18]] — (orphaned — needs categorisation)
+- [[synthex-ci-red-rootcause-2026-05-16]] — (orphaned — needs categorisation)
+- [[synthex-cold-start-baseline-2026-05-16]] — (orphaned — needs categorisation)
+- [[synthex-coldstart-top3-fixes-2026-05-16]] — (orphaned — needs categorisation)
+- [[synthex-mavericks-ratification-2026-05-16]] — (orphaned — needs categorisation)
+- [[synthex-phase4-pressure-test-2026-05-16]] — (orphaned — needs categorisation)
+- [[synthex-phase4-pressure-test-v2-2026-05-16]] — (orphaned — needs categorisation)
+- [[synthex-rls-baseline-2026-05-16]] — (orphaned — needs categorisation)
+- [[synthex-rls-leak-fixes-2026-05-16]] — (orphaned — needs categorisation)
+- [[synthex-search-growth-management-index-2026-05-18]] — (orphaned — needs categorisation)
+- [[synthex-seo-aeo-geo-master-generator-2026-05-18]] — (orphaned — needs categorisation)
+- [[synthex-stripe-churn-2026-05-16]] — (orphaned — needs categorisation)
+- [[synthex-supabase-billing-2026-05-16]] — (orphaned — needs categorisation)
+- [[synthex-unite-group-t4-runtime-execution-mandate-2026-05-18]] — (orphaned — needs categorisation)
+- [[t4-production-execution-board-pack-2026-05-18]] — (orphaned — needs categorisation)
+- [[unite-command-center-senior-pm-walkthrough-2026-05-18]] — (orphaned — needs categorisation)

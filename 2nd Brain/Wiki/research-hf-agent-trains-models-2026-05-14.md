@@ -28,8 +28,8 @@ Headline OSS model: **GLM-5.1** (top of Artificial Analysis index, beating close
 | Fine-tune VLM/LLM via agent prompt | 🟡 EVALUATE | Useful, but HF Jobs = paid GPU rental. Phill prefers to own. |
 | Train on `preamble_trainer.py` corpus | 🔴 SKIP for ≥6 months | Daily preambles started landing recently. <1k examples ≠ training signal. `[[simplicity-first]]` says wait. |
 | Train traces / Linear-ticket classifier | 🟢 ADOPT (Q3 2026) | Once Hermes Kanban ships and we have 10k+ ticket→outcome pairs, a narrow classifier (priority, agent-routing, dup-detection) is a clean small-model job. |
-| Benchmark datasets for picking next OSS model | 🟢 ADOPT NOW | Free, zero infra. Already useful for [[gemma4-cost-strategy]] selection. |
-| HF Traces dataset type for Pi-CEO swarm | 🟢 ADOPT NOW | Push agent traces → Hub private repo → free, parsed viewer → corpus we own. Foundation for the future fine-tune. |
+| Benchmark datasets for picking next OSS model | 🟢 ADOPT [[now]] | Free, zero infra. Already useful for [[gemma4-cost-strategy]] selection. |
+| HF Traces dataset type for Pi-CEO swarm | 🟢 ADOPT [[now]] | Push agent traces → Hub private repo → free, parsed viewer → corpus we own. Foundation for the future fine-tune. |
 | Inference Providers as fallback router | 🟡 EVALUATE | Composio + Vercel AI Gateway already cover routing — duplicative. |
 | Train a *frontier-replacement* swarm model | 🔴 SKIP | `[[quality-over-quantity]]` — fine-tune ≠ Claude/Gemini for reasoning. Narrow tasks only. |
 

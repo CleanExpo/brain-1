@@ -3,9 +3,9 @@ type: mandate
 updated: 2026-05-18
 ---
 
-# Synthex / Unite-Group t4 Runtime Execution Mandate
+# [[synthex]] / Unite-Group t4 Runtime Execution Mandate
 
-Board-ready mandate for converting the Synthex SEO/AEO/GEO Master Generator architecture into production implementation across Nexus and Synthex.
+Board-ready mandate for converting the [[synthex]] SEO/AEO/GEO Master Generator architecture into production implementation across Nexus and [[synthex]].
 
 ## Direct Ownership Ruling
 
@@ -19,7 +19,7 @@ Reason: the executable runtime reconciliation plan already exists in that repo:
 
 Secondary product owner: `CleanExpo/Synthex`, local repo `/Users/phill-mac/Synthex`.
 
-Reason: Synthex owns the SEO/AEO/GEO product modules, citation dashboards, GEO scoring, schema, search-console routes, and publish mechanics. It does not own the first implementation of t4.1-t4.6. Synthex changes become Wave 2 contract work after the Unite-Group runtime lifecycle and evidence boundary are proven.
+Reason: [[synthex]] owns the SEO/AEO/GEO product modules, citation dashboards, GEO scoring, schema, search-console routes, and publish mechanics. It does not own the first implementation of t4.1-t4.6. [[synthex]] changes become Wave 2 contract work after the Unite-Group runtime lifecycle and evidence boundary are proven.
 
 Pi-CEO ownership: orchestration and worker dispatch only. `CleanExpo/Pi-Dev-Ops` does not own the runtime code for t4.1-t4.6.
 
@@ -28,9 +28,9 @@ Pi-CEO ownership: orchestration and worker dispatch only. `CleanExpo/Pi-Dev-Ops`
 ## Wiki Grounding
 
 - From `exit-thesis`: every decision is filtered through AUD $2B by 30 June 2028, with implied ARR at exit of roughly AUD $167M-$250M.
-- From `operational-priorities-q2-2026`: Synthex is the in-house marketing execution platform, no ad spend is allowed, and agents own execution while Phill remains think tank.
-- From `synthex`: Synthex is the Unite-Group product at `synthex.social`, with existing SEO/GEO/citation surfaces and a Supabase-only auth rule.
-- From `unite-group-nexus-architecture`: Nexus is the portfolio command center and client-sector evidence layer; Synthex output belongs in Nexus when it affects client/portfolio execution.
+- From `operational-priorities-q2-2026`: [[synthex]] is the in-house marketing execution platform, no ad spend is allowed, and agents own execution while Phill remains think tank.
+- From `synthex`: [[synthex]] is the Unite-Group product at `synthex.social`, with existing SEO/GEO/citation surfaces and a Supabase-only auth rule.
+- From `unite-group-nexus-architecture`: Nexus is the portfolio command center and client-sector evidence layer; [[synthex]] output belongs in Nexus when it affects client/portfolio execution.
 - From `semrush-health-check-and-nexus-ingestion-plan-2026-05-18`: all six portfolio domains require scheduled health checks, normalized Nexus persistence, anomaly ownership, and proof outputs.
 
 ## Corrective Technical Ruling
@@ -54,7 +54,7 @@ This is a two-wave delivery with a hard stop/go gate after Wave 1. Wave 2 starts
 
 Window: days 1-5.
 
-Goal: prove the reusable runtime lifecycle in Unite-Group without changing Synthex product behavior.
+Goal: prove the reusable runtime lifecycle in Unite-Group without changing [[synthex]] product behavior.
 
 Scope:
 - t4.1: create shared runtime interfaces:
@@ -74,13 +74,13 @@ Wave 1 merge gates:
 - `npm run lint` passes or has a documented pre-existing failure unrelated to the diff.
 - Sandbox verification proves `integration_sync_state` moves through seed -> running -> ok/partial/error.
 - One migrated route keeps existing auth behavior: invalid bearer returns 401, valid CRON_SECRET proceeds.
-- No Synthex repo changes.
+- No [[synthex]] repo changes.
 - No production database write until sandbox evidence is captured.
 
 Wave 1 board output:
 - one evidence note with commit, test output, sandbox row proof, and rollback command.
 
-### Wave 2: Portfolio Reconciliation and Synthex Contract Boundary
+### Wave 2: Portfolio Reconciliation and [[synthex]] Contract Boundary
 
 Window: days 6-10, conditional on Wave 1 green gate.
 
@@ -164,7 +164,7 @@ Acceptance:
 
 Owner split:
 - Unite-Group owns the scheduled verification job and Nexus evidence record.
-- Synthex owns product-level SEO/AEO/GEO metric sources and any publish-side hooks once the contract is stable.
+- [[synthex]] owns product-level SEO/AEO/GEO metric sources and any publish-side hooks once the contract is stable.
 
 Deliverables:
 - read-only verification job first
@@ -185,7 +185,7 @@ Deliverables:
 
 Acceptance:
 - each critical anomaly creates an owner-visible action
-- repeated unresolved critical drift over 72 hours escalates to founder/board brief.
+- repeated unresolved critical drift over 72 hours escalates to [[founder]]/board brief.
 
 ### t4.6 Boundary Conformance Tests
 
@@ -207,7 +207,7 @@ Board sponsor: CEO / PM-Core.
 
 Technical owner: Unite-Group implementation lead.
 
-Product owner: Synthex product lead for SEO/AEO/GEO capability boundaries.
+Product owner: [[synthex]] product lead for SEO/AEO/GEO capability boundaries.
 
 Data owner: Nexus evidence model owner.
 
@@ -243,7 +243,7 @@ Gate 6: board evidence pack ties visibility movement to qualified sessions, demo
 
 Proceed with the two-wave plan.
 
-Start in `CleanExpo/Unite-Group`, not Synthex. Use Synthex as the product capability source and later integration boundary. Keep Pi-CEO as orchestration, not runtime owner. Keep the 2nd Brain as the decision and evidence record.
+Start in `CleanExpo/Unite-Group`, not [[synthex]]. Use [[synthex]] as the product capability source and later integration boundary. Keep Pi-CEO as orchestration, not runtime owner. Keep the 2nd Brain as the decision and evidence record.
 
 ## Related
 

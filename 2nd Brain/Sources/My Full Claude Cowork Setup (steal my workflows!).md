@@ -3,6 +3,7 @@ title: "My Full Claude Cowork Setup (steal my workflows!)"
 source: "https://www.youtube.com/watch?v=gdrPkpXuNks"
 author:
   - "[[Tina Huang]]"
+channel: "Tina Huang"
 published: 2026-05-19
 created: 2026-05-19
 description: "Start coding with Claude Code VPS hosting  👉 https://www.hostinger.com/tina10 Use TINAHUANG at checkout for an additional 10% off! Video resources  👉  https://www.lonelyoctopus.com/download-resou"

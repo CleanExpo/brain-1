@@ -7,7 +7,7 @@ updated: 2026-05-20
 
 **Purpose**: Explicitly design and protect the end-to-end experience of both **external clients** and **internal users / agents** when interacting with the Unite Group system.
 
-This page is now part of the core schema layer. Every major change (new tools, new wrappers, new ingestion) must be evaluated against how it affects the client/user journey.
+This page is [[now]] part of the core schema layer. Every major change (new tools, new wrappers, new ingestion) must be evaluated against how it affects the client/user journey.
 
 ## Core Journey Principles (Never Break These)
 
@@ -19,7 +19,7 @@ This page is now part of the core schema layer. Every major change (new tools, n
 
 ## High-Level User Journey Map
 
-### External Client Path (CCW, CARSI, DR-NRPG, etc.)
+### External Client Path ([[ccw]], [[carsi]], DR-NRPG, etc.)
 
 1. **First Contact**
    - Client submits request via website form, email, Telegram bot, or phone
@@ -136,7 +136,7 @@ Makes fundraising feel like levelling up a character rather than a last-minute s
 Automatic monthly SWOT refresh using:
 
 - Current wiki + embedding data
-- Competitor movements detected via Synthex
+- Competitor movements detected via [[synthex]]
 - New client or market signals
 
 Presented as a “Threat & Fortify” challenge where the user can accept micro-missions to strengthen weak areas.
@@ -162,7 +162,7 @@ Points and visible progress bars make maintenance feel meaningful.
 
 - Never feels like extra work — always surfaces as useful insight first
 - Points and levels are secondary to actual business value
-- Keeps the founder in a creative, forward-looking state rather than reactive management
+- Keeps the [[founder]] in a creative, forward-looking state rather than reactive management
 - All gamification elements must support the $2B acquisition target
 
 ## Related Pages & Systems
@@ -173,7 +173,7 @@ Points and visible progress bars make maintenance feel meaningful.
 - [[unite-autonomous-command-center-authority-2026-05-19]]
 - [[pi-dev-ops]]
 
-**Owner**: KM + PM-Synthex + Margot Core
+**Owner**: KM + PM-[[synthex]] + Margot Core
 
 **Status**: Incorporated as a first-class part of the journey on 2026-05-20
 
@@ -185,6 +185,6 @@ Points and visible progress bars make maintenance feel meaningful.
 - [[unite-autonomous-command-center-authority-2026-05-19]]
 - [[pi-dev-ops]]
 
-**Owner**: KM + PM-Synthex + Margot Core
+**Owner**: KM + PM-[[synthex]] + Margot Core
 
 Last major update: 2026-05-20 (included in 2nd Brain 10x Wrapper initiative)

@@ -3,6 +3,7 @@ title: "How to Use Your Claude Code Projects in Codex in 5 Mins"
 source: "https://www.youtube.com/watch?v=kB9iMD0EjT8"
 author:
   - "[[Nate Herk | AI Automation]]"
+channel: "Nate Herk | AI Automation"
 published: 2026-05-19
 created: 2026-05-19
 description: "Full courses + unlimited support: https://www.skool.com/ai-automation-society-plus/about?el=claude-code-to-codexAll my FREE resources: https://www.skool.com/ai-automation-society/about?el=claude-code"

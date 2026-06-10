@@ -1,6 +1,8 @@
 ---
 type: wiki
-updated: 2026-05-22
+updated: 2026-06-09
+last_review_by: Margot overnight-prep 2026-06-09
+last_delta: No body change. Version contradiction still unresolved (package.json=2.0.1 vs CHANGELOG=v11.1 vs PROGRESS.md stuck 2026-02-16). 4 RLS leaks OPEN-TRUE. Awaiting [[founder]] call.
 ---
 
 # Synthex
@@ -72,7 +74,7 @@ The `marketing-orchestrator` and `remotion-orchestrator` skill families produce 
 
 ## Marketing Agency Runtime
 
-The Synthex Marketing Agency environment now has a wiki-level runtime lifecycle:
+The Synthex Marketing Agency environment [[now]] has a wiki-level runtime lifecycle:
 [[synthex-marketing-agency-runtime-lifecycle-2026-05-19]]. It adapts the
 [[service-layer-architecture-2026-05-18]] pattern to Synthex's actual stack:
 Next.js App Router, Prisma, Supabase/Postgres, Vercel, `lib/marketing-agency/*`
@@ -95,7 +97,7 @@ new Synthex Marketing Agency pages so future agents do not re-discover the graph
 
 [[businesses-overview]] · [[ccw]] · [[pi-ceo-architecture]] · [[wave-roadmap]] · [[seo-linkable-assets]] · [[synthex-seo-aeo-geo-master-generator-2026-05-18]] · [[semrush-health-check-and-nexus-ingestion-plan-2026-05-18]] · [[synthex-search-growth-management-index-2026-05-18]] · [[synthex-marketing-agency-runtime-lifecycle-2026-05-19]] · [[synthex-marketing-agency-wikilinks-2026-05-19]]
 
-## Board Directives Log
+## Board Directives [[log]]
 
 ### 2026-05-16 — Synthex finalisation execution sequence
 **Decision:** Phase 1 measure-first (RLS adversarial baseline + Stripe churn mix + Vercel CFR), then Phase 2/3/4 parallel dispatch via Pi-CEO swarm with merge-gate of adversarial-RLS-≥50% before Phase 3 ships, Phase 6 sign-off gated on vibetest-use top-10 journey pass.
@@ -114,7 +116,7 @@ or an explicit Convex migration plan is approved.
 
 ### 2026-05-19 — Command Center Campaign Studio
 **Decision:** The next Synthex Dashboard direction is Campaign Command Studio:
-a client-facing operating room where Toby/CCW can send a voice brief, Synthex
+a client-facing operating room where Toby/[[ccw]] can send a voice brief, Synthex
 grounds it in Shopify/product data and current channel research, then shows a
 branded campaign Kanban, storyboard, approval gates, production meter, and
 learning loop before any paid production or publishing.
@@ -150,7 +152,7 @@ cannot validate the command-center state contract.
 
 ### 2026-05-21 — Governed Signal Ledger M12
 **Decision:** Start M12 with the governed signal contract before UI, persistence,
-or provider work. Synthex Marketing Agency signals now need typed source,
+or provider work. Synthex Marketing Agency signals [[now]] need typed source,
 evidence, score, risk, approval, opportunity, and outcome-learning objects before
 they can become campaign recommendations.
 **Directive to:** PM-Synthex + Technical Architect + QA Lead.
@@ -160,7 +162,7 @@ evidence, confidence, risk, and approval state.
 
 ### 2026-05-22 — Governed Signal Ledger M12 Slice 3
 **Decision:** Persist governed Marketing Agency signals before UI exposure. The
-durable store now carries source evidence, signal score, risk state, approval
+durable store [[now]] carries source evidence, signal score, risk state, approval
 gate, linked opportunities, and outcome-learning events.
 **Directive to:** PM-Synthex + Technical Architect + QA Lead.
 **Condition for revisit:** Command Centre or Health Loop consumers cannot query
@@ -185,7 +187,7 @@ Marketing Agency outcome events without bypassing organization scope.
 
 ### 2026-05-22 — Governed Signal Ledger M12 PR #285 Review Gate
 **Decision:** Treat CodeRabbit's PR #285 review as a merge gate and harden the
-M12 ledger before merge. Outcome events now require matching signal/opportunity
+M12 ledger before merge. Outcome events [[now]] require matching signal/opportunity
 ownership, historical outcomes can surface stale learning, malformed capture
 timestamps fail fast, and Prisma/RLS boundaries include tenant-scoped relations.
 **Directive to:** PM-Synthex + Technical Architect + QA Lead.
@@ -197,7 +199,7 @@ merge after `ca417ea0` and all local verification remains green.
 the database schema is verified live, because the deploy workflow does not apply
 Prisma migrations. PR #286 adds the missing `marketing_agency_campaigns`
 prerequisite table to the M12 migration source after production execution exposed
-the gap. Production now has the campaign, signal, opportunity, and outcome-event
+the gap. Production [[now]] has the campaign, signal, opportunity, and outcome-event
 tables with org-isolation RLS policies and composite tenant foreign keys.
 **Directive to:** PM-Synthex + Technical Architect + QA Lead.
 **Condition for revisit:** A future deploy workflow starts applying migrations
@@ -218,7 +220,7 @@ or build blocker on the M12 surface, or production smoke stops returning HTTP 20
 
 ### 2026-05-22 — Governed Signal Ledger M12 Slice 6
 **Decision:** Add passive Board/Margot/@team routing visibility to the Command
-Centre before any execution controls. Draft packets now show Board source,
+Centre before any execution controls. Draft packets [[now]] show Board source,
 Margot pass, evidence, risk, approval gate, and @team route in the dashboard,
 while provider execution, persistence, publishing, approvals, and ad spend stay
 blocked.

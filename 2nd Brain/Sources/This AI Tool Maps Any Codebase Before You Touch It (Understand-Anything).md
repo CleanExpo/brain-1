@@ -3,6 +3,7 @@ title: "This AI Tool Maps Any Codebase Before You Touch It (Understand-Anything)
 source: "https://www.youtube.com/watch?v=VmIUXVlt7_I"
 author:
   - "[[Better Stack]]"
+channel: "Better Stack"
 published: 2026-05-21
 created: 2026-05-21
 description: "Understand-Anything is a new open-source AI tool that turns any codebase into an interactive knowledge graph so developers can understand large repos faster, onboard to legacy systems, and give AI cod"

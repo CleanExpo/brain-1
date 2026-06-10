@@ -467,7 +467,7 @@ These 9 cron routes share an identical template — bearer-token gate, sync func
 ### `cron/synthex-monitor/route.ts` (2 lines)
 
 **🟡 P2:**
-- **2-line stub.** Returns `{ok:true}` with no auth. Defensible as a placeholder, but unauthenticated `{ok:true}` is a beacon that can be enumerated for "this Vercel project has a Synthex cron." Add 401 if `CRON_SECRET` not set.
+- **2-line stub.** Returns `{ok:true}` with no auth. Defensible as a placeholder, but unauthenticated `{ok:true}` is a beacon that can be enumerated for "this Vercel project has a [[synthex]] cron." Add 401 if `CRON_SECRET` not set.
 
 **🟢 GOOD:**
 - Tiny scope — nothing to attack.
@@ -534,7 +534,7 @@ This route is a P0 by virtue of being a fake-compliance facade — recommend DEL
 ### `empire/integrations/route.ts` (24 lines)
 
 **🟠 P1:**
-- **L13 — `token === expected` NOT constant-time.** Comment at L5–8 acknowledges this is deferred ("H1 deferred globally; swap to crypto.timingSafeEqual when JWT helper lands"). Today's scan flagged the SAME class of issue as P0 on admin/approvals/create. **Status:** known debt. Recommend ship the fix now rather than wait for the JWT helper.
+- **L13 — `token === expected` NOT constant-time.** Comment at L5–8 acknowledges this is deferred ("H1 deferred globally; swap to crypto.timingSafeEqual when JWT helper lands"). Today's scan flagged the SAME class of issue as P0 on admin/approvals/create. **Status:** known debt. Recommend ship the fix [[now]] rather than wait for the JWT helper.
 
 **🟢 GOOD:**
 - L7–14 auth gated.
@@ -796,7 +796,7 @@ This route is a P0 by virtue of being a fake-compliance facade — recommend DEL
 **🟡 P2:**
 - **L1 `@ts-nocheck`.**
 - **L31 — `getUser()` correctly used.**
-- **L40 — hardcoded `slug='ccw-crm'`** — the auth gate doesn't actually scope to the authenticated user's client. Any authenticated user sees CCW data.
+- **L40 — hardcoded `slug='ccw-crm'`** — the auth gate doesn't actually scope to the authenticated user's client. Any authenticated user sees [[ccw]] data.
 
 **🟢 GOOD:**
 - L31–34 auth gate.
@@ -809,7 +809,7 @@ This route is a P0 by virtue of being a fake-compliance facade — recommend DEL
 - **No auth.** Anyone can POST and burn SEMRUSH API units against `ccwonline.com.au`. SEMRUSH units are paid (~$0.10 each at retail). 20 keywords + overview = ~80 units per request. 100 req/min = $480/min burn rate. **Fix:** require admin token; route is for cron, not public.
 
 **🟠 P1:**
-- **L27 — `process.env.SEMRUSH_API_KEY`** sent direct in query string at L9. URL-encoded, but if anything in the path logs URLs (Vercel access logs, Sentry breadcrumbs) the key lands in logs. **Fix:** SEMRUSH supports POST in some endpoints; for GET, log redaction is the only mitigation — document.
+- **L27 — `process.env.SEMRUSH_API_KEY`** sent direct in query string at L9. URL-encoded, but if anything in the path logs URLs (Vercel access logs, Sentry breadcrumbs) the key lands in logs. **Fix:** SEMRUSH supports POST in some endpoints; for GET, [[log]] redaction is the only mitigation — document.
 
 **🟢 GOOD:**
 - L11 timeout.
@@ -958,14 +958,14 @@ This is the equivalent of leaving Unite-Group's strategic plan in a public Googl
 | calendar/mode | 0 | 0 | 1 |
 | clients/[slug]/brand-vote | 0 | 4 | 2 |
 | clients/featured-opt-in | 1 | 1 | 0 |
-| clients/ccw/health | 0 | 0 | 2 |
+| clients/[[ccw]]/health | 0 | 0 | 2 |
 | brand-iq/[clientId] | 0 | 0 | 3 |
 | seo/audit | 0 | 2 | 1 |
 | seo/audit/pdf | 0 | 2 | 1 |
 | cron/process-scan-requests | 1 | 3 | 1 |
 | cron/integrations/* (×9) | 9 | 9 | 9 |
 | cron/geo-citation-monitor | 1 | 0 | 1 |
-| cron/synthex-monitor | 0 | 0 | 1 |
+| cron/[[synthex]]-monitor | 0 | 0 | 1 |
 | compliance-automation | 1 | 2 | 2 |
 | content-generation | 1 | 2 | 1 |
 | empire/system-health | 0 | 3 | 1 |

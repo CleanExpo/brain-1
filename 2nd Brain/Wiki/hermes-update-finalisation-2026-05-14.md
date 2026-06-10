@@ -118,10 +118,10 @@ git stash list:
 - `chat_completions.py` adds `_INTERNAL_OVERRIDE_KEYS = {"speed"}` filter so the OpenAI-compatible transport doesn't crash with "got an unexpected keyword argument 'speed'" when the Anthropic transport's fast-mode override leaks through.
 - `anthropic_adapter.py` removes dead `_FAST_MODE_SUPPORTED_SUBSTRINGS` constant and a stale qwen3 entry from `_ANTHROPIC_OUTPUT_LIMITS`. Net: cleanup, no behaviour shift.
 
-Local branch is 6 commits behind `origin/main` (a separate `hermes update` will fast-forward — not run now to preserve these edits). Nothing suspicious. Old stash from May 2 is unrelated to today's update.
+Local branch is 6 commits behind `origin/main` (a separate `hermes update` will fast-forward — not run [[now]] to preserve these edits). Nothing suspicious. Old stash from May 2 is unrelated to today's update.
 
 ## Verdict
 
-✅ — Hermes is fully operational. Computer_use is now pinned to claude-sonnet-4-6 via anthropic (was the root-cause of the llama-3.3-70b 90s timeout). Qwen3.6-plus default chat model untouched. Gateway running, cua-driver permissions intact, doctor clean. Only outstanding non-blocker is the invalid `GOOGLE_API_KEY` flagged by doctor — separate workstream.
+✅ — Hermes is fully operational. Computer_use is [[now]] pinned to claude-sonnet-4-6 via anthropic (was the root-cause of the llama-3.3-70b 90s timeout). Qwen3.6-plus default chat model untouched. Gateway running, cua-driver permissions intact, doctor clean. Only outstanding non-blocker is the invalid `GOOGLE_API_KEY` flagged by doctor — separate workstream.
 
 *— Hermes Ops*

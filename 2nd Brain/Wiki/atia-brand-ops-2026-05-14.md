@@ -1,7 +1,7 @@
 # ATIA Brand Operations Report — 2026-05-14
 
 **Initiative:** Australian Trade Industry Association (ATIA)
-**Founder:** Phill McGurk
+**[[founder]]:** Phill McGurk
 **Scope:** Meta-body for 6 trade verticals (Restoration / Carpet Cleaning / IEP / Plumbing / HVAC / Pressure Washing), Home + Business.
 **Target:** Recognised standards body for Australian trade services by Q3 2026.
 
@@ -83,17 +83,17 @@ Date: 2026-05-14.
 |---|---|---|---|
 | **atia.com.au** | **REGISTERED** | The Australian Taxi Industry Association Limited (via Web Address Registration / CrazyDomains) | Held since pre-2020, status: serverRenewProhibited, NOT currently eligible for renewal. Could become available on expiry — but acquisition realistically requires a private offer to the Taxi Industry Association. |
 | **atia.org.au** | **REGISTERED** | Standards Australia Limited (ABN 85087326690) | Held by the actual national standards body. Will not be available; do not approach — would tip our hand. |
-| **atia.net.au** | **AVAILABLE** | — | Buy now via any auDA registrar (Hover, VentraIP, OnlyDomains). ~AU$15–20/yr. Lower-trust TLD for an Australian association but viable as a defensive hold. |
-| **australiantradeindustry.com.au** | **AVAILABLE** | — | Buy now. ~AU$15–25/yr. |
-| **australiantradeindustryassociation.com.au** | **AVAILABLE** | — | Buy now. ~AU$15–25/yr. **This is the cleanest match to the full wordmark.** |
-| **australian-trade-industry-association.com.au** | **AVAILABLE** | — | Buy now. Same registrar / price. Defensive hold only — hyphenated is rarely the canonical. |
+| **atia.net.au** | **AVAILABLE** | — | Buy [[now]] via any auDA registrar (Hover, VentraIP, OnlyDomains). ~AU$15–20/yr. Lower-trust TLD for an Australian association but viable as a defensive hold. |
+| **australiantradeindustry.com.au** | **AVAILABLE** | — | Buy [[now]]. ~AU$15–25/yr. |
+| **australiantradeindustryassociation.com.au** | **AVAILABLE** | — | Buy [[now]]. ~AU$15–25/yr. **This is the cleanest match to the full wordmark.** |
+| **australian-trade-industry-association.com.au** | **AVAILABLE** | — | Buy [[now]]. Same registrar / price. Defensive hold only — hyphenated is rarely the canonical. |
 | **atia.com** | **REGISTERED** | Held since 1998-04-02 via Gandi SAS, expires 2028-04-01 | Registrant private. Acquisition would require a Gandi-mediated private offer; high-value 4-letter .com — expect 5–6 figure ask. |
 | **atia.org** | **REGISTERED** | Held since 1998-05-19 via Network Solutions, expires 2031-05-18 | Long-held .org, owner private. Not practically available. |
 | **atia.au** | **REGISTERED** | Paul Sebastian Middleton (Sole Trader, ABN) via Instra/DomainSafe | Held but listed as serverRenewProhibited — domain-investor pattern. Likely a parked / speculative hold. Recoverable on expiry or via private offer; moderate cost. |
 
 ### Domain recommendation
 
-**Buy now:** `australiantradeindustryassociation.com.au` via VentraIP or OnlyDomains, ~AU$20/yr.
+**Buy [[now]]:** `australiantradeindustryassociation.com.au` via VentraIP or OnlyDomains, ~AU$20/yr.
 
 Reasoning: the full wordmark is the trade-mark-clean primary. The matching long-form .com.au is **available, cheap, distinctive, and authoritatively Australian**. Pair it with a defensive hold on `australiantradeindustry.com.au` (same registrar, same price).
 

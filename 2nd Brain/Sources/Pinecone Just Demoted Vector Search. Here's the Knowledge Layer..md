@@ -3,6 +3,7 @@ title: "Pinecone Just Demoted Vector Search. Here's the Knowledge Layer."
 source: "https://www.youtube.com/watch?v=lqiwQiDglGk&t=127s"
 author:
   - "[[AI News & Strategy Daily | Nate B Jones]]"
+channel: "AI News & Strategy Daily | Nate B Jones"
 published: 2026-05-14
 created: 2026-05-14
 description: "Full article w/ Prompts: https://natesnewsletter.substack.com/p/rag-agents-knowledge-layer-architecture?r=1z4sm5&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true______________________________"

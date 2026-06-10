@@ -15,9 +15,9 @@ Plus the bux 2FA-live-view URL pattern lifted into [[agency-bot-design-2026-05-1
 
 - **Wave 1:** `vibetest-use` MCP install (immediate, no substrate touch) + bux 2FA-live-view pattern-lift into Pilot Phase 2 spec.
 - **bubus W1-gated:** Phill rules whether `Pi-CEO/Pi-Dev-Ops` is "portfolio repo" or "infra repo" under the [[board-deliberation-browser-harness-2026-05-14]] sequencing constraint. If infra → W1 limited pilot (`swarm/board/wiring.py` + `swarm/board/dispatch.py` + tests, nothing else). If portfolio → W2.
-- **Wave 2:** `video-use` Synthex-only pilot scope; bubus (if gated out of W1).
+- **Wave 2:** `video-use` [[synthex]]-only pilot scope; bubus (if gated out of W1).
 - **Wave 3 / watch-list:** `workflow-use` (re-evaluate when vendor lifts "not for production"), long-tail repos per research §2 appendix.
-- **SKIP list:** `workflow-use` (now), `macOS-use` (14mo stale + Hermes owns lane), `qa-use` (covered by vibetest-use lighter), `bux` (orchestrator pivot — would rip out Hermes/Composio/ContextBot).
+- **SKIP list:** `workflow-use` ([[now]]), `macOS-use` (14mo stale + Hermes owns lane), `qa-use` (covered by vibetest-use lighter), `bux` (orchestrator pivot — would rip out Hermes/Composio/ContextBot).
 - **6-month sunset clock** applies to every new repo, not just browser-harness.
 - **Browser Use Cloud free tier** stays as the 14-day price-discovery instrument; production-volume commitment is gated on the cloud-pricing roadmap.
 
@@ -35,7 +35,7 @@ Adopting `bux` as Phill's CEO orchestrator instead of finishing [[agency-bot-des
 |---|----------|---------------|
 | Q1 | Adopt `vibetest-use` as MCP gate? | **YES** — install today |
 | Q2 | Wave-1 pilot `bubus` on `swarm/board/wiring.py`? | **YES** if Phill rules Pi-CEO = infra-repo; else **W2** |
-| Q3 | `video-use` pilot Synthex-first or RA-first? | **SYNTHEX-FIRST** (Wave 2) |
+| Q3 | `video-use` pilot [[synthex]]-first or RA-first? | **[[synthex]]-FIRST** (Wave 2) |
 | Q4 | Lift `bux/install.sh` 2FA-live-view pattern? | **YES** within 14 days |
 | Q5 | Browser Use Cloud SaaS dep or self-hosted? | **CLOUD for 14d pilot, SELF-HOSTED for production-volume** |
 

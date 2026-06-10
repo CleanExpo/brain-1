@@ -3,7 +3,7 @@ type: wiki
 updated: 2026-05-19
 ---
 
-# Synthex Command Center Gen Media Build
+# [[synthex]] Command Center Gen Media Build
 
 ## Decision
 
@@ -13,10 +13,10 @@ campaign strategy, media generation, storyboard approval, production meter and
 licence/export gates live in one visible workflow.
 
 This is the Riley Brown mini-app pattern adapted to Phill's actual stack. FAL,
-Buffer, Paper and Readwise remain pattern references only. Synthex uses existing
+Buffer, Paper and Readwise remain pattern references only. [[synthex]] uses existing
 approved surfaces: [[obsidian-agency-ingest]], Wiki/Supabase, OpenAI/AI SDK,
 HeyGen, Artlist, Apify, Remotion, HyperFrames, YouTube grounding, and the
-marketing-agency service modules already present in the Synthex repo.
+marketing-agency service modules already present in the [[synthex]] repo.
 
 ## Source Processed
 
@@ -43,7 +43,7 @@ marketing-agency service modules already present in the Synthex repo.
 - Automations come after repeatability. Build, improve, then turn the useful
   workflow into a skill/automation.
 
-## What Synthex Already Has
+## What [[synthex]] Already Has
 
 - `lib/marketing-agency/*` service modules for evidence, licensing, QA, export
   manifests, storyboards, media guides, media testing, Artlist, HeyGen, Apify,
@@ -75,7 +75,7 @@ marketing-agency service modules already present in the Synthex repo.
 THE MEMO  
 Date: 2026-05-19  
 From: CEO  
-Re: Build Synthex Command Center around Gen Media mini-apps  
+Re: Build [[synthex]] Command Center around Gen Media mini-apps  
 ═══════════════════════════════════════
 
 ### DECISION
@@ -89,12 +89,12 @@ Remotion/HyperFrames overlay lane, approval gates and exportable state.
 
 The Riley transcript confirms the product pattern: the moat is not one model or
 one prompt; it is repeatable skills plus mini-apps that the human and agent both
-operate. This fits Synthex better than adding another media platform because
-Synthex already has the service layer, provider gates and media QA surfaces.
+operate. This fits [[synthex]] better than adding another media platform because
+[[synthex]] already has the service layer, provider gates and media QA surfaces.
 
 The hardest tension is speed versus architecture. A polished command center can
 become theatre if the services behind it are weak. The correct move is to build
-the sandbox cockpit now, then port the proven state contract into Synthex
+the sandbox cockpit [[now]], then port the proven state contract into [[synthex]]
 service modules and thin dashboard routes.
 
 ### THE DISSENT THAT ALMOST CHANGED MY MIND
@@ -102,11 +102,11 @@ service modules and thin dashboard routes.
 The Contrarian argument was that the Riley workflow uses extra tools and could
 tempt us into copying FAL/Buffer/Paper instead of building with our approved
 stack. That is valid, so the decision explicitly bans new addons in this slice
-and maps the pattern onto existing Synthex assets.
+and maps the pattern onto existing [[synthex]] assets.
 
 ### WHAT WOULD CHANGE THIS DECISION
 
-- Synthex cannot pass service-layer tests for the command-center state contract.
+- [[synthex]] cannot pass service-layer tests for the command-center state contract.
 - Provider credentials or approval gates force live media/spend before sandbox
   validation.
 - The Gen Media cockpit cannot produce a clearer client approval path than the
@@ -121,12 +121,12 @@ and maps the pattern onto existing Synthex assets.
 
 ### NEXT ACTIONS
 
-1. **PM-Synthex:** Use the sandbox Gen Media Command Center as the canonical
+1. **PM-[[synthex]]:** Use the sandbox Gen Media Command Center as the canonical
    working surface. Done when localhost shows editable lanes, asset lab and
    exportable JSON.
-2. **Technical Architect:** Define the Synthex TypeScript state contract for
+2. **Technical Architect:** Define the [[synthex]] TypeScript state contract for
    voice brief, grounding sources, Gen Media assets, storyboard beats, gates and
-   export manifests. Done when unit tests can validate a mock CCW campaign.
+   export manifests. Done when unit tests can validate a mock [[ccw]] campaign.
 3. **Creative Director + QA Lead:** Convert the Riley transcript learnings into
    storyboard and media QA acceptance criteria. Done when every generated asset
    has evidence, consent, licence, brand and QA fields.

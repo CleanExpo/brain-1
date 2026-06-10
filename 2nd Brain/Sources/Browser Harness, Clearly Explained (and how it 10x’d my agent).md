@@ -3,6 +3,7 @@ title: "Browser Harness, Clearly Explained (and how it 10x’d my agent)"
 source: "https://www.youtube.com/watch?v=k8o_UgtrGyA"
 author:
   - "[[David Ondrej]]"
+channel: "David Ondrej"
 published:
 created: 2026-05-14
 description: "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube."

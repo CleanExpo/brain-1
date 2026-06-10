@@ -5,9 +5,9 @@ updated: 2026-05-20
 
 # Google Business Profile Portfolio Search Ops
 
-Purpose: make every eligible portfolio Google Business Profile complete, policy-safe, and useful for Search, Maps, AEO/GEO, Synthex local SEO automation, client onboarding, contractor onboarding, and portfolio reporting.
+Purpose: make every eligible portfolio Google Business Profile complete, policy-safe, and useful for Search, Maps, AEO/GEO, [[synthex]] local SEO automation, client onboarding, contractor onboarding, and portfolio reporting.
 
-## Founder Correction
+## [[founder]] Correction
 
 Phill clarified on 2026-05-20 that the portfolio is not a location-based storefront model. Disaster Recovery / NRPG must be set up as an online-first, service-area and marketplace/onboarding operation: clients and contractors should be able to join digitally, while search visibility targets the real locations where services are offered.
 
@@ -15,7 +15,7 @@ This changes the operating rule: do not create or optimise fake storefront profi
 
 ## Source Ingest
 
-- `Sources/google business profile.md` proves the Google Search UI account visible during capture showed managed profiles for CARSI, Disaster Recovery, and Synthex.
+- `Sources/google business profile.md` proves the Google Search UI account visible during capture showed managed profiles for [[carsi]], Disaster Recovery, and [[synthex]].
 - `Sources/Get Listed on Google - Google Business Profile.md` confirms the current Google value loop: claim or manage the profile, personalise it with hours/photos/posts, show services/products, and use profile insights to understand customer discovery.
 - `Sources/22 Claude Prompts That Can Rank Any Local Business (Free Stack).md` contributes the local SEO operating method: build a business brain first, then run category, attribute, competitor review, photo, service, post, Search Console, backlink, and on-page audits with human verification.
 
@@ -32,21 +32,21 @@ This changes the operating rule: do not create or optimise fake storefront profi
 
 ## Current Access Reality
 
-Synthex currently has active Google Business Profile OAuth grants for the Disaster Recovery / NRPG context and Unite-Group, but the active API account exposed during the audit is a personal account that returns no editable GBP locations through the Business Information API. That means the system can prove OAuth reachability, but cannot safely update CARSI, Disaster Recovery, Synthex, Unite-Group, or RestoreAssist profile fields yet.
+[[synthex]] currently has active Google Business Profile OAuth grants for the Disaster Recovery / NRPG context and Unite-Group, but the active API account exposed during the audit is a personal account that returns no editable GBP locations through the Business Information API. That means the system can prove OAuth reachability, but cannot safely update [[carsi]], Disaster Recovery, [[synthex]], Unite-Group, or RestoreAssist profile fields yet.
 
-Live field edits are therefore blocked until the owning Google Business account is connected and returns the actual location resources. The visible Google Search UI source showing CARSI, Disaster Recovery, and Synthex profiles is useful evidence, but it is not enough for safe API writes. When the owning profile is connected, the first edit pass must check whether the profile is service-area, hybrid, storefront, or online-only, and hide the public address if customers are not served there.
+Live field edits are therefore blocked until the owning Google Business account is connected and returns the actual location resources. The visible Google Search UI source showing [[carsi]], Disaster Recovery, and [[synthex]] profiles is useful evidence, but it is not enough for safe API writes. When the owning profile is connected, the first edit pass must check whether the profile is service-area, hybrid, storefront, or online-only, and hide the public address if customers are not served there.
 
 ## Portfolio State
 
 - [[dr-nrpg]]: Google stack is connected through the NRPG organization row and valid for Disaster Recovery / NRPG context. Treat as online-first service-area/marketplace search, not storefront. GBP editability still needs owner-location visibility before profile patches; location dominance should primarily come from service-area proof, city/service landing pages, GSC, reviews, contractor network evidence, and onboarding funnels.
-- [[carsi]]: Source capture shows a visible profile, but Synthex does not currently have a reusable active GBP grant for CARSI. Needs owner account reconnect.
-- [[synthex]]: Source capture shows a visible profile, but Synthex does not currently have an active Synthex-org GBP grant. Needs owner account reconnect.
+- [[carsi]]: Source capture shows a visible profile, but [[synthex]] does not currently have a reusable active GBP grant for [[carsi]]. Needs owner account reconnect.
+- [[synthex]]: Source capture shows a visible profile, but [[synthex]] does not currently have an active [[synthex]]-org GBP grant. Needs owner account reconnect.
 - [[unite-crm]]: Unite-Group has active GBP OAuth reachability, but no editable API locations were visible in the current audit. Needs owner-location visibility before edits.
 - [[restore-assist]]: Legacy GBP row was inactive with no reusable refresh token. Needs reconnect if RestoreAssist has or needs a profile.
 
 ## 100 Percent Profile Checklist
 
-Each business needs this verified before Synthex automation can call it complete:
+Each business needs this verified before [[synthex]] automation can call it complete:
 
 - Ownership: correct Google account is owner or manager; profile is verified; API returns `locations/{locationId}` where GBP is eligible.
 - Business model: storefront, hybrid, service-area, or online-only is explicitly recorded before edits. Storefront-only assumptions are forbidden.
@@ -58,7 +58,7 @@ Each business needs this verified before Synthex automation can call it complete
 - Description: concise real-world positioning, no exaggerated claims, no private data, no keyword spam.
 - Visuals: logo, cover image, real work/product/team photos, and recent updates pass licensing and consent.
 - Posts: useful updates/offers/events published on a cadence that matches the business, with UTM links where appropriate.
-- Reviews: response cadence, escalation path for negative reviews, and Synthex AI reply drafts reviewed before publishing.
+- Reviews: response cadence, escalation path for negative reviews, and [[synthex]] AI reply drafts reviewed before publishing.
 - Evidence: every live edit has a source, confidence state, and approval gate. Service-area claims need proof from real delivery, contractor coverage, client intake, or operational capacity.
 
 ## Disaster Recovery / NRPG Search-Dominance Setup
@@ -70,13 +70,13 @@ Goal: make Disaster Recovery / NRPG the authority layer for client and contracto
 - Each page needs real-world evidence: service capability, contractor coverage, response expectations, standards, FAQs, photos where licensed, schema, internal links, and clear client/contractor CTAs.
 - Use GBP only as an eligible service-area profile with hidden address where customers are not served at the address. Do not create fake city profiles.
 - Use Search Console, GBP insights where available, reviews, calls/forms, contractor applications, and client onboarding completions as the learning loop.
-- Synthex should generate drafts for service-area pages, GBP posts, review replies, contractor onboarding content, and local SEO reports, then route through evidence/brand/QA approval before publishing.
+- [[synthex]] should generate drafts for service-area pages, GBP posts, review replies, contractor onboarding content, and local SEO reports, then route through evidence/brand/QA approval before publishing.
 
 Active implementation packet: `/Users/phill-mac/DR-NRPG/docs/service-area-search-onboarding-implementation-2026-05-20.md`. This packet supersedes phone-first or storefront-location assumptions in older contractor GBP/checklist material.
 
-## Synthex Automation Rule
+## [[synthex]] Automation Rule
 
-Synthex should generate profile audits, draft updates, post calendars, review responses, and competitor gap reports before it writes anything. Live writes require:
+[[synthex]] should generate profile audits, draft updates, post calendars, review responses, and competitor gap reports before it writes anything. Live writes require:
 
 1. A verified owner/manager grant for the correct business organization.
 2. A returned GBP location resource name.

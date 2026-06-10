@@ -8,7 +8,7 @@ status: ready-for-board
 
 ## Decision Lock (Evidence)
 - Ownership lock confirmed.
-- Commit: `6bc5213` — docs: add Synthex Unite-Group t4 execution mandate.
+- Commit: `6bc5213` — docs: add [[synthex]] Unite-Group t4 execution mandate.
 - Primary production owner: `CleanExpo/Unite-Group`
 - Runtime codebase: `/Users/phill-mac/pi-seo-workspace/unite-group`
 - Capability boundary owner: `CleanExpo/Synthex` (SEO/AEO/GEO product capability)
@@ -34,7 +34,7 @@ In scope (production implementation):
 - t4.6 Boundary conformance tests
 
 Out of scope (this mandate):
-- Synthex product-side publish mechanics changes before Wave 1 gate passes
+- [[synthex]] product-side publish mechanics changes before Wave 1 gate passes
 - Any Convex migration
 
 ## Sequencing (Two Waves)
@@ -55,7 +55,7 @@ Gate to exit Wave 1:
 - Lint green (or pre-existing unrelated lint debt explicitly logged)
 - Sandbox evidence shows lifecycle transitions (seed -> running -> ok/partial/error)
 - Auth behaviour unchanged (invalid bearer = 401, valid secret proceeds)
-- No Synthex code changes
+- No [[synthex]] code changes
 
 ### Wave 2 (Days 6–10): Portfolio Reconciliation + Evidence Strength
 Condition: Wave 1 gate fully green.
@@ -79,7 +79,7 @@ Gate to exit Wave 2:
 ## Owner Map
 - Board Sponsor: CEO / PM-Core
 - Technical Owner: Unite-Group implementation lead
-- Product Boundary Owner: Synthex lead
+- Product Boundary Owner: [[synthex]] lead
 - Data/Evidence Owner: Nexus evidence model owner
 - Revenue Evidence Owner: Revenue analyst (qualified sessions, conversion, ARR influence)
 - QA Owner: Technical Architect + Contrarian review before Wave 2 promotion

@@ -1,13 +1,15 @@
 ---
 type: wiki
-updated: 2026-05-14
+updated: 2026-06-09
+last_review_by: Margot overnight-prep 2026-06-09
+last_delta: No body change. Frontmatter bumped to reflect 2026-05-20 "Online-First Search + Onboarding Mandate" body extension that had not been reflected in `updated:`.
 ---
 
 # DR-NRPG — Disaster Recovery / National Restoration Practitioners Group
 
 ## Online-First Search + Onboarding Mandate (2026-05-20)
 
-Disaster Recovery / NRPG is not a storefront-location business. Treat it as an online-first service-area and marketplace/onboarding operation: clients submit disaster/restoration needs digitally, contractors apply and are vetted digitally, and Synthex/Unite-Group routes demand, proof, content, and automation through the correct business context.
+Disaster Recovery / NRPG is not a storefront-location business. Treat it as an online-first service-area and marketplace/onboarding operation: clients submit disaster/restoration needs digitally, contractors apply and are vetted digitally, and [[synthex]]/Unite-Group routes demand, proof, content, and automation through the correct business context.
 
 Search goal: rank #1 in the real locations where the network can serve clients, without creating fake offices or keyword-stuffed Google Business Profiles. GBP is only used where eligible as a service-area profile with a hidden public address if customers are not served at that address. Location dominance should be built through service-area pages, Search Console learning, real contractor/service coverage, reviews, structured data, local citations, and evidence-backed content.
 
@@ -16,7 +18,7 @@ Priority onboarding surfaces:
 - Client intake: emergency restoration request, insurance/job context, location, urgency, photos/documents, consent, and contact path.
 - Contractor intake: trade/service coverage, certifications, insurance, equipment, response capacity, service areas, licences, and onboarding status.
 - Authority layer: NRPG standards, contractor requirements, restoration education, safety guidance, and industry-association pathway.
-- Synthex automation: drafts local pages, GBP/service-area updates where eligible, posts, review replies, contractor nurture, and reporting packets; live publishing remains evidence/QA gated.
+- [[synthex]] automation: drafts local pages, GBP/service-area updates where eligible, posts, review replies, contractor nurture, and reporting packets; live publishing remains evidence/QA gated.
 
 Implementation packet: `/Users/phill-mac/DR-NRPG/docs/service-area-search-onboarding-implementation-2026-05-20.md`. Cross-repo orchestration packet: `/Users/phill-mac/Documents/Marketing Team/docs/dr-nrpg-service-area-search-onboarding-cross-repo-plan-2026-05-20.md`. Unite-Group command-center packet: `/Users/phill-mac/pi-seo-workspace/unite-group/docs/dr-nrpg-service-area-command-center-2026-05-20.md`.
 
@@ -87,7 +89,7 @@ NRPG is the existing wiki/legal scaffold that expands into the full [[industry-a
 
 ## IAQ Credential Layer (added 2026-05-11)
 
-IAQ Magazine Australia + IAQA Australia Chapter membership now feed the **industry associations** scoring bucket (20 pts) in the 100-point cert system. Practitioners who hold IAQAA membership (or AIRAH equivalents) earn credit; CARSI's incoming IAQ + Building Science pillar feeds the platform points. [[founder|Phill]]'s IAQ Magazine Australia editorial committee seat is the portfolio-wide E.E.A.T. anchor — schema.org author markup on disasterrecovery.com.au must reflect. See [[iaq-building-science-initiative]].
+IAQ Magazine Australia + IAQA Australia Chapter membership [[now]] feed the **industry associations** scoring bucket (20 pts) in the 100-point cert system. Practitioners who hold IAQAA membership (or AIRAH equivalents) earn credit; [[carsi]]'s incoming IAQ + Building Science pillar feeds the platform points. [[founder|Phill]]'s IAQ Magazine Australia editorial committee seat is the portfolio-wide E.E.A.T. anchor — schema.org author markup on disasterrecovery.com.au must reflect. See [[iaq-building-science-initiative]].
 
 ## Related Products & Services
 

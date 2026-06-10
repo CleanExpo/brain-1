@@ -1,9 +1,9 @@
-# Synthex RLS Leak Fixes — Proposal — 2026-05-16
+# [[synthex]] RLS Leak Fixes — Proposal — 2026-05-16
 
-**Phase**: 1g of Synthex Finalisation Arc
+**Phase**: 1g of [[synthex]] Finalisation Arc
 **Status**: PROPOSAL — research only. No DDL executed against prod. No code committed. No PR opened.
 **Parent**: [[synthex-rls-baseline-2026-05-16]]
-**Project**: Supabase `znyjoyjsvjotlzjppzal` (Synthex, ap-southeast-1)
+**Project**: Supabase `znyjoyjsvjotlzjppzal` ([[synthex]], ap-southeast-1)
 **Decision gate**: Phill approves shape → separate phase implements the migration.
 
 ---
@@ -34,7 +34,7 @@ CREATE POLICY "<name>" ON public.<table>
 
 Key facts (verified by live pg_proc / pg_policy queries):
 
-- `auth.uid()` is cast to `text` (not uuid) because Synthex `public.users.id` is `text`.
+- `auth.uid()` is cast to `text` (not uuid) because [[synthex]] `public.users.id` is `text`.
 - A `SECURITY DEFINER STABLE` helper exists in prod: `public.is_team_member(row_org_id text) RETURNS boolean` — checks `team_members.user_id = auth.uid()::text AND team_members.organization_id = row_org_id`. Safe to use in policies.
 - `clients` and `client_videos` are **not in `prisma/schema.prisma`** — Supabase-only tables created via raw SQL migration. Patches must therefore live in `supabase/migrations/`, not `prisma/migrations/`.
 
@@ -104,7 +104,7 @@ DROP POLICY "authenticated_select" ON public.edge_function_logs;
 -- Result: authenticated users get zero rows (deny-by-default).
 ```
 
-**Behaviour change**: Authenticated SELECT goes from "all rows" → "0 rows". The intended consumer (`/api/health/pipelines`) is server-only and runs as service role — confirmed by the table's `function_name + created_at DESC` index naming and the Prisma docstring. **If** a future feature needs per-org log views, the right pattern is:
+**Behaviour change**: Authenticated SELECT goes from "all rows" → "0 rows". The intended consumer (`/api/health/pipelines`) is server-only and runs as service role — confirmed by the table's `function_name + created_at DESC` index naming and the Prisma docstring. **If** a future feature needs per-org [[log]] views, the right pattern is:
 
 ```sql
 -- (Future, NOT in this migration)
@@ -183,7 +183,7 @@ COMMENT ON VIEW public.clients_public IS
 
 **Why view-not-policy** (recommended): a base-table `USING (active = true)` policy is brittle — anyone with INSERT/UPDATE rights (the owning user) can flip `active=true` and instantly publish every column (telephone, address_street, opening_hours_json) to anon. A view forces the publishable column set into schema, so a future column added to `clients` does NOT auto-leak.
 
-**Behaviour change**: any code reading `clients` filtered by `active=true` from an anonymous PostgREST call must switch to `clients_public`. Search Synthex for `from('clients').*active.*true` and `clients?active=eq.true` — if any frontend code uses this directly, it gets a route rename. If the only consumers are server-side (service role), no code change needed.
+**Behaviour change**: any code reading `clients` filtered by `active=true` from an anonymous PostgREST call must switch to `clients_public`. Search [[synthex]] for `from('clients').*active.*true` and `clients?active=eq.true` — if any frontend code uses this directly, it gets a route rename. If the only consumers are server-side (service role), no code change needed.
 
 ---
 
@@ -388,7 +388,7 @@ Pass criteria:
   - `pg_proc` query confirms `is_team_member(row_org_id text)` exists in prod, `prosecdef=true`, language=sql, STABLE.
   - `information_schema.columns` confirms tenant columns: `agent_task_queue.created_by uuid`, `clients.user_id text`, `client_videos.client_id text`, `edge_function_logs.client_id uuid (nullable)`, `seasonal_signals` has no tenant column.
 - **WHAT WOULD CHANGE MY MIND**:
-  1. If a frontend grep shows anon code paths calling `/rest/v1/clients` or `/rest/v1/client_videos` directly (not via view), then dropping the permissive policies breaks marketing site rendering — the migration must ship paired with frontend changes. I did **not** grep the Synthex frontend for these calls — that's the next sub-task before the migration lands.
+  1. If a frontend grep shows anon code paths calling `/rest/v1/clients` or `/rest/v1/client_videos` directly (not via view), then dropping the permissive policies breaks marketing site rendering — the migration must ship paired with frontend changes. I did **not** grep the [[synthex]] frontend for these calls — that's the next sub-task before the migration lands.
   2. If `is_team_member()` is referenced by other live policies (e.g. `authority_scores`) and its definition turns out to be wider than the prod definition above (e.g. it falls back to `true` for missing rows), reusing it is unsafe. Need a separate `is_team_member` runtime probe before phase 1g-impl ships.
   3. If `clients` has any column not listed in my proposed `clients_public` view that the marketing site needs (e.g. `telephone` for "click-to-call"), the view definition needs to widen. Confirm column set with product owner before merge.
   4. If Phill's "4th leak" was specifically meant to be **only one** of `{client_videos, seasonal_signals}` and not both, the migration is smaller. The proposal above covers both for completeness — Phill strikes whichever doesn't apply.

@@ -16,7 +16,7 @@ updated: 2026-05-14
 | 1 | Vercel "vibe coding fix" | 🟡 EVALUATE — it's `vercel-labs/deepsec` OSS SAST CLI, not a platform feature | Manual scan of Stripe webhook + magic-link routes this week (~$20 inference) |
 | 2 | Mythos OSS | 🔴 SKIP — brief was wrong; Mythos is Anthropic Project Glasswing (gated, closed). All 4 swap candidates rejected | Build "Glasswing-style rollout protocol" wiki page as the durable lesson |
 | 3 | AI medical (MAMMAL) | 🔴 SKIP — IBM model, zero portfolio fit. Pursuing IAQ angle would be AI slop | One-line note in `agency-hierarchy.md` only |
-| 4 | 22 Claude SEO prompts | 🟢 ADOPT — 11 collapse into our existing DataForSEO suite; 11 net-new fold to **3 skills + 1 playbook + 2 extensions** | Ship Prompt #14 on CCW `/carpet-cleaning-melbourne` this week (Toby on holiday = zero-disruption ship window) |
+| 4 | 22 Claude SEO prompts | 🟢 ADOPT — 11 collapse into our existing DataForSEO suite; 11 net-new fold to **3 skills + 1 playbook + 2 extensions** | Ship Prompt #14 on [[ccw]] `/carpet-cleaning-melbourne` this week (Toby on holiday = zero-disruption ship window) |
 | 5 | HF Agent Trains | 🟢 ADOPT (Traces) / 🟡 EVALUATE (trainer) / 🔴 SKIP (preamble fine-tune until Q3 — need ≥5k examples) | Enable HF Traces push tonight + corpus-growth dashboard |
 | 6 | 5 AI CEOs 2026 marketing | 🟢 ADOPT — citation frequency replaces rank/click; <1% traffic / 9.7% B2B revenue / GEO ROI −28 → +144% | Ship `marketing-analytics-attribution` v2 with AI citation probes |
 | 7 | Anthropic $100B compute (Krishna Rao CFO) | 🟢 SUPPORTS the $2B plan | Decision memo: **STAY on Anthropic through Q2 2027** + migrate Pi-CEO Max→API billing |
@@ -34,12 +34,12 @@ Both #5 and #8 converge: agents waste up to **85% of compute** on rediscovery �
 
 ### Theme B — **Marketing KPI shift: rank → citation-frequency** (5 CEOs + 22 SEO prompts agree)
 
-#4 and #6 both confirm: SEO is now AEO/GEO. Citation frequency in ChatGPT/Perplexity/Claude/Gemini answers is the new ranking metric. Phill needs to **own this metric before competitors notice it exists** (~6-month window). Concrete moves:
+#4 and #6 both confirm: SEO is [[now]] AEO/GEO. Citation frequency in ChatGPT/Perplexity/Claude/Gemini answers is the new ranking metric. Phill needs to **own this metric before competitors notice it exists** (~6-month window). Concrete moves:
 
 - `marketing-analytics-attribution` v2: AI citation probes (run a fixed query set against ChatGPT/Perplexity/Claude/Gemini daily, count citations of client domains)
 - `marketing-seo-researcher` → rename + extend to `marketing-aeo-researcher` (citation-target keyword research)
 - 3 new SEO skills (`seo-gbp-audit`, `seo-page-fix`, `seo-gbp-posting`) + the playbook
-- Client sequencing: **Duncan → CCW (post-26-May) → Bulcs Holdings**
+- Client sequencing: **Duncan → [[ccw]] (post-26-May) → Bulcs Holdings**
 
 ### Theme C — **Strategic stability: Anthropic SUPPORTS the $2B plan** (Source #7)
 
@@ -68,10 +68,10 @@ Mythos and AI-medical produced one-line wiki notes only. Worth flagging because 
 | **P0** | `decision_anthropic_stay_through_q2_2027.md` memory entry | 1 file | This session | `~/.claude/projects/-Users-phill-mac-2nd-Brain/memory/` |
 | **P1** | `marketing-analytics-attribution` v2 with AI citation probes | New skill version | This session | `~/.claude/skills/marketing-analytics-attribution/SKILL.md` |
 | **P1** | 3 new SEO skills + 1 playbook (`seo-gbp-audit`, `seo-page-fix`, `seo-gbp-posting`, `playbook_local_seo_gsc_review`) | 4 SKILL.md + 1 playbook | This session OR Friday batch | `~/.claude/skills/` |
-| **P1** | Test Prompt #14 (On-Page SEO Audit PDF) on CCW `/carpet-cleaning-melbourne` | 1 test run | This week | Manual via existing `seo-report-pdf` skill |
+| **P1** | Test Prompt #14 (On-Page SEO Audit PDF) on [[ccw]] `/carpet-cleaning-melbourne` | 1 test run | This week | Manual via existing `seo-report-pdf` skill |
 | **P2** | Vercel `deepsec` $20 scan on Stripe webhook + magic-link routes | Single scan | This week | Manual one-off |
 | **P2** | Enable HuggingFace Traces push from Pi-CEO swarm | 1 cron config | Friday | `~/Pi-CEO/Pi-Dev-Ops/` |
-| **P3** | Linear ticket: migrate Pi-CEO billing Max console → API first-party | Filing only | Now | Linear UNI team |
+| **P3** | Linear ticket: migrate Pi-CEO billing Max console → API first-party | Filing only | [[now]] | Linear UNI team |
 | **P3** | Pi-CEO corpus-growth dashboard (counts preambles, messages, wiki edits) | Defer | Q3 | Linear ticket |
 | **DEFER** | Preamble fine-tune (Qwen-2.5-7B PEFT LoRA) | Skip | Q3 2026 | Needs ≥5k labelled examples first |
 | **DEFER** | Migrate swarm onto Hermes Kanban | Skip | ceo-board call when reliability becomes bottleneck | — |
@@ -109,8 +109,8 @@ Total touched: **10 pages** (within cap).
 
 ## Recommendation
 
-**Implement P0 + the decision memo NOW** (this session) — they're zero-risk, high-compounding, and unlock every subsequent agent improvement. Queue P1 for Friday's batch (after BotFather rate-limit clears and the Duncan deposit flow is unblocked). P2 is opportunistic. Everything else is correctly deferred.
+**Implement P0 + the decision memo [[now]]** (this session) — they're zero-risk, high-compounding, and unlock every subsequent agent improvement. Queue P1 for Friday's batch (after BotFather rate-limit clears and the Duncan deposit flow is unblocked). P2 is opportunistic. Everything else is correctly deferred.
 
-The single most leverage-dense move: **`preamble_trainer.py` v2 typed-entity emission**. Every agent in the Pi-CEO swarm gets cheaper + more reliable retrieval the moment this lands. ~40 LOC. Going now.
+The single most leverage-dense move: **`preamble_trainer.py` v2 typed-entity emission**. Every agent in the Pi-CEO swarm gets cheaper + more reliable retrieval the moment this lands. ~40 LOC. Going [[now]].
 
 — **Synthesised by Claude Opus 4.7 (this session)** based on outputs from 8 parallel deep-research agents.

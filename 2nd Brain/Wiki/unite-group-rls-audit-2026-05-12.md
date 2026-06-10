@@ -53,7 +53,7 @@ Pre-sweep baseline retained below for historical reference.
 - `agent_negotiation_proposals` (column: `session_id`)
 - `negotiation_transcripts` (column: `session_id`)
 
-All three now `ENABLE ROW LEVEL SECURITY` + service-role-only policy. Internal agent infra continues working via service-role JWT (BYPASSRLS).
+All three [[now]] `ENABLE ROW LEVEL SECURITY` + service-role-only policy. Internal agent infra continues working via service-role JWT (BYPASSRLS).
 
 ## 71 tables with RLS DISABLED — categorised follow-up
 
@@ -64,7 +64,7 @@ Deliberately NOT fixed in this PR. Each table needs per-domain isolation policy 
 
 → **Action:** drop test_* tables; for the rest, service-role-only lockdown (same pattern as the 3 sensitive ones).
 
-### Founder-scope (must enforce `auth.uid() = founder_id` or similar)
+### [[founder]]-scope (must enforce `auth.uid() = founder_id` or similar)
 `founder_time_entries`, `founder_financial_accounts`, `founder_financial_transactions`, `founder_financial_forecasts`, `founder_email_receipts`, `founder_financial_anomalies`, `founder_panels`, `founder_panel_widgets`, `founder_kpi_snapshots`
 
 → **Action:** policy on `auth.uid() = founder_id` (verify column name). One follow-up ticket per concern.
@@ -79,7 +79,7 @@ Deliberately NOT fixed in this PR. Each table needs per-domain isolation policy 
 
 → **Action:** service-role-only (matches the 3 ERROR tables this PR locks down).
 
-### Synthex / SEO infra
+### [[synthex]] / SEO infra
 `synthex_visual_templates`, `synthex_local_seo_profiles`, `ai_search_visibility`, `gbp_management_queue`, `schema_markup_generated`, `llm_citation_syndication`, `synthex_library_compliance_frameworks`, `synthex_library_tone_presets`, `synthex_library_credit_packages`, `service_content_strategy`, `synthex_library_plan_definitions`, `synthex_library_languages`, `media_asset_optimization`, `local_seo_automation_rules`, `synthex_appe_templates`, `australian_seo_templates`, `synthex_suburb_mapping`
 
 → **Action:** these are MOSTLY catalog/library data (public-readable, write-restricted). Add `USING (true)` for SELECT + service-role for INSERT/UPDATE/DELETE.
@@ -136,14 +136,14 @@ Functions defined without `SET search_path` — susceptible to schema-injection 
 1. **Drop test_* tables** first (`test_table_simple`, `test_table_with_fk`, `test_fk`) — instant 3-finding reduction.
 2. **Fix the 3 sensitive_columns_exposed** — covered by this PR.
 3. **Drop or scope the 152 always-true policies** — biggest leverage (each one is a silently-disabled RLS layer).
-4. **Lock down founder_* tables** — these are founder-scope PII; data leaks here are catastrophic.
+4. **Lock down founder_* tables** — these are [[founder]]-scope PII; data leaks here are catastrophic.
 5. **Convert 84 security_definer_views to invoker** — sweep PR per view family.
 6. **Template `SET search_path` across 833 functions** — script-batchable.
 
 ## Cross-reference
 
-- Past Linear: RA-490 (SHA→bcrypt), RA-835 (carsi hardcoded password), RA-1012 (XFF spoof), RA-1017 (login lockout)
-- Sibling RLS work: [[ccw-crm-rls-cin7|RA-3029 CCW-CRM Cin7 RLS]]
+- Past Linear: RA-490 (SHA→bcrypt), RA-835 ([[carsi]] hardcoded password), RA-1012 (XFF spoof), RA-1017 (login lockout)
+- Sibling RLS work: [[ccw-crm-rls-cin7|RA-3029 [[ccw]]-CRM Cin7 RLS]]
 - Profiles trigger lives in migration `20260513000001_ra3008_security_hardening.sql`
 
 ## Stale-date

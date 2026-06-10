@@ -75,7 +75,7 @@ The capabilities above are realised in production by the Pi-Dev-Ops swarm:
 - **Agent roster** — [[agency-blueprint]] catalogues 25 agents across 5 archetypes; [[agency-hierarchy]] is the org chart
 - **MCP ecosystem** — [[mcp-ecosystem]] tracks the 97-server registry and which servers Hermes exposes
 - **Build sequence** — [[wave-roadmap]] phases the rollout through Q2–Q4 2026; current state in [[now]]
-- **Why we operate this way** — [[exit-thesis]] is the filter; the autonomous layer is what makes a 30-day-founder-absent run plausible
+- **Why we operate this way** — [[exit-thesis]] is the filter; the autonomous layer is what makes a 30-day-[[founder]]-absent run plausible
 
 ## Competitive Context
 

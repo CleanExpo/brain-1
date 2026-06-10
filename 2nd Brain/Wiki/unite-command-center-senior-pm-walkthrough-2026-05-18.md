@@ -34,7 +34,7 @@ Key code evidence:
 - `src/middleware.ts:111-114` redirects unauthenticated non-public pages to login.
 - `src/lib/security/require-admin.ts:24-27` allowlists `contact@unite-group.in` and `phill.mcgurk@gmail.com`.
 - `src/lib/security/require-admin.ts:60-70` returns 401 when no user is resolved and 403 when the user is not allowlisted.
-- `src/components/command-center/CommandCenterShell.tsx:33-47` mounts the core cockpit zones: status, KPIs, topology, Hermes controls, Margot voice, Business 360, and activity log.
+- `src/components/command-center/CommandCenterShell.tsx:33-47` mounts the core cockpit zones: status, KPIs, topology, Hermes controls, Margot voice, Business 360, and activity [[log]].
 - `src/components/command-center/voice/MargotVoicePanel.tsx:36-46` collapses all fetch/API failures into raw error strings.
 - `src/app/api/pi-ceo/margot-voice/signed-url/route.ts:22-28` gates through `requireAdmin`, then returns `elevenlabs_not_configured` when `ELEVENLABS_API_KEY` or `ELEVENLABS_MARGOT_AGENT_ID` is missing.
 - `src/app/api/pi-ceo/margot-voice/signed-url/route.ts:42-55` currently collapses upstream non-2xx and network failures into 502-class responses.
@@ -45,7 +45,7 @@ Key code evidence:
 
 The route is authenticated by middleware, but the API surfaces are admin-gated by `requireAdmin`. That means a signed-in non-admin can plausibly reach the cockpit while the main action APIs return 403. Local preview can also render the cockpit while API calls fail.
 
-This produces the exact founder complaint: visible UI, no meaningful task execution.
+This produces the exact [[founder]] complaint: visible UI, no meaningful task execution.
 
 Required fix:
 - Add Command Center admin access parity at page/layout or server preflight level.
@@ -57,7 +57,7 @@ Required fix:
 `Talk to Margot` currently requests `/api/pi-ceo/margot-voice/signed-url`, but the UI displays raw failure strings instead of operator guidance.
 
 Required fix:
-- Distinguish 401: log in.
+- Distinguish 401: [[log]] in.
 - Distinguish 403: account not allowlisted.
 - Distinguish 429: rate limited.
 - Distinguish 503 `elevenlabs_not_configured`: missing `ELEVENLABS_API_KEY` or `ELEVENLABS_MARGOT_AGENT_ID`.
@@ -90,7 +90,7 @@ Required fix:
 
 Required fix:
 - Each action button needs a visible result path: queued, running, failed, completed, blocked.
-- Failed actions must point to the owning mandate, ticket, or log path.
+- Failed actions must point to the owning mandate, ticket, or [[log]] path.
 
 ### P1-3: QA-Lead and Brand-Guardian Are Not First-Class Cockpit Gates
 
@@ -115,7 +115,7 @@ Every metric and action surface needs an `(i)` explainer:
 ### P2-2: Next Best Insight Layer
 
 The cockpit should not just display state. It should recommend the next highest-leverage action:
-- act now,
+- act [[now]],
 - inspect evidence,
 - approve,
 - block,
@@ -171,7 +171,7 @@ Verified issue map:
 - `UNI-2024` — P1 credible data bindings across Command Center panels
 - `UNI-2025` — P1 repair dead/unclear action surfaces in Command Center
 
-Required reconciliation now:
+Required reconciliation [[now]]:
 - Ensure each issue body links this audit path.
 - Confirm `UNI-2022` + `UNI-2023` remain the first PR-ready slice before any P1/P2 work.
 - De-duplicate only if parallel tickets exist outside UNI-2022..UNI-2025.

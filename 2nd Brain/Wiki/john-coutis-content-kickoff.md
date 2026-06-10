@@ -14,7 +14,7 @@ Cross-refs: [[nrpg]], [[dr-nrpg]], [[industry-association]] (related plays).
 
 > **Status 2026-05-11 — arrangement PAUSED.** Public-launch dispatch cancelled (see [[association-launch-plan-2026]] Wave-0 status). No outreach to Coutis, no recordings booked, no public content shipped against this list until the public-launch posture unblocks. Episode scripts below remain canonical for the eventual relaunch — do not re-author.
 >
-> **CoutisIntro75 runtime asset is built.** 75s YouTube anchor explainer for the expanded NRPG association — composition at `Pi-Dev-Ops/remotion-studio/src/compositions/CoutisIntro75.tsx`, storyboard at `Pi-Dev-Ops/remotion-studio/src/storyboards/coutis-intro-75-2026-05-11.json`, branch `feat/internal-pivot-2026-05-11`. Seven scenes, Coutis on-camera in 3 only (hook + founding-trio + signoff) — **halo-not-hook discipline**: NRPG mark dominates by scene 5, Coutis is voice carrier not hero face above the fold. Render-blocked on Coutis recording scenes 1 & 6 audio + B-roll; no ElevenLabs voice synthesis permitted on his lines. Founder-tier scarcity scene uses Candy Red `#b30000` (Unite-Group canonical, opus-fix 2026-05-11), not gold — Coutis personal palette (charcoal + Australian gold) preserved on talking-head scenes only.
+> **CoutisIntro75 runtime asset is built.** 75s YouTube anchor explainer for the expanded NRPG association — composition at `Pi-Dev-Ops/remotion-studio/src/compositions/CoutisIntro75.tsx`, storyboard at `Pi-Dev-Ops/remotion-studio/src/storyboards/coutis-intro-75-2026-05-11.json`, branch `feat/internal-pivot-2026-05-11`. Seven scenes, Coutis on-camera in 3 only (hook + founding-trio + signoff) — **halo-not-hook discipline**: NRPG mark dominates by scene 5, Coutis is voice carrier not hero face above the fold. Render-blocked on Coutis recording scenes 1 & 6 audio + B-roll; no ElevenLabs voice synthesis permitted on his lines. [[founder]]-tier scarcity scene uses Candy Red `#b30000` (Unite-Group canonical, opus-fix 2026-05-11), not gold — Coutis personal palette (charcoal + Australian gold) preserved on talking-head scenes only.
 
 ## YouTube — first 5 episodes
 
@@ -46,7 +46,7 @@ These are intentionally NOT motivational-speaker greatest-hits. They are the con
 
 **Outline (200 words):** JC tells the story of the 2020 Queen's Birthday OAM — the letter from Government House, the moment of recognition, the moment of doubt. He is honest about imposter syndrome: a 25-year career, 6 million people in audiences, and his first reaction to a national honour was disbelief. He uses the story to dismantle a myth tradies carry like a tool belt: that recognition is for other people. Not for the bloke who shows up on time for fifteen years. Not for the foreman who carried the apprentice through their wedding-week meltdown. Not for the mum running the books from the kitchen table. He names by occupation the kinds of people he believes deserve recognition that the honours system won't see, and challenges the audience: nominate one person this month. Just one. He gives the URL on screen. The episode ends with the line from the citation: "for service to the community and to sport".
 
-**Hero CTA:** "Nominate someone. honours.pmc.gov.au. Pause this video and do it now."
+**Hero CTA:** "Nominate someone. honours.pmc.gov.au. Pause this video and do it [[now]]."
 
 ---
 
@@ -83,10 +83,10 @@ The podcast is dormant since August 2020 (last published Ep 22). The revival rel
 
 ---
 
-### Episode 24 — "Behind the Founder: Phill McGurk"
-**Guest:** Phill McGurk, founder Unite Group / Disaster Recovery / NRPG.
+### Episode 24 — "Behind the [[founder]]: Phill McGurk"
+**Guest:** Phill McGurk, [[founder]] Unite Group / Disaster Recovery / NRPG.
 **Hook:** "He built six businesses while running disaster recovery jobs at 2am. I asked him why."
-**Outline (200 words):** JC interviews Phill — not the polished founder story, the real one. The early jobs. The 2am callouts. The decision to expand NRPG into the wider trades. The thesis behind the industry association. Why JC is the spokesman. What Phill is trying to build for the people doing the work. The interview is structurally a *credibility transfer*: JC publicly validates Phill and the association, and Phill publicly validates JC's place in the trades-industry conversation. The episode doubles as the soft launch for the expanded association — guests are introduced to the body, the vision, the membership offer. JC asks the founder questions a journalist cannot: what does this cost you at home, what would you not do for revenue, what do you want to be true about this industry the year your kids leave school. <!-- TODO confirm Phill availability + Toby (CCW) appearance in a later episode given the holiday window through 25 May 2026 — first call is 26 May 10am AEST per project_ccw_holiday_window. -->
+**Outline (200 words):** JC interviews Phill — not the polished [[founder]] story, the real one. The early jobs. The 2am callouts. The decision to expand NRPG into the wider trades. The thesis behind the industry association. Why JC is the spokesman. What Phill is trying to build for the people doing the work. The interview is structurally a *credibility transfer*: JC publicly validates Phill and the association, and Phill publicly validates JC's place in the trades-industry conversation. The episode doubles as the soft launch for the expanded association — guests are introduced to the body, the vision, the membership offer. JC asks the [[founder]] questions a journalist cannot: what does this cost you at home, what would you not do for revenue, what do you want to be true about this industry the year your kids leave school. <!-- TODO confirm Phill availability + Toby ([[ccw]]) appearance in a later episode given the holiday window through 25 May 2026 — first call is 26 May 10am AEST per project_ccw_holiday_window. -->
 
 **Hero CTA:** "Membership opens [date]. Link in show notes."
 
