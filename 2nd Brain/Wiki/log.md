@@ -590,3 +590,13 @@ Append-only. Format: `YYYY-MM-DD | operation | pages affected | summary`
 2026-06-10 | update | claude-fable-5-launch-2026-06-10.md | Fable 5 fallback + RA-5690 prefill removal merged to Pi-Dev-Ops main (PRs 305/306), e2e 49/49; RA-5690 awaits one credential-gated analyze acceptance run.
 2026-06-10 | lint | 23 orphan(s) fixed, 158 cross-ref(s) fixed, 1 stale page(s), 0 contradiction(s)
 2026-06-10 | lint | 0 orphan(s) fixed, 0 cross-ref(s) fixed, 1 stale page(s), 0 contradiction(s)
+2026-06-11T10:13 | plaud-ingest | plaud/2026-05-30-05-30-strategic-shift-of-restoreassist-to-a-client-hosted-deployment-model.md | new recording (1m03s, 5579 chars)
+2026-06-11T10:13 | plaud-ingest | plaud/2026-05-31-2026-05-31-11-33-11.md | new recording (15s, 683 chars)
+2026-06-11T10:13 | plaud-ingest | plaud/2026-05-31-05-31-consultation-integrated-business-model-for-tax-and-advisory-services.md | new recording (1h29m40s, 68740 chars)
+2026-06-11T10:13 | plaud-ingest | plaud/2026-05-31-05-31-consultation-integrated-business-model-for-tax-and-advisory-services-part2.md | new recording (1h29m40s, 19529 chars)
+2026-06-11T10:13 | plaud-ingest | plaud/2026-05-31-05-31-conceptualizing-an-ai-powered-financial-services-ecosystem.md | new recording (52m16s, 52603 chars)
+2026-06-11T10:13 | plaud-ingest | plaud/2026-06-01-06-02-overcoming-security-barriers-in-workflow-automation-by-implementing-a-centralized-identity-and-secrets-architecture.md | new recording (6m08s, 10345 chars)
+2026-06-11T10:13 | plaud-ingest | plaud/2026-06-03-06-03-operational-reset-building-an-agentic-research-to-execution-orchestration-for-smb-restoration-marketing.md | new recording (8m22s, 13129 chars)
+2026-06-11T10:13 | plaud-ingest | plaud/2026-06-03-06-03-mandate-for-an-automated-ai-video-production-line-to-replicate-julian-goldie-s-style.md | new recording (2m53s, 5497 chars)
+2026-06-11T10:13 | plaud-ingest | plaud/2026-06-03-06-03-consultation-unite-group-nexus-crm-api-integrations-for-xero-google-console-and-social-media.md | new recording (2m14s, 7244 chars)
+2026-06-11T10:13 | plaud-ingest | plaud/2026-06-10-06-11-bridging-the-execution-gap-in-an-ai-driven-business-ecosystem-a-systemic-overhaul-mandate.md | new recording (24m09s, 23334 chars)

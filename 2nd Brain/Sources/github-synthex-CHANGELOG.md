@@ -3,7 +3,7 @@ title: "synthex — CHANGELOG.md"
 source: "https://github.com/CleanExpo/Synthex/blob/main/CHANGELOG.md"
 repo: "CleanExpo/Synthex"
 file_type: "CHANGELOG"
-captured: "2026-06-10"
+captured: "2026-06-11"
 tags:
   - clippings
   - github

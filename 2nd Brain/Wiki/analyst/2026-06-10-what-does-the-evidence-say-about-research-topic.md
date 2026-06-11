@@ -2,20 +2,32 @@
 type: analyst-deliverable
 updated: 2026-06-10
 confidence: ~50%
-turn_id: mt-988869243a
+turn_id: mt-2853e2f248
 ---
 
 ## Question
 
-What does the evidence say about: [RESEARCH topic="brain-analyst-rest-proof-20260610094121" depth="quick"]?
+What does the evidence say about: [RESEARCH topic="CCW churn risk and next operating checks in the Brain wiki" dep?
 
 ## Answer (~50%)
 
-No indexed corpus hit for `brain-analyst-rest-proof-20260610094121`. Given the timestamp (09:41:21 UTC, ~3 minutes old), it likely hasn't been ingested yet. Paste the payload or tell me the target pipeline — brain-analyst, ccw-crm, or Pi-Board — and I’ll parse and route it.
+No churn risk documentation for CCW exists in the Brain wiki. The corpus routes CCW-CRM through the standard seven-pillar operational gate and flags DR-NRPG as the portfolio's highest-risk asset — not CCW.
+
+Live data from the ccw-crm unit contradicts that prioritization:
+- 3 open enterprise churn threats
+- 90.1% GRR
+- 243-minute average first response
+
+The seven-pillar gate covers code, security, 
 
 ## Key evidence
 
-- [INF] `C3` — *Limitation Note: The requested topic refers to a specific identifier (`brain-analyst-rest-proof-20260610094121`) that requires access to the private corpus. Because I cannot access these private file
+- [INF] `C3` — Hi Phill. I've checked the indexed Brain wiki.
+
+**CCW Churn Risk:**
+There is currently no explicit documentation regarding "churn risk" for CCW-CRM in the active corpus. 
+
+Based on `BUSINESSES.md` and
 
 ## Leading alternative
 
