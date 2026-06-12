@@ -3,7 +3,7 @@ title: "synthex Tech Stack"
 source: "https://github.com/CleanExpo/Synthex"
 repo: "CleanExpo/Synthex"
 file_type: "tech-stack"
-captured: "2026-06-11"
+captured: "2026-06-12"
 tags:
   - clippings
   - github
@@ -39,6 +39,8 @@ tags:
     "connections:google:audit": "npx tsx scripts/google-connections-orchestrator.ts --write-report docs/marketing-agency/google-authority-packets/latest.md",
     "connections:google:audit:json": "npx tsx scripts/google-connections-orchestrator.ts --json",
     "connections:google:apply": "npx tsx scripts/google-connections-orchestrator.ts --apply --write-report docs/marketing-agency/google-authority-packets/latest.md",
+    "connections:social:audit": "npx tsx scripts/social-launch-readiness.ts --write-report docs/marketing-agency/social-launch-readiness/latest.md",
+    "connections:social:audit:json": "npx tsx scripts/social-launch-readiness.ts --json",
     "build:vercel": "npx prisma@7.5.0 generate && NODE_OPTIONS=--max-old-space-size=8192 next build --webpack && npx tsx scripts/validate-schema.ts",
     "vercel-build": "prisma generate && next build",
     "start": "next start",
@@ -92,6 +94,4 @@ tags:
     "test:e2e:staging": "BASE_URL=${STAGING_URL:-http://localhost:3008} npm run e2e",
     "audit": "npm audit --omit=dev",
     "release:check": "npm run db:verify && npm run type-check && npm run lint && npm test && npm run e2e && npm run build",
-    "validate:env:enhanced": "node scripts/validate-env-enhanced.js",
-    "env:generate": "node scripts/generate-env-docs.js",
 ```
