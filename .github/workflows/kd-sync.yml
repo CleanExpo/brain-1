@@ -3,7 +3,7 @@ name: Sync vault to Fable knowledge_docs
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, claude/serene-mayer-z1hpf4]
 
 permissions:
   contents: read
