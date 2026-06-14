@@ -3,6 +3,7 @@ title: "How Does ChatGPT Cite Brands? Does It Need Google?"
 source: "https://www.youtube.com/watch?v=5FFMFdFAVLs"
 author:
   - "[[Edward Sturm]]"
+channel: "Edward Sturm"
 published: 2026-06-10
 created: 2026-06-12
 description: "E1071: How does ChatGPT choose which brands to cite, and how much of that comes from Google’s existing search ecosystem?Zachary Long (Modern Humans AI) and SEO veteran David Quaid join the show for"

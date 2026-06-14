@@ -3,6 +3,7 @@ title: "Architecture of Deterministic Chatbots"
 source: "https://www.youtube.com/watch?v=pZttsrLV0W4"
 author:
   - "[[Olio Apps]]"
+channel: "Olio Apps"
 published: 2026-06-12
 created: 2026-06-12
 description: "Most AI chatbots look impressive in a demo. The real challenge begins when they're expected to operate inside a real business.In this episode of Code & Cognition, we discuss why AI systems often str"

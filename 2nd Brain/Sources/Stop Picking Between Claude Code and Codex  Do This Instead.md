@@ -3,6 +3,7 @@ title: "Stop Picking Between Claude Code and Codex | Do This Instead"
 source: "https://www.youtube.com/watch?v=R2-Y1Hjwx2U"
 author:
   - "[[AI News & Strategy Daily | Nate B Jones]]"
+channel: "AI News & Strategy Daily | Nate B Jones"
 published: 2026-06-11
 created: 2026-06-12
 description: "Full post: https://natesnewsletter.substack.com/p/claude-code-vs-codex-agents?r=1z4sm5&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true___________________________My Links 🔗👉🏻 Newsletter:"

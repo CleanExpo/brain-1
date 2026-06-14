@@ -3,6 +3,7 @@ title: "Stop Prompting Claude. Use Karpathy's Method Instead."
 source: "https://www.youtube.com/watch?v=7zZy1QTvokM"
 author:
   - "[[Austin Marchese]]"
+channel: "Austin Marchese"
 published: 2026-06-10
 created: 2026-06-12
 description: "Get my free 5-day AI playbook (what I used to build a $25M+ startup): https://the-ai-playbook.com/specIn this video, I break down the exact method Andrej Karpathy, the former head of AI at Tesla, us"

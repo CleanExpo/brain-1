@@ -3,6 +3,7 @@ title: "Claude Fable 5 in Claude Code The Hardest Coding Test Yet"
 source: "https://www.youtube.com/watch?v=I3PYGi_tGy0"
 author:
   - "[[Leon van Zyl]]"
+channel: "Leon van Zyl"
 published: 2026-06-10
 created: 2026-06-12
 description: "Claude Fable 5 is here. Learn how to run Anthropic's new Mythos class model through a real agentic coding workflow in Claude Code so you can build a browser based ray tracing game from a single prompt"

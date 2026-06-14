@@ -3,6 +3,7 @@ title: "I Jailbroke Claude to Remove Censorship… So You Don’t Have To"
 source: "https://www.youtube.com/watch?v=D8j11jdkAL8"
 author:
   - "[[AI Samson]]"
+channel: "AI Samson"
 published: 2026-06-11
 created: 2026-06-12
 description: "The Claude you've been using isn't the full picture. It's been trained to play it safe, and most of the time that means watered-down answers, unnecessary disclaimers, and refusals on things that are c"

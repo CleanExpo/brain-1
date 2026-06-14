@@ -3,6 +3,7 @@ title: "You are using Claude Fable 5 wrong"
 source: "https://www.youtube.com/watch?v=vjdHAWvVCP4"
 author:
   - "[[Greg Isenberg]]"
+channel: "Greg Isenberg"
 published: 2026-06-12
 created: 2026-06-12
 description: "Get my Fable 5 prompt pack: https://startup-ideas-pod.link/fable5-prompt-packIn this episode I break down how to get the most out of Fable 5, the most powerful model I've ever used. I move past the"

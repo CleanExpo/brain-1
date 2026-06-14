@@ -3,6 +3,7 @@ title: "Claude Code SEO: My New Site Just DESTROYED GOOGLE (Steal This)"
 source: "https://www.youtube.com/watch?v=x8J43LlCOrk&t=304s"
 author:
   - "[[Income stream surfers]]"
+channel: "Income stream surfers"
 published: 2026-06-11
 created: 2026-06-12
 description: "This video shows you how to do Claude Code SEO - Basically, you need to connect your website to Claude Code through a connector, then use the semrush MCP or Google Ads Keyword Planner (FREE) to get so"

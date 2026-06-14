@@ -3,7 +3,7 @@ title: "synthex Tech Stack"
 source: "https://github.com/CleanExpo/Synthex"
 repo: "CleanExpo/Synthex"
 file_type: "tech-stack"
-captured: "2026-06-14"
+captured: "2026-06-15"
 tags:
   - clippings
   - github
@@ -41,7 +41,9 @@ tags:
     "connections:google:apply": "npx tsx scripts/google-connections-orchestrator.ts --apply --write-report docs/marketing-agency/google-authority-packets/latest.md",
     "connections:social:audit": "npx tsx scripts/social-launch-readiness.ts --write-report docs/marketing-agency/social-launch-readiness/latest.md",
     "connections:social:audit:json": "npx tsx scripts/social-launch-readiness.ts --json",
-    "build:vercel": "npx prisma@7.5.0 generate && NODE_OPTIONS=--max-old-space-size=8192 next build --webpack && npx tsx scripts/validate-schema.ts",
+    "build:vercel": "sh scripts/build-with-migrations.sh",
+    "build:vercel:legacy": "npx prisma@7.5.0 generate && NODE_OPTIONS=--max-old-space-size=8192 next build --webpack && npx tsx scripts/validate-schema.ts",
+    "db:drift-check": "node scripts/check-schema-drift.mjs",
     "vercel-build": "prisma generate && next build",
     "start": "next start",
     "format": "prettier --write \"**/*.{js,jsx,ts,tsx,json,css,md}\"",
@@ -92,6 +94,4 @@ tags:
     "e2e:prod:critical:ps": "powershell -NoProfile -Command \"$env:PW_SKIP_WEBSERVER='1'; $env:PW_REQUIRE_PROD_CREDS='1'; $env:BASE_URL='https://synthex.social'; npx playwright test tests/e2e/production-critical-paths.spec.ts\"",
     "e2e:ui": "playwright test --ui",
     "test:e2e:staging": "BASE_URL=${STAGING_URL:-http://localhost:3008} npm run e2e",
-    "audit": "npm audit --omit=dev",
-    "release:check": "npm run db:verify && npm run type-check && npm run lint && npm test && npm run e2e && npm run build",
 ```

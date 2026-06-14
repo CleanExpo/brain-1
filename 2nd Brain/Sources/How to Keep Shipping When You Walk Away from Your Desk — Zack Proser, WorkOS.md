@@ -3,6 +3,7 @@ title: "How to Keep Shipping When You Walk Away from Your Desk — Zack Proser, 
 source: "https://www.youtube.com/watch?v=so9l_MwS2yg"
 author:
   - "[[AI Engineer]]"
+channel: "AI Engineer"
 published: 2026-06-12
 created: 2026-06-12
 description: "Simon Willison fires up four parallel agents and is wiped out by 11am. That is the problem Zack Proser is solving: not that the tools are too slow but that human attention is still the hard constraint"

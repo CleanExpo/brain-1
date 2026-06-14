@@ -3,6 +3,7 @@ title: "Google I/O: What It REALLY Means For SEO"
 source: "https://www.youtube.com/watch?v=Bc9cSS-9qjk&t=609s"
 author:
   - "[[Caleb Ulku]]"
+channel: "Caleb Ulku"
 published: 2026-06-10
 created: 2026-06-12
 description: "👉 Join our exclusive AI SEO Mastery group for templates and resources: https://www.skool.com/ai-seo-mastery/Caleb Ulku, local SEO specialist, watches and breaks down a popular video by creator Nico"

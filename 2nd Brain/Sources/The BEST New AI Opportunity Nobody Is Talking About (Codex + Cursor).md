@@ -3,6 +3,7 @@ title: "The BEST New AI Opportunity Nobody Is Talking About (Codex + Cursor)"
 source: "https://www.youtube.com/watch?v=fH6bMRm8fQo"
 author:
   - "[[Build Great Products]]"
+channel: "Build Great Products"
 published: 2026-06-12
 created: 2026-06-12
 description: "Special Xero Offer: Get 90% off Xero for 6 months using this link. Terms & Conditions apply https://referrals.xero.com/buildgreatproducts_XeroCollabThree🚀 Join my community to build and launch real"
