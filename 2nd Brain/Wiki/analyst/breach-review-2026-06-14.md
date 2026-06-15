@@ -10,15 +10,15 @@ Which growth or sustainability breaches require root-cause collection today?
 
 ## Answer (~75%)
 
-10 active breach(es) across senior-agent ledgers. Root-cause collection recommended before spend or scale decisions.
+11 active breach(es) across senior-agent ledgers. Root-cause collection recommended before spend or scale decisions.
 
 ## Key evidence
 
 - [INF] `C3` — Burn multiple 7.008x > 1.5x — every $1 of new ARR costs 7.008 of cash.
 - [INF] `C3` — NRR 98.8% < 110% — churn + contraction outpacing expansion.
+- [INF] `C3` — Inference 9.8% > 7% of MRR — caching needed.
 - [INF] `C3` — Attribution decay 100% — last-click data unreliable, switch to MMM.
 - [INF] `C3` — 0.0/wk < 2/wk — shipping cadence stalling.
-- [INF] `C3` — CFR 40% > 30% — halt ship until root cause found.
 
 ## Leading alternative
 

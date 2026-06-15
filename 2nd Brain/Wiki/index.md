@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-06-10
+updated: 2026-06-15
 ---
 
 
@@ -54,6 +54,7 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 
 - [[pi-ceo-architecture]] — Three-layer system (Margot → Board → Senior Agents)
 - [[service-layer-architecture-2026-05-18]] — David Ondrej framing codified as portfolio skill; actions own orchestration, service modules own runtime mechanics + return `ServiceResult<T, E>`; cross-stack (Convex / Next.js / FastAPI / NestJS); 14 service modules live in RA at PR #1117
+- [[restoreassist-engineering-patterns-2026-06-15]] — Reusable RA engineering patterns: multi-domain Stop-verifier router (#1322-1324); Claude Code tool_result-boundary transcript bug; Supabase RLS shapes incl. 2-hop child-via-grandparent (#1326); pg_temp cross-migration function-collision gotcha (Prisma runs all migrations in one session); ephemeral-Docker RLS isolation harness; shared-Supabase foreign-vs-owned scoping; agent-can't-self-grant-write security boundary
 - [[margot-conversation-os]] — Margot as conversational operating layer across Telegram, Plaud, Obsidian Sources/Wiki, research, task routing, and founder-voice production rewrites
 - [[unite-group-portfolio-ops-board-v1]] — First Unite-Group portfolio operations board (Kanban + update scout + Plaud intake flow + no-code phased build plan)
 - [[agent-cockpit-current-research-2026-05-17]] — Live May 17 2026 research for Agent Cockpit v0: managed multi-agent sessions, Hermes/Codex/Claude/OpenRouter/Whisper/1Password roles, costs, and safety gates
