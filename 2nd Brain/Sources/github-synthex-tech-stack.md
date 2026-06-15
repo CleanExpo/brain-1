@@ -27,6 +27,7 @@ tags:
     "lint": "eslint . --max-warnings 0",
     "test": "jest --config jest.worktree.cjs",
     "type-check": "tsc --noEmit",
+    "ai:eval": "tsx lib/ai/eval/cli.ts",
     "dev:next": "next dev --port 3008",
     "validate:env": "node scripts/validate-env.js",
     "verify:prod-env": "node scripts/verify-vercel-production-env.js",
@@ -93,5 +94,4 @@ tags:
     "e2e:prod:critical:cmd": "set PW_SKIP_WEBSERVER=1&& set PW_REQUIRE_PROD_CREDS=1&& set BASE_URL=https://synthex.social&& playwright test tests/e2e/production-critical-paths.spec.ts",
     "e2e:prod:critical:ps": "powershell -NoProfile -Command \"$env:PW_SKIP_WEBSERVER='1'; $env:PW_REQUIRE_PROD_CREDS='1'; $env:BASE_URL='https://synthex.social'; npx playwright test tests/e2e/production-critical-paths.spec.ts\"",
     "e2e:ui": "playwright test --ui",
-    "test:e2e:staging": "BASE_URL=${STAGING_URL:-http://localhost:3008} npm run e2e",
 ```
