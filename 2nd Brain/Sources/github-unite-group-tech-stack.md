@@ -3,7 +3,7 @@ title: "unite-group Tech Stack"
 source: "https://github.com/CleanExpo/unite-group"
 repo: "CleanExpo/unite-group"
 file_type: "tech-stack"
-captured: "2026-06-15"
+captured: "2026-06-16"
 tags:
   - clippings
   - github
@@ -23,7 +23,8 @@ tags:
     "verify:web": "cd apps/web && pnpm install --frozen-lockfile && pnpm run type-check && pnpm run lint && pnpm run test && pnpm run build",
     "verify:workspace": "cd apps/workspace && pnpm install --frozen-lockfile && pnpm run check && pnpm run build",
     "verify:mcp": "cd packages/pi-ceo-operator-mcp && npm ci && npm run build",
-    "verify": "npm run verify:web && npm run verify:workspace && npm run verify:mcp",
+    "verify:spec-board": "cd apps/spec-board && npm ci && npx tsc --noEmit && npm test && npm run build",
+    "verify": "npm run verify:web && npm run verify:workspace && npm run verify:mcp && npm run verify:spec-board",
     "env:check": "node scripts/check-env.mjs --package all"
   },
   "engines": {
