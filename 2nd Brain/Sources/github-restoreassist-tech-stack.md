@@ -3,7 +3,7 @@ title: "restoreassist Tech Stack"
 source: "https://github.com/CleanExpo/RestoreAssist"
 repo: "CleanExpo/RestoreAssist"
 file_type: "tech-stack"
-captured: "2026-06-16"
+captured: "2026-06-17"
 tags:
   - clippings
   - github
@@ -29,7 +29,7 @@ tags:
       "loader-utils": "^2.0.4",
       "tar": "^7.5.13",
       "tmp": ">=0.2.6",
-      "ws": ">=8.20.1",
+      "ws": ">=8.21.0",
       "qs": ">=6.15.2",
       "effect": ">=3.20.0",
       "defu": ">=6.1.5",
@@ -44,9 +44,12 @@ tags:
       "fast-xml-builder": ">=1.1.7",
       "fast-uri": ">=3.1.2",
       "basic-ftp": ">=5.3.1",
-      "esbuild": ">=0.25.0",
+      "esbuild": ">=0.28.1",
       "vite": ">=6.4.2",
-      "mermaid": ">=11.15.0"
+      "mermaid": ">=11.15.0",
+      "@grpc/grpc-js": ">=1.14.4",
+      "form-data": "^2.5.6",
+      "protobufjs": "^7.6.1"
     },
     "auditConfig": {
       "ignoreGhsas": [
@@ -60,9 +63,13 @@ tags:
     "validate:next-build-no-db": "sh scripts/validate-next-build-no-db.sh",
     "dev": "next dev",
     "start": "next start",
-    "lint": "eslint .",
+    "lint": "eslint . --max-warnings 851",
     "type-check": "NODE_OPTIONS=\"--max-old-space-size=8192\" tsc --noEmit",
     "audit:ai": "tsx scripts/audit-ai-call-sites.ts --gate",
+    "audit:rls": "tsx scripts/audit-rls.ts",
+    "audit:api": "tsx scripts/audit-api-routes.ts",
+    "audit:advisors": "tsx scripts/ci/supabase-advisor-gate.ts",
+    "backfill:account-tokens": "tsx scripts/backfill-encrypt-account-tokens.ts",
     "security:scan": "node scripts/security/route-safety-scan.mjs",
     "verifier:ledger": "node scripts/verifier-ledger.mjs",
     "prisma:generate": "prisma generate",
@@ -87,11 +94,4 @@ tags:
     "@aparajita/capacitor-biometric-auth": "^10.0.0",
     "@auth/prisma-adapter": "^2.11.2",
     "@capacitor-community/bluetooth-le": "^8.1.3",
-    "@capacitor/android": "^8.3.4",
-    "@capacitor/browser": "^8.0.1",
-    "@capacitor/camera": "^8.2.0",
-    "@capacitor/cli": "^8.3.4",
-    "@capacitor/core": "^8.3.4",
-    "@capacitor/filesystem": "^8.1.2",
-    "@capacitor/geolocation": "^8.2.0",
 ```

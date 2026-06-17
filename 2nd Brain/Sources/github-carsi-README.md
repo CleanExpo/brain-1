@@ -3,7 +3,7 @@ title: "carsi: Online Training LMS"
 source: "https://github.com/CleanExpo/carsi/blob/main/README.md"
 repo: "CleanExpo/carsi"
 file_type: "README"
-captured: "2026-06-16"
+captured: "2026-06-17"
 tags:
   - clippings
   - github

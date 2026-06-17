@@ -3,7 +3,7 @@ title: "carsi Tech Stack"
 source: "https://github.com/CleanExpo/carsi"
 repo: "CleanExpo/carsi"
 file_type: "tech-stack"
-captured: "2026-06-16"
+captured: "2026-06-17"
 tags:
   - clippings
   - github
@@ -85,7 +85,7 @@ tags:
     "autoprefixer": "^10.4.20",
     "concurrently": "^9.1.2",
     "eslint": "^9.17.0",
-    "eslint-config-next": "16.1.1",
+    "eslint-config-next": "16.2.9",
     "lint-staged": "^15.2.10",
     "postcss": "^8.4.49",
     "prettier": "^3.4.2",

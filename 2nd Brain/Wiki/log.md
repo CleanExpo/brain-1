@@ -602,3 +602,4 @@ Append-only. Format: `YYYY-MM-DD | operation | pages affected | summary`
 2026-06-11T10:13 | plaud-ingest | plaud/2026-06-10-06-11-bridging-the-execution-gap-in-an-ai-driven-business-ecosystem-a-systemic-overhaul-mandate.md | new recording (24m09s, 23334 chars)
 2026-06-15T09:34 | plaud-ingest | plaud/2026-06-14-06-15-bridging-the-gap-from-prompt-following-to-autonomous-ai-development-with-a-unified-multi-agent-platform.md | new recording (8m59s, 10108 chars)
 2026-06-15 | ingest | restoreassist-engineering-patterns-2026-06-15.md, index.md | RA session: multi-domain Stop-verifier router + ledger (#1322-1324), tool_result-boundary transcript bug, Supabase RLS shapes incl 2-hop grandparent (#1326), pg_temp cross-migration collision gotcha, Docker RLS isolation harness, shared-Supabase foreign-vs-owned scoping, agent self-grant-write boundary
+2026-06-17T20:52 | plaud-ingest | plaud/2026-06-15-2026-06-15-10-54-07.md | new recording (14m37s, 344 chars)
