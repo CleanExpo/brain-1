@@ -3,7 +3,7 @@ title: "synthex: Marketing Made Easy"
 source: "https://github.com/CleanExpo/Synthex/blob/main/README.md"
 repo: "CleanExpo/Synthex"
 file_type: "README"
-captured: "2026-06-17"
+captured: "2026-06-18"
 tags:
   - clippings
   - github
@@ -98,7 +98,7 @@ Launch and grow your social presence from day one with proven strategies and aut
 
 ### Frontend
 
-- **Next.js 15**: React framework with App Router for optimal performance
+- **Next.js 16**: React framework with App Router for optimal performance
 - **TypeScript 5**: Type-safe development experience
 - **Tailwind CSS**: Modern, responsive design system
 - **Framer Motion**: Smooth animations and transitions

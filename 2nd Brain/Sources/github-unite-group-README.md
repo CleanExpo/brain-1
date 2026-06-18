@@ -3,7 +3,7 @@ title: "unite-group: Unite Group — Synthex Authority Hub"
 source: "https://github.com/CleanExpo/unite-group/blob/main/README.md"
 repo: "CleanExpo/unite-group"
 file_type: "README"
-captured: "2026-06-17"
+captured: "2026-06-18"
 tags:
   - clippings
   - github
