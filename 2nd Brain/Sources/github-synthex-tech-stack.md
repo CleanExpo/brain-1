@@ -3,7 +3,7 @@ title: "synthex Tech Stack"
 source: "https://github.com/CleanExpo/Synthex"
 repo: "CleanExpo/Synthex"
 file_type: "tech-stack"
-captured: "2026-06-19"
+captured: "2026-06-20"
 tags:
   - clippings
   - github
@@ -83,9 +83,6 @@ tags:
     "test:integration:quotes": "RUN_INTEGRATION_TESTS=true jest tests/integration/quotes-api.test.ts --runInBand",
     "check:env": "node scripts/check-env.mjs",
     "deploy:prod": "vercel --prod --yes",
-    "ws:dev": "npx tsx scripts/websocket-server.ts",
-    "ws:prod": "NODE_ENV=production npx tsx scripts/websocket-server.ts",
-    "dev:full": "concurrently \"npm run dev\" \"npm run ws:dev\"",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
     "e2e": "playwright test",
@@ -94,4 +91,7 @@ tags:
     "e2e:prod:critical:cmd": "set PW_SKIP_WEBSERVER=1&& set PW_REQUIRE_PROD_CREDS=1&& set BASE_URL=https://synthex.social&& playwright test tests/e2e/production-critical-paths.spec.ts",
     "e2e:prod:critical:ps": "powershell -NoProfile -Command \"$env:PW_SKIP_WEBSERVER='1'; $env:PW_REQUIRE_PROD_CREDS='1'; $env:BASE_URL='https://synthex.social'; npx playwright test tests/e2e/production-critical-paths.spec.ts\"",
     "e2e:ui": "playwright test --ui",
+    "test:e2e:staging": "BASE_URL=${STAGING_URL:-http://localhost:3008} npm run e2e",
+    "audit": "npm audit --omit=dev",
+    "release:check": "npm run db:verify && npm run type-check && npm run lint && npm test && npm run e2e && npm run build",
 ```
