@@ -3,7 +3,7 @@ title: "carsi Tech Stack"
 source: "https://github.com/CleanExpo/carsi"
 repo: "CleanExpo/carsi"
 file_type: "tech-stack"
-captured: "2026-06-21"
+captured: "2026-06-22"
 tags:
   - clippings
   - github
@@ -63,6 +63,7 @@ tags:
     "db:seed-phase2": "npx tsx scripts/seed-phase2-pathways-quizzes.ts",
     "test:a11y": "playwright test tests/accessibility",
     "test:e2e": "playwright test",
+    "test:unit": "vitest run",
     "video:brand:plan": "npx tsx scripts/automate-brand-videos.ts --plan",
     "video:brand:submit": "npx tsx scripts/automate-brand-videos.ts --submit",
     "video:brand:poll": "npx tsx scripts/automate-brand-videos.ts --poll",
@@ -93,5 +94,4 @@ tags:
     "eslint": "^9.17.0",
     "eslint-config-next": "16.2.9",
     "lint-staged": "^15.2.10",
-    "postcss": "^8.4.49",
 ```
