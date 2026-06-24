@@ -3,7 +3,7 @@ title: "synthex Tech Stack"
 source: "https://github.com/CleanExpo/Synthex"
 repo: "CleanExpo/Synthex"
 file_type: "tech-stack"
-captured: "2026-06-22"
+captured: "2026-06-24"
 tags:
   - clippings
   - github
@@ -31,6 +31,7 @@ tags:
     "dev:next": "next dev --port 3008",
     "validate:env": "node scripts/validate-env.js",
     "verify:prod-env": "node scripts/verify-vercel-production-env.js",
+    "verify:deploy": "npx tsx scripts/verify/deploy-readiness.ts",
     "env:audit": "node scripts/audit-env-inventory.js",
     "shipit:status": "node scripts/shipit-status.js",
     "shipit:status:live": "node scripts/shipit-status.js --live",
@@ -93,5 +94,4 @@ tags:
     "e2e:ui": "playwright test --ui",
     "test:e2e:staging": "BASE_URL=${STAGING_URL:-http://localhost:3008} npm run e2e",
     "audit": "npm audit --omit=dev",
-    "release:check": "npm run db:verify && npm run type-check && npm run lint && npm test && npm run e2e && npm run build",
 ```

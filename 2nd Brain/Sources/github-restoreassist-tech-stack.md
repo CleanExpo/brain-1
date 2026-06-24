@@ -3,7 +3,7 @@ title: "restoreassist Tech Stack"
 source: "https://github.com/CleanExpo/RestoreAssist"
 repo: "CleanExpo/RestoreAssist"
 file_type: "tech-stack"
-captured: "2026-06-22"
+captured: "2026-06-24"
 tags:
   - clippings
   - github
@@ -33,7 +33,8 @@ tags:
       "qs": ">=6.15.2",
       "effect": ">=3.20.0",
       "defu": ">=6.1.5",
-      "nodemailer": ">=8.0.5",
+      "nodemailer": ">=9.0.1",
+      "pilot-tester>undici": "^7.28.0",
       "postcss": ">=8.5.10",
       "uuid": ">=11.1.1",
       "ip-address": ">=10.1.1",
@@ -65,6 +66,7 @@ tags:
     "start": "next start",
     "lint": "eslint . --max-warnings 851",
     "type-check": "NODE_OPTIONS=\"--max-old-space-size=8192\" tsc --noEmit",
+    "check:no-emoji": "node scripts/check-no-emoji.mjs",
     "audit:ai": "tsx scripts/audit-ai-call-sites.ts --gate",
     "audit:rls": "tsx scripts/audit-rls.ts",
     "audit:api": "tsx scripts/audit-api-routes.ts",
@@ -92,6 +94,4 @@ tags:
     "@ai-sdk/react": "^3.0.186",
     "@anthropic-ai/sdk": "^0.96.0",
     "@aparajita/capacitor-biometric-auth": "^10.0.0",
-    "@auth/prisma-adapter": "^2.11.2",
-    "@capacitor-community/bluetooth-le": "^8.1.3",
 ```

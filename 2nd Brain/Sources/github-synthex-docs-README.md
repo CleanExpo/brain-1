@@ -3,7 +3,7 @@ title: "synthex — docs/README.md"
 source: "https://github.com/CleanExpo/Synthex/blob/main/docs/README.md"
 repo: "CleanExpo/Synthex"
 file_type: "docs-README"
-captured: "2026-06-22"
+captured: "2026-06-24"
 tags:
   - clippings
   - github

@@ -3,7 +3,7 @@ title: "carsi Tech Stack"
 source: "https://github.com/CleanExpo/carsi"
 repo: "CleanExpo/carsi"
 file_type: "tech-stack"
-captured: "2026-06-22"
+captured: "2026-06-24"
 tags:
   - clippings
   - github
@@ -38,6 +38,9 @@ tags:
     "start:with-course-seed": "prisma migrate deploy && npm run db:seed-courses && next start",
     "db:export-courses": "npx tsx scripts/export-courses-catalog.ts",
     "db:seed-courses": "npx tsx scripts/seed-courses-catalog.ts",
+    "db:thumbnails:plan": "npx tsx scripts/generate-course-thumbnails.ts --plan",
+    "db:thumbnails:generate": "npx tsx scripts/generate-course-thumbnails.ts --generate",
+    "db:seed-e2e-user": "npx tsx scripts/seed-e2e-user.ts",
     "db:seed-admin": "npx tsx scripts/seed-admin-credentials.ts",
     "db:seed-wp-export": "npx tsx scripts/seed-wordpress-export-courses.ts",
     "db:enrich-wp-export-cec": "npx tsx scripts/enrich-wp-export-cec.ts",
@@ -60,14 +63,20 @@ tags:
     "db:seed-odour-smoke-psychro-drying-docx": "npx tsx scripts/seed-odour-smoke-psychro-drying-docx.ts",
     "lint": "eslint .",
     "type-check": "tsc --noEmit",
+    "test:stripe-webhook": "node scripts/test-stripe-webhook-idempotency.mjs",
     "db:seed-phase2": "npx tsx scripts/seed-phase2-pathways-quizzes.ts",
     "test:a11y": "playwright test tests/accessibility",
-    "test:e2e": "playwright test",
+    "test:e2e": "playwright test e2e",
     "test:unit": "vitest run",
     "video:brand:plan": "npx tsx scripts/automate-brand-videos.ts --plan",
     "video:brand:submit": "npx tsx scripts/automate-brand-videos.ts --submit",
     "video:brand:poll": "npx tsx scripts/automate-brand-videos.ts --poll",
     "video:brand:generate": "npx tsx scripts/automate-brand-videos.ts --execute",
+    "video:demo:plan": "npx tsx scripts/generate-demo-videos.ts --plan",
+    "video:demo:record": "npx tsx scripts/generate-demo-videos.ts --record",
+    "video:demo:composite": "npx tsx scripts/generate-demo-videos.ts --composite",
+    "video:demo:upload": "npx tsx scripts/generate-demo-videos.ts --upload",
+    "video:demo:generate": "npx tsx scripts/generate-demo-videos.ts --execute",
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate deploy",
     "db:studio": "prisma studio",
@@ -81,17 +90,8 @@ tags:
   "devDependencies": {
     "@axe-core/playwright": "^4.11.3",
     "@eslint/eslintrc": "^3.3.3",
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
     "@playwright/test": "^1.49.1",
     "@surma/rollup-plugin-off-main-thread": "^2.2.3",
     "@tailwindcss/postcss": "^4.1.18",
-    "@types/node": "^22.10.0",
-    "@types/react": "^19.0.1",
-    "@types/react-dom": "^19.0.1",
-    "@typescript-eslint/eslint-plugin": "^8.18.0",
-    "@typescript-eslint/parser": "^8.18.0",
-    "autoprefixer": "^10.4.20",
-    "concurrently": "^9.1.2",
-    "eslint": "^9.17.0",
-    "eslint-config-next": "16.2.9",
-    "lint-staged": "^15.2.10",
 ```
