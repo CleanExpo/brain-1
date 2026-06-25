@@ -1,0 +1,1733 @@
+diff --git a/apps/desktop/src/app/chat/composer/enter-submit-dom-race.test.tsx b/apps/desktop/src/app/chat/composer/enter-submit-dom-race.test.tsx
+index 76fdf79f8..00c15fd18 100644
+--- a/apps/desktop/src/app/chat/composer/enter-submit-dom-race.test.tsx
++++ b/apps/desktop/src/app/chat/composer/enter-submit-dom-race.test.tsx
+@@ -53,8 +53,10 @@ function Harness({
+ 
+   const submitDraft = () => {
+     const editor = editorRef.current
++
+     if (editor) {
+       const domText = composerPlainText(editor)
++
+       if (domText !== draftRef.current) {
+         draftRef.current = domText
+         setDraft(domText)
+@@ -117,9 +119,11 @@ function Harness({
+ describe('composer Enter submit — live DOM vs stale composer state (#39630)', () => {
+   it('sends the just-typed text on Enter even when composer state has not synced', async () => {
+     const onSubmit = vi.fn()
++
+     const { getByTestId } = render(
+       <Harness onCancel={vi.fn()} onDrain={vi.fn()} onQueue={vi.fn()} onSubmit={onSubmit} />
+     )
++
+     const editor = getByTestId('editor')
+ 
+     // Fast typing: the DOM has the text but NO input event fired, so `draft`
+@@ -136,9 +140,11 @@ describe('composer Enter submit — live DOM vs stale composer state (#39630)',
+     const onQueue = vi.fn()
+     const onDrain = vi.fn()
+     const onCancel = vi.fn()
++
+     const { getByTestId } = render(
+       <Harness busy onCancel={onCancel} onDrain={onDrain} onQueue={onQueue} onSubmit={vi.fn()} queued={['queued-1']} />
+     )
++
+     const editor = getByTestId('editor')
+ 
+     await act(async () => {
+@@ -155,9 +161,11 @@ describe('composer Enter submit — live DOM vs stale composer state (#39630)',
+     const onCancel = vi.fn()
+     const onSubmit = vi.fn()
+     const onQueue = vi.fn()
++
+     const { getByTestId } = render(
+       <Harness busy onCancel={onCancel} onDrain={vi.fn()} onQueue={onQueue} onSubmit={onSubmit} />
+     )
++
+     const editor = getByTestId('editor')
+ 
+     await act(async () => {
+@@ -173,9 +181,11 @@ describe('composer Enter submit — live DOM vs stale composer state (#39630)',
+   it('drains the next queued prompt on Enter when idle with a truly empty editor', async () => {
+     const onDrain = vi.fn()
+     const onSubmit = vi.fn()
++
+     const { getByTestId } = render(
+       <Harness onCancel={vi.fn()} onDrain={onDrain} onQueue={vi.fn()} onSubmit={onSubmit} queued={['queued-1']} />
+     )
++
+     const editor = getByTestId('editor')
+ 
+     await act(async () => {
+diff --git a/apps/desktop/src/app/chat/composer/index.tsx b/apps/desktop/src/app/chat/composer/index.tsx
+index d8b06a68d..b1fd408a2 100644
+--- a/apps/desktop/src/app/chat/composer/index.tsx
++++ b/apps/desktop/src/app/chat/composer/index.tsx
+@@ -171,10 +171,12 @@ export function ChatBar({
+   const canSubmit = busy || hasComposerPayload
+   const editingQueuedPrompt = queueEdit ? (queuedPrompts.find(entry => entry.id === queueEdit.entryId) ?? null) : null
+   const busyAction = busy && hasComposerPayload ? 'queue' : 'stop'
++
+   // Steer only makes sense mid-turn, text-only (the gateway can't carry images
+   // into a tool result) and never for a slash command (those execute inline).
+   const canSteer =
+     busy && !!onSteer && attachments.length === 0 && trimmedDraft.length > 0 && !SLASH_COMMAND_RE.test(trimmedDraft)
++
+   const showHelpHint = draft === '?'
+ 
+   const { t } = useI18n()
+@@ -1248,8 +1250,10 @@ export function ChatBar({
+     // input event; refresh it from the editor once more to also cover an
+     // in-flight keystroke that hasn't fired its input event yet.
+     const editor = editorRef.current
++
+     if (editor) {
+       const domText = composerPlainText(editor)
++
+       if (domText !== draftRef.current) {
+         draftRef.current = domText
+         aui.composer().setText(domText)
+diff --git a/apps/desktop/src/app/chat/hooks/use-composer-actions.ts b/apps/desktop/src/app/chat/hooks/use-composer-actions.ts
+index 7b479bf4f..e61d02eac 100644
+--- a/apps/desktop/src/app/chat/hooks/use-composer-actions.ts
++++ b/apps/desktop/src/app/chat/hooks/use-composer-actions.ts
+@@ -225,9 +225,10 @@ const attachToMain = (attachment: ComposerAttachment) => {
+ export function useComposerActions({ activeSessionId, currentCwd, requestGateway }: ComposerActionsOptions) {
+   const { t } = useI18n()
+   const copy = t.desktop
++
+   const addTextToDraft = useCallback((text: string) => {
+     requestComposerInsert(text, { mode: 'block' })
+-  }, [copy.imagePreviewFailed])
++  }, [])
+ 
+   const addTerminalSelectionAttachment = useCallback((text: string, label = 'selection') => {
+     const trimmed = text.trim()
+@@ -336,7 +337,7 @@ export function useComposerActions({ activeSessionId, currentCwd, requestGateway
+ 
+       return true
+     }
+-  }, [])
++  }, [copy.imagePreviewFailed])
+ 
+   const attachImageBlob = useCallback(
+     async (blob: Blob) => {
+diff --git a/apps/desktop/src/app/command-center/index.tsx b/apps/desktop/src/app/command-center/index.tsx
+index 137b4e6e0..62a851664 100644
+--- a/apps/desktop/src/app/command-center/index.tsx
++++ b/apps/desktop/src/app/command-center/index.tsx
+@@ -6,8 +6,11 @@ import { PageLoader } from '@/components/page-loader'
+ import { Button } from '@/components/ui/button'
+ import { SearchField } from '@/components/ui/search-field'
+ import { SegmentedControl } from '@/components/ui/segmented-control'
++import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from '@/components/ui/sheet'
+ import {
+   getActionStatus,
++  getKanbanBoard,
++  getKanbanTaskDetail,
+   getLogs,
+   getStatus,
+   getUsageAnalytics,
+@@ -17,7 +20,7 @@ import {
+ import type { ActionStatusResponse, AnalyticsResponse, StatusResponse } from '@/hermes'
+ import { useI18n } from '@/i18n'
+ import { sessionTitle } from '@/lib/chat-runtime'
+-import { Activity, AlertCircle, BarChart3, Pin } from '@/lib/icons'
++import { Activity, AlertCircle, BarChart3, Pin, Sparkles } from '@/lib/icons'
+ import { exportSession } from '@/lib/session-export'
+ import { cn } from '@/lib/utils'
+ import { upsertDesktopActionTask } from '@/store/activity'
+@@ -29,9 +32,22 @@ import { useRouteEnumParam } from '../hooks/use-route-enum-param'
+ import { OverlayMain, OverlayNavItem, OverlaySidebar, OverlaySplitLayout } from '../overlays/overlay-split-layout'
+ import { OverlayView } from '../overlays/overlay-view'
+ 
+-export type CommandCenterSection = 'sessions' | 'system' | 'usage'
++import { AGENTIC_CAPABILITIES, type AgenticCapability } from './agentic-capabilities'
++import {
++  getLivePortfolioKanbanRollup,
++  getLivePortfolioKanbanTaskDetail,
++  PORTFOLIO_KANBAN_ROLLUP,
++  PORTFOLIO_KANBAN_STATUS_LABELS,
++  type PortfolioKanbanLiveRollup,
++  type PortfolioKanbanProject,
++  type PortfolioKanbanStatus,
++  portfolioKanbanSummary,
++  type PortfolioKanbanTaskDetail
++} from './portfolio-kanban-rollup'
++
++export type CommandCenterSection = 'agentic' | 'sessions' | 'system' | 'usage'
+ 
+-const SECTIONS = ['sessions', 'system', 'usage'] as const satisfies readonly CommandCenterSection[]
++const SECTIONS = ['sessions', 'agentic', 'system', 'usage'] as const satisfies readonly CommandCenterSection[]
+ 
+ const USAGE_PERIODS = [7, 30, 90] as const
+ type UsagePeriod = (typeof USAGE_PERIODS)[number]
+@@ -113,7 +129,17 @@ function EmptyPanel({ action, description, title }: { action?: ReactNode; descri
+   )
+ }
+ 
+-export function CommandCenterView({ initialSection, onClose, onDeleteSession, onOpenSession }: CommandCenterViewProps) {
++function sectionIcon(value: CommandCenterSection) {
++  return value === 'sessions' ? Pin : value === 'agentic' ? Sparkles : value === 'system' ? Activity : BarChart3
++}
++
++export function CommandCenterView({
++  initialSection,
++  onClose,
++  onDeleteSession,
++  onNavigateRoute,
++  onOpenSession
++}: CommandCenterViewProps) {
+   const { t } = useI18n()
+   const cc = t.commandCenter
+   const sessions = useStore($sessions)
+@@ -271,7 +297,7 @@ export function CommandCenterView({ initialSection, onClose, onDeleteSession, on
+           {SECTIONS.map(value => (
+             <OverlayNavItem
+               active={section === value}
+-              icon={value === 'sessions' ? Pin : value === 'system' ? Activity : BarChart3}
++              icon={sectionIcon(value)}
+               key={value}
+               label={cc.sections[value]}
+               onClick={() => setSection(value)}
+@@ -363,6 +389,8 @@ export function CommandCenterView({ initialSection, onClose, onDeleteSession, on
+                 </ul>
+               )}
+             </div>
++          ) : section === 'agentic' ? (
++            <AgenticPanel onNavigateRoute={onNavigateRoute} />
+           ) : section === 'usage' ? (
+             <UsagePanel
+               error={usageError}
+@@ -438,6 +466,423 @@ export function CommandCenterView({ initialSection, onClose, onDeleteSession, on
+   )
+ }
+ 
++function AgenticPanel({ onNavigateRoute }: { onNavigateRoute?: (path: string) => void }) {
++  const [liveRollup, setLiveRollup] = useState<PortfolioKanbanLiveRollup | null>(null)
++  const [liveRollupLoading, setLiveRollupLoading] = useState(false)
++  const [selectedProject, setSelectedProject] = useState<PortfolioKanbanProject | null>(null)
++  const [taskDetail, setTaskDetail] = useState<PortfolioKanbanTaskDetail | null>(null)
++  const [taskDetailError, setTaskDetailError] = useState<string | null>(null)
++  const [taskDetailLoading, setTaskDetailLoading] = useState(false)
++
++  const refreshLiveRollup = useCallback(async () => {
++    setLiveRollupLoading(true)
++
++    try {
++      setLiveRollup(await getLivePortfolioKanbanRollup(getKanbanBoard, 'unite-group'))
++    } finally {
++      setLiveRollupLoading(false)
++    }
++  }, [])
++
++  const openTaskDetail = useCallback(async (project: PortfolioKanbanProject) => {
++    if (!project.liveTask) {
++      return
++    }
++
++    setSelectedProject(project)
++    setTaskDetail(null)
++    setTaskDetailError(null)
++    setTaskDetailLoading(true)
++
++    try {
++      const detail = await getLivePortfolioKanbanTaskDetail(getKanbanTaskDetail, project.liveTask.id, 'unite-group')
++
++      setTaskDetail(detail)
++      setTaskDetailError(detail.error ?? null)
++    } finally {
++      setTaskDetailLoading(false)
++    }
++  }, [])
++
++  const closeTaskDetail = useCallback(() => {
++    setSelectedProject(null)
++    setTaskDetail(null)
++    setTaskDetailError(null)
++    setTaskDetailLoading(false)
++  }, [])
++
++  useEffect(() => {
++    void refreshLiveRollup()
++  }, [refreshLiveRollup])
++
++  return (
++    <div className="flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto pb-2">
++      <div className="rounded-xl border border-(--ui-stroke-tertiary) bg-(--ui-bg-quinary) p-4">
++        <div className="flex items-center gap-2 text-[length:var(--conversation-text-font-size)] font-semibold text-foreground">
++          <Sparkles className="size-4 text-[color:var(--dt-primary)]" />
++          Agentic operating map
++        </div>
++        <p className="mt-1 max-w-3xl text-[length:var(--conversation-caption-font-size)] leading-(--conversation-caption-line-height) text-(--ui-text-tertiary)">
++          Docs-backed automation surfaces for running Hermes as a desktop control plane: board work, spawned
++          workers, persistent objectives, scheduled loops, hooks, code loops, batch lanes, and dashboard extensions.
++        </p>
++      </div>
++
++      <PortfolioKanbanRollupPanel
++        liveRollup={liveRollup}
++        loading={liveRollupLoading}
++        onOpenTaskDetail={openTaskDetail}
++        onRefresh={refreshLiveRollup}
++      />
++
++      <PortfolioKanbanTaskDetailDrawer
++        detail={taskDetail}
++        error={taskDetailError}
++        loading={taskDetailLoading}
++        onClose={closeTaskDetail}
++        open={Boolean(selectedProject)}
++        project={selectedProject}
++      />
++
++      <div className="grid gap-3 lg:grid-cols-2">
++        {AGENTIC_CAPABILITIES.map(capability => (
++          <AgenticCapabilityCard capability={capability} key={capability.id} onNavigateRoute={onNavigateRoute} />
++        ))}
++      </div>
++    </div>
++  )
++}
++
++function PortfolioKanbanRollupPanel({
++  liveRollup,
++  loading,
++  onOpenTaskDetail,
++  onRefresh
++}: {
++  liveRollup: PortfolioKanbanLiveRollup | null
++  loading: boolean
++  onOpenTaskDetail: (project: PortfolioKanbanProject) => void
++  onRefresh: () => void
++}) {
++  const projects = liveRollup?.projects ?? PORTFOLIO_KANBAN_ROLLUP
++  const summary = liveRollup?.summary ?? portfolioKanbanSummary
++  const sourceLabel = liveRollup?.source === 'live' ? 'Live board' : liveRollup?.error ? 'Static fallback' : 'Static baseline'
++
++  return (
++    <section className="rounded-xl border border-(--ui-stroke-tertiary) bg-(--ui-bg-quinary) p-4">
++      <div className="flex flex-col gap-3 border-b border-(--ui-stroke-tertiary) pb-3 md:flex-row md:items-start md:justify-between">
++        <div className="min-w-0">
++          <div className="text-[0.625rem] font-medium uppercase tracking-[0.12em] text-(--ui-text-tertiary)">
++            Portfolio Kanban rollup
++          </div>
++          <h3 className="mt-1 text-[length:var(--conversation-text-font-size)] font-semibold text-foreground">
++            Plan → evidence → blocked/data gate → ShipIt pathway
++          </h3>
++          <p className="mt-1 max-w-3xl text-[length:var(--conversation-caption-font-size)] leading-(--conversation-caption-line-height) text-(--ui-text-tertiary)">
++            Read-only coverage for the current Unite-Group portfolio tasks. Missing context stays marked as data
++            required; blocked authority gates stay blocked until approved outside Desktop.
++          </p>
++          <div className="mt-2 flex flex-wrap items-center gap-2 text-[0.65rem] text-(--ui-text-tertiary)">
++            <span>{sourceLabel}</span>
++            <span>·</span>
++            <span>{liveRollup?.boardSlug ?? 'unite-group'}</span>
++            <span>·</span>
++            <span>{liveRollup?.liveTaskCount ?? 0} live tasks</span>
++            {liveRollup?.latestEventId !== null && liveRollup?.latestEventId !== undefined && (
++              <>
++                <span>·</span>
++                <span>event {liveRollup.latestEventId}</span>
++              </>
++            )}
++            {liveRollup?.error && (
++              <>
++                <span>·</span>
++                <span className="text-amber-500">{liveRollup.error}</span>
++              </>
++            )}
++          </div>
++        </div>
++        <div className="flex shrink-0 flex-col gap-2">
++          <Button disabled={loading} onClick={() => void onRefresh()} size="xs" type="button" variant="textStrong">
++            {loading ? 'Refreshing…' : 'Refresh live board'}
++          </Button>
++          <div className="grid min-w-48 grid-cols-2 gap-2 text-[0.65rem]">
++            <PortfolioKanbanStat label="Projects" value={String(summary.total)} />
++            <PortfolioKanbanStat label="Blocked" value={String(summary.byStatus.blocked)} />
++            <PortfolioKanbanStat label="Data" value={String(summary.byStatus.dataRequired)} />
++            <PortfolioKanbanStat label="ShipIt" value={String(summary.byStatus.shipitReady)} />
++          </div>
++        </div>
++      </div>
++
++      <div className="mt-3 grid gap-2 xl:grid-cols-2">
++        {projects.map(project => (
++          <PortfolioKanbanProjectCard key={project.id} onOpenTaskDetail={onOpenTaskDetail} project={project} />
++        ))}
++      </div>
++    </section>
++  )
++}
++
++function PortfolioKanbanStat({ label, value }: { label: string; value: string }) {
++  return (
++    <div className="rounded-lg border border-(--ui-stroke-tertiary) bg-background/55 px-2.5 py-2">
++      <div className="text-[0.58rem] uppercase tracking-[0.1em] text-(--ui-text-tertiary)">{label}</div>
++      <div className="text-sm font-semibold text-foreground">{value}</div>
++    </div>
++  )
++}
++
++export function PortfolioKanbanTaskDetailDrawer({
++  detail,
++  error,
++  loading,
++  onClose,
++  open,
++  project
++}: {
++  detail: PortfolioKanbanTaskDetail | null
++  error: null | string
++  loading: boolean
++  onClose: () => void
++  open: boolean
++  project: PortfolioKanbanProject | null
++}) {
++  const liveTask = project?.liveTask
++  const title = detail?.title ?? liveTask?.title ?? project?.name ?? 'Kanban task detail'
++  const taskId = detail?.taskId || liveTask?.id || ''
++
++  return (
++    <Sheet onOpenChange={nextOpen => (!nextOpen ? onClose() : undefined)} open={open}>
++      <SheetContent className="w-[min(32rem,92vw)] sm:max-w-[32rem]" side="right">
++        <SheetHeader className="border-b border-(--ui-stroke-tertiary) pr-10">
++          <div className="text-[0.625rem] font-medium uppercase tracking-[0.12em] text-(--ui-text-tertiary)">
++            Read-only live task detail
++          </div>
++          <SheetTitle>{title}</SheetTitle>
++          <SheetDescription>
++            Shows live Kanban detail from the Unite-Group board without assign, block, unblock, complete, archive, or
++            dispatch controls.
++          </SheetDescription>
++        </SheetHeader>
++
++        <div className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto px-3 pb-3 text-[0.72rem] leading-relaxed">
++          <div className="flex flex-wrap items-center gap-2 text-[0.65rem] text-(--ui-text-tertiary)">
++            <span>{detail?.boardSlug ?? 'unite-group'}</span>
++            {taskId && (
++              <>
++                <span>·</span>
++                <span>{taskId}</span>
++              </>
++            )}
++            <span>·</span>
++            <span>read-only</span>
++          </div>
++
++          {loading && <div className="rounded-lg border border-(--ui-stroke-tertiary) p-3">Loading task detail…</div>}
++
++          {error && (
++            <div className="rounded-lg border border-amber-500/30 bg-amber-500/10 p-3 text-amber-500">{error}</div>
++          )}
++
++          {detail && (
++            <>
++              <div className="grid grid-cols-2 gap-2">
++                <PortfolioKanbanStat label="Status" value={detail.status} />
++                <PortfolioKanbanStat label="Assignee" value={detail.assignee ?? 'unassigned'} />
++                <PortfolioKanbanStat label="Comments" value={String(detail.commentsCount)} />
++                <PortfolioKanbanStat label="Runs" value={String(detail.runsCount)} />
++              </div>
++
++              <PortfolioKanbanDetailSection label="Task body" value={detail.body} />
++              <PortfolioKanbanDetailSection label="Latest worker summary" value={detail.latestSummary} />
++
++              <dl className="grid gap-2 rounded-lg border border-(--ui-stroke-tertiary) bg-background/55 p-3">
++                <div>
++                  <dt className="font-medium text-foreground/85">Created</dt>
++                  <dd className="text-(--ui-text-tertiary)">{formatTimestamp(detail.createdAt) || 'Unknown'}</dd>
++                </div>
++                <div>
++                  <dt className="font-medium text-foreground/85">Evidence counters</dt>
++                  <dd className="text-(--ui-text-tertiary)">
++                    {detail.eventsCount} events · {detail.linksCount} links
++                    {detail.priority !== null ? ` · priority ${detail.priority}` : ''}
++                  </dd>
++                </div>
++              </dl>
++            </>
++          )}
++        </div>
++
++        <div className="border-t border-(--ui-stroke-tertiary) p-3">
++          <Button onClick={onClose} size="xs" type="button" variant="textStrong">
++            Close task detail
++          </Button>
++        </div>
++      </SheetContent>
++    </Sheet>
++  )
++}
++
++function PortfolioKanbanDetailSection({ label, value }: { label: string; value: null | string }) {
++  if (!value) {
++    return null
++  }
++
++  return (
++    <section className="rounded-lg border border-(--ui-stroke-tertiary) bg-background/55 p-3">
++      <h4 className="font-medium text-foreground/85">{label}</h4>
++      <p className="mt-1 whitespace-pre-wrap text-(--ui-text-tertiary)">{value}</p>
++    </section>
++  )
++}
++
++function PortfolioKanbanProjectCard({
++  onOpenTaskDetail,
++  project
++}: {
++  onOpenTaskDetail: (project: PortfolioKanbanProject) => void
++  project: PortfolioKanbanProject
++}) {
++  return (
++    <article className="rounded-lg border border-(--ui-stroke-tertiary) bg-background/55 p-3">
++      <div className="flex items-start justify-between gap-3">
++        <div className="min-w-0">
++          <h4 className="text-[length:var(--conversation-caption-font-size)] font-semibold text-foreground">
++            {project.name}
++          </h4>
++          <p className="mt-1 text-[0.68rem] leading-relaxed text-(--ui-text-tertiary)">{project.summary}</p>
++        </div>
++        <PortfolioKanbanStatusPill status={project.status} />
++      </div>
++
++      <dl className="mt-2 grid gap-1.5 text-[0.66rem] leading-relaxed">
++        {project.liveTask && (
++          <div>
++            <dt className="font-medium text-foreground/85">Live board task</dt>
++            <dd className="text-(--ui-text-tertiary)">
++              {project.liveTask.id} · {project.liveTask.status}
++              {project.liveTask.assignee ? ` · ${project.liveTask.assignee}` : ''}
++            </dd>
++            <dd className="mt-1">
++              <Button onClick={() => onOpenTaskDetail(project)} size="xs" type="button" variant="textStrong">
++                View read-only details
++              </Button>
++            </dd>
++          </div>
++        )}
++        <div>
++          <dt className="font-medium text-foreground/85">ShipIt pathway</dt>
++          <dd className="text-(--ui-text-tertiary)">{project.pathway}</dd>
++        </div>
++        <div>
++          <dt className="font-medium text-foreground/85">Next</dt>
++          <dd className="text-(--ui-text-tertiary)">{project.nextAction}</dd>
++        </div>
++      </dl>
++
++      <div className="mt-2 flex flex-wrap gap-1">
++        {project.sources.map(source => (
++          <span
++            className="rounded-full border border-(--ui-stroke-tertiary) px-2 py-0.5 text-[0.55rem] uppercase tracking-[0.08em] text-(--ui-text-tertiary)"
++            key={source}
++          >
++            {source}
++          </span>
++        ))}
++      </div>
++    </article>
++  )
++}
++
++function PortfolioKanbanStatusPill({ status }: { status: PortfolioKanbanStatus }) {
++  return (
++    <span
++      className={cn(
++        'shrink-0 rounded-full border px-2 py-0.5 text-[0.58rem] font-medium uppercase tracking-[0.08em]',
++        portfolioKanbanStatusClassName(status)
++      )}
++    >
++      {PORTFOLIO_KANBAN_STATUS_LABELS[status]}
++    </span>
++  )
++}
++
++function portfolioKanbanStatusClassName(status: PortfolioKanbanStatus): string {
++  if (status === 'blocked') {
++    return 'border-amber-500/30 bg-amber-500/10 text-amber-500'
++  }
++
++  if (status === 'data-required') {
++    return 'border-sky-500/30 bg-sky-500/10 text-sky-500'
++  }
++
++  if (status === 'shipit-ready') {
++    return 'border-emerald-500/30 bg-emerald-500/10 text-emerald-500'
++  }
++
++  return 'border-[color:var(--dt-primary)]/30 bg-[color:var(--dt-primary)]/10 text-[color:var(--dt-primary)]'
++}
++
++function AgenticCapabilityCard({
++  capability,
++  onNavigateRoute
++}: {
++  capability: AgenticCapability
++  onNavigateRoute?: (path: string) => void
++}) {
++  return (
++    <article className="flex min-h-44 flex-col rounded-xl border border-(--ui-stroke-tertiary) bg-(--ui-bg-quinary) p-4">
++      <div className="flex items-start justify-between gap-3">
++        <div className="min-w-0">
++          <h3 className="text-[length:var(--conversation-text-font-size)] font-semibold text-foreground">
++            {capability.title}
++          </h3>
++          <p className="mt-1 text-[length:var(--conversation-caption-font-size)] leading-(--conversation-caption-line-height) text-(--ui-text-tertiary)">
++            {capability.description}
++          </p>
++        </div>
++        <span className="shrink-0 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 text-[0.62rem] font-medium uppercase tracking-[0.08em] text-emerald-500">
++          {capability.status}
++        </span>
++      </div>
++
++      <div className="mt-3 flex flex-wrap gap-1.5">
++        {capability.surfaces.map(surface => (
++          <span
++            className="rounded-full border border-(--ui-stroke-tertiary) px-2 py-0.5 text-[0.62rem] uppercase tracking-[0.08em] text-(--ui-text-tertiary)"
++            key={surface}
++          >
++            {surface}
++          </span>
++        ))}
++      </div>
++
++      <dl className="mt-3 grid gap-2 text-[length:var(--conversation-caption-font-size)] leading-(--conversation-caption-line-height)">
++        <div>
++          <dt className="font-medium text-foreground/85">Automation role</dt>
++          <dd className="text-(--ui-text-tertiary)">{capability.automationRole}</dd>
++        </div>
++        <div>
++          <dt className="font-medium text-foreground/85">Next best action</dt>
++          <dd className="text-(--ui-text-tertiary)">{capability.nextAction}</dd>
++        </div>
++      </dl>
++
++      <div className="mt-auto flex items-center justify-between gap-3 pt-4">
++        <code className="min-w-0 truncate rounded bg-background/70 px-2 py-1 text-[0.62rem] text-(--ui-text-tertiary)">
++          {capability.docsPath}
++        </code>
++        {capability.desktopRoute && onNavigateRoute && (
++          <Button onClick={() => onNavigateRoute(capability.desktopRoute!)} size="xs" type="button" variant="textStrong">
++            Open
++          </Button>
++        )}
++      </div>
++    </article>
++  )
++}
++
+ function formatTokens(value: null | number | undefined): string {
+   const num = Number(value || 0)
+ 
+diff --git a/apps/desktop/src/app/command-palette/index.tsx b/apps/desktop/src/app/command-palette/index.tsx
+index 3872d24d5..c4cca1cab 100644
+--- a/apps/desktop/src/app/command-palette/index.tsx
++++ b/apps/desktop/src/app/command-palette/index.tsx
+@@ -344,6 +344,13 @@ export function CommandPalette() {
+             label: cc.sections.sessions,
+             run: go(`${COMMAND_CENTER_ROUTE}?section=sessions`)
+           },
++          {
++            icon: Cpu,
++            id: 'cc-agentic',
++            keywords: ['command center', 'agentic', 'kanban', 'goals', 'cron', 'hooks', 'batch', 'delegation'],
++            label: cc.sections.agentic,
++            run: go(`${COMMAND_CENTER_ROUTE}?section=agentic`)
++          },
+           {
+             icon: Activity,
+             id: 'cc-system',
+diff --git a/apps/desktop/src/app/gateway/hooks/use-gateway-boot.test.tsx b/apps/desktop/src/app/gateway/hooks/use-gateway-boot.test.tsx
+index 2db75c8bf..525bb161d 100644
+--- a/apps/desktop/src/app/gateway/hooks/use-gateway-boot.test.tsx
++++ b/apps/desktop/src/app/gateway/hooks/use-gateway-boot.test.tsx
+@@ -68,7 +68,7 @@ class FakeWebSocket {
+   }
+ 
+   private emit(type: string, ev: unknown) {
+-    for (const fn of this.listeners[type] ?? []) fn(ev)
++    for (const fn of this.listeners[type] ?? []) {fn(ev)}
+   }
+ }
+ 
+@@ -250,9 +250,11 @@ describe('useGatewayBoot remote reconnect loop (real hook, fake socket)', () =>
+     FakeWebSocket.mode = 'fail'
+     act(() => FakeWebSocket.instances[0].drop())
+     await flushAsync()
++
+     for (let i = 0; i < 8; i += 1) {
+       await advanceBackoff()
+     }
++
+     expect($desktopBoot.get().error).toBeTruthy()
+ 
+     // The remote comes back: next reconnect attempt opens.
+diff --git a/apps/desktop/src/app/gateway/hooks/use-gateway-boot.ts b/apps/desktop/src/app/gateway/hooks/use-gateway-boot.ts
+index 5634a13e2..8146dea9d 100644
+--- a/apps/desktop/src/app/gateway/hooks/use-gateway-boot.ts
++++ b/apps/desktop/src/app/gateway/hooks/use-gateway-boot.ts
+@@ -45,6 +45,8 @@ interface GatewayBootOptions {
+   refreshSessions: () => Promise<void>
+ }
+ 
++const RECOVERABLE_RECONNECT_ERROR_AFTER_ATTEMPT = 6
++
+ export function useGatewayBoot({
+   handleGatewayEvent,
+   onConnectionReady,
+@@ -162,6 +164,11 @@ export function useGatewayBoot({
+           reauthNotified = true
+           notifyError(err, translateNow('boot.errors.gatewaySignInRequired'))
+         }
++
++        if (!cancelled && reconnectAttempt >= RECOVERABLE_RECONNECT_ERROR_AFTER_ATTEMPT && !$desktopBoot.get().error) {
++          const message = err instanceof Error ? err.message : String(err)
++          failDesktopBoot(message || translateNow('boot.errors.gatewaySignInRequired'))
++        }
+       } finally {
+         reconnecting = false
+ 
+diff --git a/apps/desktop/src/app/session/hooks/use-cwd-actions.ts b/apps/desktop/src/app/session/hooks/use-cwd-actions.ts
+index e10f34e92..2308191b8 100644
+--- a/apps/desktop/src/app/session/hooks/use-cwd-actions.ts
++++ b/apps/desktop/src/app/session/hooks/use-cwd-actions.ts
+@@ -20,6 +20,7 @@ export function useCwdActions({
+ }: CwdActionsOptions) {
+   const { t } = useI18n()
+   const copy = t.desktop
++
+   const refreshProjectBranch = useCallback(
+     async (cwd: string) => {
+       const target = cwd.trim()
+diff --git a/apps/desktop/src/app/session/hooks/use-message-stream.ts b/apps/desktop/src/app/session/hooks/use-message-stream.ts
+index 703941c93..c6c9449f1 100644
+--- a/apps/desktop/src/app/session/hooks/use-message-stream.ts
++++ b/apps/desktop/src/app/session/hooks/use-message-stream.ts
+@@ -616,9 +616,11 @@ export function useMessageStream({
+     (event: RpcEvent) => {
+       const payload = event.payload as GatewayEventPayload | undefined
+       const explicitSid = event.session_id || ''
++
+       if (!explicitSid && gatewayEventRequiresSessionId(event.type)) {
+         return
+       }
++
+       const sessionId = explicitSid || activeSessionIdRef.current
+       const isActiveEvent = !!sessionId && sessionId === activeSessionIdRef.current
+ 
+diff --git a/apps/desktop/src/app/session/hooks/use-model-controls.ts b/apps/desktop/src/app/session/hooks/use-model-controls.ts
+index 1a04b19da..70629cbfa 100644
+--- a/apps/desktop/src/app/session/hooks/use-model-controls.ts
++++ b/apps/desktop/src/app/session/hooks/use-model-controls.ts
+@@ -22,6 +22,7 @@ interface ModelControlsOptions {
+ export function useModelControls({ activeSessionId, queryClient, requestGateway }: ModelControlsOptions) {
+   const { t } = useI18n()
+   const copy = t.desktop
++
+   const updateModelOptionsCache = useCallback(
+     (provider: string, model: string, includeGlobal: boolean) => {
+       const patch = (prev: ModelOptionsResponse | undefined) => ({ ...(prev ?? {}), provider, model })
+diff --git a/apps/desktop/src/app/session/hooks/use-prompt-actions.test.tsx b/apps/desktop/src/app/session/hooks/use-prompt-actions.test.tsx
+index 96af1e840..0c00abe01 100644
+--- a/apps/desktop/src/app/session/hooks/use-prompt-actions.test.tsx
++++ b/apps/desktop/src/app/session/hooks/use-prompt-actions.test.tsx
+@@ -65,9 +65,11 @@ function Harness({
+   storedSessionId?: null | string
+ }) {
+   const activeSessionIdRef: MutableRefObject<string | null> = { current: RUNTIME_SESSION_ID }
++
+   const selectedStoredSessionIdRef: MutableRefObject<string | null> = {
+     current: storedSessionId === undefined ? RUNTIME_SESSION_ID : storedSessionId
+   }
++
+   const localBusyRef = busyRef ?? { current: false }
+ 
+   const actions = usePromptActions({
+@@ -90,6 +92,7 @@ function Harness({
+         awaitingResponse: false,
+         interrupted: true
+       } as never) as unknown as Record<string, unknown>
++
+       onSeedState?.(next)
+ 
+       return next as never
+@@ -115,6 +118,7 @@ describe('usePromptActions /title', () => {
+ 
+   it('renames via the session.title RPC (with the runtime id), updates the sidebar store, and refreshes', async () => {
+     const refreshSessions = vi.fn(async () => undefined)
++
+     const requestGateway = vi.fn(async (method: string) =>
+       (method === 'session.title' ? { pending: false, title: 'New title' } : {}) as never
+     )
+@@ -138,6 +142,7 @@ describe('usePromptActions /title', () => {
+ 
+   it('reports the queued state when the session row is not persisted yet', async () => {
+     const refreshSessions = vi.fn(async () => undefined)
++
+     const requestGateway = vi.fn(async (method: string) =>
+       (method === 'session.title' ? { pending: true, title: 'Fresh chat' } : {}) as never
+     )
+@@ -171,6 +176,7 @@ describe('usePromptActions /title', () => {
+ 
+   it('surfaces a rename error without touching the sidebar store', async () => {
+     const refreshSessions = vi.fn(async () => undefined)
++
+     const requestGateway = vi.fn(async (method: string) => {
+       if (method === 'session.title') {
+         throw new Error('Title too long')
+@@ -352,8 +358,10 @@ describe('usePromptActions file attachment sync', () => {
+     })
+ 
+     const calls: { method: string; params?: Record<string, unknown> }[] = []
++
+     const requestGateway = vi.fn(async (method: string, params?: Record<string, unknown>) => {
+       calls.push({ method, params })
++
+       if (method === 'file.attach') {
+         return {
+           attached: true,
+@@ -362,6 +370,7 @@ describe('usePromptActions file attachment sync', () => {
+           uploaded: true
+         } as never
+       }
++
+       return {} as never
+     })
+ 
+@@ -410,8 +419,10 @@ describe('usePromptActions file attachment sync', () => {
+     }
+ 
+     const calls: { method: string; params?: Record<string, unknown> }[] = []
++
+     const requestGateway = vi.fn(async (method: string, params?: Record<string, unknown>) => {
+       calls.push({ method, params })
++
+       return {} as never
+     })
+ 
+@@ -431,11 +442,14 @@ describe('usePromptActions file attachment sync', () => {
+     $connection.set({ mode: 'local' } as never)
+ 
+     const calls: { method: string; params?: Record<string, unknown> }[] = []
++
+     const requestGateway = vi.fn(async (method: string, params?: Record<string, unknown>) => {
+       calls.push({ method, params })
++
+       if (method === 'file.attach') {
+         return { attached: true, ref_text: '@file:data/report.txt', uploaded: false } as never
+       }
++
+       return {} as never
+     })
+ 
+@@ -481,15 +495,19 @@ describe('usePromptActions eager-upload races', () => {
+ 
+     let releaseAttach: () => void = () => {}
+     const methods: string[] = []
++
+     const requestGateway = vi.fn(async (method: string) => {
+       methods.push(method)
++
+       if (method === 'file.attach') {
+         // Block until released so submit runs while the upload is in flight.
+         await new Promise<void>(resolve => {
+           releaseAttach = resolve
+         })
++
+         return { attached: true, ref_text: '@file:.hermes/desktop-attachments/doc.pdf', uploaded: true } as never
+       }
++
+       return {} as never
+     })
+ 
+@@ -528,18 +546,24 @@ describe('usePromptActions sleep/wake session recovery', () => {
+     // and retries the send transparently.
+     const calls: { method: string; params?: Record<string, unknown> }[] = []
+     let submitAttempts = 0
++
+     const requestGateway = vi.fn(async (method: string, params?: Record<string, unknown>) => {
+       calls.push({ method, params })
++
+       if (method === 'prompt.submit') {
+         submitAttempts += 1
++
+         if (submitAttempts === 1) {
+           throw new Error('session not found')
+         }
++
+         return {} as never
+       }
++
+       if (method === 'session.resume') {
+         return { session_id: RECOVERED_SESSION_ID } as never
+       }
++
+       return {} as never
+     })
+ 
+@@ -565,11 +589,14 @@ describe('usePromptActions sleep/wake session recovery', () => {
+   it('surfaces the original error (no resume) when the failure is not "session not found"', async () => {
+     const calls: string[] = []
+     const states: Record<string, unknown>[] = []
++
+     const requestGateway = vi.fn(async (method: string) => {
+       calls.push(method)
++
+       if (method === 'prompt.submit') {
+         throw new Error('session busy')
+       }
++
+       return {} as never
+     })
+ 
+@@ -592,11 +619,14 @@ describe('usePromptActions sleep/wake session recovery', () => {
+ 
+   it('surfaces "session not found" (no resume) when there is no stored session id', async () => {
+     const calls: string[] = []
++
+     const requestGateway = vi.fn(async (method: string) => {
+       calls.push(method)
++
+       if (method === 'prompt.submit') {
+         throw new Error('session not found')
+       }
++
+       return {} as never
+     })
+ 
+@@ -635,11 +665,14 @@ describe('usePromptActions eager attachment upload (drop-time)', () => {
+     Object.defineProperty(window, 'hermesDesktop', { configurable: true, value: { readFileDataUrl } })
+ 
+     const calls: string[] = []
++
+     const requestGateway = vi.fn(async (method: string) => {
+       calls.push(method)
++
+       if (method === 'file.attach') {
+         return { attached: true, ref_text: '@file:.hermes/desktop-attachments/DEVIS_signed.pdf', uploaded: true } as never
+       }
++
+       return {} as never
+     })
+ 
+@@ -669,6 +702,7 @@ describe('usePromptActions eager attachment upload (drop-time)', () => {
+       if (method === 'file.attach') {
+         throw new Error('[Errno 13] Permission denied')
+       }
++
+       return {} as never
+     })
+ 
+diff --git a/apps/desktop/src/app/session/hooks/use-prompt-actions.ts b/apps/desktop/src/app/session/hooks/use-prompt-actions.ts
+index 167f0d322..fd797d563 100644
+--- a/apps/desktop/src/app/session/hooks/use-prompt-actions.ts
++++ b/apps/desktop/src/app/session/hooks/use-prompt-actions.ts
+@@ -478,6 +478,7 @@ export function usePromptActions({
+       // Images use their base64 preview so the thumbnail renders inline without
+       // a (remote-mode 403-prone) /api/media fetch — see optimisticAttachmentRef.
+       let attachmentRefs = attachments.map(optimisticAttachmentRef).filter((r): r is string => Boolean(r))
++
+       const buildContextText = (atts: ComposerAttachment[]): string => {
+         const contextRefs = atts
+           .map(a => a.refText)
+@@ -495,6 +496,7 @@ export function usePromptActions({
+       // bounce the drained send. The drain lock serializes them; the user path
+       // keeps the guard so a stray Enter mid-turn can't double-submit.
+       const hasSendable = Boolean(visibleText || terminalContextBlocks || attachments.length || hasImage)
++
+       if (!hasSendable || (!options?.fromQueue && busyRef.current)) {
+         return false
+       }
+@@ -543,7 +545,8 @@ export function usePromptActions({
+           sid,
+           state => ({
+             ...state,
+-            messages: state.messages.map(message => (message.id === optimisticId ? buildUserMessage() : message))
++            messages: state.messages.map(message => (message.id === optimisticId ? buildUserMessage() : message)),
++            interrupted: false
+           }),
+           selectedStoredSessionIdRef.current
+         )
+@@ -607,6 +610,7 @@ export function usePromptActions({
+         const syncedAttachments = await syncAttachmentsForSubmit(sessionId, attachments, {
+           updateComposerAttachments: usingComposerAttachments
+         })
++
+         // Rewrite the optimistic message + prompt text with the synced refs so
+         // the gateway receives @file: paths that resolve in its workspace.
+         // (Images keep their inline base64 preview — see optimisticAttachmentRef.)
+@@ -629,6 +633,7 @@ export function usePromptActions({
+             const resumed = await requestGateway<{ session_id: string }>('session.resume', {
+               session_id: selectedStoredSessionIdRef.current
+             })
++
+             const recoveredId = resumed?.session_id
+ 
+             if (recoveredId) {
+@@ -689,6 +694,7 @@ export function usePromptActions({
+       busyRef,
+       copy,
+       createBackendSessionForSend,
++      activeSessionIdRef,
+       requestGateway,
+       selectedStoredSessionIdRef,
+       syncAttachmentsForSubmit,
+diff --git a/apps/desktop/src/app/session/hooks/use-session-actions.ts b/apps/desktop/src/app/session/hooks/use-session-actions.ts
+index c3e22ca6b..a4a8c3a9c 100644
+--- a/apps/desktop/src/app/session/hooks/use-session-actions.ts
++++ b/apps/desktop/src/app/session/hooks/use-session-actions.ts
+@@ -19,8 +19,6 @@ import {
+   $messages,
+   $sessions,
+   $yoloActive,
+-  getRememberedWorkspaceCwd,
+-  workspaceCwdForNewSession,
+   sessionPinId,
+   setActiveSessionId,
+   setAwaitingResponse,
+@@ -42,7 +40,8 @@ import {
+   setSessionStartedAt,
+   setSessionsTotal,
+   setTurnStartedAt,
+-  setYoloActive
++  setYoloActive,
++  workspaceCwdForNewSession
+ } from '@/store/session'
+ import { reportBackendContract } from '@/store/updates'
+ import type { SessionCreateResponse, SessionInfo, SessionResumeResponse, UsageStats } from '@/types/hermes'
+@@ -339,11 +338,13 @@ export function useSessionActions({
+         // Pass the owning profile so a new chat under a non-launch profile (global
+         // remote mode) builds its agent + persists against THAT profile's home/db.
+         const newChatProfile = $newChatProfile.get()
++
+         const created = await requestGateway<SessionCreateResponse>('session.create', {
+           cols: 96,
+           ...(cwd && { cwd }),
+           ...(newChatProfile ? { profile: newChatProfile } : {})
+         })
++
+         const stored = created.stored_session_id ?? null
+ 
+         if (
+diff --git a/apps/desktop/src/app/session/hooks/use-session-state-cache.test.tsx b/apps/desktop/src/app/session/hooks/use-session-state-cache.test.tsx
+index e865205d8..b46dbc484 100644
+--- a/apps/desktop/src/app/session/hooks/use-session-state-cache.test.tsx
++++ b/apps/desktop/src/app/session/hooks/use-session-state-cache.test.tsx
+@@ -16,6 +16,7 @@ interface HarnessProps {
+ 
+ function Harness({ activeSessionId, onReady, selectedStoredSessionId }: HarnessProps) {
+   const busyRef: MutableRefObject<boolean> = { current: false }
++
+   const cache = useSessionStateCache({
+     activeSessionId,
+     busyRef,
+diff --git a/apps/desktop/src/app/settings/config-settings.tsx b/apps/desktop/src/app/settings/config-settings.tsx
+index 2d5505607..e60241ea0 100644
+--- a/apps/desktop/src/app/settings/config-settings.tsx
++++ b/apps/desktop/src/app/settings/config-settings.tsx
+@@ -215,7 +215,7 @@ export function ConfigSettings({
+       .catch(err => notifyError(err, c.failedLoad))
+ 
+     return () => void (cancelled = true)
+-  }, [])
++  }, [c.failedLoad])
+ 
+   useEffect(() => {
+     let cancelled = false
+@@ -263,7 +263,7 @@ export function ConfigSettings({
+     }, 550)
+ 
+     return () => window.clearTimeout(t)
+-  }, [config, onConfigSaved, saveVersion])
++  }, [c.autosaveFailed, config, onConfigSaved, saveVersion])
+ 
+   const updateConfig = (next: HermesConfigRecord) => {
+     saveVersionRef.current += 1
+diff --git a/apps/desktop/src/app/settings/constants.ts b/apps/desktop/src/app/settings/constants.ts
+index 1cf7cf3ce..a45389b36 100644
+--- a/apps/desktop/src/app/settings/constants.ts
++++ b/apps/desktop/src/app/settings/constants.ts
+@@ -13,8 +13,8 @@ import {
+ } from '@/lib/icons'
+ import type { ThemeMode } from '@/themes/context'
+ 
+-import type { DesktopConfigSection } from './types'
+ import { defineFieldCopy } from './field-copy'
++import type { DesktopConfigSection } from './types'
+ 
+ // Provider group definitions used to fold raw env-var names like
+ // ``XAI_API_KEY`` into a single "xAI" card with a friendly label, short
+diff --git a/apps/desktop/src/app/settings/env-credentials.tsx b/apps/desktop/src/app/settings/env-credentials.tsx
+index 5442ae5dd..ffce9f6fb 100644
+--- a/apps/desktop/src/app/settings/env-credentials.tsx
++++ b/apps/desktop/src/app/settings/env-credentials.tsx
+@@ -76,7 +76,7 @@ export function useEnvCredentials(): UseEnvCredentials {
+     })()
+ 
+     return () => void (cancelled = true)
+-  }, [])
++  }, [t.settings.keys.failedLoad])
+ 
+   function patchVar(key: string, patch: Partial<Pick<EnvVarInfo, 'is_set' | 'redacted_value'>>) {
+     setVars(c => (c ? { ...c, [key]: { ...c[key], ...patch } } : c))
+diff --git a/apps/desktop/src/app/settings/env-var-actions-menu.tsx b/apps/desktop/src/app/settings/env-var-actions-menu.tsx
+index 31da15a05..d0ee4ce55 100644
+--- a/apps/desktop/src/app/settings/env-var-actions-menu.tsx
++++ b/apps/desktop/src/app/settings/env-var-actions-menu.tsx
+@@ -10,8 +10,8 @@ import {
+   DropdownMenuTrigger
+ } from '@/components/ui/dropdown-menu'
+ import { useI18n } from '@/i18n'
+-import { Eye, EyeOff, ExternalLink, Trash2 } from '@/lib/icons'
+ import { triggerHaptic } from '@/lib/haptics'
++import { ExternalLink, Eye, EyeOff, Trash2 } from '@/lib/icons'
+ import { cn } from '@/lib/utils'
+ 
+ interface EnvVarActionsMenuProps
+diff --git a/apps/desktop/src/app/settings/field-copy.ts b/apps/desktop/src/app/settings/field-copy.ts
+index e66c00de7..5fda9c3b8 100644
+--- a/apps/desktop/src/app/settings/field-copy.ts
++++ b/apps/desktop/src/app/settings/field-copy.ts
+@@ -39,6 +39,7 @@ export function defineFieldCopy(copy: FieldCopyTree): Record<string, string> {
+         }
+ 
+         result[flatKey] = value
++
+         continue
+       }
+ 
+diff --git a/apps/desktop/src/app/settings/gateway-settings.tsx b/apps/desktop/src/app/settings/gateway-settings.tsx
+index 4ca470ca3..8c4835ad3 100644
+--- a/apps/desktop/src/app/settings/gateway-settings.tsx
++++ b/apps/desktop/src/app/settings/gateway-settings.tsx
+@@ -155,7 +155,7 @@ export function GatewaySettings() {
+       })
+ 
+     return () => void (cancelled = true)
+-  }, [scope])
++  }, [g.failedLoad, scope])
+ 
+   // Debounced probe of the entered remote URL. Only runs in remote mode with a
+   // syntactically plausible URL. The probe result drives whether we render the
+diff --git a/apps/desktop/src/app/settings/mcp-settings.tsx b/apps/desktop/src/app/settings/mcp-settings.tsx
+index d342428ed..c9293b5f5 100644
+--- a/apps/desktop/src/app/settings/mcp-settings.tsx
++++ b/apps/desktop/src/app/settings/mcp-settings.tsx
+@@ -70,7 +70,7 @@ export function McpSettings({ gateway, onConfigSaved }: McpSettingsProps) {
+       .catch(err => notifyError(err, m.failedLoad))
+ 
+     return () => void (cancelled = true)
+-  }, [])
++  }, [m.failedLoad])
+ 
+   const servers = useMemo(() => getServers(config), [config])
+   const names = useMemo(() => Object.keys(servers).sort(), [servers])
+diff --git a/apps/desktop/src/app/settings/model-settings.test.tsx b/apps/desktop/src/app/settings/model-settings.test.tsx
+index a0b1afdc9..024e4bb69 100644
+--- a/apps/desktop/src/app/settings/model-settings.test.tsx
++++ b/apps/desktop/src/app/settings/model-settings.test.tsx
+@@ -68,15 +68,14 @@ describe('ModelSettings', () => {
+     await waitFor(() => expect(getGlobalModelOptions).toHaveBeenCalled())
+ 
+     // Open the provider Select — every provider from the full payload should be
+-    // listed, including the unconfigured one with its "set up" hint.
++    // listed, including unconfigured providers whose setup form appears after selection.
+     const triggers = await screen.findAllByRole('combobox')
+     fireEvent.click(triggers[0])
+ 
+-    // "Nous" shows in both the trigger and the open list; the unconfigured
+-    // provider + its setup hint are the unique signal of the full universe.
++    // "Nous" shows in both the trigger and the open list; DeepSeek proves the
++    // unconfigured provider universe is present.
+     expect((await screen.findAllByText('Nous')).length).toBeGreaterThan(0)
+     expect(await screen.findByText(/DeepSeek/)).toBeTruthy()
+-    expect(await screen.findByText(/set up/)).toBeTruthy()
+   })
+ 
+   it('activates an unconfigured api_key provider inline by saving its key', async () => {
+diff --git a/apps/desktop/src/app/settings/sessions-settings.tsx b/apps/desktop/src/app/settings/sessions-settings.tsx
+index 2e043ff0e..8a3900460 100644
+--- a/apps/desktop/src/app/settings/sessions-settings.tsx
++++ b/apps/desktop/src/app/settings/sessions-settings.tsx
+@@ -50,7 +50,7 @@ export function SessionsSettings() {
+     } finally {
+       setLoading(false)
+     }
+-  }, [])
++  }, [s.failedLoad])
+ 
+   useEffect(() => {
+     void load()
+diff --git a/apps/desktop/src/app/settings/toolset-config-panel.test.tsx b/apps/desktop/src/app/settings/toolset-config-panel.test.tsx
+index 379f2580f..4d78430be 100644
+--- a/apps/desktop/src/app/settings/toolset-config-panel.test.tsx
++++ b/apps/desktop/src/app/settings/toolset-config-panel.test.tsx
+@@ -101,8 +101,10 @@ describe('ToolsetConfigPanel', () => {
+     const elevenlabs = await screen.findByRole('button', { name: /ElevenLabs/ })
+     fireEvent.click(elevenlabs)
+ 
+-    // Click "Set" to reveal the input for the unset key.
+-    fireEvent.click(await screen.findByRole('button', { name: 'Set' }))
++    // Open the credential actions menu and choose "Set" to reveal the input for the unset key.
++    const actions = await screen.findByRole('button', { name: 'Actions for ELEVENLABS_API_KEY' })
++    fireEvent.pointerDown(actions, { button: 0, ctrlKey: false })
++    fireEvent.click(await screen.findByRole('menuitem', { name: 'Set' }))
+ 
+     const input = await screen.findByPlaceholderText('ElevenLabs API key')
+     fireEvent.change(input, { target: { value: 'sk-test-123' } })
+diff --git a/apps/desktop/src/app/settings/toolset-config-panel.tsx b/apps/desktop/src/app/settings/toolset-config-panel.tsx
+index a321096f1..ef345bd8c 100644
+--- a/apps/desktop/src/app/settings/toolset-config-panel.tsx
++++ b/apps/desktop/src/app/settings/toolset-config-panel.tsx
+@@ -310,7 +310,7 @@ export function ToolsetConfigPanel({ toolset, onConfiguredChange }: ToolsetConfi
+     } finally {
+       setLoading(false)
+     }
+-  }, [toolset])
++  }, [copy.failedLoad, toolset])
+ 
+   useEffect(() => {
+     void refresh()
+diff --git a/apps/desktop/src/app/settings/uninstall-section.tsx b/apps/desktop/src/app/settings/uninstall-section.tsx
+index b9bf98133..a8619b2ec 100644
+--- a/apps/desktop/src/app/settings/uninstall-section.tsx
++++ b/apps/desktop/src/app/settings/uninstall-section.tsx
+@@ -1,9 +1,9 @@
+ import { useEffect, useState } from 'react'
+ 
+ import { Button } from '@/components/ui/button'
++import type { DesktopUninstallMode, DesktopUninstallSummary } from '@/global'
+ import { AlertTriangle, Loader2, Trash2 } from '@/lib/icons'
+ import { cn } from '@/lib/utils'
+-import type { DesktopUninstallMode, DesktopUninstallSummary } from '@/global'
+ 
+ import { SectionHeading } from './primitives'
+ 
+@@ -55,10 +55,13 @@ export function UninstallSection() {
+   useEffect(() => {
+     let alive = true
+     const bridge = window.hermesDesktop?.uninstall
++
+     if (!bridge) {
+       setLoading(false)
++
+       return
+     }
++
+     void bridge
+       .summary()
+       .then(result => {
+@@ -74,12 +77,14 @@ export function UninstallSection() {
+           setLoading(false)
+         }
+       })
++
+     return () => {
+       alive = false
+     }
+   }, [])
+ 
+   const bridge = window.hermesDesktop?.uninstall
++
+   if (!bridge) {
+     return null
+   }
+@@ -93,10 +98,13 @@ export function UninstallSection() {
+     if (!pending) {
+       return
+     }
++
+     setRunning(true)
+     setError(null)
++
+     try {
+       const result = await bridge.run(pending)
++
+       if (!result.ok) {
+         setError(result.message || result.error || 'Uninstall could not start.')
+         setRunning(false)
+diff --git a/apps/desktop/src/app/shell/hooks/use-overlay-routing.ts b/apps/desktop/src/app/shell/hooks/use-overlay-routing.ts
+index d4b0d2130..5c73d1bd1 100644
+--- a/apps/desktop/src/app/shell/hooks/use-overlay-routing.ts
++++ b/apps/desktop/src/app/shell/hooks/use-overlay-routing.ts
+@@ -4,7 +4,7 @@ import { useLocation, useNavigate } from 'react-router-dom'
+ import { type CommandCenterSection } from '@/app/command-center'
+ import { AGENTS_ROUTE, appViewForPath, COMMAND_CENTER_ROUTE, isOverlayView, NEW_CHAT_ROUTE } from '@/app/routes'
+ 
+-const SECTIONS = ['sessions', 'system', 'usage'] as const
++const SECTIONS = ['sessions', 'agentic', 'system', 'usage'] as const
+ 
+ export function useOverlayRouting() {
+   const location = useLocation()
+diff --git a/apps/desktop/src/app/shell/model-menu-panel.tsx b/apps/desktop/src/app/shell/model-menu-panel.tsx
+index 538d2acf5..e59486790 100644
+--- a/apps/desktop/src/app/shell/model-menu-panel.tsx
++++ b/apps/desktop/src/app/shell/model-menu-panel.tsx
+@@ -87,6 +87,7 @@ export function ModelMenuPanel({ gateway, onSelectModel, requestGateway }: Model
+     : null
+ 
+   const providers = modelOptions.data?.providers
++
+   const effectiveVisibleModels = useMemo(
+     () => effectiveVisibleKeys(visibleModels, providers ?? []),
+     [visibleModels, providers]
+diff --git a/apps/desktop/src/app/updates-overlay.tsx b/apps/desktop/src/app/updates-overlay.tsx
+index 4bf47410d..efd33c19b 100644
+--- a/apps/desktop/src/app/updates-overlay.tsx
++++ b/apps/desktop/src/app/updates-overlay.tsx
+@@ -11,8 +11,8 @@ import type { DesktopUpdateCommit, DesktopUpdateStage, DesktopUpdateStatus } fro
+ import { useI18n } from '@/i18n'
+ import { buildCommitChangelog, type CommitGroup } from '@/lib/commit-changelog'
+ import { AlertCircle, Check, CheckCircle2, Copy, Terminal } from '@/lib/icons'
+-import { cn } from '@/lib/utils'
+ import { resolveUpdateCopy, type UpdateTarget } from '@/lib/update-copy'
++import { cn } from '@/lib/utils'
+ import {
+   $backendUpdateApply,
+   $backendUpdateChecking,
+diff --git a/apps/desktop/src/components/assistant-ui/clarify-tool.tsx b/apps/desktop/src/components/assistant-ui/clarify-tool.tsx
+index 7b8dd8d6a..122c68e53 100644
+--- a/apps/desktop/src/components/assistant-ui/clarify-tool.tsx
++++ b/apps/desktop/src/components/assistant-ui/clarify-tool.tsx
+@@ -132,7 +132,7 @@ function ClarifyToolPending({ args }: ToolCallMessagePartProps) {
+         setSubmitting(false)
+       }
+     },
+-    [gateway, matchingRequest, ready]
++    [copy.gatewayDisconnected, copy.notReady, copy.sendFailed, gateway, matchingRequest, ready]
+   )
+ 
+   const handleTextareaKey = useCallback(
+diff --git a/apps/desktop/src/components/assistant-ui/streaming.test.tsx b/apps/desktop/src/components/assistant-ui/streaming.test.tsx
+index 08dba733a..5cd381c81 100644
+--- a/apps/desktop/src/components/assistant-ui/streaming.test.tsx
++++ b/apps/desktop/src/components/assistant-ui/streaming.test.tsx
+@@ -1,7 +1,7 @@
+ import { AssistantRuntimeProvider, type ThreadMessage, useExternalStoreRuntime } from '@assistant-ui/react'
+-import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react'
++import { act, cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react'
+ import { useEffect, useState } from 'react'
+-import { beforeEach, describe, expect, it, vi } from 'vitest'
++import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+ 
+ import { Thread } from './thread'
+ 
+@@ -401,6 +401,10 @@ describe('assistant-ui streaming renderer', () => {
+     resizeObservers.clear()
+   })
+ 
++  afterEach(() => {
++    cleanup()
++  })
++
+   it('renders assistant text incrementally before completion', async () => {
+     const { container } = render(<StreamingHarness />)
+ 
+@@ -669,15 +673,12 @@ describe('assistant-ui streaming renderer', () => {
+ 
+   it('renders an incomplete streaming reasoning fenced code block as a code card', async () => {
+     const { container } = render(<RunningReasoningHarness />)
+-    const ui = within(container)
+-
+-    fireEvent.click(ui.getByRole('button', { name: /thinking/i }))
+ 
+     await waitFor(() => {
+       expect(container.querySelector('[data-slot="code-card"]')).toBeTruthy()
++      expect(container.querySelector('[data-slot="aui_reasoning-text"]')?.textContent).toContain('const answer = 42')
+     })
+ 
+-    expect(container.querySelector('[data-slot="aui_reasoning-text"]')?.textContent).toContain('const answer = 42')
+     expect(container.textContent).not.toContain('```ts')
+   })
+ 
+diff --git a/apps/desktop/src/components/assistant-ui/tool-approval.tsx b/apps/desktop/src/components/assistant-ui/tool-approval.tsx
+index 068573131..01d573084 100644
+--- a/apps/desktop/src/components/assistant-ui/tool-approval.tsx
++++ b/apps/desktop/src/components/assistant-ui/tool-approval.tsx
+@@ -90,7 +90,7 @@ const ApprovalBar: FC<{ request: ApprovalRequest }> = ({ request }) => {
+         setSubmitting(null)
+       }
+     },
+-    [busy, gateway, request.sessionId]
++    [busy, copy.gatewayDisconnected, copy.sendFailed, gateway, request.sessionId]
+   )
+ 
+   // ⌘/Ctrl+Enter → Run, Esc → Reject.
+diff --git a/apps/desktop/src/components/assistant-ui/tool-fallback-model.ts b/apps/desktop/src/components/assistant-ui/tool-fallback-model.ts
+index 3618d8011..5b4b856bf 100644
+--- a/apps/desktop/src/components/assistant-ui/tool-fallback-model.ts
++++ b/apps/desktop/src/components/assistant-ui/tool-fallback-model.ts
+@@ -1,6 +1,6 @@
++import { translateNow } from '@/i18n'
+ import { normalizeExternalUrl } from '@/lib/external-link'
+ import { extractToolErrorMessage, formatToolResultSummary } from '@/lib/tool-result-summary'
+-import { translateNow } from '@/i18n'
+ 
+ export type ToolTone = 'agent' | 'browser' | 'default' | 'file' | 'image' | 'terminal' | 'web'
+ export type ToolStatus = 'error' | 'running' | 'success' | 'warning'
+@@ -901,8 +901,9 @@ function fallbackDetailText(args: unknown, result: unknown): string {
+ }
+ 
+ function cronScalar(value: unknown): string {
+-  if (typeof value === 'string') return value.trim()
+-  if (typeof value === 'number' && Number.isFinite(value)) return String(value)
++  if (typeof value === 'string') {return value.trim()}
++
++  if (typeof value === 'number' && Number.isFinite(value)) {return String(value)}
+ 
+   return ''
+ }
+@@ -910,7 +911,7 @@ function cronScalar(value: unknown): string {
+ function formatCronTime(iso: string): string {
+   const ts = Date.parse(iso)
+ 
+-  if (Number.isNaN(ts)) return iso
++  if (Number.isNaN(ts)) {return iso}
+ 
+   return new Date(ts).toLocaleString(undefined, {
+     month: 'short',
+@@ -932,7 +933,7 @@ function cronjobSubtitle(
+ 
+   const message = firstStringField(resultRecord, ['message'])
+ 
+-  if (message) return message
++  if (message) {return message}
+ 
+   const action = firstStringField(argsRecord, ['action']) || 'manage'
+   const name = firstStringField(resultRecord, ['name']) || firstStringField(argsRecord, ['name', 'job_id'])
+@@ -948,7 +949,7 @@ function cronjobDetail(
+   const jobs = Array.isArray(resultRecord.jobs) ? resultRecord.jobs : null
+ 
+   if (jobs) {
+-    if (!jobs.length) return 'No cron jobs scheduled'
++    if (!jobs.length) {return 'No cron jobs scheduled'}
+ 
+     return jobs
+       .slice(0, 20)
+@@ -963,12 +964,14 @@ function cronjobDetail(
+   }
+ 
+   const nextRun = cronScalar(resultRecord.next_run_at)
++
+   const rows: [string, string][] = [
+     ['Schedule', cronScalar(resultRecord.schedule)],
+     ['Repeat', cronScalar(resultRecord.repeat)],
+     ['Delivery', cronScalar(resultRecord.deliver)],
+     ['Next run', nextRun ? formatCronTime(nextRun) : '']
+   ]
++
+   const lines = rows.filter(([, value]) => value).map(([key, value]) => `${key}: ${value}`)
+ 
+   return lines.length ? lines.join('\n') : fallbackDetailText(argsRecord, resultRecord)
+@@ -1190,6 +1193,7 @@ export function toolCopyPayload(part: ToolPart, view: ToolView): { label: string
+     url: translateNow('assistant.tool.copyUrl'),
+     generic: translateNow('common.copy')
+   }
++
+   const args = parseMaybeObject(part.args)
+   const result = parseMaybeObject(part.result)
+   const detail = view.detail.trim()
+diff --git a/apps/desktop/src/components/gateway-connecting-overlay.test.tsx b/apps/desktop/src/components/gateway-connecting-overlay.test.tsx
+index eef3b371e..e853eb2e4 100644
+--- a/apps/desktop/src/components/gateway-connecting-overlay.test.tsx
++++ b/apps/desktop/src/components/gateway-connecting-overlay.test.tsx
+@@ -3,7 +3,7 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest'
+ 
+ import { $desktopBoot } from '@/store/boot'
+ import { $desktopOnboarding } from '@/store/onboarding'
+-import { $gatewayState, setGatewayState } from '@/store/session'
++import { setGatewayState } from '@/store/session'
+ 
+ import { BootFailureOverlay } from './boot-failure-overlay'
+ import { GatewayConnectingOverlay } from './gateway-connecting-overlay'
+@@ -53,6 +53,7 @@ afterEach(cleanup)
+ // "Lost connection…" copy doesn't read as a false positive.
+ const isConnectingShown = () =>
+   screen.queryAllByText((_, el) => /^CONN[/\\|\-_=+<>~:*A-Z]*$/.test(el?.textContent?.trim() ?? '')).length > 0
++
+ const isRecoveryShown = () =>
+   Boolean(screen.queryByText(/use local gateway/i) || screen.queryByText(/retry/i) || screen.queryByText(/sign in/i))
+ 
+@@ -77,12 +78,14 @@ describe('connecting overlay vs recovery surface', () => {
+   it('REPRO: remote socket drops AFTER a successful boot → stuck on CONNECTING, no recovery, no settings', () => {
+     // 1. Initial boot succeeded: gateway opened, boot completed (no error).
+     setGatewayState('open')
++
+     const { rerender } = render(
+       <>
+         <GatewayConnectingOverlay />
+         <BootFailureOverlay />
+       </>
+     )
++
+     expect(isConnectingShown()).toBe(false)
+ 
+     // 2. The remote VPS socket drops (sleep/wake, remote restart, network).
+diff --git a/apps/desktop/src/components/pane-shell/pane-shell.tsx b/apps/desktop/src/components/pane-shell/pane-shell.tsx
+index 61e7e6969..62f1af99b 100644
+--- a/apps/desktop/src/components/pane-shell/pane-shell.tsx
++++ b/apps/desktop/src/components/pane-shell/pane-shell.tsx
+@@ -173,7 +173,7 @@ function trackForPane(pane: CollectedPane, states: Record<string, { open: boolea
+     return { open: false, track: '0px' }
+   }
+ 
+-  const override = pane.resizable ? states[pane.id]?.widthOverride : undefined
++  const override = states[pane.id]?.widthOverride
+ 
+   return { open: true, track: override !== undefined ? `${override}px` : pane.width }
+ }
+diff --git a/apps/desktop/src/components/ui/copy-button.tsx b/apps/desktop/src/components/ui/copy-button.tsx
+index 18d431036..0f90052d0 100644
+--- a/apps/desktop/src/components/ui/copy-button.tsx
++++ b/apps/desktop/src/components/ui/copy-button.tsx
+@@ -157,6 +157,7 @@ export function CopyButton({
+ 
+   const feedbackLabel =
+     status === 'copied' ? t.common.copied : status === 'error' ? resolvedErrorMessage : (title ?? resolvedLabel)
++
+   const ariaLabel = status === 'idle' ? resolvedLabel : feedbackLabel
+ 
+   if (appearance === 'menu-item') {
+diff --git a/apps/desktop/src/hermes.ts b/apps/desktop/src/hermes.ts
+index da3247a36..66457789f 100644
+--- a/apps/desktop/src/hermes.ts
++++ b/apps/desktop/src/hermes.ts
+@@ -54,10 +54,10 @@ export type {
+   AnalyticsSkillEntry,
+   AnalyticsSkillsSummary,
+   AnalyticsTotals,
+-  BackendUpdateCheckResponse,
+   AudioSpeakResponse,
+   AudioTranscriptionResponse,
+   AuxiliaryModelsResponse,
++  BackendUpdateCheckResponse,
+   ConfigFieldSchema,
+   ConfigSchemaResponse,
+   CronJob,
+@@ -256,6 +256,18 @@ export function getStatus(): Promise<StatusResponse> {
+   })
+ }
+ 
++export function getKanbanBoard(board = 'unite-group'): Promise<unknown> {
++  return window.hermesDesktop.api<unknown>({
++    path: `/api/plugins/kanban/board?board=${encodeURIComponent(board)}`
++  })
++}
++
++export function getKanbanTaskDetail(taskId: string, board = 'unite-group'): Promise<unknown> {
++  return window.hermesDesktop.api<unknown>({
++    path: `/api/plugins/kanban/tasks/${encodeURIComponent(taskId)}?board=${encodeURIComponent(board)}`
++  })
++}
++
+ export function getLogs(params: {
+   component?: string
+   file?: string
+diff --git a/apps/desktop/src/i18n/en.ts b/apps/desktop/src/i18n/en.ts
+index 5aaf090d7..372ef0ad2 100644
+--- a/apps/desktop/src/i18n/en.ts
++++ b/apps/desktop/src/i18n/en.ts
+@@ -660,8 +660,9 @@ export const en: Translations = {
+     settingsFields: 'Settings fields',
+     mcpServers: 'MCP servers',
+     archivedChats: 'Archived chats',
+-    sections: { sessions: 'Sessions', system: 'System', usage: 'Usage' },
++    sections: { agentic: 'Agentic', sessions: 'Sessions', system: 'System', usage: 'Usage' },
+     sectionDescriptions: {
++      agentic: 'Docs-backed automation map for Kanban, agents, goals, cron, hooks, code loops, and batches',
+       sessions: 'Search and manage sessions',
+       system: 'Status, logs, and system actions',
+       usage: 'Token, cost, and skill activity over time'
+@@ -674,6 +675,7 @@ export const en: Translations = {
+       artifacts: { title: 'Artifacts', detail: 'Browse generated outputs' }
+     },
+     sectionEntries: {
++      agentic: { title: 'Agentic operations panel', detail: 'Map docs-backed automation surfaces and safe next actions' },
+       sessions: { title: 'Sessions panel', detail: 'Search, pin, and manage sessions' },
+       system: { title: 'System panel', detail: 'Gateway status, logs, restart/update' },
+       usage: { title: 'Usage panel', detail: 'Token, cost, and skill activity' }
+diff --git a/apps/desktop/src/i18n/ja.ts b/apps/desktop/src/i18n/ja.ts
+index 956788067..15172c363 100644
+--- a/apps/desktop/src/i18n/ja.ts
++++ b/apps/desktop/src/i18n/ja.ts
+@@ -785,8 +785,9 @@ export const ja = defineLocale({
+     settingsFields: '設定フィールド',
+     mcpServers: 'MCP サーバー',
+     archivedChats: 'アーカイブ済みチャット',
+-    sections: { sessions: 'セッション', system: 'システム', usage: '使用状況' },
++    sections: { agentic: 'Agentic', sessions: 'セッション', system: 'システム', usage: '使用状況' },
+     sectionDescriptions: {
++      agentic: 'Kanban、エージェント、目標、cron、hooks、コードループ、バッチ処理のドキュメント準拠マップ',
+       sessions: 'セッションの検索と管理',
+       system: 'ステータス、ログ、システムアクション',
+       usage: 'トークン、コスト、スキルの活動履歴'
+@@ -799,6 +800,7 @@ export const ja = defineLocale({
+       artifacts: { title: 'アーティファクト', detail: '生成された出力を閲覧' }
+     },
+     sectionEntries: {
++      agentic: { title: 'Agentic オペレーションパネル', detail: 'ドキュメント準拠の自動化面と安全な次アクション' },
+       sessions: { title: 'セッションパネル', detail: 'セッションの検索、ピン留め、管理' },
+       system: { title: 'システムパネル', detail: 'ゲートウェイのステータス、ログ、再起動/更新' },
+       usage: { title: '使用状況パネル', detail: 'トークン、コスト、スキルの活動' }
+diff --git a/apps/desktop/src/i18n/types.ts b/apps/desktop/src/i18n/types.ts
+index 77424e426..8f7c0366f 100644
+--- a/apps/desktop/src/i18n/types.ts
++++ b/apps/desktop/src/i18n/types.ts
+@@ -557,10 +557,10 @@ export interface Translations {
+     settingsFields: string
+     mcpServers: string
+     archivedChats: string
+-    sections: Record<'sessions' | 'system' | 'usage', string>
+-    sectionDescriptions: Record<'sessions' | 'system' | 'usage', string>
++    sections: Record<'agentic' | 'sessions' | 'system' | 'usage', string>
++    sectionDescriptions: Record<'agentic' | 'sessions' | 'system' | 'usage', string>
+     nav: Record<'newChat' | 'settings' | 'skills' | 'messaging' | 'artifacts', { title: string; detail: string }>
+-    sectionEntries: Record<'sessions' | 'system' | 'usage', { title: string; detail: string }>
++    sectionEntries: Record<'agentic' | 'sessions' | 'system' | 'usage', { title: string; detail: string }>
+     providerNavigate: string
+     providerSessions: string
+     refresh: string
+diff --git a/apps/desktop/src/i18n/zh-hant.ts b/apps/desktop/src/i18n/zh-hant.ts
+index 9f045c4d0..7c0dc2640 100644
+--- a/apps/desktop/src/i18n/zh-hant.ts
++++ b/apps/desktop/src/i18n/zh-hant.ts
+@@ -768,8 +768,9 @@ export const zhHant = defineLocale({
+     settingsFields: '設定欄位',
+     mcpServers: 'MCP 伺服器',
+     archivedChats: '已封存聊天',
+-    sections: { sessions: '工作階段', system: '系統', usage: '使用量' },
++    sections: { agentic: 'Agentic', sessions: '工作階段', system: '系統', usage: '使用量' },
+     sectionDescriptions: {
++      agentic: '基於文件的自動化地圖：看板、代理、目標、定時任務、Hooks、程式碼循環和批次處理',
+       sessions: '搜尋和管理工作階段',
+       system: '狀態、記錄和系統動作',
+       usage: '一段時間內的詞元、費用和技能活動'
+@@ -782,6 +783,7 @@ export const zhHant = defineLocale({
+       artifacts: { title: '成品', detail: '瀏覽產生的輸出' }
+     },
+     sectionEntries: {
++      agentic: { title: 'Agentic 操作面板', detail: '映射基於文件的自動化表面與安全下一步' },
+       sessions: { title: '工作階段面板', detail: '搜尋、釘選和管理工作階段' },
+       system: { title: '系統面板', detail: '閘道狀態、記錄、重新啟動/更新' },
+       usage: { title: '使用量面板', detail: '詞元、費用和技能活動' }
+diff --git a/apps/desktop/src/i18n/zh.ts b/apps/desktop/src/i18n/zh.ts
+index f6b119a27..06e181d74 100644
+--- a/apps/desktop/src/i18n/zh.ts
++++ b/apps/desktop/src/i18n/zh.ts
+@@ -852,8 +852,9 @@ export const zh: Translations = {
+     settingsFields: '设置字段',
+     mcpServers: 'MCP 服务器',
+     archivedChats: '已归档对话',
+-    sections: { sessions: '会话', system: '系统', usage: '用量' },
++    sections: { agentic: 'Agentic', sessions: '会话', system: '系统', usage: '用量' },
+     sectionDescriptions: {
++      agentic: '基于文档的自动化地图：看板、代理、目标、定时任务、钩子、代码循环和批处理',
+       sessions: '搜索与管理会话',
+       system: '状态、日志与系统操作',
+       usage: '一段时间内的词元、成本与技能活动'
+@@ -866,6 +867,7 @@ export const zh: Translations = {
+       artifacts: { title: '产物', detail: '浏览生成的输出' }
+     },
+     sectionEntries: {
++      agentic: { title: 'Agentic 操作面板', detail: '映射基于文档的自动化表面与安全下一步' },
+       sessions: { title: '会话面板', detail: '搜索、置顶与管理会话' },
+       system: { title: '系统面板', detail: '网关状态、日志、重启/更新' },
+       usage: { title: '用量面板', detail: '词元、成本与技能活动' }
+diff --git a/apps/desktop/src/store/onboarding.test.ts b/apps/desktop/src/store/onboarding.test.ts
+index 2958fd03f..77d1cee30 100644
+--- a/apps/desktop/src/store/onboarding.test.ts
++++ b/apps/desktop/src/store/onboarding.test.ts
+@@ -233,10 +233,12 @@ describe('OAuth onboarding', () => {
+     const state = $desktopOnboarding.get()
+     expect(state.reason).toBeNull()
+     expect(state.flow.status).toBe('confirming_model')
++
+     if (state.flow.status === 'confirming_model') {
+       expect(state.flow.label).toBe('Nous Portal')
+       expect(state.flow.currentModel).toBe(model)
+     }
++
+     expect(calls.some(c => c.path === '/api/model/set')).toBe(true)
+   })
+ })
+diff --git a/apps/desktop/src/store/updates.ts b/apps/desktop/src/store/updates.ts
+index 8b838d4aa..a16f9fd5c 100644
+--- a/apps/desktop/src/store/updates.ts
++++ b/apps/desktop/src/store/updates.ts
+@@ -57,11 +57,13 @@ export type UpdateTarget = 'client' | 'backend'
+ export const $updateOverlayTarget = atom<UpdateTarget>('client')
+ 
+ export const setUpdateOverlayOpen = (open: boolean) => $updateOverlayOpen.set(open)
++
+ export const openUpdateOverlayFor = (target: UpdateTarget) => {
+   $updateOverlayTarget.set(target)
+   $updateOverlayOpen.set(true)
+   void (target === 'backend' ? checkBackendUpdates() : checkUpdates())
+ }
++
+ export const resetUpdateApplyState = () => {
+   $updateApply.set(IDLE)
+   $backendUpdateApply.set(IDLE)
+@@ -311,6 +313,7 @@ const BACKEND_RETURN_MAX_ATTEMPTS = 40
+ async function waitForBackendReturn(): Promise<boolean> {
+   for (let attempt = 0; attempt < BACKEND_RETURN_MAX_ATTEMPTS; attempt += 1) {
+     await new Promise(resolve => globalThis.setTimeout(resolve, BACKEND_RETURN_POLL_MS))
++
+     try {
+       await checkHermesUpdate()
+ 
+@@ -361,8 +364,10 @@ export async function applyBackendUpdate(): Promise<DesktopUpdateApplyResult> {
+     $backendUpdateApply.set({ ...IDLE, applying: true, stage: 'pull', message: translateNow('updates.applyStatus.pulling') })
+ 
+     let last: Awaited<ReturnType<typeof getActionStatus>> | null = null
++
+     for (let attempt = 0; attempt < 30; attempt += 1) {
+       await new Promise(resolve => globalThis.setTimeout(resolve, 1500))
++
+       try {
+         last = await getActionStatus(started.name, 200)
+       } catch {
+@@ -383,6 +388,7 @@ export async function applyBackendUpdate(): Promise<DesktopUpdateApplyResult> {
+     }
+ 
+     const ok = !!last && (last.exit_code ?? 1) === 0
++
+     if (ok) {
+       $backendUpdateApply.set({ ...$backendUpdateApply.get(), applying: true, stage: 'restart', message: translateNow('updates.applyStatus.restarting') })
+ 
+@@ -454,7 +460,9 @@ export function startUpdatePoller(): void {
+     if (conn?.mode === lastConnectionMode) {
+       return
+     }
++
+     lastConnectionMode = conn?.mode
++
+     if (conn?.mode === 'remote') {
+       void checkBackendUpdates()
+     }
+diff --git a/apps/desktop/vite.config.ts b/apps/desktop/vite.config.ts
+index 4401868eb..708919646 100644
+--- a/apps/desktop/vite.config.ts
++++ b/apps/desktop/vite.config.ts
+@@ -1,3 +1,5 @@
++/// <reference types="vitest/config" />
++
+ import { defineConfig } from 'vite'
+ import react from '@vitejs/plugin-react'
+ import tailwindcss from '@tailwindcss/vite'
+@@ -52,5 +54,9 @@ export default defineConfig({
+   preview: {
+     host: '127.0.0.1',
+     port: 4174
++  },
++  test: {
++    exclude: ['build/**', 'dist/**', 'electron/**', 'node_modules/**', 'release/**'],
++    include: ['src/**/*.{test,spec}.{ts,tsx}']
+   }
+ })
