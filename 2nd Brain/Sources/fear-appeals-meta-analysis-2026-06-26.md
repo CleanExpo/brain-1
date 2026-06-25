@@ -22,9 +22,9 @@ Tier-1 source for health/marketing messaging FACT decisions. Captured via `sourc
 - Effect is conditional: **strong fear + HIGH efficacy** → greatest behaviour change; **strong fear + LOW efficacy** → greatest **defensive responses**. Threat only works under high efficacy; efficacy only matters under high threat. — APA 2015.
 - Practical reading: fear without a clear, achievable solution ("here's exactly how to fix it") drives avoidance, not action.
 
-## Disconfirming / opposing evidence (Tier-1)
-- Kok, Peters et al., "Threatening communication: a critical re-analysis and a revised meta-analytic test of fear appeal theory" (PMC3678850) — challenges the strength of fear-appeal conclusions; argues effects are weaker/over-stated and that efficacy-building is the real lever.
-- Field summary: "data remain equivocal, with some researchers challenging the conclusions of major meta-analyses." Treat blanket "fear works" claims as contested.
+## Disconfirming / opposing evidence (Tier-1) — see independent source
+- **Now captured independently:** [[fear-appeals-dissent-peters-2013-2026-06-26]] (Peters, Ruiter & Kok 2013) — pulled as its own document, NOT just summarised here. It finds threat under low efficacy is **net-negative (d=−0.31)**, directly contradicting this paper's "no backfire" claim, and calls unpiloted fear use "unethical."
+- Field summary: "data remain equivocal, with some researchers challenging the conclusions of major meta-analyses." Treat blanket "fear works" claims as contested — the two Tier-1 meta-analyses genuinely conflict.
 
 ## Reuse
 For any messaging decision (IAQ/restoration health framing, public-health campaigns). The load-bearing nuance: fear is only effective bundled with HIGH efficacy (a credible solution). Pair with [[who-dampness-mould-health-2026-06-26]] when arguing IAQ messaging.
