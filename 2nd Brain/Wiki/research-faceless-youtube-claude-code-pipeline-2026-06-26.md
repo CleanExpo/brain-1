@@ -46,7 +46,7 @@ Phill chose **all three** objectives — build the reusable skill, launch an own
 **Built this session:** `~/.claude/skills/faceless-video/SKILL.md` (4-stage pipeline, registered in skills catalog).
 
 **Substrate calls (within decision rights):**
-- **Higgsfield is the SOURCE VIDEO's tool, NOT ours.** Phill's image-generation platform is **Artist.io** (driven in-browser via `browser-harness`; no MCP/API wired as of 2026-06-26). `mcp__margot__image_generate` (Nano Banana 2) is the fallback for unattended test runs only. Never Higgsfield.
+- **Higgsfield is the SOURCE VIDEO's tool, NOT ours.** Phill's image platform is **Artlist AI Toolkit** (`toolkit.artlist.io/image-video-generator`, model Nano Banana 2, 16:9/2K), driven in-browser via `browser-harness`. (NB: "artist.io" was a typo — the working signed-in platform is **artlist.io**, already in our stack — see [[artlist-mastery]].) `mcp__margot__image_generate` (also Nano Banana 2) is the unattended fallback only. Never Higgsfield.
 - **whisper.cpp (`whisper-cli`)** for local/free timestamping; `yt-dlp` installed for reference-transcript pull; `ffmpeg` for stitch.
 
 **Voice substrate (Phill override 2026-06-26):** **ElevenLabs Voice Artist** (paid plan), NOT own-voice. Key + default voice in `~/.hermes/.env`. The source video used own-voice fearing YouTube's AI-voice flag; Phill accepts AI voice. **Mandatory mitigation:** mark uploads as altered/synthetic content in YouTube Studio's disclosure field. This makes the pipeline **fully automated — no human-in-loop gate** at Stage 2.
@@ -56,7 +56,14 @@ Topic "Why do we dream?" — full mechanical chain verified end-to-end at `~/fac
 - **ElevenLabs** `/with-timestamps` endpoint works with the key in `~/.hermes/.env`; returns audio + char alignment in one call. Phill's chosen library voice **`ouFAjcjtdrVBT9bRFhFQ`** is API-usable (45.2s, more deliberate pacing than the default voice's 33.6s).
 - Beat parsing: 11 sentence beats with timings. Image-per-beat via **margot fallback** (Artist.io untested this run — needs live browser). Style token produced clean Zen-style doodles. **FFmpeg** stitch → `final.mp4` 1280×720 h264+aac, 45.23s, audio-synced, correct image per beat. Cost ≈ $0.50 (11×1K img) + ElevenLabs.
 - **Gotchas found:** (1) margot saves as `<name>.png.jpg` not `.png` — copy step must account for it. (2) Images render 1376×768, padded to 1280×720 in stitch (negligible). (3) ElevenLabs library voices must be usable via API — this one is.
-- **Still unproven:** Artist.io image gen via browser-harness (the real-run image substrate); live yt-dlp script-format extraction (dogfood hand-authored the script).
+- **Still unproven (as of run 1):** Artlist image gen via browser-harness; live yt-dlp script-format extraction (dogfood hand-authored the script).
+
+## Artlist image run — PASS (2026-06-26)
+Re-ran the 11 images through **Artlist AI Toolkit** in Phill's Chrome (browser-harness Way-1) → `final_artlist.mp4` (1280×720, 45.2s, audio-synced, beat→image verified at 27s). Art quality noticeably richer than the margot run. **The real image substrate is now proven end-to-end.** Mechanics now encoded in the `faceless-video` skill Stage 3. Hard-won gotchas:
+- Platform is **Artlist** not "artist.io" (that domain 522s / is unrelated). AI Toolkit: `toolkit.artlist.io/image-video-generator?mode=image`, model Nano Banana 2.
+- Prompt = `[contenteditable]` div; Generate button by innerText. Default 16:9/2K/1-image is correct.
+- Results at `ai-toolkit-generations.imgix.net` — **download EXACT src** (rewriting `w=`/any imgix param → 403). UUID regex must be generic (filename prefix varies: `image-<uuid>` vs `-t-e-x-t_-t-o_-i-m-a-g-e-<uuid>`).
+- **Generate ONE AT A TIME** — bursts queue/throttle and the grid view virtualizes the DOM, breaking new-image detection. Salvage stragglers from the grid (download distinct UUIDs → montage → map visually).
 
 ## Next actions
 1. **Dogfood run (fully automated)** — needs only: a target style (3–5 reference screenshots for the Artist.io style token), a topic, and a proven reference-video URL. Voiceover + images + stitch all run unattended.
