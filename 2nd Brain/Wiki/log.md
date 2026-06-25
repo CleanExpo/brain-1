@@ -605,3 +605,4 @@ Append-only. Format: `YYYY-MM-DD | operation | pages affected | summary`
 2026-06-17T20:52 | plaud-ingest | plaud/2026-06-15-2026-06-15-10-54-07.md | new recording (14m37s, 344 chars)
 2026-06-18T18:46 | plaud-ingest | plaud/2026-06-18-06-18-rule-based-split-loan-home-finance-with-ai-concierge-turning-household-debt-discipline-into-scalable-habit-formation.md | new recording (19m01s, 25197 chars)
 2026-06-20T10:24 | plaud-ingest | plaud/2026-06-19-2026-06-20-09-30-53.md | new recording (11m26s, 9726 chars)
+2026-06-26 | ingest | research-faceless-youtube-claude-code-pipeline-2026-06-26.md | Faceless YouTube pipeline teardown (Duncan Rogoff, Zen channel ~$11.8K/mo): 4-stage Claude Code skill — style-token extraction, yt-dlp script-format extraction, own-voice + local Whisper timestamping, Higgsfield MCP image-per-timestamp + FFmpeg stitch. Source clipping pulled from Obsidian Sources/ and deleted (git-recoverable).
