@@ -1,0 +1,59 @@
+ M apps/desktop/src/app/chat/composer/enter-submit-dom-race.test.tsx
+ M apps/desktop/src/app/chat/composer/index.tsx
+ M apps/desktop/src/app/chat/hooks/use-composer-actions.ts
+ M apps/desktop/src/app/command-center/index.tsx
+ M apps/desktop/src/app/command-palette/index.tsx
+ M apps/desktop/src/app/gateway/hooks/use-gateway-boot.test.tsx
+ M apps/desktop/src/app/gateway/hooks/use-gateway-boot.ts
+ M apps/desktop/src/app/session/hooks/use-cwd-actions.ts
+ M apps/desktop/src/app/session/hooks/use-message-stream.ts
+ M apps/desktop/src/app/session/hooks/use-model-controls.ts
+ M apps/desktop/src/app/session/hooks/use-prompt-actions.test.tsx
+ M apps/desktop/src/app/session/hooks/use-prompt-actions.ts
+ M apps/desktop/src/app/session/hooks/use-session-actions.ts
+ M apps/desktop/src/app/session/hooks/use-session-state-cache.test.tsx
+ M apps/desktop/src/app/settings/config-settings.tsx
+ M apps/desktop/src/app/settings/constants.ts
+ M apps/desktop/src/app/settings/env-credentials.tsx
+ M apps/desktop/src/app/settings/env-var-actions-menu.tsx
+ M apps/desktop/src/app/settings/field-copy.ts
+ M apps/desktop/src/app/settings/gateway-settings.tsx
+ M apps/desktop/src/app/settings/mcp-settings.tsx
+ M apps/desktop/src/app/settings/model-settings.test.tsx
+ M apps/desktop/src/app/settings/sessions-settings.tsx
+ M apps/desktop/src/app/settings/toolset-config-panel.test.tsx
+ M apps/desktop/src/app/settings/toolset-config-panel.tsx
+ M apps/desktop/src/app/settings/uninstall-section.tsx
+ M apps/desktop/src/app/shell/hooks/use-overlay-routing.ts
+ M apps/desktop/src/app/shell/model-menu-panel.tsx
+ M apps/desktop/src/app/updates-overlay.tsx
+ M apps/desktop/src/components/assistant-ui/clarify-tool.tsx
+ M apps/desktop/src/components/assistant-ui/streaming.test.tsx
+ M apps/desktop/src/components/assistant-ui/tool-approval.tsx
+ M apps/desktop/src/components/assistant-ui/tool-fallback-model.ts
+ M apps/desktop/src/components/gateway-connecting-overlay.test.tsx
+ M apps/desktop/src/components/pane-shell/pane-shell.tsx
+ M apps/desktop/src/components/ui/copy-button.tsx
+ M apps/desktop/src/hermes.ts
+ M apps/desktop/src/i18n/en.ts
+ M apps/desktop/src/i18n/ja.ts
+ M apps/desktop/src/i18n/types.ts
+ M apps/desktop/src/i18n/zh-hant.ts
+ M apps/desktop/src/i18n/zh.ts
+ M apps/desktop/src/store/onboarding.test.ts
+ M apps/desktop/src/store/updates.ts
+ M apps/desktop/vite.config.ts
+?? apps/desktop/src/app/command-center/agentic-capabilities.test.ts
+?? apps/desktop/src/app/command-center/agentic-capabilities.ts
+?? apps/desktop/src/app/command-center/portfolio-kanban-live-adapter.test.ts
+?? apps/desktop/src/app/command-center/portfolio-kanban-rollup.test.ts
+?? apps/desktop/src/app/command-center/portfolio-kanban-rollup.ts
+?? apps/desktop/src/app/command-center/portfolio-kanban-task-detail.test.tsx
+?? tools/audio_api.py
+?? tools/audio_brief.py
+?? tools/cdp_drive.py
+?? tools/explainer.py
+?? tools/op_assist.py
+?? tools/telegram_decision_bridge.py
+?? tools/telegram_status.py
+?? tools/text_normalizer.py
