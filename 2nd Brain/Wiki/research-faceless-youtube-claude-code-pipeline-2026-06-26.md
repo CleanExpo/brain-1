@@ -65,6 +65,12 @@ Re-ran the 11 images through **Artlist AI Toolkit** in Phill's Chrome (browser-h
 - Results at `ai-toolkit-generations.imgix.net` — **download EXACT src** (rewriting `w=`/any imgix param → 403). UUID regex must be generic (filename prefix varies: `image-<uuid>` vs `-t-e-x-t_-t-o_-i-m-a-g-e-<uuid>`).
 - **Generate ONE AT A TIME** — bursts queue/throttle and the grid view virtualizes the DOM, breaking new-image detection. Salvage stragglers from the grid (download distinct UUIDs → montage → map visually).
 
+## Design decision — FACT/STORY mode switch (2026-06-26)
+The pipeline is **not** one fixed format — it's a multi-client engine. First question every run: **"FACT (non-fiction) or STORY (fiction)?"** The two are distinct lanes proven by reference analysis:
+- **FACT (non-fiction):** educational/explainer (e.g. Phill's educational product). Lane = hook + 3-pillar body + payoff. Authority = researched real stats/dates; **accuracy-gated**; never invent facts.
+- **STORY (fiction):** narrative/parable (e.g. wife's childcare tales). Lane = protagonist → flaw → journey → shown lesson → resolution. Authority = emotional resonance; **age/brand-appropriateness gated**; never present fiction as fact.
+Voice and style token are also **per-channel/client**, not fixed (gentle storyteller vs authoritative educator). Encoded as Stage 0 of the `faceless-video` skill. This is what makes it reusable across the portfolio + client work, not a single-channel tool.
+
 ## Next actions
 1. **Dogfood run (fully automated)** — needs only: a target style (3–5 reference screenshots for the Artist.io style token), a topic, and a proven reference-video URL. Voiceover + images + stitch all run unattended.
 2. **Channel launch** — hand to `video-distribution-strategist` once the first video proves the pipeline; lock the synthetic-content disclosure into the publish SOP.
