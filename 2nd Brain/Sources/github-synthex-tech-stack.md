@@ -3,7 +3,7 @@ title: "synthex Tech Stack"
 source: "https://github.com/CleanExpo/Synthex"
 repo: "CleanExpo/Synthex"
 file_type: "tech-stack"
-captured: "2026-06-25"
+captured: "2026-06-27"
 tags:
   - clippings
   - github

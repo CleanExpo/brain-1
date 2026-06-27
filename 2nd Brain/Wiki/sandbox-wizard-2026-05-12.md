@@ -1,6 +1,6 @@
 ---
 type: wiki
-updated: 2026-05-12
+updated: 2026-06-28
 ---
 
 # Sandbox Wizard — Canonical Schema Mirror
@@ -9,7 +9,7 @@ Canonical entry point: `~/pi-seo-workspace/unite-group/scripts/sandbox-wizard.sh
 
 ## Why Supabase `create_branch` fails
 
-Prod migration history is unreproducible — 1665 prod tables, only 32 replay from migration files. Supabase `create_branch` fails with `MIGRATIONS_FAILED` because it expects the full migration history to apply cleanly on a fresh project.
+Prod migration history is unreproducible — 1747 prod tables (1665 at first audit), only 32 replay from migration files. The local↔prod history was later reconciled 56→0 on the local-only side; see [[nexus-prod-migration-reconcile-2026-06-28]]. Supabase `create_branch` fails with `MIGRATIONS_FAILED` because it expects the full migration history to apply cleanly on a fresh project.
 
 ## Workflow
 
@@ -31,4 +31,4 @@ Both projects have the IPv4 add-on enabled ($4/month each, $8/month total). Requ
 
 ## Cross-refs
 
-[[unite-group-nexus-architecture]] · [[unite-group-rls-audit-2026-05-12]] · [[operational-priorities-q2-2026]]
+[[unite-group-nexus-architecture]] · [[unite-group-rls-audit-2026-05-12]] · [[nexus-prod-migration-reconcile-2026-06-28]] · [[operational-priorities-q2-2026]]
