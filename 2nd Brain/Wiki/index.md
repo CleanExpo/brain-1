@@ -144,6 +144,7 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[unite-group-nexus-architecture]] — Full product blueprint: sitemap, data model, integrations, 4-wave build plan
 - [[unite-group-rls-audit-2026-05-12]] — Full Supabase advisor audit (2011 findings) — RA-3008; Plan 1 sweep shipped 2026-05-12, advisor count 2007 → 71 (ERROR 0)
 - [[sandbox-wizard-2026-05-12]] — Canonical sandbox mirror workflow; prod migration history unreproducible (1747 tables / 32 replay) so `create_branch` fails; pg_dump --schema-only + per-statement DROPs + explicit extension install + IPv4 add-on required
+- [[nexus-agentic-os-2026-06-28]] — Hermes Workspace operator console (Mission Control) commissioned + web-CC↔gateway presence bridge live + OKF knowledge layer + PLANS-only routing (no metered keys); CANONICAL founder auth id now 70608186 (c3f32c79 deprecated, all data migrated)
 - [[nexus-prod-migration-reconcile-2026-06-28]] — Re-audit program close (#516–#527; B4 4-suite branch protection; B7=Dashboard) + prod migration reconciliation on shared 1747-table DB: 56→0 local-only (5 additive migrations applied), 94 prod-only left as artifact; gotcha — `migration repair` hangs in while-read loops, use direct SQL INSERT
 - [[unite-hub-vision]] — Unite-Hub member-facing portal vision; binds CCW + association members + portfolio
 - [[nexus-team-composition]] — 10 missing roles researched from AKQA/Publicis/Stripe/Vercel, build priority order

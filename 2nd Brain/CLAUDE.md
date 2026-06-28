@@ -79,6 +79,28 @@ Outcomes/<date>-X.md ←  what happened in the first 14 days post-ship
 - **Git remote:** (TBD — Phill to decide push target)
 - **Obsidian open-as-vault:** point Obsidian at `/Users/phillmcgurk/2nd-brain/` (the `.obsidian/` subdir holds settings)
 
+## OKF navigation (READ THIS BEFORE SEARCHING)
+
+This vault follows **Open Knowledge Format (OKF)** — Google's standard built on Karpathy's
+LLM-Wiki pattern. Navigate it this way; do NOT keyword-match across the tree (slow + wastes
+tokens + drops files in the wrong place):
+
+1. **Read `index.md` FIRST** in any folder you enter. Every folder has one. It lists that
+   folder's concepts (with descriptions) and its subfolders (linked `[[subfolder/index]]`).
+   Decide what you need from the index before opening any content file.
+2. **Use YAML frontmatter** (`name` / `description` / `type`) at the top of each file to decide
+   whether to open it — load the description first, the body only if relevant.
+3. **One concept per file** (OKF minimalism). When adding knowledge, put one thing per file with
+   a `type` and a `description`; never mix unrelated topics in one file.
+4. **Before creating a file, check the relevant `index.md`** to avoid duplicating a concept that
+   already exists under a different name.
+5. **Regenerate indexes** after adding/moving files:
+   `python3 ~/pi-seo-workspace/unite-group/apps/workspace/scripts/okf-index.py "$HOME/2nd Brain/2nd Brain"`
+   (idempotent; preserves hand-authored `index.md` that lack the `okf:generated` marker).
+
+This is the Level-2 memory layer the Nexus Agentic OS / Mission Control reads via `/api/knowledge`.
+
 ## Bootstrap status
 
 - 2026-05-26: vault initialized. Source folder seeded with Shape Up fidelity extract + grill-me pattern extract from session research.
+- 2026-06-28: OKF adopted — index.md generated across all folders; this navigation section added (per `Sources/Google's New Release Just Fixed AI Systems.md`).

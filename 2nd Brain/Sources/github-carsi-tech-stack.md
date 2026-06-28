@@ -3,7 +3,7 @@ title: "carsi Tech Stack"
 source: "https://github.com/CleanExpo/carsi"
 repo: "CleanExpo/carsi"
 file_type: "tech-stack"
-captured: "2026-06-27"
+captured: "2026-06-28"
 tags:
   - clippings
   - github
@@ -66,6 +66,7 @@ tags:
     "test:stripe-webhook": "node scripts/test-stripe-webhook-idempotency.mjs",
     "db:seed-phase2": "npx tsx scripts/seed-phase2-pathways-quizzes.ts",
     "db:seed-floor-care-quizzes": "npx tsx scripts/seed-floor-care-quizzes.ts",
+    "db:seed-floor-care-course": "npx tsx scripts/seed-courses-catalog.ts --slug=floor-care-onboarding-operational-readiness",
     "test:a11y": "playwright test tests/accessibility",
     "test:e2e": "playwright test e2e",
     "test:unit": "vitest run",
@@ -93,5 +94,4 @@ tags:
     "db:strip-ai-vendor-refs": "npx tsx scripts/strip-ai-vendor-references-from-lms.ts",
     "ccw:scrape:plan": "npx tsx scripts/scrape-ccw-products.ts --plan",
     "ccw:scrape": "npx tsx scripts/scrape-ccw-products.ts"
-  },
 ```

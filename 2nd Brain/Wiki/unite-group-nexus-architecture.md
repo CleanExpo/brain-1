@@ -1,7 +1,9 @@
 ---
 type: wiki
-updated: 2026-05-18
+updated: 2026-06-28
 ---
+
+> **2026-06-28 — Agentic OS + canonical founder identity.** The Mission Control / operator console is commissioned and the web CC (unite-group.in) is bridged to the live local gateway via presence heartbeats (rail shows AGENT connected). CRITICAL: the canonical founder auth id is now `70608186-a487-4efb-ae8a-71bd0dbfa151` (contact@unite-group.in); the old `c3f32c79-…` is deprecated — all founder data migrated, Vercel `FOUNDER_USER_ID` flipped, portfolio is a clean 7 businesses (ato,carsi,ccw-crm,disaster-recovery,dr-nrpg,restoreassist,synthex) under the canonical id. Full record: [[nexus-agentic-os-2026-06-28]].
 
 # Unite-Group Nexus — Product Architecture Blueprint
 

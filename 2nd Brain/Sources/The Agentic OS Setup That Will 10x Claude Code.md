@@ -1,0 +1,242 @@
+---
+title: "The Agentic OS Setup That Will 10x Claude Code"
+source: "https://www.youtube.com/watch?v=HRw-vP0j8OM"
+author:
+  - "[[Chase AI]]"
+published: 2026-06-25
+created: 2026-06-28
+description: "⚡Master Claude Code, Build Your Agency, Land Your First Client⚡https://www.skool.com/chase-ai🔥FREE community🔥 https://www.skool.com/chase-ai-community💻 Need custom work? Book a consult 💻htt"
+tags:
+  - "clippings"
+---
+![](https://www.youtube.com/watch?v=HRw-vP0j8OM)
+
+⚡Master Claude Code, Build Your Agency, Land Your First Client⚡  
+https://www.skool.com/chase-ai  
+  
+🔥FREE community🔥  
+https://www.skool.com/chase-ai-community  
+  
+💻 Need custom work? Book a consult 💻  
+https://chaseai.io  
+  
+Why should we care about creating an Agentic OS if we are already happy with Claude Code?  
+  
+Well, its because Agentic OS fundamentals are tightly tied to Claude Code fundamentals, and mastering the former improves your outputs with the latter.  
+  
+From skills, to loop engineering, to memory management, a strong Claude OS foundation lends itself to virtually any project you tackle with Claude Code natively while giving you the benefits of extreme customization, a visual interface, and a package that can be shared with nontechnical teams.  
+  
+  
+⏰TIMESTAMPS:  
+  
+0:00 - Intro  
+0:48 - Agentic OS  
+4:26 - Level 1  
+13:29 - Level 2  
+23:24 - Level 3  
+28:23 - Level 4  
+31:00 - Outro  
+  
+  
+RESOURCES FROM THIS VIDEO:  
+➡️ Master Claude Code: https://www.skool.com/chase-ai  
+➡️ My Website: https://www.chaseai.io  
+  
+  
+#claudecode
+
+## Transcript
+
+### Intro
+
+**0:00** · If you don't know how to build your own agentic OS, then you are falling behind.
+
+**0:04** · But not for the reason you think. It's not because you need some fancy dashboard or a Jarvis setup because that is not where the value of these systems lie. The value is everything under the hood. Everything you can't see. I'm talking about loop engineering, skill architecture, state management, creating a second brain, and being able to bundle it all together into a coherent customized product that works for you.
+
+**0:27** · That is where the value lies. And the skills required to build something like this can be applied to any project you work on with clawed code, which is why this is such a valuable thing to understand. So in this video, we are going to be breaking down the clawed agentic OS construct level by level so you can learn not only how to build one yourself, but why it's so important that you do. When we are looking at an agentic OS like this one or this Obsidianbased one, it's easy to get lost inside the visual spectacle of it all.
+
+### Agentic OS
+
+**0:58** · all these buttons and moving parts and metrics, things you can't find inside the Claude Code terminal, jump out at you right away, and you kind of fall into one of two camps. The first camp is like, "Wow, this looks really cool. I want to get my hands on this. I love all these like sort of visual things I can't find elsewhere." And the other camp sees it for what it is, which is just the visual interface, and thinks, "This is just smoke and mirrors. There's nothing here that's actually moving the needle forward." And I think both camps miss something.
+
+**1:24** · And what they miss are the AI fundamentals that are working under the hood that turn an AIOS and just a fancy looking web app into a customized weapon you can use to attack any problem with clawed code or frankly any model. I'm going to talk about cloud code today but this can be run again with something like codeex or even a local model. And when we talk about these fundamentals we can kind of break it down into four sections when it comes to this AIOS.
+
+**1:47** · The first level is the backbone and that is the skills in the loop engineering in the idea that we have codified everything we do inside of cloud code and we've turned it either into a skill or some sort of automation. Level two is memory and state control. How can we make sure that our AIOS has some sort of database of information that it can draw upon when we ask it questions? And more importantly, can we use this state, this memory, whether that's obsidian or something else.
+
+**2:17** · You can use something like a standard database. How can we use this in combination with the skills and automation we've built to create actually properly built loop engineered constructs that are somewhat self-improving? If you watched my last video about loop engineering, you kind of know what I'm talking about. The idea that we need to be able to record things and set up loops that can see how we've done in past iterations to improve future runs. And these two levels, one and two, is where we make most of our money. This is 90% of the value of any sort of AIOS.
+
+**2:48** · And once you have that locked in, well, then you can move into some of the cool visual stuff. And that's sort of level three where we talk about the interface and the UI and sort of the customization aspect of this. If you want to get outside of the terminal and also sort of spread your wings versus some of these desktop applications because the claw desktop application is great, but there's only so much you can do inside of it or set it up in certain ways. And then lastly, we have level four, which is distribution. Because the cool thing about this is it doesn't have to be personal just to you. You could share your AIOS with members of your team or even clients.
+
+**3:18** · And it's a great way to raise the floor in your organization. A lot of what you do on level one and two can be turned into a literal button or voice command that you can implant inside of your AIOS user interface that anyone can use. They don't even need to run cloud code themselves. It can all be done for them. So those are the four levels we're going to be talking about today.
+
+**3:39** · I'm going to spend the vast majority of it here in levels one and two because the truth is you could still do all of this inside of your standard claude code terminal or the codec cli or the codeex desktop app if you really nail down these first two parts which is skills and loop engineering and memory and state. This applies to any and all problems not just AIOS. But before we dive into level one, a quick word from today's sponsor, me. So, I just released my cloud code master class and it is the number one way to go from zero to AI dev, especially if you don't come from a technical background. We focus on real use cases.
+
+**4:11** · It's updated every single week and it includes all of my personal build. So, everything you see in today's video that I'm using for my demos, you can find it here as well. So, if you want to get your hands on all that, you can find it inside of Chase AI Plus.
+
+**4:24** · There will be a link in the description.
+
+### Level 1
+
+**4:26** · So, level one, skill architecture, loop engineering, all this stuff. What are we really talking about here? Well, there's sort of four subphases of level one. We have the workflow audit, we have the skill creation, we have automation, and then we have loop engineering. And so, step one is a workflow audit. Before we can create skills, we need to know what you actually need to create skills for.
+
+**4:49** · Because remember, why are skills arguably the most powerful thing in claude code? Well, because it allows us to get a specific output. We're telling Claude to do a specific thing in a specific way for a specific output. But what sort of specific outputs do you need constantly throughout your day-to-day and your week to week? Seems like an obvious question, yet most people cannot answer that. And even if they can answer it, they certainly haven't taken those workflows that they do manually inside of Cloud Code and turned it into skills or automated them.
+
+**5:17** · So this is the first thing you have to do. And this, if you do nothing else, will totally supercharge how you work with cloud code. So here's a visual representation of what I'm talking about. We have you and we have Claude code. And for most people, it stays just like this. And it's a purely manual back and forth. You open up the terminal, you open up claw desktop, and you tell it to do certain things. And inevitably, you're telling it to do the same things all the time.
+
+**5:40** · Well, what if instead we did an audit of everything you do dayto-day and week to week and all the ways you use Claude and we codify that into skills? You're doing the same tasks over and over. Why don't we actually consistent with the outputs and how they work? Now, if you have used skills in any capacity, the cell here is very obvious. And I'm just telling you to do what you do with skills already, but do that a hundred times more because undoubtedly the way you use Claude Code, whether it's as an individual or as a business, can be broken up into a number of different domains.
+
+**6:12** · For me, that includes things like research, content, my online community, my agency, my sales, on and on and on. And underneath each of those domains are different things that I do, specific tasks for content that include stuff like, hey, I need to do outlines for all my projects.
+
+**6:30** · I need to figure out the hooks for my videos. I need to repurpose my content.
+
+**6:33** · I need to create carousels. On and on and on and on. Why are those not skills?
+
+**6:38** · Truthfully, they should be. And yet, for most people, they probably don't have a large robust set of skills like I do right here. And this is the easiest way to improve cloud code. Now the practical question is how do you do this at scale?
+
+**6:51** · And there are a few different ways we can do this. Number one is we do this purely via a manual process. That means I go inside of clawed code. I already have an idea of what it is I do. I explain that task and then I turn it into can't type. We turn it into a skill. And obviously we're going to use the skill creator skill to do that, right? That's simple enough.
+
+**7:18** · The issue with doing this, especially if you haven't done it before, is you probably haven't validated how Claude Code should go about this. The ideal scenario is you've done this manually. You've confirmed it actually works, and then you tell Claude Code, hey, see how we just did that task? Now, I want you to turn it into a skill. And there's actually ways you can do that relatively quickly because remember, Cloud Code has access to essentially all your previous sessions.
+
+**7:43** · It can see the tool calls. It can see what you told it to do. It has the full back and forth. We can really get a head start on creating this sort of like skill repository by telling Claude Code, hey, I want you to take a look at our last three sessions, five sessions, 10 sessions, 20 sessions. I want you to pull out everything we've done and give me a list of things that we can turn into skills that I do all the time. So that becomes option number two, which is we have it look at previous sessions and sort of pull the work out of us. This way, it's actually going off real data.
+
+**8:17** · You know, this isn't a guessing game of what you think you should do in Cloud Code. It's actually going to take a look at what you've done. And so, that prompt can just sound something like this.
+
+**8:26** · Hey, can you go through our last 10 sessions that I've had back and forth with you? And I want you to sort of pull out some repeated task or things we've done over and over again that aren't skills yet, but that I want to turn into skills and create some sort of chart showing what that task is, what the output should be, and the proposed skill. So, that's pretty much it.
+
+**8:47** · Doesn't have to be fancy. You can talk to it in plain language. And like you can see right here, what is it doing?
+
+**8:52** · It's going to find our session files first. Now there's actually a third option for how we can approach this.
+
+**8:59** · Option number three is we have it do an interview right we have Claude code interview us and we say hey I'm just going to give you a stream of consciousness about what I do daytoday week to week and I want you to ask any questions if there's any blind spots and then I want Claude code to pull out of that conversation these sort of tasks that can be turned into skills. So, same sort of idea. It'd be the same sort of simple prompt. We'll just pull it up right now.
+
+**9:26** · And then I would say something like, I'm trying to turn all my daily and weekly tasks into skills when they make sense. So, I'm going to start off by giving you a stream of consciousness of sort of like what I do each day. And then I want you to sort of turn it into an interview and call out any blind
+
+**9:47** · spots because at the end of this I want you to have as much context as possible about what I do and sort of the outcomes I'm looking for and I want you to pull out specific tasks and I want to be able to turn these tasks into skills and eventually automations.
+
+**10:02** · That's pretty much it. Doesn't have to be fancier than that. The whole idea is that we are just throwing as much context as possible about our work, about our day, about our week into cloud code and codifying it. We kind of want to just turn what we do into a checklist. This is the kind of the saying, the way you should approach this is like you brought in some person to be your personal assistant. You want to offload as many tasks onto them as possible. Well, how would you do that?
+
+**10:27** · Well, it's pretty obvious. You would tell them what you do and then give them step-by-step instructions to do that.
+
+**10:33** · That's all we're doing. We're just doing it with clawed code. And yet most people don't do this. And because these are skills, these are now tangible workflows that we can look at and edit as needed until we really dial in those outputs.
+
+**10:46** · And right here you can see one of the repeated tasks that I pulled out from previous sessions. Things like checking for tool and repo updates for videos.
+
+**10:53** · And it continues to go on and on with these tasks it found. Now creating these skills is just layer number one of this, right? We've codified it. And oftentimes these are things are going to get repeated over and over. Well, if they're going to get repeated over and over, is there any reason why we don't simply turn these into automations, right? Again, we want to move away from this manual approach to everything.
+
+**11:15** · Well, I had this task I did manually.
+
+**11:18** · Now, it's a skill. It's been codified.
+
+**11:19** · Well, now let's just set it up into an automation if it makes sense. And this is so easy to do inside of Cloud Code.
+
+**11:25** · We can quite literally just prompt it, can we turn that skill into an automation? And if you want a more visual approach, you can set this up very easily inside of Claw Desktop. We just go to routines. We give it a name.
+
+**11:36** · So that just be like auto one. The instructions would just be run this skill. Insert the name of the skill. And then we would set it on a specific schedule. That's pretty much it. And the third level here would be setting up some level of loop engineering. Now, I'm not going to go ultra deep into loop engineering because the video I put out yesterday certainly does, but we have sort of the foundation for creating strong loops. We have the skill. We've turned it into an automation.
+
+**12:03** · Now, it's simply a question of well, are we taking a certain automation and are we trying to add some sort of like self-improvement loop to it? And this will tie into memory and state as well.
+
+**12:15** · But that's all I'm really going to mention there. Just understand if you're someone who's trying to dive into loop engineering and that whole side of the equation, you're set up very well to do this given we laid the foundation with our skills and our automations. But zooming out here for a second, this is the backbone of everything. It's codifying your life and making it so we can get consistent outputs from clawed code for the tasks we actually care about.
+
+**12:41** · And as you can imagine, that kind of has nothing to do with these fancy dashboards and all this other stuff that comes along within a OS. I love the fancy dashboards. I think they're really cool, but this is the power. And you can imagine applying that to any problem and any sort of use case with cloud code is is very simple and straightforward. It doesn't require any of the other levels, which is why I think it's important to sort of be able to create your own AIOS because as we stack these levels on top of one another, you can see how sort of modular and flexible this is.
+
+**13:09** · So workflow audit talked about the three different ways to do that, right? We can do it manually, we can have it look at our previous sessions, or we can have it run an interview. Once we've done that, we have it create the skills. Then we ask ourselves, hm, can any of these skills be automated? And then lastly, we kind of have that discussion about does loop engineering make sense for this particular use case? And speaking of loop engineering, that brings us into things like state and memory, which is level two. Now, a lot of what I'm going to talk about today will be in the context of Obsidian, but understand it doesn't have to be Obsidian.
+
+### Level 2
+
+**13:41** · Everyone likes talking about Obsidian because it's free and it's relatively easy to understand. Everything that works with Obsidian can also be done inside of a traditional database, right? Doesn't have to be Obsidian. Obsidian is just simple to use. And really, even more so than Obsidian, it's the idea of file structures and setting up cloud code in a coherent manner. Truthfully, you could probably have no database and you could have no Obsidian.
+
+**14:08** · And if you just set up Cloud Code with a file structure that is coherent and makes sense, you're like 99% of the way there. Obsidian just makes it easy. And databases obviously have their own power that goes along with them. So, how should we set up this part of the equation? Well, we're going to answer that question through the lens of Obsidian and what the file structure should be doing for us. Now, Obsidian, like I mentioned before, is completely free. The idea with Obsidian is that you simply download it and then you're going to designate a folder on your computer as the vault.
+
+**14:39** · It can be any folder or it can be a brand new folder. Now, when you're installing Obsidian, you'll see a popup like this where again you can create a new vault or you can open a folder as a vault. Now, when we're talking about a vault, again, it's literally just a file. So, you need to ask yourself for this Agentic OS, what file should it live in? What file is going to have all the information I wanted to know about? So, if we're treating it like a personal assistant, perhaps one of the domains you're going to have it help you out with is like sales. So, you have a lot of sales data.
+
+**15:08** · Well, whatever file I designate as the vault, I'm going to put want to put at least a copy of all my sales data in there. That's sort of the idea. Now, once we've designated a folder as the vault, in order to connect Cloud Code to Obsidian, it's as simple as just opening Cloud Code inside Obsidian. So, I navigate inside my terminal to whatever I called that folder. In this case, I literally called my vault the vault. So, I'm now inside the vault.
+
+**15:32** · Next, I just open up Claude Code and boom, Claude Code for all intents and purposes is now connected to my vault. So, I now have my vault and Claude code is open and connected to it.
+
+**15:47** · Now, the question becomes, how do I actually set up my file structure inside the vault? This is not a trivial question. This is very important because the whole value ad for something like Obsidian is the idea that clawed code can be connected and opened inside of some folder that has a bajillion subfolders and a bajillion files inside of those folders. And you, the human being, can ask Claude Code a question about any of the files and folders inside of here and give you an accurate and quick answer. How do we do that?
+
+**16:21** · Well, it's going to all come down to how we sort of set this up, right? If we just have one folder with 10 million files in it and there's like no back links and nothing is connected and there's no sort of hierarchy, Cloud's going to struggle to quickly find you an answer. And when I mean it's slow, I'm also meaning it's going to use more tokens and ultimately it's going to cost you more money. So, we have to set this up in a clear manner. Your mental model here is setting up a map for Claude code. Right? We're looking at the knowledge graph of my Obsidian vault.
+
+**16:50** · These are all the files inside my vault and how they connect to one another. The ideal scenario is that when I tell Claude Code or ask it a question about something inside this giant morass of files, it has a very clear path to finding that file and therefore finding my answer. So think of Obsidian as essentially your filing cabinet for everything. Now there's become somewhat of a common way to set up your file structure inside of Obsidian when we're talking about cloud code. And this comes from Carpathy.
+
+**17:20** · This tweet from Cararpathy got over 20 million views and it was all about how he sets up his knowledge base using Obsidian so that large language models like Claude can access information quickly and effectively. And it goes something like this. We have the primary vault which you are now familiar with. And then we sort of have three subfolders. We have one subfolder which we call the slash raw folder. R A. This folder is where all unstructured data goes.
+
+**17:50** · Beneath that we have another subfolder called the wiki folder. The wiki folder is where we have taken the unstructured data. Think hey we just did all this research about I don't know AI agents right a bunch of unstructured data includes a bunch of articles and all that sort of stuff and we've turned it into structured data.
+
+**18:13** · We've now turned that into like a Wikipedia style article about AI agents.
+
+**18:20** · So the data and like what going on here and everything we want to know about it is very clear, right? This is instead of trying to go through, you know, 20 different like source documents, we now have everything nice and neat under this wiki file. The third subfolder in the vault is essentially for outputs.
+
+**18:36** · So let's say I did my research about AI agents which is now in the raw folder folder number one. I then turn that into structured data into a Wikipedia article which is in folder number two. Now I want to turn that into say and let me move this over here. Let's say I now want to turn that into a I don't know a slide deck. Okay, some sort of clear deliverable. Right? We're not just talking about data here. We've actually turned it into something useful. Well that would be folder three. Okay. And so the idea is for most of the data we play around with, we can sort of set it up like this.
+
+**19:08** · Unstructured, structured, and then outputs. That is the Carpathy obsidian rag. And I say rag in air quotes because this is a new rag system.
+
+**19:20** · But that's one way to do it. Now the beauty of this Carpathy system isn't necessarily that we split it up into unstructured, structured, and outputs.
+
+**19:28** · The real beauty is that at every level of this, we have an index MD file, right? This is just a text document, a markdown file that is telling claude code at every level we go down what it's looking at. So, for example, if I'm talking to Claude Code, I'm talking to my AIOS and I say, "Hey, I want you to give me all the information about AI agents. Remember, we created a wiki article about AI agents."
+
+**19:57** · Well, first thing it's going to do is it's going to look in the vault and it's going to hit this index.md. And this index.md is going to say, hey, inside at this level of our system, we have a raw file for unstructured data, a wiki for structured data, and outputs for things like slide decks and that sort of thing.
+
+**20:13** · So, Claude Code knows right away, hey, he wanted information about AI agents.
+
+**20:18** · So, we're going to go to this wiki article. Now, inside of the wiki article, inside of the wiki folder rather, guess what's inside here? There is also an index.n MD. Now, we have one article in here. So, does it really need essentially a table of contents for a folder with one thing in it? No, of course not. But what if you've been using this for a year or two or five and you have not one or two or 10, but you have thousands of documents inside of here and potentially subfolders as well?
+
+**20:45** · Well, an index.md is going to make it way easier for cloud code to hit that folder and understand what it's looking at and where it needs to go. Because remember, what is the purpose of all this? is to give Claude code a map. And if it every single new room it enters, there's a clear spot it can go to and figure out what it's looking at, it's going to be faster and it's going to be cheaper. And it's important to understand that the power comes from that, not necessarily the somewhat arbitrary folders we created. It just needs to know where it's going. You don't have to do raw. You don't have to do outputs.
+
+**21:16** · You don't have to do any of this carpathy stuff. You just need a map for cloud code that makes sense. And it's probably going to be unique to you because your structures of your data and what you're trying to do are always going to be unique. So you have a better answer than anyone for how you should structure this. Now if you don't have that answer, guess who can help you?
+
+**21:34** · Claude Code. Simply tell to look at your vault and say, "Hey, what sort of structure makes sense? Oh, use Carpathy's obsidian rag setup for inspiration." That will kind of do everything you need it to do. The only other thing I would mention would be, hey, let's create a claw.md file that talks about this. In my claw.md file inside of my vault, it talks about my vault conventions, specifically the vault structure, aka what sort of files and folders it's looking at. You can see over here on the left, I don't just have three. I have several. I have content, notes, runs, inbox, ops, projects, etc., etc.
+
+**22:05** · Furthermore, I have a whole thing about the navigation pattern, essentially saying, "Hey, when you're trying to find something, here's the path you should follow." And I think using that sort of template is very flexible. you can apply it to any sort of structure or any sort of data you're working with and you can come up with something that will be effective for you. So when we talk about level two that's what we're talking about. We're giving cloud code a map and it needs to make sense.
+
+**22:28** · Now this also plays into you know loop engineering because and skills and automations because all these outputs need to go somewhere and they need to be logged and they should be logged in a way which you know what I'm going to say makes sense for loop engineering specifically when we talk about self-improving skills and automations. Well, for that to work, we need somewhere where claude code can see what the past runs have done or really what the loop should be able to see what past runs it's done. So then it can make future improvements.
+
+**22:57** · And this should all be tied together in the same place. And if you master those two levels, you have 90% of the power of an AIOS already at your fingertips. And all this can be done through the terminal or the desktop app or anything because at this point you've kind of codified your workflows and now you have a way to actually see what's going on, record what's going on, sort of create your second brain and allow cloud code to pull out insights you otherwise wouldn't have in an efficient manner.
+
+### Level 3
+
+**23:24** · Now level three is where we put a custom visual wrap around everything we've done up to this point. And we have a few options with how we do this. Obviously, it can be purely customized, but we can make this something that is purely web app based or something that is obsidian based. Now, when we talk about web appbased, we're talking about something like this. Again, this is cloud code under the hood. It's connected with Obsidian, but I now have a bunch of custom metrics that I have tuned for what I need to see. So, for me, on the left, it shows stuff related to my content creation, right?
+
+**23:53** · What's my YouTube subscriber count, Instagram, my latest video, my clawed 5 hour window? I have directives that are pulled from my Google calendar. I can look at documents that it's created. Over here on the right, I've taken a bunch of my automations and skills and I've turned them into just single buttons. So, if I just click on something like inbox brief, you can now see that it's cued.
+
+**24:15** · It's popped up right over here. And under the hood, Claude is running, going through my inbox, creating drafts, and it's going to let me know what it thinks is important. And the cool thing about this is again you can change whatever metrics are shown here to be whatever you want. The whole idea of this being a floor raising mechanism. The idea being I can now give some of the power to claude code to non-technical team members and clients. We'll talk about that in level four has a lot to do with what you see over here on the right where we've turned automations and skills into a button you can literally press.
+
+**24:46** · So instead of telling them, hey, learn how to use cloud code, here's a skill you need to install. Here's how you run the skill. Here's how you automate it. No, I'm just going to go ahead and I'm going to set up this AIOS for them. And now they can just click a button and it will do all that for them and it'll either dump it inside their own Obsidian or Teams Obsidian.
+
+**25:04** · Inbox brief is done. Inbox brief ready.
+
+**25:08** · 32 threads triaged with a Gear Up contract and the Open AI merge campaign flagged urgent.
+
+**25:15** · All right, that's enough out of you. But yeah, you can hear in this case I also have a voice model attached to it. So I can talk to it. It can talk back. And that voice model is completely local, by the way. Right? That's running on my actual computer that isn't going out to 11 Labs. So it's free. If I click on the inbox brief, it brings up the entire write up. And this too is something that I can open inside of Obsidian. And speaking of Obsidian, you can also create a command center, a visual layer inside of Obsidian itself. And that's what we see right here. So the metrics are a little bit different, but they're similar.
+
+**25:47** · I can see my token burn. I have, you know, the same sort of setup where I click a button and it runs skills or automations. I have different tabs. So for me, I want more insight into sort of like audience metrics that's going on the content side as well as some research stuff. So you can make this extremely customized. And again, the cell here at this point isn't the fancy visuals. It's that I can have a one-stop shop for a lot of different things that are a little harder to have visibility into when I'm strictly inside the terminal.
+
+**26:18** · Now, in terms of how you would create something like this, the web app is just like creating any sort of web app using cloud code. You're going to give it some sort of visual idea. I mean, obviously my exact setups you can find inside of Chase AI Plus, but you should just find some sort of, you know, website or setup you like. You can take a screenshot of this. You would dump it into clawed code and you essentially say like, hey, here's all the skills I already use. I want this connected to the vault. here are the metrics that are important to me that I want to see in one place.
+
+**26:48** · Let's go ahead and create this. Let's put a visual wrapper over all this. And the same deal goes for Obsidian. Obsidian runs in a plug-in system. So, you're pretty much creating an app, but it's specifically for Obsidian. And if you just tell Claude Code to hey say, hey, can you sort of take the web app we just created and create an Obsidian plug-in version of that? Again, it will give you something like this. And you just install it and run it from Obsidian. Now, a quick note about what's going on under the hood here.
+
+**27:16** · Now, under the hood, if I click one of these buttons, which again are related to skills. Let's say I click the morning brief skill. What's actually occurring? Well, this is essentially calling on a headless version of clawed code. So, it's just like as if I opened up my terminal and I have a version of clawed code running and it's now going to run, you know, forward slashming brief. The difference is when I click that button, it's doing a headless version of it. So, this terminal doesn't literally pop up on your computer. It's headless. It's invisible. And it uses a command called claude-p.
+
+**27:51** · Now, there was some drama with claude dashp not too long ago because Anthropic came out and said, "Hey, if you use claw-p, it's not going to pull from your cla subscription. It's going to pull from this $200 credit which is tied to API costs." That was kind of a problem.
+
+**28:06** · Although, they've sort of walked back from that and that isn't something that has occurred yet. So for now, this is still pulling from your max plan. So it's the same as if you opened up your terminal and ran it. And that's how we're able to create these sort of structures that still call on cloud code. We get all the power out of cloud code, but it's done invisibly behind the scenes. So when we talk about level three, what is this bias? Well, bias customization. We aren't locked into the terminal or the desktop app. We can have it show whatever we want. We also have the ability to give this to members of our team. This is what we talk about in level four, which is distribution.
+
+### Level 4
+
+**28:37** · I mentioned a little bit earlier. If I hand someone this web app and it's tied to all these different skills, they're just one click away from getting a lot of power out of cloud code. Because remember, all the power comes from those skills and automations. If I make it super easy for someone to use those, well, it's kind of like spinning them up on cloud code without actually spinning them up on cloud code. The obvious question then becomes, well, how would you actually distribute to them? And there's a few options. When we're talking about something that's web- based, it's actually much easier.
+
+**29:02** · So giving something this somebody this versus giving them the Obsidian version is much simpler because since it's web- based I can put it on GitHub. I can, you know, create a whole zip folder. I it's very easy for me to transfer it to them and have it get get it up and running versus something like Obsidian.
+
+**29:21** · Obsidian is a little harder to work that way. So Obsidian would require a little more hands-on work from you. So if you're like, "Hey, I really like the sort of like Obsidian Command Center deal. How would I bring that to a member of a team?" Well, you would kind of have to set it up for them. It's not as straightforward. It's not much more difficult, but it isn't as simple as like, hey, there's a GitHub repo. Go ahead and clone it and point Cloud code edit. But again, the customization piece is a huge cell here, especially for those of you who are doing any sort of client work.
+
+**29:46** · I can't tell you the amount of people who want to use AI and want to use Claude, but are totally turned off or frankly just really scared of the terminal and even the desktop app. Like, it is a bridge too far for most people.
+
+**29:58** · If you're watching this video, you probably scoff at that. But I'm telling you, you live in a bubble that 99% of people just like won't go there no matter what you do. And being able to say, "Hey, instead I'm just going to throw you this and I'm going to set it up for you and you just either talk to it with a voice or you press a few buttons." It goes a long way. The sort of dashboard effect with a non-technical population like genuinely needs to be studied because it changes how people interpret these like technical tools.
+
+**30:22** · And so zooming out now that we've gone over levels three and four, you can see they're really just the cherry on top of the AIOS.
+
+**30:30** · Almost all the power, almost all of your time should be invested in these first two levels. The skills, the loop engineering is the automation, the codification, the memory, and the state, right? Can you do the same things with cloud code every time? Can you be consistent? and can we log those things and essentially create the second brain for cloud code that it can not only reference but use to improve upon what it already does. If you can figure out that then you're going to be well ahead of the general population when it comes to using this tool. So that is where I'm going to leave you for today's video.
+
+### Outro
+
+**31:01** · I hope breaking down AIOS and sort of these four levels made it a bit more clear about how these things work, where the value is, and how you can create something like this yourself. Like I mentioned earlier, if you want my exact setups, that's all inside of Chase AI Plus.

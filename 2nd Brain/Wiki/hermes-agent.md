@@ -1,7 +1,9 @@
 ---
 type: wiki
-updated: 2026-05-12
+updated: 2026-06-28
 ---
+
+> **2026-06-28 — gateway commissioned + PLANS-only routing.** The gateway API server binds `127.0.0.1:8642` only when `API_SERVER_KEY` is set (`API_SERVER_ENABLED=true` alone isn't enough). Execution runs on flat OAuth plans, NOT metered keys: primary `nous`/kimi, fallback `openai-codex`/gpt-5.3-codex; the OpenRouter/Perplexity metered fallbacks were stripped from all 4 config places (`fallback_providers` + legacy `fallback_model`, top-level + empire-profile config.yaml). Patched a real bug in `~/.hermes/hermes-agent/gateway/platforms/api_server.py` (`runtime_kwargs.pop("model")` — AIAgent got a duplicate `model` kwarg; may be lost on `hermes update`). Full picture: [[nexus-agentic-os-2026-06-28]].
 
 # Hermes Agent
 
