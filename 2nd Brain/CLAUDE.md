@@ -13,6 +13,7 @@ This is an Obsidian-compatible markdown vault AND a git repo. Agents and humans 
 | `Decisions/` | ADRs (Architecture Decision Records) for ratified decisions. One per major call. | Once a pitch ships its first slice. |
 | `Personas/` | Per-product brand-essence charters (used by Pi-CEO `swarm/personas/*.py`). Authoritative source. | When a new product joins the Discovery loop. |
 | `Outcomes/` | Outcome notes — what shipped, what worked, what broke, revenue/usage signal. Feeds the board's next cycle. | After each shipped PR's first 14 days. |
+| `process/` | Machine-generated staging area for the self-improving loop. `process/sessions/` holds redacted OKF digests of Claude Code session history (written by `sync-claude-sessions`). `improve-system` reads these; not hand-edited. | Auto, via the data-ingestion routine. |
 
 ## File naming
 
@@ -64,6 +65,14 @@ Outcomes/<date>-X.md ←  what happened in the first 14 days post-ship
 4. **No-gos are mandatory.** A sketch without an explicit `NO-GOS:` section is incomplete.
 5. **Appetite is a number, not vibes.** Every pitch declares its time budget (1d, 3d, 1w, 2w, 6w). If you can't pick, the work isn't shaped.
 6. **One pitch per Linear epic.** A pitch maps to exactly one epic. If a pitch is too big for one epic, the pitch is too big — re-shape.
+
+## Self-improving loop
+
+This vault is the substrate for the B.U.I.L.D. self-improving system — see
+[[self-improving-system]]. `sync-claude-sessions` writes session digests to
+`process/sessions/`; `improve-system` scans the corpus and drops a graded review
+file in `Outcomes/reviews/` (auto-apply OFF — tick the checkboxes). Compress the
+loop: after any fix-it conversation, say "improve this skill from this conversation".
 
 ## How agents should use this vault
 

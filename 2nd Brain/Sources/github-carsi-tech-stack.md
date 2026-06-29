@@ -3,7 +3,7 @@ title: "carsi Tech Stack"
 source: "https://github.com/CleanExpo/carsi"
 repo: "CleanExpo/carsi"
 file_type: "tech-stack"
-captured: "2026-06-15"
+captured: "2026-06-29"
 tags:
   - clippings
   - github
@@ -17,7 +17,7 @@ tags:
 {
   "name": "CARSI",
   "version": "1.0.0",
-  "description": "CARSI \u2014 learning platform for courses, enrollments, and progress. Next.js, Prisma, PostgreSQL, and Stripe.",
+  "description": "CARSI - learning platform for courses, enrollments, and progress. Next.js, Prisma, PostgreSQL, and Stripe.",
   "author": "Philip McGurk",
   "contributors": [
     "Rana Muzamil (Technical Lead & Manager)"
@@ -38,6 +38,9 @@ tags:
     "start:with-course-seed": "prisma migrate deploy && npm run db:seed-courses && next start",
     "db:export-courses": "npx tsx scripts/export-courses-catalog.ts",
     "db:seed-courses": "npx tsx scripts/seed-courses-catalog.ts",
+    "db:thumbnails:plan": "npx tsx scripts/generate-course-thumbnails.ts --plan",
+    "db:thumbnails:generate": "npx tsx scripts/generate-course-thumbnails.ts --generate",
+    "db:seed-e2e-user": "npx tsx scripts/seed-e2e-user.ts",
     "db:seed-admin": "npx tsx scripts/seed-admin-credentials.ts",
     "db:seed-wp-export": "npx tsx scripts/seed-wordpress-export-courses.ts",
     "db:enrich-wp-export-cec": "npx tsx scripts/enrich-wp-export-cec.ts",
@@ -46,6 +49,8 @@ tags:
     "db:set-wp-export-draft": "npx tsx scripts/set-wp-export-courses-draft.ts",
     "db:export-draft-courses-wp": "npx tsx scripts/export-draft-courses-wp-dump.ts",
     "db:seed-air-quality-docx": "npx tsx scripts/seed-air-quality-docx.ts",
+    "seo:submit-indexnow": "node scripts/submit-indexnow.mjs",
+    "seo:audit-surface": "node scripts/audit-seo-surface.mjs",
     "db:seed-safety-ppe-docx": "npx tsx scripts/seed-safety-ppe-docx.ts",
     "db:seed-whs-compliance-docx": "npx tsx scripts/seed-whs-compliance-docx.ts",
     "db:seed-marketing-business-docx": "npx tsx scripts/seed-marketing-business-docx.ts",
@@ -58,9 +63,26 @@ tags:
     "db:seed-odour-smoke-psychro-drying-docx": "npx tsx scripts/seed-odour-smoke-psychro-drying-docx.ts",
     "lint": "eslint .",
     "type-check": "tsc --noEmit",
+    "test:stripe-webhook": "node scripts/test-stripe-webhook-idempotency.mjs",
     "db:seed-phase2": "npx tsx scripts/seed-phase2-pathways-quizzes.ts",
+    "db:seed-floor-care-quizzes": "npx tsx scripts/seed-floor-care-quizzes.ts",
+    "db:seed-floor-care-course": "npx tsx scripts/seed-courses-catalog.ts --slug=floor-care-onboarding-operational-readiness",
     "test:a11y": "playwright test tests/accessibility",
-    "test:e2e": "playwright test",
+    "test:e2e": "playwright test e2e",
+    "test:unit": "vitest run",
+    "voice:plan": "npx tsx scripts/generate-course-voiceover.ts --plan",
+    "voice:generate": "npx tsx scripts/generate-course-voiceover.ts --generate",
+    "video:brand:plan": "npx tsx scripts/automate-brand-videos.ts --plan",
+    "video:brand:submit": "npx tsx scripts/automate-brand-videos.ts --submit",
+    "video:brand:poll": "npx tsx scripts/automate-brand-videos.ts --poll",
+    "video:brand:generate": "npx tsx scripts/automate-brand-videos.ts --execute",
+    "video:lessons:plan": "npx tsx scripts/generate-course-lesson-videos.ts --plan",
+    "video:lessons:generate": "npx tsx scripts/generate-course-lesson-videos.ts --generate",
+    "video:demo:plan": "npx tsx scripts/generate-demo-videos.ts --plan",
+    "video:demo:record": "npx tsx scripts/generate-demo-videos.ts --record",
+    "video:demo:composite": "npx tsx scripts/generate-demo-videos.ts --composite",
+    "video:demo:upload": "npx tsx scripts/generate-demo-videos.ts --upload",
+    "video:demo:generate": "npx tsx scripts/generate-demo-videos.ts --execute",
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate deploy",
     "db:studio": "prisma studio",
@@ -69,29 +91,7 @@ tags:
     "db:analyze-module-mismatch": "npx tsx scripts/analyze-module-title-mismatch.ts",
     "db:sync-specialty-modules": "npx tsx scripts/sync-specialty-modules-from-collection-txt.ts",
     "db:seed-specialty-collection-txt": "npx tsx scripts/seed-carsi-specialty-courses-collection-txt.ts",
-    "db:strip-ai-vendor-refs": "npx tsx scripts/strip-ai-vendor-references-from-lms.ts"
-  },
-  "devDependencies": {
-    "@axe-core/playwright": "^4.11.3",
-    "@eslint/eslintrc": "^3.3.3",
-    "@playwright/test": "^1.49.1",
-    "@surma/rollup-plugin-off-main-thread": "^2.2.3",
-    "@tailwindcss/postcss": "^4.1.18",
-    "@types/node": "^22.10.0",
-    "@types/react": "^19.0.1",
-    "@types/react-dom": "^19.0.1",
-    "@typescript-eslint/eslint-plugin": "^8.18.0",
-    "@typescript-eslint/parser": "^8.18.0",
-    "autoprefixer": "^10.4.20",
-    "concurrently": "^9.1.2",
-    "eslint": "^9.17.0",
-    "eslint-config-next": "16.1.1",
-    "lint-staged": "^15.2.10",
-    "postcss": "^8.4.49",
-    "prettier": "^3.4.2",
-    "prettier-plugin-tailwindcss": "^0.7.2",
-    "prisma": "7.6.0",
-    "tailwindcss": "^4.1.18",
-    "ts-node": "^10.9.2",
-    "typescript": "^5.7.2"
+    "db:strip-ai-vendor-refs": "npx tsx scripts/strip-ai-vendor-references-from-lms.ts",
+    "ccw:scrape:plan": "npx tsx scripts/scrape-ccw-products.ts --plan",
+    "ccw:scrape": "npx tsx scripts/scrape-ccw-products.ts"
 ```

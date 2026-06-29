@@ -3,7 +3,7 @@ title: "ccw-crm Tech Stack"
 source: "https://github.com/CleanExpo/CCW-CRM"
 repo: "CleanExpo/CCW-CRM"
 file_type: "tech-stack"
-captured: "2026-06-15"
+captured: "2026-06-29"
 tags:
   - clippings
   - github
@@ -30,6 +30,7 @@ tags:
     "type-check": "tsc --noEmit",
     "test": "vitest run",
     "test:coverage": "vitest run --coverage",
+    "audit:ccw-seo": "node scripts/audit-ccw-seo.mjs",
     "db:migrate": "prisma migrate dev"
   },
   "dependencies": {
@@ -93,5 +94,4 @@ tags:
     "@testing-library/react": "^16.1.0",
     "@testing-library/user-event": "^14.6.1",
     "@types/bcryptjs": "^2.4.6",
-    "@types/node": "^22.10.0",
 ```
