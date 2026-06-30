@@ -34,3 +34,21 @@ IndyDevDan (YouTube, published 2026-06-29) argues open-weight LLMs have caught u
 
 ### Entities
 IndyDevDan, GLM-5.2, MiniMax-M3, Opus 4.8, Fable 5, GPT-5.5, Qwen3.6-35B-A3B, Gemma 4, Gemini 3.5 Flash, Gemini 3.1 Pro, DeepSeek Pro, DeepSeek Flash, Kimi K2.6, Qwen Max, Artificial Analysis, Anthropic, OpenRouter, RTX Pro Blackwell, Claude Code
+
+## AA-verified figures (captured 2026-06-30 — Tier-2/primary)
+
+**Source:** Artificial Analysis — https://artificialanalysis.ai/models (captured 2026-06-30, "Highlights" charts). Upgrades the tier-3 video's narrated claims to AA's own methodology figures. _Chart screenshotted during ingest (Phase 3)._
+
+**Artificial Analysis Intelligence Index (higher = better):**
+- Claude Fable 5 (with fallback): **60** (top)
+- GPT-5.5 (xhigh): **55**
+- GLM-5.2 (max): **51**
+- Gemini 3.1 Pro Preview: **46**
+- MiniMax-M3: **44**
+- DeepSeek V4 Pro (Max): **44**
+- Muse Spark / Kimi K2.6: **43**
+
+**Cost per Task (weighted avg USD per Intelligence-Index task, lower = better):**
+- DeepSeek V4 Pro: $0.04 · gpt-oss-120b: $0.06 · **MiniMax-M3: $0.12** · Grok 4.3: $0.16 · Nemotron 3 Ultra: $0.24 · Gemini 3.1 Pro: $0.29 · Kimi K2.6: $0.31 · **GLM-5.2 (max): $0.48** · GPT-5.5: $1.03 · Claude Fable 5: $2.75
+
+**What this confirms for the failover spec (P0-1):** GLM-5.2 (Index 51 @ ~$0.48/task) and MiniMax-M3 (Index 44 @ $0.12) are genuinely close to the SOTA tier on intelligence at a fraction of cost — validating them as a dormant failover tier. Note the AA Cost-per-Task order differs from the video's "1/5 the price" framing; cite **these AA figures**, not the video's. Fable 5 tops intelligence (60) but is the most expensive per task ($2.75).

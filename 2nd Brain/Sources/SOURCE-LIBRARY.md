@@ -15,3 +15,6 @@ _Credibility-tiered index of ingested sources. One line per source. Started 2026
 - [CCW-CRM — docs/README.md (CCW-Online ERP Documentation Index)](Completed/github-ccw-crm-docs-README.md) — tier-2 — ccw-crm-stack — ingested 2026-06-30
 - [CCW-Online ERP — CleanExpo/CCW-CRM README](Completed/github-ccw-crm-README.md) — tier-2 — ccw-crm-stack — ingested 2026-06-30
 - [oh-my-codex Tech Stack (package.json)](Completed/github-oh-my-codex-tech-stack.md) — tier-2 — claude-tooling — ingested 2026-06-30
+
+## Tier-2 verified additions
+- Artificial Analysis — Model Intelligence/Cost Index (https://artificialanalysis.ai/models) — Tier-2 — model-comparison — captured 2026-06-30 (verifies GLM-5.2/MiniMax-M3 vs Fable5/Opus4.8 figures)
