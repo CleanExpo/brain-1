@@ -3,7 +3,7 @@ type: index
 name: Outcomes/synthex-content
 description: OKF index — 0 concepts, 1 subfolders
 okf_version: "0.1"
-updated: 2026-06-29
+updated: 2026-06-30
 ---
 
 <!-- okf:generated -->
