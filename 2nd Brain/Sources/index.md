@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sources
-description: OKF index — 390 concepts, 4 subfolders
+description: OKF index — 395 concepts, 4 subfolders
 okf_version: "0.1"
-updated: 2026-06-29
+updated: 2026-06-30
 ---
 
 <!-- okf:generated -->
@@ -18,6 +18,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[ccw-exec-boardroom-emails/index]]
 
 ## Concepts
+- [[$333,080.07 From One YouTube Channel Using Claude AI — Just Copy Me]] — $333,080.07 From One YouTube Channel Using Claude AI — Just Copy Me: 🔴 ONE-TIME YOUTUBE LIVE TRAINING THIS WEEK: 👉 https://go.thecontentgrowthengine.com/yt1livedes-06-29-2026🚀 Apply For 1:1 YouTube Coaching: 👉 https://go.thecontentgrowthengine.com/yt1vsldes-06-29-
 - [[2026-05-17 - hermes - margot-conversation-os-directive]] — Margot Conversation OS directive
 - [[2026-05-26-grill-me-pattern]] — Matt Pocock's /grill-me skill — pattern + adaptation
 - [[2026-05-26-shape-up-fidelity]] — Shape Up — fidelity, appetite, breadboarding, fat marker sketch
@@ -285,6 +286,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-06-04-women-in-auto-care-opens-2026-awards-nominations-adds-sixth-category]] — Women in Auto Care Opens 2026 Awards Nominations, Adds Sixth Category
 - [[3 Claude Memory Systems to Get You Ahead of 99% of People]] — 3 Claude Memory Systems to Get You Ahead of 99% of People: 🚀 Build agentic systems that run your business: https://skool.com/scrapes Don't miss the next build - https://www.youtube.com/@simonscrapes?sub_confirmation=1Grab the implementation plan: https://s
 - [[5 AI CEOs Said the Same Thing About 2026 (Marketing Changes Forever)]] — 5 AI CEOs Said the Same Thing About 2026 (Marketing Changes Forever): Five of the most powerful AI CEOs in the world said almost the exact same thing about 2026, and most marketers completely missed it.Sam Altman, Jensen Huang, Sundar Pichai, Satya Nadella, and Elon M
+- [[5 Claude AI Passive Income Ideas That Actually Work in 2026]] — 5 Claude AI Passive Income Ideas That Actually Work in 2026: 🔴 ONE-TIME YOUTUBE LIVE TRAINING THIS WEEK: 👉 https://go.thecontentgrowthengine.com/yt1livedes-06-30-2026🚀 Apply For 1:1 YouTube Coaching: 👉 https://go.thecontentgrowthengine.com/yt1vsldes-06-30-
 - [[5 FREE Upgrades to Makes Herme Agent 10X Better!]] — 5 FREE Upgrades to Makes Herme Agent 10X Better!: Get Hermes Agent Masterclass: https://www.skool.com/ai-profit-lab-7462/aboutWant to make money and save time with AI? Join here: https://www.skool.com/ai-profit-lab-7462/aboutVideo notes + links t
 - [[5 Skills to Build an AI Operating System Like The 1% (Full Guide)]] — 5 Skills to Build an AI Operating System Like The 1% (Full Guide): Get the Free OS Setup skills & resources mentioned in this video ⤵️https://c.benai.co/htbu-freeJoin my AI Accelerator to get all my templates & tech help ⤵️https://c.benai.co/htbu-acceleratorGet
 - [[8 Critical Questions To Stop Your AI Agents From Lying To You]] — 8 Critical Questions To Stop Your AI Agents From Lying To You: 💥 Check out Zapier SBA and MCP here: https://bit.ly/4wBFE3sThis video is sponsored by Zapier and may include affiliate links. This means that if you sign up or make a purchase through the links, I
@@ -299,6 +301,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[Browser Use]] — Browser Use: Browser Use has 43 repositories available. Follow their code on GitHub.
 - [[Build Agents That Run for Hours (Without Losing the Plot) — Ash Prabaker & Andrew Wilson, Anthropic]] — Build Agents That Run for Hours (Without Losing the Plot) — Ash Prabaker & Andrew Wilson, Anthropic: Why self-evaluation is a trap and adversarial evaluator agents work better; why context compaction doesn't cure coherence drift but structured handoffs do; how to decompose work into testable sprint c
 - [[CLI – Codex  OpenAI Developers]] — CLI – Codex | OpenAI Developers: Pair with Codex in your terminal
+- [[Claude Code Makes Cinematic AI Ads From Any Website]] — Claude Code Makes Cinematic AI Ads From Any Website: Get the skill. Learn Claude Code. Only $9.👉 https://www.skool.com/claudecodeclubSummary ⤵️Think AI cinematic ads only work for physical products? Think again.In this build, I take the Claude Cod
 - [[Claude Code SEO My New Site Just DESTROYED GOOGLE (Steal This)]] — Claude Code SEO: My New Site Just DESTROYED GOOGLE (Steal This): This video shows you how to do Claude Code SEO - Basically, you need to connect your website to Claude Code through a connector, then use the semrush MCP or Google Ads Keyword Planner (FREE) to get so
 - [[Claude Code for FREE + Hermes AI Browser Agent]] — Claude Code for FREE + Hermes AI Browser Agent: Get the Agent OS 👉 https://www.skool.com/ai-profit-lab-7462/aboutWant to make money and save time with AI? Join here: https://www.skool.com/ai-profit-lab-7462/aboutFree SEO Strategy Session 👉 ht
 - [[Claude Code is 1000x better when you use this tool]] — Claude Code is 1000x better when you use this tool: Here is the one tool you need to make Claude Code so much more powerful. You are going to love this workflow2nd Youtube Channel:  https://youtube.com/@AlexFinnLabsOfficialFULL Claude Code bootcamp
@@ -312,6 +315,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[Do THIS To Save Your Pages Now!  Major Google SEO Update]] — Do THIS To Save Your Pages Now! | Major Google SEO Update: 👉 Join me on the 21st for a FREE Live Class to learn how AI can do SEO work: https://events.calebulku.com/?utm_source=youtube- 👉 Join our exclusive AI SEO Mastery group for templates and resources
 - [[Fable-Playbook-Technique-Research-Dossier]] — Fable Playbook Technique — Research Dossier
 - [[GLM 5.2 Is Free And Beats Claude On Most Work. So Why Can't Companies Switch?]] — GLM 5.2 Is Free And Beats Claude On Most Work. So Why Can't Companies Switch?: Full post: https://natesnewsletter.substack.com/p/glm-5-2-context-lock-in?r=1z4sm5&utm_campaign=post&utm_medium=web&showWelcomeOnShare=trueGLM 5.2 is a free, open-source model that often beats Claud
+- [[GLM-5.2 vs MiniMax-M3 Opus Has REAL COMPETITION (Model Stacking)]] — GLM-5.2 vs MiniMax-M3: Opus Has REAL COMPETITION (Model Stacking): Engineers, it's official: Opus has REAL competition. And it's NOT another closed model from a big lab. 🔥I used to ignore open source LLMs. That ends today.The dirty secret of 2026? GLM-5.2 just b
 - [[GPT-5.5 Model  OpenAI API]] — GPT-5.5 Model | OpenAI API: tags:
 - [[GitHub Action – Codex]] — GitHub Action – Codex: Trigger Codex actions from GitHub Events
 - [[GoHighLevel Explained  Why Web Designers Are Switching to HighLevel in 2026?]] — GoHighLevel Explained | Why Web Designers Are Switching to HighLevel in 2026?: Discover how this crm software can help grow your business and streamline your digital marketing efforts.  Are you wondering whether the HighLevel CRM is just hype? In this video, I’m walking you th
@@ -378,6 +382,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[Use Codex with the Agents SDK]] — Use Codex with the Agents SDK: Invoke Codex as an MCP server to build multi-agent development workflows
 - [[Web – Codex  OpenAI Developers]] — Web – Codex | OpenAI Developers: Delegate to Codex in the cloud
 - [[Why Your AI UX Is Broken (and It's Not the Model's Fault) — Mike Christensen, Ably]] — Why Your AI UX Is Broken (and It's Not the Model's Fault) — Mike Christensen, Ably: SSE ties a response stream to a single connection. The user refreshes the page, walks out of WiFi range, or opens a second tab and the in-progress response is gone. Abort and resume are mutually exclu
+- [[You NEED to try these 12 open-source AI projects RIGHT NOW]] — You NEED to try these 12 open-source AI projects RIGHT NOW: Try Merlin AI for only $5/month with discount code MATT5: https://www.getmerlin.in/pricingLoop Library: https://signals.forwardfuture.ai/loop-library/Loop Skill: https://github.com/Forward-Future/l
 - [[You are using Claude Fable 5 wrong]] — You are using Claude Fable 5 wrong: Get my Fable 5 prompt pack: https://startup-ideas-pod.link/fable5-prompt-packIn this episode I break down how to get the most out of Fable 5, the most powerful model I've ever used. I move past the
 - [[Your Agent Can Now Train Models — Merve Noyan, Hugging Face]] — Your Agent Can Now Train Models — Merve Noyan, Hugging Face: Open-source models have caught up. GLM 5.1 is leading the Artificial Analysis intelligence index over closed models, and the gap is closing fast with each release cycle. The practical upside beyond be
 - [[Your Coding Agent Should Do AI System Engineering — Ben Burtenshaw, Hugging Face]] — Your Coding Agent Should Do AI System Engineering — Ben Burtenshaw, Hugging Face: An agent written RMSNorm kernel hit 1.88x speedups on H100s. A finetuned Qwen3 0.6B hit 35% on LiveCodeBench. Neither result required a systems engineer. Just coding agents with the right skills loade
