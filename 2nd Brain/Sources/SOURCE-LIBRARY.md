@@ -38,3 +38,14 @@ _Credibility-tiered index of ingested sources. One line per source. Started 2026
 - [Synthex Tech Stack (package.json digest)](Completed/github-synthex-tech-stack.md) — tier-2 — synthex — ingested 2026-06-30
 - [Unite-Group — Synthex Authority Hub (CleanExpo/unite-group monorepo)](Completed/github-unite-group-README.md) — tier-2 — unite-group — ingested 2026-06-30
 - [unite-group — Tech Stack (CleanExpo/unite-group monorepo)](Completed/github-unite-group-tech-stack.md) — tier-2 — unite-group — ingested 2026-06-30
+
+## AI-tooling clippings + CopilotKit — ingested 2026-06-30
+- [$333,080.07 From One YouTube Channel Using Claude AI — Just Copy Me](Completed/$333,080.07 From One YouTube Channel Using Claude AI — Just Copy Me.md) — tier-3 — claude-skills — ingested 2026-06-30
+- [Google's June 2026 Spam Update: Sites Getting Wiped Out and Why](Completed/Google’s June Spam Update Is Brutal The Sites Getting Wiped Out And Why.md) — tier-3 — seo-update — ingested 2026-06-30
+- [How Anthropic Employees ACTUALLY Use Claude Skills](Completed/How Anthropic Employees ACTUALLY Use Claude Skills.md) — tier-3 — claude-skills — ingested 2026-06-30
+- [I Stopped Prompting AI One Task At A Time. This Works Better. (Nate B Jones)](Completed/I Stopped Prompting AI One Task At A Time. This Works Better..md) — tier-3 — agent-orchestration — ingested 2026-06-30
+- [I Was The Only Thing Connecting Claude, ChatGPT, and Codex. So I Built My Replacement. (Open Engine)](Completed/I Was The Only Thing Connecting Claude, ChatGPT, and Codex. So I Built My Replacement..md) — tier-3 — agent-orchestration — ingested 2026-06-30
+- [Stop Prompting Claude. Start Loop Engineering.](Completed/Stop Prompting Claude. Start Loop Engineering..md) — tier-3 — agent-orchestration — ingested 2026-06-30
+- [The most important concept to learn in AI... (Alex Finn — local AI masterclass)](Completed/The most important concept to learn in AI....md) — tier-3 — local-ai-sovereignty — ingested 2026-06-30
+- [This "Karpathy System" could 701x your AI Workflows (86,000 GitHub Stars!)](Completed/This "Karpathy System" could 701x your AI Workflows (86,000 GitHub Stars!).md) — tier-3 — agent-orchestration — ingested 2026-06-30
+- [CopilotKit OpenTag](Completed/CopilotKitOpenTag OpenTag.md) — tier-2 — telegram-agent — ingested 2026-06-30 (studied for Telegram impl)

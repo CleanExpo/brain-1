@@ -608,3 +608,5 @@ Append-only. Format: `YYYY-MM-DD | operation | pages affected | summary`
 2026-06-30 | source-ingest | 10 most-recent Sources -> Wiki (pilot) | topics: carsi-stack, ccw-crm-stack, claude-tooling, income-strategy, model-comparison, open-source-ai; new pages: open-source-ai-tooling, claude-income-strategy, claude-code-cinematic-ads, model-stack-glm-minimax, oh-my-codex-orchestration; appended carsi.md + ccw.md confirmed-stack; SOURCE-LIBRARY.md created
 
 2026-06-30 | source-ingest | 18 github-* repo extractions -> Wiki | repos: disaster-recovery, dr-nrpg, nodejs-starter, oh-my-codex, pi-dev-ops, restoreassist, synthex, unite-group; appended dr-nrpg/restore-assist/synthex/unite-group-nexus-architecture/oh-my-codex, created pi-dev-ops-repo + nodejs-starter-template pages
+
+2026-06-30 | source-ingest | 8 AI clippings + CopilotKit OpenTag -> Wiki | pages: claude-skills-patterns-2026-06.md, seo-google-june-spam-2026-06.md, prompt-loop-engineering-2026-06.md, copilotkit-opentag-telegram-2026-06 (study); SOURCE-LIBRARY +9

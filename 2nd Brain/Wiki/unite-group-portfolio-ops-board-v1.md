@@ -115,3 +115,10 @@ Phase 4 — Automation hardening
 ## RYG (today)
 - Status: GREEN
 - Why: Board created, scout run and verified, intake flow and phased plan documented, no coding started
+
+## Board Directives Log
+
+### 2026-06-30 — Complete the Nexus OS within the Unite-Group CRM
+**Decision:** APPROVE BUILD (phased); reclassify the "persistent host spend" as in-authority execution (Docker-local + Tailscale = $0, under the $1k gate) — agent ships all reversible prep (CRM `crm_*` branch migration, host scaffolding, L4 auth/MFA scaffold); only 3 atoms stay founder-only: bridge secret, apps/web deploy, CRM prod promotion.
+**Directive to:** Agent (PM-Core) — author CRM unification on a Supabase branch + script the Docker-local host; founder clears the 3 gates.
+**Condition for revisit:** if the persistent host turns out to need real (>$1k/yr) managed infra rather than Docker-local.
