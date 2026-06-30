@@ -18,3 +18,23 @@ _Credibility-tiered index of ingested sources. One line per source. Started 2026
 
 ## Tier-2 verified additions
 - Artificial Analysis — Model Intelligence/Cost Index (https://artificialanalysis.ai/models) — Tier-2 — model-comparison — captured 2026-06-30 (verifies GLM-5.2/MiniMax-M3 vs Fable5/Opus4.8 figures)
+
+## github repo extractions — ingested 2026-06-30
+- [DR-Sandbox — safe experimentation repo for Disaster Recovery (disasterrecovery.com.au)](Completed/github-disaster-recovery-README.md) — tier-2 — disaster-recovery — ingested 2026-06-30
+- [disaster-recovery (DR-Sandbox) Tech Stack](Completed/github-disaster-recovery-tech-stack.md) — tier-2 — disaster-recovery — ingested 2026-06-30
+- [Disaster Recovery - NRPG Platform (CleanExpo/DR-NRPG)](Completed/github-dr-nrpg-README.md) — tier-2 — dr-nrpg — ingested 2026-06-30
+- [dr-nrpg — Tech Stack (CleanExpo/DR-NRPG)](Completed/github-dr-nrpg-tech-stack.md) — tier-2 — dr-nrpg — ingested 2026-06-30
+- [NRPG-Onboarding-Framework: Disaster Recovery contractor onboarding & certification framework](Completed/github-nrpg-onboarding-README.md) — tier-2 — dr-nrpg — ingested 2026-06-30
+- [nodejs-starter — CHANGELOG.md (CleanExpo/NodeJS-Starter-V1)](Completed/github-nodejs-starter-CHANGELOG.md) — tier-2 — nodejs-starter — ingested 2026-06-30
+- [NodeJS-Starter-V1 — Self-Contained AI Application Template](Completed/github-nodejs-starter-README.md) — tier-2 — nodejs-starter — ingested 2026-06-30
+- [nodejs-starter (CleanExpo/NodeJS-Starter-V1) — Tech Stack](Completed/github-nodejs-starter-tech-stack.md) — tier-2 — nodejs-starter — ingested 2026-06-30
+- [oh-my-codex — CHANGELOG.md (CleanExpo fork of Yeachan-Heo/oh-my-codex)](Completed/github-oh-my-codex-CHANGELOG.md) — tier-2 — oh-my-codex — ingested 2026-06-30
+- [oh-my-codex (OMX) — workflow layer for OpenAI Codex CLI](Completed/github-oh-my-codex-README.md) — tier-2 — oh-my-codex — ingested 2026-06-30
+- [Pi CEO — Autonomous DevOps Agent (CleanExpo/Pi-Dev-Ops)](Completed/github-pi-dev-ops-README.md) — tier-2 — pi-dev-ops — ingested 2026-06-30
+- [restoreassist — Tech Stack (package.json digest)](Completed/github-restoreassist-tech-stack.md) — tier-2 — restoreassist — ingested 2026-06-30
+- [Synthex — CHANGELOG.md (CleanExpo/Synthex)](Completed/github-synthex-CHANGELOG.md) — tier-2 — synthex — ingested 2026-06-30
+- [SYNTHEX — AI-Powered Social Media Agency Platform (CleanExpo/Synthex)](Completed/github-synthex-README.md) — tier-2 — synthex — ingested 2026-06-30
+- [SYNTHEX Documentation Hub (docs/README.md)](Completed/github-synthex-docs-README.md) — tier-2 — synthex — ingested 2026-06-30
+- [Synthex Tech Stack (package.json digest)](Completed/github-synthex-tech-stack.md) — tier-2 — synthex — ingested 2026-06-30
+- [Unite-Group — Synthex Authority Hub (CleanExpo/unite-group monorepo)](Completed/github-unite-group-README.md) — tier-2 — unite-group — ingested 2026-06-30
+- [unite-group — Tech Stack (CleanExpo/unite-group monorepo)](Completed/github-unite-group-tech-stack.md) — tier-2 — unite-group — ingested 2026-06-30

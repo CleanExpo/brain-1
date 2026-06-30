@@ -227,3 +227,112 @@ blocked.
 **Directive to:** PM-Synthex + Technical Architect + QA Lead.
 **Condition for revisit:** Operators need durable queue history or action
 controls after the review contract is proven by draft-only usage.
+
+
+## Repo-confirmed facts (ingested 2026-06-30 — from GitHub extraction)
+
+_Source: `Sources/Completed/github-synthex-*.md` — Tier 2 (vendor's own repo), captured 2026-06-29/30._
+
+
+### Synthex — CHANGELOG.md (CleanExpo/Synthex)  ·  _CHANGELOG_
+
+Synthex is a Unite-Group AI-native marketing-automation / content SaaS (repo CleanExpo/Synthex, live at synthex.social) that generates, schedules, and optimises brand content with autonomous AI workflows. The changelog tracks v1.0 (2026-02-17) through v11.1 (2026-03-24), spanning production hardening, an AI workflow engine, a GEO/citation/E-E-A-T optimisation engine, creator monetisation (CRM, affiliate cloaking, link-in-bio), platform integrations, and heavy compliance/accessibility/security sprints. It reached production go-live at v8.0 with live Stripe AUD billing and Vercel deployment on synthex.social. Core architecture is a Next.js app with Prisma (132 tables), Supabase Auth, and a deterministic AI agent orchestrator with confidence-gated human approval.
+
+**Stack:**
+- Next.js (App Router) — sitemap route, Edge runtime /api/og dynamic OG images
+- TypeScript + ESLint (enforced --max-warnings 0 on Vercel prod builds)
+- Prisma ORM — 132 tables, Row Level Security applied to all
+- Supabase Auth (account-deletion deletes auth record)
+- Stripe live billing — Pro/Growth/Scale AUD tiers, webhook at synthex.social/api/webhooks/stripe
+- Deploy target: Vercel production, DNS synthex.social
+- Zod schema-based contract testing; route Zod coverage
+- Playwright E2E + Jest unit tests (74% route Zod coverage)
+- shadcn-ui components (components.json)
+- Resend (contact form email delivery)
+- Axiom HTTP transport for production error tracking
+- Slack via AlertManager for unhandled 500s
+- twitter-api-v2 SDK; other platform services use fetch() directly
+- Integrations: Canva, Buffer, Zapier (webhook + ZAPIER_WEBHOOK_SECRET), OAuth/credential ConnectDialog
+- Lighthouse CI workflow auditing production URL
+
+**Key facts:**
+- Linear ticket prefixes SYN-, UNI-, plus COMP-/FUNC-/INFRA-/SEC-/QG-/STRUCT- workstreams — Unite-Group board
+- AI workflow engine (v2.0): WorkflowExecution/StepExecution/WorkflowTemplate Prisma models, 7 step types (ai-generate, ai-analyse, ai-enrich, human-approval, action-publish, action-schedule, action-notify), confidence gating auto-approve ≥0.85, 2-retry cap before human escalation
+- GEO & Citation Engine (v5.0): entity coherence + citation tracking, GEO optimiser v2, E-E-A-T framework, algorithm sentinel, autonomous A/B testing, self-healing content pipeline
+- Creator monetisation (v1.4): CRM Sponsor→Deal→Deliverable, affiliate link cloaking, link-in-bio, social listening (TrackedKeyword/SocialMention)
+- Compliance focus: GDPR data export/rectification, cookie consent (GDPR/CCPA), WCAG 2.1 AA contrast across 408 files
+- Security: CRON_SECRET on 21 cron routes, CSP unsafe-inline removed, SSRF/IDOR patches, JWT hardening, RLS on all tables
+- NEXUS branding + Unite-Hub connector (v3.1); Obsidian markdown importer (v11.0); 498 routes / 100 pages route reference
+- Contact: support@synthex.social, Brisbane QLD, AEST
+
+
+### SYNTHEX — AI-Powered Social Media Agency Platform (CleanExpo/Synthex)  ·  _README_
+
+SYNTHEX is an AI-powered social media management platform positioned as a "complete social media agency in one platform" — targeting business owners, influencers, marketing agencies, and entrepreneurs. It combines multi-provider AI content generation, viral pattern/persona learning, an analytics dashboard (engagement, competitor analysis, ROI), intelligent scheduling, content discovery, and team collaboration. It publishes to 9 social platforms (YouTube, Instagram, TikTok, X, Facebook, LinkedIn, Pinterest, Reddit, Threads) from a unified dashboard. Live at synthex.social with a claimed 1000+ users and Stripe subscription billing. This is the CleanExpo/Synthex repo — Phill's marketing-automation tool, MIT-licensed.
+
+**Stack:**
+- Frontend: Next.js 16 (App Router), TypeScript 5, Tailwind CSS, Framer Motion, Radix UI
+- Backend/Infra: Supabase (PostgreSQL with connection pooling), Prisma 6 ORM (67 models), Redis via Upstash (serverless cache), Vercel multi-region edge deploy, BullMQ background job queues
+- AI: OpenRouter (primary multi-model gateway), Anthropic SDK (Claude), Google AI SDK (Gemini), OpenAI SDK (GPT), Vercel AI SDK (streaming + tool use)
+- Integrations: Stripe (subscriptions + webhooks), SendGrid + Resend (transactional email), OAuth 2.0 Google & GitHub via NextAuth.js, 9 social platforms
+- Runtime/prereqs: Node.js 22 LTS, PostgreSQL/Supabase, Redis/Upstash
+- License: MIT
+
+**Key facts:**
+- Repo: CleanExpo/Synthex (README captured 2026-06-29); live at synthex.social
+- Prisma schema has 67 models — substantial data domain
+- Multi-provider AI gateway: OpenRouter primary, with direct Anthropic/Claude, Gemini, GPT SDKs and Vercel AI SDK
+- Marketing claims: 2.2x engagement boost, 87% time savings, 1000+ active users, SOC 2 Type II + GDPR compliant (unverified vendor claims)
+- Publishes to 9 social platforms from one dashboard; white-label ready for agencies
+- Per memory project-ccw-client-model: Synthex is the marketing-automation tool feeding CCW
+
+
+### SYNTHEX Documentation Hub (docs/README.md)  ·  _docs_
+
+SYNTHEX is an AI-powered marketing automation platform that turns content ideas into optimized campaigns across major social platforms using specialized AI agents. This file is the documentation hub/index for the CleanExpo/Synthex repo, routing developers to onboarding, API, architecture, database, scalability, deployment, and integration docs. It is an index of pointers rather than implementation detail, but it confirms the product's purpose, production presence, and operational maturity (runbooks, checklists, migration strategy). Production runs at synthex.social and the project is managed in Linear.
+
+**Stack:**
+- No explicit framework versions given in this index file
+- Stripe — payment integration (STRIPE_SETUP_GUIDE.md)
+- Redis — caching (REDIS_SETUP.md)
+- Sentry — error monitoring (SENTRY_SETUP.md)
+- Database with documented migration strategy + data-integrity/validation guides
+- AI wiring: specialized AI agents for content-to-campaign generation
+- Deploy target: production at synthex.social (PRODUCTION_DEPLOYMENT_RUNBOOK.md)
+
+**Key facts:**
+- Repo: CleanExpo/Synthex, file docs/README.md, captured 2026-06-29, doc last updated 2026-02-02
+- Social-platform integrations documented (PLATFORM_INTEGRATIONS.md)
+- Mature ops docs: production checklist, deployment runbook, environment variables reference, scalability (caching/rate limiting), testing guide
+- Project management via Linear
+- Note: this Synthex uses Sentry for error monitoring — contrast with Pi-CEO no-Sentry policy for RestoreAssist et al.
+
+
+### Synthex Tech Stack (package.json digest)  ·  _tech-stack_
+
+Synthex (CleanExpo/Synthex), v2.0.1, is an "AI-Powered Social Media Automation Platform" — a Next.js web app and the marketing-automation tool in the Unite-Group portfolio (feeds CCW per project memory). The package.json digest shows a Next.js + Prisma + Supabase stack deployed to Vercel at synthex.social, with extensive DB migration tooling, env-validation scripts, and Google/social-connection audit orchestrators. It carries a deep ops harness: deploy-readiness verification, production env audits, schema-drift checks, and Playwright E2E suites targeting the live production domain. There is an in-repo AI evaluation harness (ai:eval via lib/ai/eval/cli.ts). This is a portfolio product, not a template.
+
+**Stack:**
+- Language: TypeScript (tsc --noEmit type-check; tsx for scripts)
+- Framework: Next.js (next dev --turbopack, next build --webpack)
+- Package manager: npm@11.8.0
+- Module type: ESM ("type": "module")
+- ORM/DB: Prisma (prisma@7.5.0 in legacy build; prisma generate postinstall, migrate deploy/dev, prisma studio)
+- Database: Supabase (Postgres; supabase/complete-schema.sql)
+- Testing: Jest (jest.worktree.cjs config), Playwright E2E (tests/e2e/production-critical-paths.spec.ts)
+- UI dev: Storybook (port 6006)
+- Linting/format: ESLint (--max-warnings 0), Prettier, Husky git hooks
+- Deploy target: Vercel (deploy:prod = vercel --prod; build:vercel via scripts/build-with-migrations.sh; verify-vercel-production-env.js)
+- Prod domain: synthex.social
+- Dev port: 3008
+- AI wiring: in-repo AI eval harness (ai:eval -> tsx lib/ai/eval/cli.ts); Google + social connection audit orchestrators
+- version: 2.0.1
+
+**Key facts:**
+- Repo: CleanExpo/Synthex, captured 2026-06-29
+- Description verbatim: AI-Powered Social Media Automation Platform
+- Heavy DB migration/ops tooling: backup, restore, rollback, migration-history reconcile, drift-check, integrity-check
+- Env governance scripts: validate-env, verify-vercel-production-env, audit-env-inventory, validate-claude-settings
+- Google authority + social launch readiness orchestrators write reports under docs/marketing-agency/
+- Production E2E tests run against https://synthex.social with security-header and signup critical paths
+- File digest is truncated at script line ~97 (package.json scripts only; dependencies block not captured)

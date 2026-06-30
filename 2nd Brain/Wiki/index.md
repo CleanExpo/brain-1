@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-06-15
+updated: 2026-06-30
 ---
 
 
@@ -80,6 +80,7 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[hermes-update-finalisation-2026-05-14]] — Hermes v0.13.0 upgrade finalisation report; hermes doctor green; env migrated
 - [[hermes-v0.13.0-survey-2026-05-14]] — Hermes v0.13.0 (Tenacity Release) feature delta from v0.12.0 + integration plan for Pi-CEO swarm
 - [[agentic-engineering-harness-2026-05-21]] — AI-layer operating standard from latest Source batch: lean rules, scoped skills, hooks, MCP/LSP navigation, subagents, goal loops, and close-loop evidence
+- [[docker-agentic-substrate-2026-06-30]] — UNI-2213 spike: plain Docker as the agent-pilot isolation + local-inference substrate (OpenShell demoted to additive). Three Docker roles; squid deny-by-default egress proof; confidential lane is proxy-mediated (`--internal` alone severs Model Runner); host-vs-container Model Runner endpoint duality (localhost:12434 vs model-runner.docker.internal); linuxkit-VM isolation boundary; harness wired to live local lane + schema-valid confidential SUCCESS artifact on ai/qwen2.5; PRs #572/#575/#578/#579/#581/#583
 - [[gemini-api-platform-notes-2026-05-21]] — Current Gemini API notes: stable `generateContent`, beta Interactions API, server-side state, retention, background tasks, and production gating
 
 ## Audits

@@ -83,3 +83,51 @@ The dominant white-label agency CRM. Nexus competes directly on the agency-platf
 **Action.** Treat HighLevel as the reference horizontal baseline. Nexus must match their integration breadth (Contacts/Conversations/Calendar/Opportunities/Payments/Webhooks/Marketplace) but win on vertical depth + agent autonomy. Quote their pricing in Nexus sales decks: "HighLevel charges $497/mo for generic SaaS-Mode resale; we deliver vertical AI-agency capability per industry."
 
 Cross-refs: [[marketing-agency-blueprint-2026]] · [[unite-hub-vision]] · [[aip-architecture]] · [[swot-saas-cluster-2026]] · [[semrush-health-check-and-nexus-ingestion-plan-2026-05-18]] · [[synthex-seo-aeo-geo-master-generator-2026-05-18]]
+
+## Repo-confirmed facts (ingested 2026-06-30 — from GitHub extraction)
+
+_Source: `Sources/Completed/github-unite-group-*.md` — Tier 2 (vendor's own repo), captured 2026-06-29/30._
+
+
+### Unite-Group — Synthex Authority Hub (CleanExpo/unite-group monorepo)  ·  _README_
+
+The single canonical monorepo for the Unite-Group product and ecosystem (declared SSOT in SOURCE-OF-TRUTH.md). The flagship product is apps/web — Unite-Group, an AI-first CRM + command centre. The monorepo also houses an agent command centre (apps/workspace), a gated greenfield identity spine (packages/spine), a portfolio-health MCP server (packages/pi-ceo-operator-mcp), a knowledge vault (docs/brain), and a convergence programme. Each package is self-contained with its own lockfile, installed/run via pnpm, with a root npm run verify gate.
+
+**Stack:**
+- apps/web product: Next.js 16 / React 19 / Supabase / Vercel
+- Package manager: pnpm (per-package lockfiles); root verify via npm run verify
+- AI/MCP wiring: packages/pi-ceo-operator-mcp (portfolio-health MCP server)
+- Monorepo structure: apps/web, apps/workspace, packages/spine, packages/pi-ceo-operator-mcp, docs/brain, docs/convergence
+- Convergence programme tied to .claude/skills/fable-prompt-engineer/
+
+**Key facts:**
+- Repo: CleanExpo/unite-group; canonical monorepo declared SSOT in SOURCE-OF-TRUTH.md
+- apps/web = Unite-Group, described as AI-first CRM + command centre (aka Nexus per portfolio memory)
+- apps/workspace = agent command centre
+- packages/spine = identity spine, gated greenfield
+- packages/pi-ceo-operator-mcp = portfolio-health MCP
+- docs/brain = knowledge vault; docs/convergence = convergence programme
+- Captured 2026-06-29 from main branch README
+
+
+### unite-group — Tech Stack (CleanExpo/unite-group monorepo)  ·  _tech-stack_
+
+This is the package.json digest for CleanExpo/unite-group, the single canonical monorepo (version 2.0.0, private) for the entire Unite-Group product and ecosystem — i.e. the Nexus portfolio. apps/web is the product; all other workspaces support it. The repo is a multi-app pnpm/npm monorepo with at least four verifiable workspaces (apps/web, apps/workspace, packages/pi-ceo-operator-mcp, apps/spec-board) plus apps/empire which drives Linear-based "mission-control" automation loops. It includes a Pi-CEO operator MCP server package and Linear handoff/loop automation scripts, tying it to the autonomous agentic substrate.
+
+**Stack:**
+- Monorepo, version 2.0.0, private
+- Node engine: >=22
+- Package managers: pnpm (apps/web, apps/workspace use pnpm install --frozen-lockfile) and npm (packages/pi-ceo-operator-mcp, apps/spec-board use npm ci)
+- TypeScript (tsc --noEmit type-checking in spec-board; type-check scripts in web)
+- Workspaces: apps/web (the product), apps/workspace, packages/pi-ceo-operator-mcp (MCP server), apps/spec-board, apps/empire (mission-control Linear loops)
+- Per-package verify gates: install + type-check + lint + test + build
+- MCP wiring: packages/pi-ceo-operator-mcp (Pi-CEO Operator MCP server)
+- Automation: mission-control linear-loop and linear-handoff-loop scripts via apps/empire
+- env check: scripts/check-env.mjs --package all
+
+**Key facts:**
+- GitHub source: https://github.com/CleanExpo/unite-group (repo CleanExpo/unite-group), captured 2026-06-29
+- Self-described as the single canonical monorepo for the entire Unite-Group product and ecosystem; apps/web is the product, everything else supports it
+- Contains a Pi-CEO Operator MCP server package (packages/pi-ceo-operator-mcp)
+- apps/empire runs Linear mission-control automation loops (linear-loop, linear-handoff-loop, with preflight/once variants)
+- Only package.json scripts/engines were captured — no dependency versions present in this digest

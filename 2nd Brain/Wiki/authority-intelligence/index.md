@@ -1,9 +1,9 @@
 ---
 type: index
 name: Wiki/authority-intelligence
-description: OKF index — 16 concepts, 7 subfolders
+description: OKF index — 17 concepts, 7 subfolders
 okf_version: "0.1"
-updated: 2026-06-29
+updated: 2026-06-30
 ---
 
 <!-- okf:generated -->
@@ -32,6 +32,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[institutional-authority-benchmark-map-2026-06-09]] — Institutional Authority Benchmark Map — Media, Wikipedia, Churches, Awards and Professional Bodies
 - [[minimax-max-plan-agent-routing-2026-06-09]] — MiniMax Max Plan Agent Routing Architecture — Reduce High-Model Token Waste
 - [[minimax-research-packet-harness-2026-06-09]] — MiniMax Research Packet Harness — Implementation Note
+- [[model-stack-doctrine-indydevdan-2026-06-30]] — Model-Stack Doctrine — IndyDevDan (distilled + cross-checked)
 - [[nexus-authority-intelligence-wrapper-4-stage-build-2026-06-09]] — Nexus Authority Intelligence Wrapper — 4-Stage Implementation Build
 - [[nexus-authority-intelligence-wrapper-implementation-2026-06-09]] — Nexus Authority Intelligence Wrapper — Implementation Architecture
 - [[senior-agent-council-operating-protocol]] — Senior Agent Council Operating Protocol — Authority Engines
