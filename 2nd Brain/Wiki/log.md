@@ -1,7 +1,11 @@
 ---
 type: log
-updated: 2026-06-09
+updated: 2026-07-01
 ---
+
+2026-07-01 | margot-visual-identity | margot-visual-identity.md, margot-conversation-os.md, index.md, Wiki/assets/margot/margot-canonical-avatar-2026-07-01.png | Locked the accepted generated Margot avatar as the canonical Unite-Group/Nexus visual identity for Margot. Stored the image in Brain-1 assets and linked the usage boundary from Margot Conversation OS.
+
+2026-07-01 | riley-jarvis-margot-10x | riley-jarvis-margot-10x-2026-07-01.md, index.md | Ingested Riley Brown's Jarvis source plus live `rbrown101010/rileyjarvis` repo inspection and current OpenAI/Exa docs. Captured the pattern to absorb into Margot: voice-first shell, artifact workbench, generated skills menu, persistent thumbnail board, audited computer-use boundary, and Wiki-backed research loop. Decision: adopt the interface pattern, not the demo codebase.
 
 2026-06-09 | nexus-authority-intelligence-wrapper | authority-intelligence/nexus-authority-intelligence-wrapper-implementation-2026-06-09.md | Drafted the proposed Nexus Command Center wrapper architecture for turning the Daily Opportunity Radar and Authority Intelligence system into a mandatory cross-functional process. Defines umbrella skill, specialist delivery skills, Command Center route, knowledge objects, workflow hooks, approval gates and phased implementation path.
 
