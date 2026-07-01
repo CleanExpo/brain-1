@@ -1,9 +1,9 @@
 ---
 type: index
 name: 2nd Brain
-description: OKF index — 37 concepts, 11 subfolders
+description: OKF index — 38 concepts, 12 subfolders
 okf_version: "0.1"
-updated: 2026-06-30
+updated: 2026-07-01
 ---
 
 <!-- okf:generated -->
@@ -21,6 +21,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[Sources/index]]
 - [[Templates/index]]
 - [[Wiki/index]]
+- [[outputs/index]]
 - [[process/index]]
 - [[sprint/index]]
 
@@ -62,4 +63,5 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[Untitled 1]] — source:: tags:
 - [[Untitled]] — source:: tags:
 - [[Welcome]] — Welcome
+- [[log]] — log
 

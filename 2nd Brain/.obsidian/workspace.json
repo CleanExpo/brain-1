@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sources/CopilotKitOpenTag OpenTag.md",
+                "file": "Sources/Claude Code Club.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CopilotKitOpenTag OpenTag"
+              "title": "Claude Code Club"
             }
           }
         ]
@@ -182,6 +182,17 @@
   },
   "active": "4e2514561c1dd3d4",
   "lastOpenFiles": [
+    "Wiki/analyst/2026-07-01-evaluating-the-validity-and-operational-implicat.md",
+    "Sources/I Built a Real AI Jarvis That Controls My Computer.md",
+    "Sources/Completed/I Built a Real AI Jarvis That Controls My Computer.md",
+    "Wiki/margot-visual-identity.md",
+    "Wiki/assets/margot/margot-canonical-avatar-2026-07-01.png",
+    "Wiki/assets/margot",
+    "Wiki/assets",
+    "Wiki/riley-jarvis-margot-10x-2026-07-01.md",
+    "Sources/Claude Code Club.md",
+    "Sources/Building Great Agent Skills The Missing Manual.md",
+    "Wiki/building-great-agent-skills.md",
     "Sources/CopilotKitOpenTag OpenTag.md",
     "Wiki/pi-dev-ops-repo-2026-06.md",
     "Wiki/nodejs-starter-template-2026-06.md",
@@ -201,14 +212,6 @@
     "outputs/2026-06-30-phase-d-acceptance-smoke.md",
     "outputs",
     "Wiki/docker-agentic-substrate-2026-06-30.md",
-    "Sources/5 Claude AI Passive Income Ideas That Actually Work in 2026.md",
-    "Sources/Claude Code Makes Cinematic AI Ads From Any Website.md",
-    "Wiki/authority-intelligence/model-stack-doctrine-indydevdan-2026-06-30.md",
-    "Sources/GLM-5.2 vs MiniMax-M3 Opus Has REAL COMPETITION (Model Stacking).md",
-    "Sources/$333,080.07 From One YouTube Channel Using Claude AI — Just Copy Me.md",
-    "process/sessions/2026-06-29-Pi-Dev-Ops-6f671c07.md",
-    "process/sessions/2026-06-29-Pi-Dev-Ops-e86906d9.md",
-    "process/sessions/2026-06-29-Pi-Dev-Ops-7065d5db.md",
     "Outcomes/reviews",
     "process/sessions",
     "process",
@@ -216,8 +219,6 @@
     "Sources/ccw-exec-boardroom-emails/EMAIL_TO_RANA.txt",
     "Sources/ccw-exec-boardroom-emails",
     "Sketches",
-    "Pitches",
-    "Personas",
     "Untitled.canvas",
     "Wiki/screenshots/2026-05-13-plan4-marketing-landing.png",
     "Wiki/screenshots/2026-05-13-plan3-wave-c-developer-drilldown.png",

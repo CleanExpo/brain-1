@@ -3,7 +3,7 @@ title: "nodejs-starter: Start a new project with NodeJS Starter V1"
 source: "https://github.com/CleanExpo/NodeJS-Starter-V1/blob/main/README.md"
 repo: "CleanExpo/NodeJS-Starter-V1"
 file_type: "README"
-captured: "2026-06-30"
+captured: "2026-07-01"
 tags:
   - clippings
   - github

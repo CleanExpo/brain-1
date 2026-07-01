@@ -3,7 +3,7 @@ type: index
 name: Outcomes/synthex-content/2026-05-27/publish-packet/scheduled-internal-queue
 description: OKF index — 6 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-06-30
+updated: 2026-07-01
 ---
 
 <!-- okf:generated -->

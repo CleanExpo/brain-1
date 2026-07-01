@@ -3,7 +3,7 @@ type: index
 name: Wiki/ops
 description: OKF index — 2 concepts, 1 subfolders
 okf_version: "0.1"
-updated: 2026-06-30
+updated: 2026-07-01
 ---
 
 <!-- okf:generated -->

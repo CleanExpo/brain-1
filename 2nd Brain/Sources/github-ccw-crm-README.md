@@ -3,7 +3,7 @@ title: "ccw-crm — README.md"
 source: "https://github.com/CleanExpo/CCW-CRM/blob/main/README.md"
 repo: "CleanExpo/CCW-CRM"
 file_type: "README"
-captured: "2026-06-30"
+captured: "2026-07-01"
 tags:
   - clippings
   - github

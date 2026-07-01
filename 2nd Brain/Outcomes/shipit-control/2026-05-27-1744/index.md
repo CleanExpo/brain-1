@@ -3,7 +3,7 @@ type: index
 name: Outcomes/shipit-control/2026-05-27-1744
 description: OKF index — 0 concepts, 3 subfolders
 okf_version: "0.1"
-updated: 2026-06-30
+updated: 2026-07-01
 ---
 
 <!-- okf:generated -->
