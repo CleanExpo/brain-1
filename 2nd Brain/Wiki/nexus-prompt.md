@@ -111,6 +111,16 @@ line cap and the no-reasoning-echo rule; (6) commits the vault and logs to [[log
 nothing material changed, it bumps the calibrated date only and logs "no material
 changes". MARGOT surfaces are out of scope for the recalibration agent.
 
+## Test log
+
+- **2026-07-02, Sonnet 4.6** — real task: fast-forward the stale Unite-Group canonical
+  checkout (7 behind). **PASS.** Independently verified: HEAD `44b14311` as claimed, reflog
+  shows `pull --ff-only: Fast-forward` (honoured the ff-only mandate), tree untouched except
+  the pre-existing `supabase/` dir, 4 tool uses / 37s. Outcome-first opening, every claim
+  matched repo state. One calibration note for v1.1: task asked for "commit range + one-line
+  summary"; agent added a 7-row commit table — mild over-delivery vs the no-unrequested-tables
+  rule.
+
 ## Version log
 
 - **v1.0** (2026-07-02) — Initial build from Anthropic "Prompting Claude Fable 5"
