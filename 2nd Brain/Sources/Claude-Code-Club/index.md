@@ -3,7 +3,7 @@ type: index
 name: Sources/Claude-Code-Club
 description: OKF index — 31 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-01
+updated: 2026-07-02
 ---
 
 <!-- okf:generated -->

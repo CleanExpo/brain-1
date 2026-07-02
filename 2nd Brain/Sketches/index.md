@@ -3,7 +3,7 @@ type: index
 name: Sketches
 description: OKF index — 3 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-01
+updated: 2026-07-02
 ---
 
 <!-- okf:generated -->

@@ -1,11 +1,20 @@
 ---
 type: wiki
-updated: 2026-05-13
+updated: 2026-07-02
 ---
 
 # Now — What's Firing Right Now
 
 Last refreshed: **2026-05-13** (morning+midday+afternoon — Margot model switch from Gemma 4 → qwen3:14b after Llama 70B OOM + RestoreAssist sandbox DB recovery; see [[pathway-to-2b-2026-2028]] for the $2B operating filter all agents now read). This page is updated frequently. For 90-day horizon see [[operational-priorities-q2-2026]]; for multi-quarter horizon see [[wave-roadmap]].
+
+## Evidence-audit layer live — boards are now honest (2026-07-02)
+
+The Linear Done columns were reconciled against merge evidence portfolio-wide: 928 unevidenced
+"Done" tickets labelled `unverified-complete` with 8 burn-down ledgers (RA-6909, SYN-1055, GP-436,
+UNI-2238/2239, DR-914/915/916); a daily 06:33 AEST gate now blocks new false-completes and flags
+14-day zombie In-Progress across all 10 projects; 761 dead branches deleted across 6 repos.
+**RestoreAssist go-live = two runtime verifications:** Stripe TEST E2E (RA-6791) + one human prod
+pass to an opened PDF (RA-6792) — code already merged. Full system: [[linear-evidence-audit-2026-07-02]].
 
 ## RestoreAssist sandbox recovered (2026-05-13 afternoon)
 

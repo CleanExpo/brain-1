@@ -41,6 +41,7 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[unite-crm]] — Unite-Group CRM; ccw-crm is first external deployment
 - [[unite-autonomous-command-center-authority-2026-05-19]] — Authority and implementation mandate for Unite-Group CRM to become the autonomous Command Center: Telegram/Plaud/future WhatsApp intake, Margot queue, `@team` routing, HITL gates, presentation QA, and Linear replay packets
 - [[linear-project-cleanup-2026-05-20]] — Canonical Linear project-name cleanup across Unite-Group workspace; active teams mapped, stale project containers completed, MCP Linear key fallback patched on disk
+- [[linear-evidence-audit-2026-07-02]] — The honest-board system: 928 unevidenced "Done" claims labelled across 10 projects w/ 8 burn-down ledgers; daily two-rule gate (no Done without merge evidence, no 14-day zombie In-Progress); 761 branches deleted across 6 repos; calibration traps (unverified ≠ false, pre-April commits carry no ids); classifier keystroke boundary + staged-script pattern
 - [[ccw]] — Carpet Cleaners Warehouse; first paying client; SLA critical
 - [[4plan-designer]] — Conceptual home interior design / renovation app; not yet a portfolio business
 

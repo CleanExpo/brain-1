@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sources/Completed
-description: OKF index — 291 concepts, 0 subfolders
+description: OKF index — 292 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-01
+updated: 2026-07-02
 ---
 
 <!-- okf:generated -->
@@ -163,6 +163,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[How to Fix Apple Store Billing Problem - Fix App Store Billing Error]] — How to Fix Apple Store Billing Problem - Fix App Store Billing Error: How to Fix Apple Store Billing Problem - Fix App Store Billing ErrorIn this short video tutorial, I show you how to fix Apple Store billing problem on your iPhone or iPad, This means you’ll be able
 - [[HubSpot CEO Just Broke SEO]] — HubSpot CEO Just Broke SEO: 👉 Join our exclusive AI SEO Mastery group for templates and resources: https://www.skool.com/ai-seo-mastery/HubSpot founder and billionaire CEO Dharmesh Shah joins Sam Parr and Shaan Puri on My Fir
 - [[I Built a Coding Agent That Runs Locally for Free]] — I Built a Coding Agent That Runs Locally for Free: 🚀 Ready to level up? Get full access to my Agentic Coding Masterclass, weekly lab challenges, live Q&As, and a community of builders: https://www.skool.com/agentic-labsBuild apps on autopilot with
+- [[I Built a Real AI Jarvis That Controls My Computer]] — I Built a Real AI Jarvis That Controls My Computer: Build a Custom Jarvis Voice Agent in Cursor (GPT Realtime 2 + Computer Control + Image Thumbnails)Github repo: https://github.com/rbrown101010/rileyjarvisAgents for Business: https://rileybrown.xy
 - [[I Compared Every AI Business Model So You Don't Have To]] — I Compared Every AI Business Model So You Don't Have To: 💥 Check out Bolt.new here: https://bolt.new/?utm_source=Promoted&utm_medium=podcast&utm_campaign=ai-foundersThis video is sponsored by Bolt.new and may include affiliate links. This means that if y
 - [[I Didn't Know You Could Use Claude Code Like This]] — I Didn't Know You Could Use Claude Code Like This: This video was sponsored by SerpApiGet started with SerpApi using 250 free credits:  https://serpapi.com/?utm_source=youtube&utm_campaign=ailabs_may_2026Claude Code use cases go way beyond coding.
 - [[I Stopped Prompting AI One Task At A Time. This Works Better.]] — I Stopped Prompting AI One Task At A Time. This Works Better.: Full post w/ Questionnaire:https://natesnewsletter.substack.com/p/ai-loop-managers?r=1z4sm5&utm_campaign=post&utm_medium=web&showWelcomeOnShare=trueAI agents get useful when you stop prompting one

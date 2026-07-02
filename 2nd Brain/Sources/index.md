@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sources
-description: OKF index — 27 concepts, 5 subfolders
+description: OKF index — 29 concepts, 5 subfolders
 okf_version: "0.1"
-updated: 2026-07-01
+updated: 2026-07-02
 ---
 
 <!-- okf:generated -->
@@ -30,6 +30,8 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[github-disaster-recovery-tech-stack]] — disaster-recovery Tech Stack
 - [[github-dr-nrpg-README]] — dr-nrpg — README.md
 - [[github-dr-nrpg-tech-stack]] — dr-nrpg Tech Stack
+- [[github-margot-README]] — margot — README.md
+- [[github-margot-tech-stack]] — margot Tech Stack
 - [[github-nodejs-starter-CHANGELOG]] — nodejs-starter — CHANGELOG.md
 - [[github-nodejs-starter-README]] — nodejs-starter: Start a new project with NodeJS Starter V1
 - [[github-nodejs-starter-tech-stack]] — nodejs-starter Tech Stack
