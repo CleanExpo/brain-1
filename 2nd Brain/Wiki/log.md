@@ -618,3 +618,5 @@ Append-only. Format: `YYYY-MM-DD | operation | pages affected | summary`
 2026-06-30 | design | opentag-telegram-autonomous-crm-2026-06.md | OpenTag x existing Telegram bots x Nexus CRM autonomous setup; built swarm/nexus/policy.py auto-gate (Pi-Dev-Ops 6958458a, 12 tests)
 
 2026-07-01 | source-ingest | building-great-agent-skills.md | Matt Pocock "Building Great Agent Skills: The Missing Manual" (AI Engineer WF 2026) → new Wiki page distilling the Skill Checklist rubric (Trigger/Structure/Steering/Pruning); indexed under System; source removed from Sources/ after load. Seeds the global skill-authoring-standard /spm.
+
+2026-07-02 | source-ingest | agent-saas-playbook.md | Greg Isenberg "Building Agents is the New SaaS" (Startup Ideas podcast) -> new Wiki page distilling the agent-first business playbook (product-is-the-job, paycheck-workflow 5 traits, shadow-the-human 7-part spec, Minimum Useful Agent 4 shapes, wrapper-as-trust, evals-as-gym, sell-pilot-like-labor, workflow-teardown distribution, outcome pricing, 30-day plan); indexed under System; source removed from Sources/ after load.
