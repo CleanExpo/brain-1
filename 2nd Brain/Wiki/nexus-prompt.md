@@ -8,9 +8,14 @@ agent that deep-researches Anthropic's latest engineering/prompting guidance and
 in only behaviour-changing deltas. Related: [[claude-fable-5-launch-2026-06-10]],
 [[prompt-loop-engineering-2026-06]].
 
-**Usage:** prepend the block below to any task. Replace `{TASK}` at the bottom. Nothing
-else needs editing. Local copy for direct use: `~/.claude/NEXUS_PROMPT.md` (symlink to
-this file — never edit the symlink target separately).
+**Canonical home (since 2026-07-02): the Pi-Dev-Ops repo** — `skills/nexus/references/NEXUS_PROMPT.md`
+(PR #459), distributed as the model-invocable `nexus` skill and cross-CLI per
+`skills/nexus/references/cross-cli.md`. `~/.claude/NEXUS_PROMPT.md` symlinks to the repo copy.
+The block below is a **reference snapshot**; when it and the repo disagree, the repo wins.
+This page remains the home of the test log and version log.
+
+**Usage:** prepend the prompt to any task. Replace `{TASK}` at the bottom. Nothing else needs
+editing.
 
 **Hard rules for maintainers:** prompt body stays ≤120 lines; every added line must
 change model behaviour, or it doesn't go in; never add "show/echo your reasoning"
