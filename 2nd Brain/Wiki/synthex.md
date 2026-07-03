@@ -274,7 +274,7 @@ SYNTHEX is an AI-powered social media management platform positioned as a "compl
 - Frontend: Next.js 16 (App Router), TypeScript 5, Tailwind CSS, Framer Motion, Radix UI
 - Backend/Infra: Supabase (PostgreSQL with connection pooling), Prisma 6 ORM (67 models), Redis via Upstash (serverless cache), Vercel multi-region edge deploy, BullMQ background job queues
 - AI: OpenRouter (primary multi-model gateway), Anthropic SDK (Claude), Google AI SDK (Gemini), OpenAI SDK (GPT), Vercel AI SDK (streaming + tool use)
-- Integrations: Stripe (subscriptions + webhooks), SendGrid + Resend (transactional email), OAuth 2.0 Google & GitHub via NextAuth.js, 9 social platforms
+- Integrations: Stripe (subscriptions + webhooks), SendGrid + Resend (transactional email), OAuth 2.0 Google & GitHub via Supabase Auth (CLAUDE.md hard rule: Supabase only — never Clerk/NextAuth/Auth.js), 9 social platforms
 - Runtime/prereqs: Node.js 22 LTS, PostgreSQL/Supabase, Redis/Upstash
 - License: MIT
 
