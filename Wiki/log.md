@@ -4,4 +4,4 @@
 2026-07-03 | ingest | sources/2026-07-02-texas-petrochemical-plants-may-not-be-ready-for-fiercer-storms.md | texas-petrochemical-plants-may-not-be-ready-for-fiercer-storms
 2026-07-03 | ingest | sources/2026-07-02-epa-acts-on-trumps-freedom-to-fix-memo.md | epa-acts-on-trump-s-freedom-to-fix-memo
 2026-07-04 | ingest | sources/signals-{carsi,restoreassist,synthex,ccw,unite-group,ai-tooling,seo-marketing}-2026-07-04.md | bulk Sources->Wiki ingest: 7 signal syntheses from 945 pipeline + 420 manual captures
-2026-07-04 | ingest | sources/catalog-{2026-05,2026-06a,2026-06b,2026-07,manual-ai-tooling,manual-seo-marketing,manual-repo-snapshots,manual-completed}.md | complete catalogs (1361 items, zero-loss); raw Sources cleared, recoverable at git snapshot 520fc56
+2026-07-04 | ingest | sources/catalog-{2026-05,2026-06a,2026-06b,2026-07,manual-ai-tooling,manual-seo-marketing,manual-repo-snapshots,manual-completed}.md | complete catalogs (1361 items, zero-loss); raw Sources cleared, recoverable at git snapshot d864597
