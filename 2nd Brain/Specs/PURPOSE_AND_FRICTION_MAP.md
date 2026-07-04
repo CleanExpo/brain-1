@@ -1,11 +1,14 @@
-# Purpose and Friction Map
+**Staleness caveat:** Dated 2026-06-04; owner-agent labels need mapping to real skills before use.
+
+# Purpose and Friction Map (merged)
 
 Status: diagnostic discovery output
 Date: 2026-06-04
 Scope: Unite-Group Nexus ecosystem local inspection
-Evidence base: local filesystem inspection of `/Users/phillmcgurk/2nd-brain`, `/Users/phillmcgurk/Unite-Group`, `/Users/phillmcgurk/Unite-Hub`, `/Users/phillmcgurk/Synthex`, `/Users/phillmcgurk/RestoreAssist`, `/Users/phillmcgurk/Disaster-Recovery`, `/Users/phillmcgurk/Pi-CEO`; portfolio registry `/Users/phillmcgurk/Unite-Hub/.portfolio/PORTFOLIO.yaml`; selected README/CLAUDE/docs/scripts/routes/agent files.
+Evidence base: local filesystem inspection of `/Users/phill-mac/2nd-brain`, `/Users/phill-mac/Unite-Group`, `/Users/phill-mac/Unite-Group`, `/Users/phill-mac/Synthex`, `/Users/phill-mac/RestoreAssist`, `/Users/phill-mac/Disaster-Recovery`, `/Users/phill-mac/Pi-CEO`; portfolio registry `/Users/phill-mac/Unite-Group/.portfolio/PORTFOLIO.yaml`; selected README/CLAUDE/docs/scripts/routes/agent files.
 Guardrail: this is understanding and diagnostic mapping only. No implementation, deploy, DB write, external account, or publishing action was performed.
 
+Merge note: this file consolidates two same-scan discovery docs — `PURPOSE_AND_FRICTION_MAP.md` (friction-axis synthesis, kept as spine) and `SEGMENTED_PROBLEM_BREAKDOWN.md` (segment/owner-axis view of the same underlying gaps, folded in below as an appendix). Both were produced from the same 2026-06-04 scan; no content was deleted, only cross-referenced and corrected for stale paths/naming.
 
 ## Core pattern
 
@@ -37,3 +40,28 @@ Phill has repeatedly been describing an operating-system problem, not a single-f
 ## Highest-friction theme
 
 The repeated friction is not that there are no agents. It is that agents lack a shared diagnostic memory and a shared operating model. The cure is a front-door workflow: every request enters discovery, purpose mapping, friction mapping, asset inventory, gap detection, prioritisation, and only then execution.
+
+---
+
+## Appendix: Segment view — from SEGMENTED_PROBLEM_BREAKDOWN
+
+Same 2026-06-04 evidence base, sliced by business segment instead of by friction pattern. Each row maps a segment to what exists, what's missing, who nominally owns it, and the first practical improvement. The "Related friction row(s)" column cross-references the friction table above where the same underlying gap shows up there too — kept as a pointer rather than deleted, so no signal is lost across either axis.
+
+| Segment | Supposed to do | What currently exists | What is missing | Why gap matters | Owner agents | First practical improvement | Related friction row(s) above |
+|---|---|---|---|---|---|---|---|
+| Command and orchestration | Capture requests, route work, enforce gates, coordinate agents | Hermes CLI, Margot docs/cron, Pi-CEO swarm, Agentic Nexus v0 | Single front-door diagnostic workflow; healthy Margot cron; canonical control plane boundary | Without it every request becomes ad hoc | Context Discovery, Prioritisation, Technical Reality | Fix Margot model routing and make diagnostic workflow mandatory before execution | "Local computer worker coordination unclear"; "Margot automation currently brittle" |
+| Memory and knowledge | Preserve context, decisions, evidence, product intent | 2nd-brain vault, CLAUDE files, docs/margot, portfolio registry | Entity links, stale/duplicate detection, memory-to-task bridge | Agents keep re-learning | Documentation, Asset Inventory | Create SSOT model and link project/add-on/agent/workflow registries | "Obsidian stores notes but does not reason" |
+| Research and evidence | Gather external/internal evidence, verify claims, score confidence | Research ingest, Sources, Synthex claim verification model | Backoff for 429s, source quality scoring, data-source registry | Growth and product choices need confidence | Research Evidence, Business Value | Add DATA_REQUIRED gates and evidence ledger for recommendations | "Lack of evidence-backed research" |
+| Software engineering | Inspect code, implement safely, test, review | Rich repos, tests, agents, CI scripts, RestoreAssist gates | Cross-repo dependency map and ShipIt standard | Code changes can hit wrong repo/scope | Technical Reality, Engineering Co-Pilot | Build route/API/schema ownership map before coding | "Incomplete ShipIt readiness"; "Local computer worker coordination unclear" |
+| Project management | Convert vision into tasks, owners, timelines, blockers | Work-discovery, ShipIt queue, Linear/GitHub concepts, Margot PM docs | Single task queue and stale approval handling | Work stalls after reports | Project Manager Agent | Bridge work-discovery candidates into Agentic Nexus task drafts | "Lack of autonomous follow-through"; "No clear next actions" |
+| Dashboard visibility | Show current system state | Unite-Group Empire/command center, Unite-Group founder dashboard, Synthex/DR dashboards, Pi-CEO specs | Single dashboard status feed | Multiple dashboards cannot answer "what matters now" | Dashboard Reporter | Define feed schema: projects, gaps, approvals, ShipIt, revenue opportunities | "Hard to see project status"; "Missing dashboard visibility" |
+| Marketing and brand authority | Create content and authority assets safely | Synthex, synthex-content outputs, brand docs, GBP docs | Unified brand/content approval flow | Content without pipeline does not become revenue | Marketing Strategist | Route Synthex outputs to CRM campaigns and evidence ledger | "Business growth execution is not connected" |
+| SEO/AEO/GEO growth | Generate discoverability and answer-engine visibility | Synthex agentic marketing intelligence, DR SEO system | Live GSC/GBP/page inventory, clear meaning of GEO/AEO per project | Prevent speculative SEO work | SEO Intelligence Agent | Run data-source inventory before SEO actions | "Marketing intelligence lacks live data inputs" |
+| Business operations | Manage clients, leads, opportunities, tasks, fulfilment | Unite-Group CRM, DR leads, RestoreAssist product, Pi-CEO client workspaces | Unified client/opportunity model across spokes | Leads/opportunities leak | CRM Ops Agent | Finish CRM ownership migration to Unite-Group | "CRM vs Authority-site confusion"; "Business growth execution is not connected" |
+| Finance and commercial readiness | Track costs, pricing, revenue, opportunity value | Budget skill, current MRR memory, product registry | Revenue opportunity register and ROI scoring | Priorities need commercial weight | Budget Manager, Business Value | Add revenue impact to gap matrix and tasks | "Unclear path from idea to revenue" |
+| Legal/compliance awareness | Keep voice, privacy, consumer and release risks visible | DR voice/privacy docs, RestoreAssist security/release gates, vendor policy | Central risk register linked to approvals | Autonomy without compliance can create liability | Security/DR Agent | Link project risk docs to Nexus risk register | (none — new gap surfaced only in this axis) |
+| Client fulfilment | Deliver actual client/product outcomes | CCW, DR-NRPG, RestoreAssist, DR, CRM | Current status and ownership for CCW/CARSI/NRPG local repos | Cannot plan fulfilment from missing context | Client Experience Agent | Locate missing repos or mark DATA_REQUIRED | (none — new gap surfaced only in this axis) |
+| Content production | Produce drafts, packets, videos, tutorials | Synthex content, RestoreAssist videos, Remotion pipeline | Unified approval/queue model | Publishing risk and duplicate packets | Content Agent | Standardise APPROVE_TO_QUEUE vs APPROVED_FOR_PUBLISH gates | "Add-ons created without orchestration" (loosely related) |
+| Automation | Run recurring scans, health checks, research, workers | Hermes cron, Margot ticks, research ingest, Pi-CEO schedulers | Health checks that investigate failures; heartbeat and retry | Silent failures waste time | Task Scheduling Agent | Add automation health dashboard and error-to-task creation | "Margot automation currently brittle" |
+| QA and ShipIt readiness | Prove readiness before release | RestoreAssist Phase 3 gates, ShipIt control outputs, project CI scripts | Portfolio-wide ShipIt template | Readiness inconsistent | QA Agent | Use RestoreAssist gates as canonical template | "Incomplete ShipIt readiness" |
+| Revenue and monetisation | Turn products/content/leads into cashflow | CRM, Synthex, DR SEO, RestoreAssist product, CCW/CARSI/NRPG registry | Revenue opportunity register and next-best-action loop | Work may not prioritise money | Business Value Agent | Add revenue opportunity links to SSOT and priority matrix | "Unclear path from idea to revenue"; "Business growth execution is not connected" |

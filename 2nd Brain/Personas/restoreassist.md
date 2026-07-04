@@ -5,10 +5,11 @@ status: draft (awaiting Phill ratification)
 created: 2026-05-26
 authored_by: hermes-strategy
 linear_team_id: a8a52f07
-linear_project_id: TBD (Phill to populate)
+linear_project_id: 3c78358a
 github_repo: CleanExpo/RestoreAssist
-canonical_local_path: /Users/phillmcgurk/RestoreAssist
+canonical_local_path: /Users/phill-mac/RestoreAssist
 scan_cron: '0 0/6 * * *'
+evidence_paths: []
 ---
 
 # RestoreAssist persona — charter (draft)
