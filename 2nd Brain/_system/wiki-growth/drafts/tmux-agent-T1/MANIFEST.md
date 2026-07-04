@@ -1,0 +1,1 @@
+Survivor: `Pitches/02-tmux-agent-T1.md` | Superseded: `Sketches/02-tmux-agent-T1.md`, `Grills/02-tmux-agent-T1.md` | Promotion: pilot moves `Pitches-02-tmux-agent-T1.MERGED.md` over `Pitches/02-tmux-agent-T1.md`, then deletes/archives `Sketches/02-tmux-agent-T1.md` and `Grills/02-tmux-agent-T1.md`.
