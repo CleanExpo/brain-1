@@ -66,6 +66,28 @@ Outcomes/<date>-X.md ←  what happened in the first 14 days post-ship
 5. **Appetite is a number, not vibes.** Every pitch declares its time budget (1d, 3d, 1w, 2w, 6w). If you can't pick, the work isn't shaped.
 6. **One pitch per Linear epic.** A pitch maps to exactly one epic. If a pitch is too big for one epic, the pitch is too big — re-shape.
 
+## Agent write discipline
+
+Obsidian is memory, not intelligence: write only when it improves future retrieval,
+evidence, decisions, or execution. Targeted retrieval — never dump full vault context
+into a run.
+
+**Forbidden writes:**
+- secrets or API keys
+- invented evidence, fake metrics, or production-state claims without verification
+- public-publish artifacts without explicit approval
+- raw huge transcripts with no summary/evidence structure
+- duplicate docs when an existing doc should be patched
+- pitches that skip the grill (Hard rule 1 restated for writes)
+
+**Write-back after every agent task:** write or update exactly one Outcome note
+(`Outcomes/YYYY-MM-DD-slug.md`) covering: what was done, evidence paths, what is still
+missing, next action, and any approval requirement.
+
+**Hygiene:** patch the canonical doc instead of duplicating; searchable specific titles;
+wiki-links for related docs; relative paths in evidence; raw material stays in `Sources/`,
+conclusions go to `Outcomes/`.
+
 ## Self-improving loop
 
 This vault is the substrate for the B.U.I.L.D. self-improving system — see
@@ -84,9 +106,9 @@ loop: after any fix-it conversation, say "improve this skill from this conversat
 
 ## Where this vault lives
 
-- **Local canonical:** `/Users/phillmcgurk/2nd-brain/`
-- **Git remote:** (TBD — Phill to decide push target)
-- **Obsidian open-as-vault:** point Obsidian at `/Users/phillmcgurk/2nd-brain/` (the `.obsidian/` subdir holds settings)
+- **Local canonical:** `/Users/phill-mac/2nd Brain/2nd Brain/`
+- **Git remote:** `https://github.com/CleanExpo/brain-1.git` (origin, verified 2026-07-04)
+- **Obsidian open-as-vault:** point Obsidian at the local canonical path above (the `.obsidian/` subdir holds settings)
 
 ## Bootstrap status
 

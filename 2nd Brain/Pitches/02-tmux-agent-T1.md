@@ -1,7 +1,9 @@
 ---
 type: pitch
 component: tmux-agent-T1-observer
-status: shaped
+status: shipped
+shipped: 2026-07-04-reconciled
+shipped_paths: [Pi-Dev-Ops-routines/swarm/tmux_observer.py, Pi-Dev-Ops-routines/swarm/tmux_audit.py, Pi-Dev-Ops-routines/swarm/tmux_validator.py]
 appetite: 3d
 sketch: ../Sketches/02-tmux-agent-T1.md
 grill: ../Grills/02-tmux-agent-T1.md

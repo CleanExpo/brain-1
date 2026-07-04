@@ -1,13 +1,16 @@
 ---
 type: operating-model
 component: autonomous-research-loop
-status: active-draft
+status: retired
 created: 2026-06-04
 owner: research-lead
 links:
   - "[[EVIDENCE_LEDGER_SCHEMA]]"
   - "[[GAP_DETECTION_ENGINE]]"
 ---
+
+> **ARCHIVED 2026-07-04 (wiki-growth) — do not execute or cite as current.**
+> Superseded by: deep-research, storm, source-ingest, evidence-board, wiki-growth. Evidence: _system/wiki-growth/REPORT-2026-07-04-b.md.
 
 # Autonomous Research Loop
 

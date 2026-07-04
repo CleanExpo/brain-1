@@ -1,7 +1,7 @@
 ---
 type: start-here
 component: agentic-intelligence-layer
-status: active
+status: retired
 created: 2026-06-04
 owner: nexus-executive-orchestrator
 links:
@@ -15,6 +15,9 @@ links:
   - "[[IMPLEMENTATION_ROADMAP]]"
   - "[[FIRST_10_AGENTIC_WORKFLOWS]]"
 ---
+
+> **ARCHIVED 2026-07-04 (wiki-growth) — do not execute or cite as current.**
+> Superseded by: vault CLAUDE.md (the ratified single entry point). Evidence: _system/wiki-growth/REPORT-2026-07-04-b.md.
 
 # Agentic System Start Here
 

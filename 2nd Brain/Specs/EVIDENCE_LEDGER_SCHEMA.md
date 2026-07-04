@@ -1,10 +1,13 @@
 ---
 type: schema
 component: agentic-nexus-evidence-ledger
-status: active-draft
+status: retired
 created: 2026-06-04
 owner: evidence-validator-agent
 ---
+
+> **ARCHIVED 2026-07-04 (wiki-growth) — do not execute or cite as current.**
+> Superseded by: shipped evidence_record.schema.json + populated .agentic_nexus/state/evidence.jsonl (evidence-board skill). Evidence: _system/wiki-growth/REPORT-2026-07-04-b.md.
 
 # Evidence Ledger Schema
 

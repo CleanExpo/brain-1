@@ -1,13 +1,17 @@
 ---
 type: governance
 component: obsidian-memory-write-rules
-status: active-draft
+status: retired
 created: 2026-06-04
 owner: documentation-architect
 links:
   - "[[EVIDENCE_LEDGER_SCHEMA]]"
   - "[[GAP_DETECTION_ENGINE]]"
 ---
+
+> **MERGED INTO CLAUDE.md 2026-07-04 (wiki-growth) — do not follow.** The type enum and templates
+> in this doc conflict with the ratified CLAUDE.md taxonomy. See CLAUDE.md § Agent write discipline
+> for the surviving rules. Evidence: _system/wiki-growth/REPORT-2026-07-04.md.
 
 # Obsidian Memory Write Rules
 

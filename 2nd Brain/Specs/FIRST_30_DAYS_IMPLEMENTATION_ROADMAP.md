@@ -1,10 +1,14 @@
 ---
 type: roadmap
 component: agentic-nexus
-status: active-draft
+status: retired
 created: 2026-06-04
 owner: senior-project-manager-agent
 ---
+
+> **MERGED INTO [[IMPLEMENTATION_ROADMAP]] 2026-07-04 (wiki-growth).** Same-day duplicate with
+> no acceptance criteria; unique phases already covered by installed skills. Do not follow.
+> Evidence: _system/wiki-growth/REPORT-2026-07-04-b.md.
 
 # First 30 Days Implementation Roadmap
 

@@ -1,10 +1,13 @@
 ---
 type: spec
 component: agentic-nexus-dashboard
-status: active-draft
+status: retired
 created: 2026-06-04
 owner: dashboard-reporter-agent
 ---
+
+> **ARCHIVED 2026-07-04 (wiki-growth) — do not execute or cite as current.**
+> Superseded by: production Unite-Group Nexus Command Centre + existing feed generator. Evidence: _system/wiki-growth/REPORT-2026-07-04-b.md.
 
 # Dashboard Command Center Spec
 

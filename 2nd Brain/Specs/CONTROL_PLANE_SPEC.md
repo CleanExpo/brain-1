@@ -1,7 +1,7 @@
 ---
 type: spec
 component: agentic-nexus-control-plane
-status: active-draft
+status: retired
 created: 2026-06-04
 owner: command-node
 links:
@@ -9,6 +9,9 @@ links:
   - "[[TASK_QUEUE_SCHEMA]]"
   - "[[HUMAN_APPROVAL_GATES]]"
 ---
+
+> **ARCHIVED 2026-07-04 (wiki-growth) — do not execute or cite as current.**
+> Superseded by: autonomy-ladder + production-gate + evidence-board. Evidence: _system/wiki-growth/REPORT-2026-07-04-b.md.
 
 # Control Plane Spec
 

@@ -1,3 +1,7 @@
+> **ARCHIVED 2026-07-04 (wiki-growth) — do not execute.** Derived from the stale 2026-06-04
+> discovery snapshot. >=3 actions shipped under other names; P0 #1 breaches the Margot
+> hands-off boundary. Regenerate from current state if a punch list is needed. Evidence: _system/wiki-growth/REPORT-2026-07-04.md.
+
 # Next 10 Actions for Agentic Nexus
 
 Status: diagnostic discovery output

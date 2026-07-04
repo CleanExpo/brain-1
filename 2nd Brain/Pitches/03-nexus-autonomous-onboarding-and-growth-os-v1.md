@@ -2,7 +2,9 @@
 type: pitch
 component: nexus-autonomous-onboarding-and-growth-os
 version: v1
-status: shaped
+status: shipped
+shipped: 2026-07-04-reconciled
+shipped_paths: [Pi-Dev-Ops-routines/swarm/nexus/, Pi-Dev-Ops-routines/supabase/migrations/20260601_nexus_v1.sql]
 appetite: 6w
 sketch: (consolidated — this pitch IS the master document)
 created: 2026-05-26
@@ -19,6 +21,9 @@ linear_epic: TBD (open after freeze lifts)
 ---
 
 # Unite-Group Nexus — Autonomous Onboarding + Client Growth Operating System v1
+
+> **SHIPPED.** Do not execute §16 handoff steps; see shipped_paths in frontmatter. Remaining
+> deltas (if any) need a fresh gap audit against the live modules, not this pitch.
 
 > **Document-only artifact.** Drafted during OPERATOR MODE 48h freeze. No
 > branches, no features land from this until the freeze lifts and Rana

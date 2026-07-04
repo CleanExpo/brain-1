@@ -1,10 +1,13 @@
 ---
 type: spec
 component: event-driven-automation
-status: active-draft
+status: retired
 created: 2026-06-04
 owner: automation-engineer
 ---
+
+> **ARCHIVED 2026-07-04 (wiki-growth) — do not execute or cite as current.**
+> Superseded by: autonomy-ladder (event→task-never-direct-execution, enforced). Evidence: _system/wiki-growth/REPORT-2026-07-04-b.md.
 
 # Event Driven Automation Spec
 

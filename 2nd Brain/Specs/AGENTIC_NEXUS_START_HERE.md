@@ -1,7 +1,7 @@
 ---
 type: start-here
 component: agentic-nexus
-status: active
+status: retired
 created: 2026-06-04
 owner: hermes-ceo-orchestrator
 links:
@@ -12,6 +12,9 @@ links:
   - "[[TASK_QUEUE_SCHEMA]]"
   - "[[HUMAN_APPROVAL_GATES]]"
 ---
+
+> **ARCHIVED 2026-07-04 (wiki-growth) — do not execute or cite as current.**
+> Superseded by: vault CLAUDE.md; the once-run .agentic_nexus v0 is separately recommended for retirement. Evidence: _system/wiki-growth/REPORT-2026-07-04-b.md.
 
 # Agentic Nexus Start Here
 

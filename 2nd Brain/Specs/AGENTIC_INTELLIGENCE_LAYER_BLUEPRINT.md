@@ -1,7 +1,7 @@
 ---
 type: operating-model
 component: agentic-intelligence-layer
-status: active-draft
+status: retired
 created: 2026-06-04
 owner: nexus-executive-orchestrator
 links:
@@ -20,6 +20,9 @@ evidence_paths:
   - Sketches/04-nexus-obsidian-operating-brain-v2.md
   - Outcomes/2026-06-04-nexus-kb-architecture-research.md
 ---
+
+> **ARCHIVED 2026-07-04 (wiki-growth) — do not execute or cite as current.**
+> Superseded by: specialist-council + evidence-board + autonomy-ladder + swarm/gap_detector.py. Evidence: _system/wiki-growth/REPORT-2026-07-04-b.md.
 
 # Agentic Intelligence Layer Blueprint
 

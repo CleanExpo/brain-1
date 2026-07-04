@@ -2,7 +2,9 @@
 type: grill
 component: tmux-agent-T1-observer
 sketch: ../Sketches/02-tmux-agent-T1.md
-status: resolved
+status: shipped
+shipped: 2026-07-04-reconciled
+shipped_paths: [Pi-Dev-Ops-routines/swarm/tmux_observer.py, Pi-Dev-Ops-routines/swarm/tmux_audit.py, Pi-Dev-Ops-routines/swarm/tmux_validator.py]
 created: 2026-05-26
 mode: self-grill-with-defaults (operator may override any DECIDED row)
 ---

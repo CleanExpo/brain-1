@@ -1,13 +1,16 @@
 ---
 type: workflow-catalog
 component: agentic-intelligence-layer
-status: active-draft
+status: retired
 created: 2026-06-04
 owner: nexus-executive-orchestrator
 links:
   - "[[AUTONOMOUS_RESEARCH_LOOP]]"
   - "[[IMPLEMENTATION_ROADMAP]]"
 ---
+
+> **ARCHIVED 2026-07-04 (wiki-growth) — do not execute or cite as current.**
+> Superseded by: installed skills: wiki-growth, seo, geo-optimization, ceo-board, evidence-board, eeat, marketing-orchestrator. Evidence: _system/wiki-growth/REPORT-2026-07-04-b.md.
 
 # First 10 Agentic Workflows
 

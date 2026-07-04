@@ -1,7 +1,9 @@
 ---
 type: sketch
 component: tmux-agent-T1-observer
-status: draft
+status: shipped
+shipped: 2026-07-04-reconciled
+shipped_paths: [Pi-Dev-Ops-routines/swarm/tmux_observer.py, Pi-Dev-Ops-routines/swarm/tmux_audit.py, Pi-Dev-Ops-routines/swarm/tmux_validator.py]
 appetite: 3d
 created: 2026-05-26
 depends_on: PR-#277-merged (policy ratification — locks the validator + secret patterns)

@@ -1,10 +1,14 @@
 ---
 type: spec
 component: obsidian-memory-layer
-status: active-draft
+status: retired
 created: 2026-06-04
 owner: documentation-agent
 ---
+
+> **MERGED INTO CLAUDE.md 2026-07-04 (wiki-growth) — do not follow.** Thinner duplicate of
+> OBSIDIAN_MEMORY_WRITE_RULES.md; both superseded by CLAUDE.md § Agent write discipline.
+> Evidence: _system/wiki-growth/REPORT-2026-07-04.md.
 
 # Obsidian Memory Layer Spec
 

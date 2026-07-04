@@ -9,6 +9,11 @@ links:
   - "[[FIRST_10_AGENTIC_WORKFLOWS]]"
 ---
 
+> **STATUS NOTE 2026-07-04 (wiki-growth):** absorbed FIRST_30_DAYS_IMPLEMENTATION_ROADMAP
+> (duplicate). This roadmap's Phase-0 audit is falsified (the vault HAS a git remote:
+> CleanExpo/brain-1) and Phases 2-3 duplicate the shipped skill substrate — re-audit for the
+> real delta before building any phase. Evidence: _system/wiki-growth/REPORT-2026-07-04.md + _system/wiki-growth/REPORT-2026-07-04-b.md.
+
 # Implementation Roadmap
 
 ## Goal
