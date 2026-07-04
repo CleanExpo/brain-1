@@ -1,12 +1,13 @@
 ---
 type: index
 name: 2nd Brain
-description: OKF index — 38 concepts, 12 subfolders
+description: OKF index — 38 concepts (now under Specs/), 13 subfolders
 okf_version: "0.1"
-updated: 2026-07-02
+updated: 2026-07-04
 ---
 
 <!-- okf:generated -->
+<!-- 2026-07-04: root spec/blueprint concept files moved into Specs/ (bare wikilinks below still resolve by basename); Untitled*/Welcome/empty-daily junk removed -->
 # 2nd Brain — index
 
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
