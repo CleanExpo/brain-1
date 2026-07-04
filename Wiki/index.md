@@ -25,4 +25,19 @@ page: `- [[slug]] — description`.
 - [[sources/2026-07-02-epa-acts-on-trumps-freedom-to-fix-memo]] — EPA acts on Trump’s ‘Freedom to Fix’ memo – relevance to Synthex, CARSI
 - [[sources/2026-07-02-texas-petrochemical-plants-may-not-be-ready-for-fiercer-storms]] — Texas petrochemical plants may not be ready for fiercer storms – relevance to CARSI, RestoreAssist
 - [[sources/2026-07-02-us-declines-to-extend-na-trade-deal]] — US declines to extend NA trade deal – impact on CARSI, RestoreAssist
+- [[sources/signals-carsi-2026-07-04]] — CARSI source signals: training benchmarking, claims complexity, compliance case studies + ingest-classifier retune warning (4 Jul ingest)
+- [[sources/signals-restoreassist-2026-07-04]] — RestoreAssist source signals: restoration industry, insurance, claims-tech, standards (4 Jul ingest)
+- [[sources/signals-synthex-2026-07-04]] — Synthex source signals: marketing-tech, AI-content, platform (4 Jul ingest)
+- [[sources/signals-ccw-2026-07-04]] — CCW-CRM source signals (4 Jul ingest)
+- [[sources/signals-unite-group-2026-07-04]] — Portfolio-wide macro/economic/platform signals (4 Jul ingest)
+- [[sources/signals-ai-tooling-2026-07-04]] — AI tooling & agent engineering signals incl. founder-note summaries (grill-me, shape-up, Margot directive, Fable playbook) (4 Jul ingest)
+- [[sources/signals-seo-marketing-2026-07-04]] — SEO/GEO/AEO + marketing signals feeding the CARSI search-authority programme (4 Jul ingest)
+- [[sources/catalog-2026-05]] — Complete source catalog: May 2026 + earlier (176 items)
+- [[sources/catalog-2026-06a]] — Complete source catalog: 1–15 June 2026 (298 items)
+- [[sources/catalog-2026-06b]] — Complete source catalog: 16–30 June 2026 (378 items)
+- [[sources/catalog-2026-07]] — Complete source catalog: July 2026 (93 items)
+- [[sources/catalog-manual-ai-tooling]] — Manual captures catalog: AI tooling & agents (94 items)
+- [[sources/catalog-manual-seo-marketing]] — Manual captures catalog: SEO/GEO/marketing (19 items)
+- [[sources/catalog-manual-repo-snapshots]] — Manual captures catalog: portfolio repo snapshots (25 items)
+- [[sources/catalog-manual-completed]] — Manual captures catalog: already-processed sources (278 items)
 <!-- Promoted from ~/2nd-brain/Sources/ by sources_watcher → wiki_ingest -->
