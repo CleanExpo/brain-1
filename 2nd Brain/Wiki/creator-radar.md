@@ -1,5 +1,5 @@
 ---
-updated: 2026-05-11
+updated: 2026-07-05
 ---
 
 ### **New Entry: Cal Rueb (Anthropic Applied AI)**
@@ -114,3 +114,16 @@ Edward specializes in creating high-value, utility-driven content designed speci
 *   *See: **[[AI Business Models]]***
 *   *See: **[[AI Automation Agency]]***
 *   *See: **[[SaaS]]***
+### **New Entry: Duncan Rogoff (Claude Code Club, Skool)**
+
+**Role:** Creator of Claude Code Club (skool.com/claudecodeclub) — 6.7k members, $9/mo; co-run with David Iya.
+**Source:** `Sources/Claude-Code-Club/` (full 30-course harvest 2026-07-01 + delta-2026-07-05).
+**Why watch:** Largest paid Claude Code community; curriculum reveals what the mass market is being taught (9 stages: setup → memory → websites → landing pages → skills/MCPs → games → agents → AI video → social). Locked packs (Prompt Vault ~170 prompts, MCP Super Pack, Skills Booster 59 lessons, Open Claw 86 lessons) show the productized ceiling.
+**Key signals:**
+- Cadence check 2026-07-05: quiet week — only 2 new YouTube-watchlist links (Sonnet 5 upgrade; 28 Fable 5 use cases) and 2 cosmetic STAGE-1 edits since 07-01. Core teaching content stable since mid-June.
+- Watch the locked packs' `updatedAt` on future pulls — a Prompt Vault or MCP Super Pack refresh is the high-value signal.
+- Standing rule: all derived work substitutes our stack for his sponsored tool picks (memory `feedback-skool-substitute-our-stack`).
+
+See [[README-catalog|Sources/Claude-Code-Club/README-catalog]] and delta-2026-07-05.
+
+---

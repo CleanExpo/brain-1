@@ -182,6 +182,7 @@
   },
   "active": "848b6ed6f0af2f06",
   "lastOpenFiles": [
+    "Sources/Claude-Code-Club/delta-2026-07-05.md",
     "Sources/Completed/How Anthropic Engineers ACTUALLY Prompt Claude Code.md",
     "Wiki/research-anthropic-engineers-prompting-2026-07-05.md",
     "Sources/$100M AI Companies Are Officially Cooked (Fable 5).md",
@@ -214,7 +215,6 @@
     "Specs/PURPOSE_AND_FRICTION_MAP.md",
     "Specs/OBSIDIAN_MEMORY_WRITE_RULES.md",
     "Specs/OBSIDIAN_MEMORY_LAYER_SPEC.md",
-    "Specs/NEXUS_SINGLE_SOURCE_OF_TRUTH_MODEL.md",
     "Specs",
     "_system/wiki-growth/drafts/personas-restoreassist",
     "_system/wiki-growth/drafts/obsidian-memory-rules",
