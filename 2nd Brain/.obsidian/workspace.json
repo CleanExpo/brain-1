@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sources/$100M AI Companies Are Officially Cooked (Fable 5).md",
+                "file": "2026-07-05.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "$100M AI Companies Are Officially Cooked (Fable 5)"
+              "title": "2026-07-05"
             }
           }
         ]
@@ -182,10 +182,12 @@
   },
   "active": "848b6ed6f0af2f06",
   "lastOpenFiles": [
+    "2026-07-05.md",
+    "Outcomes/2026-07-05-skool-silent-genius-pilot.md",
+    "Sources/$100M AI Companies Are Officially Cooked (Fable 5).md",
     "Sources/Claude-Code-Club/delta-2026-07-05.md",
     "Sources/Completed/How Anthropic Engineers ACTUALLY Prompt Claude Code.md",
     "Wiki/research-anthropic-engineers-prompting-2026-07-05.md",
-    "Sources/$100M AI Companies Are Officially Cooked (Fable 5).md",
     "Sources/How Anthropic Engineers ACTUALLY Prompt Claude Code.md",
     "Sources/I Built My Entire Design System in Minutes With Claude Fable 5. Full Tutorial (Claude Code).md",
     "Sources/8 Claude Loops to Build 10x Faster.md",
@@ -213,8 +215,6 @@
     "Specs/SEGMENTED_PROBLEM_BREAKDOWN.md",
     "Specs/SANDBOX_AND_VERIFICATION_SPEC.md",
     "Specs/PURPOSE_AND_FRICTION_MAP.md",
-    "Specs/OBSIDIAN_MEMORY_WRITE_RULES.md",
-    "Specs/OBSIDIAN_MEMORY_LAYER_SPEC.md",
     "Specs",
     "_system/wiki-growth/drafts/personas-restoreassist",
     "_system/wiki-growth/drafts/obsidian-memory-rules",
