@@ -32,6 +32,8 @@ Fat marker. Feeds the Carpet vertical activation per [[05-master-plan-v4-delta]]
 - RABBIT HOLE: de-hardcoding lib/brand.ts + lib/pricing.ts in RA first (M-sized, benefits both products) — sequence before or inside the fork?
 - RABBIT HOLE: pricing — $99/mo RA-style per-operator SaaS vs bundled with CARSI $1,295/mo onboarding program
 - RABBIT HOLE: fork mechanics — template repo vs extracted shared packages (see [[nextjs-lib-to-shared-package-extraction]] lesson)
+- RABBIT HOLE: content IP ownership — the floor-care program lives in CARSI; before the field tool embeds it, settle which entity owns/licenses it (CARSI vs Unite-Group vs the vertical sub-body) and on what terms
+- RABBIT HOLE: CARSI floor-care billing — $1,295/mo is priced but "provisioned manually; recurring billing not yet wired" (courses-catalog.json:3098); the Stripe subscription build is a prerequisite for bundled pricing
 
 ## Appetite (proposed, pitch to confirm)
 6w for first sellable slice: job intake → visit evidence → program report → invoice, one real CCW operator live.
