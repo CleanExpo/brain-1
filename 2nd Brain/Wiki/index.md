@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-07-01
+updated: 2026-07-05
 ---
 
 
@@ -98,6 +98,7 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[seo-public-skill-diff-2026-05-11]] — Public `zubair-trabzada/dataforseo-claude` skill vs our installed `seo-*` suite; verdict: identical fork, zero cherry-picks needed, set quarterly upstream-watch
 - [[research-agentic-os-critique-2026-05-14]] — Cross-ref of two Sources (Chase AI "Your Claude Code Agentic OS Sucks" + Lukas Margerie "Mobbin's MCP") against Phill's current setup. Verdict: ~/.claude/CLAUDE.md is Karpathy verbatim (uncustomized); 73 skills need an index; Mobbin MCP fits PR-50 redesign only with strict reference-only guardrails ($120/yr).
 - [[research-claude-code-update-2026-05-14]] — `/goal` slash command + Claude Cowork + Codex video. Verdict: adopt `/goal` for overnight queue tonight (~30 min prep, fire-and-forget); `portfolio_health` MCP connector for Pi-CEO swarm (~3h); Friday 2-hour Hyperframes sandbox (port technique, not dependency).
+- [[research-anthropic-engineers-prompting-2026-07-05]] — Firsthand report from Code with Claude Tokyo (20+ Anthropic employees, day after Fable 5 GA): no canonical internal workflow ("four futures"), builder≠reviewer, no spec frameworks (map vs territory), verification environments as highest-leverage investment, multi-round /code-review loop over upfront specs, loopify-everything, junior-vs-senior = lived experience reading output, seed thinking. Verdict: validates our stack; adopt cleanupPeriodDays + multi-round /code-review; periodically A/B raw Fable 5 vs skill substrate.
 - [[research-agentic-platforms-2026-05-14]] — Higgsfield + Vercel Deepsec + Shopify managed agents. Verdict: skip Higgsfield (Remotion + Hermes + OpenRouter covers every pillar); deploy Deepsec weekly cron to 4 repos (free on Claude Max); pre-build CCW returns/CS managed agent for Toby's Mon 18 May return.
 - [[research-tangential-2026-05-14]] — SEO Goals + Schema (Ahrefs) + Seedance + Mythos + medicine + Google tracking + Font internals. Verdict: wire `/goal` verifier gate into `seo-page-fix`; strip "schema boosts AI citations" claims from portfolio playbooks; Google Omni / drug-discovery / font internals = watchlist only.
 - [[research-browser-harness-pm-synthesis-2026-05-14]] — Senior PM assessment of browser-use/browser-harness. Verdict: PILOT — install as a global Claude Code skill (shape C) + wire Margot's research pipeline as first workload (shape B); skip RA-2947 pilot until B proven. Top-3 fit: Margot research · RA-2947 floor-plan · ATO/MYOB/Xero partner portals. 6-12 month wedge, not 3-year platform bet (Magnus confirms Claude/Codex will absorb).

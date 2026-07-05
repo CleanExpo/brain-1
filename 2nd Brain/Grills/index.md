@@ -1,16 +1,13 @@
 ---
 type: index
 name: Grills
-description: OKF index — 1 concepts, 0 subfolders
+description: OKF index — 0 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-02
+updated: 2026-07-05
 ---
 
 <!-- okf:generated -->
 # Grills — index
 
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
-
-## Concepts
-- [[02-tmux-agent-T1]] — Grill transcript — TMUX agent T1 (observer)
 

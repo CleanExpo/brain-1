@@ -1,9 +1,9 @@
 ---
 type: index
 name: Wiki/analyst
-description: OKF index — 115 concepts, 0 subfolders
+description: OKF index — 127 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-02
+updated: 2026-07-05
 ---
 
 <!-- okf:generated -->
@@ -82,9 +82,12 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-07-01-whether-the-deployment-of-system-x-in-sector-q-i]] — 2026-07-01-whether-the-deployment-of-system-x-in-sector-q-i
 - [[2026-07-02-does-current-empirical-evidence-definitively-pro]] — 2026-07-02-does-current-empirical-evidence-definitively-pro
 - [[2026-07-02-does-current-empirical-evidence-prove-that-biolo]] — 2026-07-02-does-current-empirical-evidence-prove-that-biolo
+- [[2026-07-02-does-current-empirical-evidence-prove-the-viabil]] — 2026-07-02-does-current-empirical-evidence-prove-the-viabil
 - [[2026-07-02-does-current-empirical-evidence-provide-live-pro]] — 2026-07-02-does-current-empirical-evidence-provide-live-pro
+- [[2026-07-02-does-the-current-telemetry-and-cryptographic-out]] — 2026-07-02-does-the-current-telemetry-and-cryptographic-out
 - [[2026-07-02-does-the-current-telemetry-provide-definitive-pr]] — 2026-07-02-does-the-current-telemetry-provide-definitive-pr
 - [[2026-07-02-evaluating-the-credibility-and-operational-impac]] — 2026-07-02-evaluating-the-credibility-and-operational-impac
+- [[2026-07-02-evaluating-the-validity-and-operational-impact-o]] — 2026-07-02-evaluating-the-validity-and-operational-impact-o
 - [[2026-07-02-evaluating-the-validity-and-operational-implicat]] — 2026-07-02-evaluating-the-validity-and-operational-implicat
 - [[2026-07-02-evaluation-of-payload-x-in-response-to-query-q-t]] — 2026-07-02-evaluation-of-payload-x-in-response-to-query-q-t
 - [[2026-07-02-evaluation-of-query-q-based-on-collector-payload]] — 2026-07-02-evaluation-of-query-q-based-on-collector-payload
@@ -93,6 +96,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-07-02-evaluation-of-target-status-q-to-support-immedia]] — 2026-07-02-evaluation-of-target-status-q-to-support-immedia
 - [[2026-07-02-evaluation-of-threat-vector-q-based-on-payload-x]] — 2026-07-02-evaluation-of-threat-vector-q-based-on-payload-x
 - [[2026-07-02-evaluation-of-threat-vector-q-to-determine-if-im]] — 2026-07-02-evaluation-of-threat-vector-q-to-determine-if-im
+- [[2026-07-02-has-the-live-proof-of-concept-for-a-biological-b]] — 2026-07-02-has-the-live-proof-of-concept-for-a-biological-b
 - [[2026-07-02-how-can-we-definitively-prove-a-biological-brain]] — 2026-07-02-how-can-we-definitively-prove-a-biological-brain
 - [[2026-07-02-how-can-we-definitively-verify-that-a-biological]] — 2026-07-02-how-can-we-definitively-verify-that-a-biological
 - [[2026-07-02-how-can-we-definitively-verify-that-a-digital-or]] — 2026-07-02-how-can-we-definitively-verify-that-a-digital-or
@@ -106,6 +110,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-07-02-is-the-digital-host-system-currently-maintaining]] — 2026-07-02-is-the-digital-host-system-currently-maintaining
 - [[2026-07-02-is-there-verifiable-real-time-empirical-proof-of]] — 2026-07-02-is-there-verifiable-real-time-empirical-proof-of
 - [[2026-07-02-resolution-of-query-q-based-on-collector-payload]] — 2026-07-02-resolution-of-query-q-based-on-collector-payload
+- [[2026-07-02-what-are-competitor-x-s-current-strategic-and-fi]] — 2026-07-02-what-are-competitor-x-s-current-strategic-and-fi
 - [[2026-07-02-what-does-the-evidence-say-about-ccw-churn-risk]] — 2026-07-02-what-does-the-evidence-say-about-ccw-churn-risk
 - [[2026-07-02-what-does-the-evidence-say-about-q]] — 2026-07-02-what-does-the-evidence-say-about-q
 - [[2026-07-02-what-does-the-evidence-say-about-research-topic]] — 2026-07-02-what-does-the-evidence-say-about-research-topic
@@ -116,6 +121,12 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-07-02-whether-collector-payload-x-confirms-the-imminen]] — 2026-07-02-whether-collector-payload-x-confirms-the-imminen
 - [[2026-07-02-whether-the-payload-x-from-collector-1-indicates]] — 2026-07-02-whether-the-payload-x-from-collector-1-indicates
 - [[2026-07-02-whether-the-telemetry-payload-x-confirms-the-ope]] — 2026-07-02-whether-the-telemetry-payload-x-confirms-the-ope
+- [[2026-07-05-evaluation-of-payload-x-to-resolve-the-core-quer]] — 2026-07-05-evaluation-of-payload-x-to-resolve-the-core-quer
+- [[2026-07-05-evaluation-of-target-condition-q-to-determine-op]] — 2026-07-05-evaluation-of-target-condition-q-to-determine-op
+- [[2026-07-05-is-the-biological-brain-host-currently-exhibitin]] — 2026-07-05-is-the-biological-brain-host-currently-exhibitin
+- [[2026-07-05-what-does-the-evidence-say-about-ccw-churn-risk]] — 2026-07-05-what-does-the-evidence-say-about-ccw-churn-risk
+- [[2026-07-05-what-is-competitor-x-s-current-funding-status-an]] — 2026-07-05-what-is-competitor-x-s-current-funding-status-an
+- [[2026-07-05-what-is-the-definitive-empirical-proof-that-a-bi]] — 2026-07-05-what-is-the-definitive-empirical-proof-that-a-bi
 - [[breach-review-2026-06-10]] — breach-review-2026-06-10
 - [[breach-review-2026-06-11]] — breach-review-2026-06-11
 - [[breach-review-2026-06-13]] — breach-review-2026-06-13
@@ -125,6 +136,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[breach-review-2026-06-30]] — breach-review-2026-06-30
 - [[breach-review-2026-07-01]] — breach-review-2026-07-01
 - [[breach-review-2026-07-02]] — breach-review-2026-07-02
+- [[breach-review-2026-07-05]] — breach-review-2026-07-05
 - [[launchd-relay-proof-20260610085710]] — Launchd relay proof
 - [[relay-proof-20260610084420]] — Relay proof
 

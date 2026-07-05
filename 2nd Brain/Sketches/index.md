@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sketches
-description: OKF index — 3 concepts, 0 subfolders
+description: OKF index — 2 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-02
+updated: 2026-07-05
 ---
 
 <!-- okf:generated -->
@@ -13,6 +13,5 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 
 ## Concepts
 - [[01-per-product-persona-template]] — Sketch 01 — Per-product persona module template
-- [[02-tmux-agent-T1]] — Sketch 02 — TMUX agent T1 (observer-only)
 - [[04-nexus-obsidian-operating-brain-v2]] — Sketch 04 — Nexus Obsidian Operating Brain v2
 
