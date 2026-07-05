@@ -15,7 +15,7 @@ created: 2026-07-06
 
 **The call (adversary-corrected sequence).**
 1. Rotate the 4 leaked credentials — strictly first, agent-executable, minutes of work, unbounded downside if skipped.
-2. Activate the minted CCW retainer — Phill confirms deal state with Toby and sends the link; takes ARR ~$33K → ~$69K (~70% of the Q3 milestone) in one action.
+2. Activate the minted CCW retainer — Phill confirms deal state with Toby and sends the link. **CORRECTED 2026-07-06 (L6 gate):** the ARR effect is conditional — the SOW's `engagement.supersedes_note` says the retainer supersedes the existing $2,750/mo arrangement ("Phill must cancel the prior subscription… No double-billing"), while its `stripe_minted_2026_05_16.superseding_finding` says the live sub is a *different product* (CCW-CRM SaaS) that SOW v1.1 §14 keeps separate, and Phill must disambiguate. If they coexist: ARR ~$33K → ~$69K (~70% of Q3 milestone). If it supersedes: roughly ARR-neutral (+$3.3K/yr swap). Live-Stripe verification was attempted and denied by the permission classifier (production payment reads are gated) — figures rest on `ccw-sow-2026-05-16.json`, read first-hand this session.
 3. Land-and-expand CCW into Concierge OS behind RA-6815 — this converts the platform work into the sellable product ([[unite-crm]] $5M line).
 4. Redirect automation from self-referential to demand-generation (Synthex content engine at vetted-client intake + association wedge). Security/reliability work exempt from any freeze.
 5. RestoreAssist = cheap demand probe only (billing-ready ≠ market-ready; run a demand test before pointing the fleet at it).
