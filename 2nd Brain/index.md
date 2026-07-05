@@ -1,7 +1,7 @@
 ---
 type: index
 name: 2nd Brain
-description: OKF index — 2 concepts, 14 subfolders
+description: OKF index — 3 concepts, 14 subfolders
 okf_version: "0.1"
 updated: 2026-07-05
 ---
@@ -28,6 +28,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[sprint/index]]
 
 ## Concepts
+- [[2026-07-05]] — 2026-07-05
 - [[CLAUDE]] — 2nd Brain — Unite-Group Nexus shaping vault
 - [[log]] — log
 

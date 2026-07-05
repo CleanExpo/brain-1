@@ -642,3 +642,5 @@ Append-only. Format: `YYYY-MM-DD | operation | pages affected | summary`
 2026-07-05 | source-ingest | research-anthropic-engineers-prompting-2026-07-05.md, index.md | Ingested Ray Amjad "How Anthropic Engineers ACTUALLY Prompt Claude Code" (Code with Claude Tokyo report): four-futures, no spec frameworks, verification environments, code-review loops, seed thinking. Archived source Sources/ -> Sources/Completed/.
 
 2026-07-05 | source-ingest | creator-radar.md, Sources/Claude-Code-Club/delta-2026-07-05.md | Re-pulled Skool Claude Code Club classroom (604 units, 28 courses) and diffed vs 2026-07-01 harvest: no new courses, 2 new YouTube-watchlist lessons (Sonnet 5, Fable 5 use cases), 2 cosmetic STAGE-1 edits, 6 titles-only rank cards. Added Duncan Rogoff entry to creator-radar.
+
+2026-07-05 | research | research-fable-estate-audit-2026-07-05.md, index.md | 7-perspective estate audit (wf_35050e1a-800): per-repo model-drift map, official model facts, 4-wave upgrade program -> Pi-Dev-Ops/.spm/fable-estate-upgrade.md PR #514 (judge 97/100 honest ceiling).
