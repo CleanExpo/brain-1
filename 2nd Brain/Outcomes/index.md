@@ -1,7 +1,7 @@
 ---
 type: index
 name: Outcomes
-description: OKF index — 15 concepts, 5 subfolders
+description: OKF index — 18 concepts, 5 subfolders
 okf_version: "0.1"
 updated: 2026-07-05
 ---
@@ -31,6 +31,9 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-06-04-obsidian-second-brain-10x-research]] — Outcome — Obsidian 2nd Brain 10x Research + Shape
 - [[2026-06-04-project-gap-analysis]] — Project Gap Analysis — 2026-06-04
 - [[2026-06-04-restoreassist-video-pipeline-failure]] — Video Pipeline Failure → Mechanical Fix
+- [[2026-07-05-fable-upgrade-wave1]] — Outcome — Gap-closer 1 + Wave 1 executed (2026-07-05)
+- [[2026-07-05-fable-upgrade-wave2]] — Outcome — Wave-1 merges + Wave 2 executed and merged (2026-07-05)
+- [[2026-07-05-fable-upgrade-wave3-board]] — Outcome — Wave 3 Board ruling + SDK refusal verification (2026-07-05)
 - [[2026-07-05-skool-silent-genius-pilot]] — Outcome — Skool silent-genius pilot batch 1 (2026-07-05)
 - [[daily_ops_template]] — Daily ops — YYYY-MM-DD
 - [[weekly_scorecard]] — Weekly scorecard — Week YYYY-WW

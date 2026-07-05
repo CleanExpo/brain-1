@@ -133,8 +133,9 @@ changes". MARGOT surfaces are out of scope for the recalibration agent.
   with grounded progress claims, boundaries/turn-ending, delegation with fresh-context
   verifiers, memory doctrine, outcome-first communication, per-tier calibration.
 
-- **v2.0 — orchestrator layer** (2026-07-05, Pi-Dev-Ops PR #519) — the WRAPPER BODY above is
-  UNCHANGED (still v1.1, ≤120 lines, byte-verified). What changed is the `nexus` *skill* on top
+- **v2.0 — orchestrator layer** (2026-07-05, Pi-Dev-Ops PR #519 — **MERGED + LIVE** at main
+  `80213e0`; the `~/.claude/skills/nexus` symlink now serves it in every project) — the WRAPPER
+  BODY above is UNCHANGED (still v1.1, ≤120 lines, byte-verified). What changed is the `nexus` *skill* on top
   of it: `/nexus <goal>` is now a founder-facing **master orchestrator** (`disable-model-invocation:
   true` fences it from the fleet — the fleet still reads this wrapper body directly and is
   unaffected). Seven decline-by-default gates (appetite → frame → deep research → specialist
