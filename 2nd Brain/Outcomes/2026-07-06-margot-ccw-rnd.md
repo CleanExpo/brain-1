@@ -23,6 +23,8 @@ verbatim-only SDS (Moffatt v Air Canada; ACL s18), live-true scarcity only
 ready in scratchpad margot-ccw-linear-pack.json. Per-site PBX discovery and SDS
 PDF harvest are P0 tickets, not yet started.
 
+**Handoff.** Shaping pack committed to CleanExpo/CCW-CRM PR #239 (docs/margot-knowledge-bot/), reviewer Muzamal9900 (Rana), Toby named in body; local canonical checkout created at ~/CCW-CRM.
+
 **Next action.** Restore Linear auth (/mcp re-auth or fresh lin_api_ key in
 ~/Pi-CEO/Pi-Dev-Ops/.env.local), create/confirm CCW team, file epic + P0–P2
 tickets from the pack.

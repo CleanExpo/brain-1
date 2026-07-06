@@ -11,7 +11,7 @@ no_gos:
   - voice cloning of a real person
   - live Cin7 API calls mid-conversation
   - bot completing orders or capturing payment (permanent)
-linear_epic: TBD — CCW board unreachable (Linear auth dead); ticket pack ready
+linear_epic: TBD — CCW board unreachable (Linear auth dead); pack in CCW-CRM PR #239
 created: 2026-07-06
 ---
 
@@ -45,8 +45,9 @@ automation and marketing are the next bet, not this one.
 
 **Evidence.** Sketch: ../Sketches/07-margot-ccw.md (full R&D, cited). Grill:
 ../Grills/07-margot-ccw.md (8/8 decided). Ticket pack: 17 tickets, phased P0–P4,
-in session scratchpad `margot-ccw-linear-pack.json` — file to the CCW Linear board
-on auth restore; P0+P1+P2 subset = this pitch's epic.
+committed in CleanExpo/CCW-CRM PR #239 (docs/margot-knowledge-bot/) — file to the CCW
+Linear board on auth restore; P0+P1+P2 subset = this pitch's epic. Build home confirmed
+by Phill 2026-07-06: ~/CCW-CRM checkout + CleanExpo/CCW-CRM repo; Rana + Toby finalise.
 
 **Success signal (14 days post-ship).** ≥50% of pilot-branch calls contained by
 Margot without transfer; ≥5 draft orders/week reaching the finalisation queue;
