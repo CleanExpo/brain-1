@@ -15,6 +15,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[drafts/index]]
 
 ## Concepts
+- [[REPORT-2026-07-06]] — Wiki Growth Report — 2026-07-06 (full-vault scan; surfaced Wiki/analyst/ automation incident — 128 files, launchd-sourced, still active) — **STATUS: OPEN, awaiting founder approvals**
 - [[APPLY-2026-07-04-c]] — wiki-growth apply — 2026-07-04 (run c) — **STATUS: CLOSED 2026-07-04**
 - [[REPORT-2026-07-04-b]] — Wiki Growth Report B — 2026-07-04 (second run: dropped root specs)
 - [[REPORT-2026-07-04-c]] — wiki-growth scan — REPORT-2026-07-04-c

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2026-07-05.md",
+                "file": "Sources/A Field Guide to Fable Finding Your Unknowns.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-07-05"
+              "title": "A Field Guide to Fable Finding Your Unknowns"
             }
           }
         ]
@@ -183,6 +183,7 @@
   "active": "848b6ed6f0af2f06",
   "lastOpenFiles": [
     "2026-07-05.md",
+    "Sources/A Field Guide to Fable Finding Your Unknowns.md",
     "Outcomes/2026-07-05-skool-silent-genius-pilot.md",
     "Sources/$100M AI Companies Are Officially Cooked (Fable 5).md",
     "Sources/Claude-Code-Club/delta-2026-07-05.md",
@@ -214,7 +215,6 @@
     "Specs/SPECIALIST_AGENT_ORG_CHART.md",
     "Specs/SEGMENTED_PROBLEM_BREAKDOWN.md",
     "Specs/SANDBOX_AND_VERIFICATION_SPEC.md",
-    "Specs/PURPOSE_AND_FRICTION_MAP.md",
     "Specs",
     "_system/wiki-growth/drafts/personas-restoreassist",
     "_system/wiki-growth/drafts/obsidian-memory-rules",
