@@ -32,8 +32,8 @@ The bridge between planes is a **single secure inbox**: Phill drops each new sec
 2. **Kill-switch** — `~/.claude/HARD_STOP` file halts all agent action mid-stream.
 3. **Audit trail** — every gated action appended to `.pi-ops-audit.jsonl`; Phill reads it anytime to see exactly what ran.
 
-## The enforcement gap to close (one build task)
-Today `pretooluse_gate.py` fires narrowly and `policy.py` only gates pre-stamped actions — a `bypassPermissions` loop can still run L3 unguarded ([[pi-dev-ops-autonomy-gate-layer]]). **Fix:** extend the `PreToolUse` hook to classify EVERY tool call to a tier and gate L3 (regex set: secret var-names, `db push`, `vercel deploy`, `gh pr merge`, `rm -rf`, prod hosts) to the Telegram prompt. That single hook change makes the ladder real instead of advisory. Agent can build + PR this (L2); Phill merges (L3).
+## The enforcement gap — CLOSED 2026-07-06
+Built + merged (Pi-Dev-Ops PR #523) + deployed live: `~/.claude/hooks/phone/tier_classifier.py` classifies EVERY tool call L0–L3; `pretooluse_gate.py` auto-allows L0–L2 and routes only L3 to the Telegram approval flow. Hardened against 38 Opus-adversary-confirmed bypasses (newline evasion, `find -delete`, `rsync --delete`, env-exfil, non-Vercel deploy, DB drops, `gh` side-effects); 9/9 tests + full Pi-Dev-Ops CI incl. secrets scan green. Fail-safe (classifier error → L3). Activation switch = the `settings.json` PreToolUse matcher (`Bash|Write|Edit|MultiEdit|NotebookEdit`); behavior-preserving until broadened. Nightly `claude_hooks_sync.sh` keeps the mirror consistent. Superseded the old hardcoded matcher regex.
 
 ## Immediate application — rotate the 4 still-leaked credentials
 Still-leaked (fresh scan 2026-07-06, [[ra-2989-secret-rotation-state]]): **Google/Gemini `AIzaSy` (do FIRST — value re-exposed in a session transcript 2026-07-06), Linear, Perplexity, PI_CEO_PASSWORD.**
