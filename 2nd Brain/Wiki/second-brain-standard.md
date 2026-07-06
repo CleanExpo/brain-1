@@ -94,6 +94,11 @@ THE MISSING INDEX LINE, not to silently fall through to tier 3 forever.
 Weekly drift cadence: `margot-align` Step 0 now runs `brain.js check` + `brain.js skills`
 as hard gates before every corpus sync.
 
+Execution skill: **`second-brain-adopt`** (`~/.claude/skills/second-brain-adopt/`) — the
+nexus G4 routing menu dispatches it for any knowledge-base adoption; it preflights the
+hands-off/autogit gates, applies the kit, and ships via the PR lane. Mechanics SSOT stays
+in [[../_system/ADOPTION|the kit]]; the skill owns safety + shipping + write-back.
+
 ## Verified state (2026-07-06)
 
 - Main vault + memory + skills indexes: `brain.js check` clean (116 drift issues found
