@@ -1,7 +1,7 @@
 ---
 type: index
 name: Specs/pantheon-forge
-description: OKF index — 7 concepts, 0 subfolders
+description: OKF index — 8 concepts, 0 subfolders
 okf_version: "0.1"
 updated: 2026-07-06
 ---
@@ -12,6 +12,7 @@ updated: 2026-07-06
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 
 ## Concepts
+- [[BLESSED]] — Blessed skills — production-signed register
 - [[BUDGETS]] — BUDGETS.md — token & cost discipline (§B)
 - [[ESTATE-NOTES]] — Estate-reality recon (local, verified 2026-07-06)
 - [[EVIDENCE]] — EVIDENCE.md — acceptance criteria → fresh, run-stamped proof
