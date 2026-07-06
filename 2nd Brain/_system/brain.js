@@ -218,6 +218,40 @@ function check(roots) {
   process.exit(drift ? 1 : 0);
 }
 
+// 2-place rule lint for the skills catalogue: dirs ↔ README.md, router → dirs.
+function checkSkills() {
+  let drift = 0;
+  const readme = safeRead(path.join(SKILLS_DIR, 'README.md')) || '';
+  // Redirect docs under "## Deprecated aliases" are allowed to name quarantined skills.
+  const router = (safeRead(SKILLS_INDEX) || '').replace(/## Deprecated aliases[\s\S]*?(?=\n## |$)/, '');
+  const BUCKETS = ['library', 'deprecated', 'in-progress', 'personal'];
+  const dirs = fs.readdirSync(SKILLS_DIR)
+    .filter(n => !n.startsWith('.') && !BUCKETS.includes(n))
+    .filter(n => { try { return fs.statSync(path.join(SKILLS_DIR, n)).isDirectory(); } catch { return false; } });
+  const withSkill = dirs.filter(d => fs.existsSync(path.join(SKILLS_DIR, d, 'SKILL.md')));
+  for (const d of dirs.filter(d => !withSkill.includes(d)))
+    { console.log(`NO SKILL.md    ${d}/ (directory without a skill body)`); drift++; }
+  // Quarantine rule (skills/CLAUDE.md): bucketed skills must NOT appear in the catalogs.
+  for (const b of BUCKETS.slice(1)) {
+    let qs; try { qs = fs.readdirSync(path.join(SKILLS_DIR, b)); } catch { continue; }
+    for (const q of qs) {
+      if (readme.includes(`(${q}/SKILL.md)`)) { console.log(`QUARANTINE     ${b}/${q} still listed in README.md`); drift++; }
+      if (new RegExp('`' + q + '`').test(router) && !fs.existsSync(path.join(SKILLS_DIR, q, 'SKILL.md')))
+        { console.log(`QUARANTINE     ${b}/${q} still routed in index.md`); drift++; }
+    }
+  }
+  for (const d of withSkill)
+    if (!readme.includes(`(${d}/SKILL.md)`)) { console.log(`NOT IN README  ${d}`); drift++; }
+  for (const m of readme.matchAll(/\(([^)\s]+)\/SKILL\.md\)/g))
+    if (!fs.existsSync(path.join(SKILLS_DIR, m[1], 'SKILL.md')))
+      { console.log(`DEAD README    ${m[1]} listed but no ${m[1]}/SKILL.md`); drift++; }
+  for (const row of router.matchAll(/\|[^|\n]*\|\s*`([a-z0-9-]+)`\s*\|/g))
+    if (!fs.existsSync(path.join(SKILLS_DIR, row[1], 'SKILL.md')))
+      { console.log(`DEAD ROUTER    \`${row[1]}\` routed but no ${row[1]}/SKILL.md`); drift++; }
+  console.log(drift ? `\n${drift} catalogue drift issue(s).` : `Skills catalogue clean: ${withSkill.length} skills, README + router resolve.`);
+  process.exit(drift ? 1 : 0);
+}
+
 function bench() {
   const benchFile = path.join(__dirname, 'brain-bench.json');
   const cases = JSON.parse(fs.readFileSync(benchFile, 'utf8'));
@@ -238,5 +272,6 @@ const { roots, rest, json } = parseArgs(process.argv.slice(2));
 const cmd = rest[0];
 if (cmd === 'find' && rest[1]) find(rest.slice(1).join(' '), roots, json);
 else if (cmd === 'check') check(roots);
+else if (cmd === 'skills') checkSkills();
 else if (cmd === 'bench') bench();
-else { console.log('usage: brain.js find "<question>" [--root <dir>] [--json] | check | bench'); process.exit(1); }
+else { console.log('usage: brain.js find "<question>" [--root <dir>] [--json] | check | skills | bench'); process.exit(1); }

@@ -77,6 +77,19 @@ THE MISSING INDEX LINE, not to silently fall through to tier 3 forever.
   to tier 2 (Margot corpus). That's why both tiers exist; don't try to make either do
   the other's job.
 
+## Rollout map (2026-07-06)
+
+| Surface | State | Note |
+|---|---|---|
+| Main vault + memory + skills indexes | ✅ live | `check` clean, `bench` 5/5 |
+| Skills catalogue (2-place rule + quarantine) | ✅ live | `brain.js skills` — lints dirs ↔ README ↔ router, follows symlinks |
+| Connections registry (ARMS applications layer) | ✅ trued up | Exa + Vercel connectors catalogued; aip-readonly/claude-in-chrome DEAD rows corrected; Linear two-lane note |
+| Unite-Group docs (3 trees, 102 indexes) | PR [#670](https://github.com/CleanExpo/Unite-Group/pull/670) | direct main push gated → PR lane |
+| RestoreAssist docs (28 indexes) | PR [#1831](https://github.com/CleanExpo/RestoreAssist/pull/1831) | includes 2 orphaned session-handoffs, secret-scanned |
+| CCW-CRM | deferred | Margot's team owns in-flight work on `feat/margot-p0` (hands-off) — apply post-handback |
+| Pi-Dev-Ops | deliberately skipped | big md trees are machine-generated harness logs; indexing them = permanent autogit churn, no retrieval value. Skills already catalogued via agentskills manifests |
+| Synthex | no writes | carries others' uncommitted WIP (standing directive) |
+
 ## Verified state (2026-07-06)
 
 - Main vault + memory + skills indexes: `brain.js check` clean (116 drift issues found
