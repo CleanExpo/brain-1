@@ -42,7 +42,14 @@ done
 - Partner/shared repos (CCW, CARSI, Synthex) are **deliberately excluded** — changing
   their merge rules needs Toby/Duncan/Rana looped in first.
 
-## Step 2 — A non-admin identity for the bot (the piece only you can create)
+## Step 2 — ✅ DONE 2026-07-06
+Fine-grained PAT created + stored in 1Password (Employee vault, item `37a5qf4a…`).
+Verified via API: authenticates as CleanExpo, contents+PR write on the 2 repos,
+**admin DENIED** (cannot touch branch protection), cannot merge (blocked by Step-1
+review gate). Runner resolves it headlessly via `op read "$NIGHTSHIFT_GH_TOKEN_OP"`
+(`~/.hermes/.env` line 118 holds the `op://` reference, not the secret).
+
+## Step 2 (record) — A non-admin identity for the bot (the piece only you can create)
 
 The nightly must run as an identity that can push branches + open PRs but **cannot
 merge**. On github.com this can't be a CLI action — pick one:
