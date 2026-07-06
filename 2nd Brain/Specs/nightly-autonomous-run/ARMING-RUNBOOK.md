@@ -12,7 +12,11 @@ blocked me from arming this autonomously — correctly, because it's high-severi
 irreversible-in-effect. These are the exact actions; each needs your explicit go or your
 own hands. Nothing here should be inferred from a one-word instruction.
 
-## Step 1 — Branch protection on `main` (server-side guard that makes the deny-rules real)
+## Step 1 — ✅ DONE 2026-07-06 (founder-authorized "run step 1")
+Applied to RestoreAssist + Unite-Group `main`: PR-review=1, admins-bypass=true (Phill
+still merges solo), force-push blocked, deletion blocked. Verified via read-back.
+
+## Step 1 (record) — Branch protection on `main` (server-side guard that makes the deny-rules real)
 
 Run these (you have admin; they're reversible via the GitHub UI → Settings → Branches):
 
