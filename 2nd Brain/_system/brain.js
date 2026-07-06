@@ -252,14 +252,14 @@ function checkSkills() {
   process.exit(drift ? 1 : 0);
 }
 
-function bench() {
-  const benchFile = path.join(__dirname, 'brain-bench.json');
+function bench(roots) {
+  const benchFile = roots.length ? path.join(roots[0], 'brain-bench.json') : path.join(__dirname, 'brain-bench.json');
   const cases = JSON.parse(fs.readFileSync(benchFile, 'utf8'));
   let pass = 0;
   for (const c of cases) {
     let r, ok = false;
     const realLog = console.log; console.log = () => {};
-    try { r = find(c.question, [], true, true); ok = r.file.toLowerCase().includes(c.expect_file_contains.toLowerCase()); } catch { }
+    try { r = find(c.question, roots, true, true); ok = r.file.toLowerCase().includes(c.expect_file_contains.toLowerCase()); } catch { }
     console.log = realLog;
     console.log(`\n${ok ? 'PASS' : 'FAIL'}  "${c.question}" → ${r ? r.file : 'no match'} (${r ? r.ms : '-'}ms, ${r ? r.bytes_read : '-'} bytes)`);
     if (ok) pass++;
@@ -273,5 +273,5 @@ const cmd = rest[0];
 if (cmd === 'find' && rest[1]) find(rest.slice(1).join(' '), roots, json);
 else if (cmd === 'check') check(roots);
 else if (cmd === 'skills') checkSkills();
-else if (cmd === 'bench') bench();
+else if (cmd === 'bench') bench(roots);
 else { console.log('usage: brain.js find "<question>" [--root <dir>] [--json] | check | skills | bench'); process.exit(1); }
