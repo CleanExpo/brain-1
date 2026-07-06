@@ -3,7 +3,7 @@ type: index
 name: Wiki/authority-intelligence/carsi
 description: OKF index — 8 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-05
+updated: 2026-07-06
 ---
 
 <!-- okf:generated -->

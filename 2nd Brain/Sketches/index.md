@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sketches
-description: OKF index — 2 concepts, 0 subfolders
+description: OKF index — 4 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-05
+updated: 2026-07-06
 ---
 
 <!-- okf:generated -->
@@ -14,4 +14,6 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 ## Concepts
 - [[01-per-product-persona-template]] — Sketch 01 — Per-product persona module template
 - [[04-nexus-obsidian-operating-brain-v2]] — Sketch 04 — Nexus Obsidian Operating Brain v2
+- [[05-master-plan-v4-delta]] — Sketch — Master Plan v4 delta (absorbing the industry-takeover directive)
+- [[06-floorcare-field-tool]] — Sketch — Floor-Care field tool (Carpet Cleaning vertical)
 

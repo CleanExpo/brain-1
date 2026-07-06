@@ -1,9 +1,9 @@
 ---
 type: index
 name: Decisions
-description: OKF index — 3 concepts, 0 subfolders
+description: OKF index — 4 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-05
+updated: 2026-07-06
 ---
 
 <!-- okf:generated -->
@@ -15,4 +15,5 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[adr-006-retrieval-first-protocol]] — ADR-006: Retrieval-First Protocol for All Product Work
 - [[approvals_queue]] — Approvals queue — Phill ONLY
 - [[risk_register]] — Risk register — Unite-Group Nexus
+- [[sensitive-op-authority-protocol]] — Sensitive-Op Authority Protocol — Phill authorises, agent executes, gated + logged
 

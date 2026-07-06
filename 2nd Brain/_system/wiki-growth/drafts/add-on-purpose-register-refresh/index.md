@@ -3,7 +3,7 @@ type: index
 name: _system/wiki-growth/drafts/add-on-purpose-register-refresh
 description: OKF index — 1 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-05
+updated: 2026-07-06
 ---
 
 <!-- okf:generated -->

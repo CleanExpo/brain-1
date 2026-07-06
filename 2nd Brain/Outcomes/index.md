@@ -1,9 +1,9 @@
 ---
 type: index
 name: Outcomes
-description: OKF index — 18 concepts, 5 subfolders
+description: OKF index — 22 concepts, 5 subfolders
 okf_version: "0.1"
-updated: 2026-07-05
+updated: 2026-07-06
 ---
 
 <!-- okf:generated -->
@@ -35,6 +35,10 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-07-05-fable-upgrade-wave2]] — Outcome — Wave-1 merges + Wave 2 executed and merged (2026-07-05)
 - [[2026-07-05-fable-upgrade-wave3-board]] — Outcome — Wave 3 Board ruling + SDK refusal verification (2026-07-05)
 - [[2026-07-05-skool-silent-genius-pilot]] — Outcome — Skool silent-genius pilot batch 1 (2026-07-05)
+- [[2026-07-06-floorcare-field-tool-feasibility]] — Outcome — Floor-Care in RestoreAssist: feasibility answer (2026-07-06)
+- [[2026-07-06-industry-takeover-research]] — Outcome — industry-takeover thesis research (2026-07-06)
+- [[2026-07-06-nexus-2b-empire-assessment]] — Outcome — /nexus $2b-empire assessment (2026-07-06)
+- [[2026-07-06-safe-cleanup-execution]] — Outcome — safe-tier cleanup execution (2026-07-06)
 - [[daily_ops_template]] — Daily ops — YYYY-MM-DD
 - [[weekly_scorecard]] — Weekly scorecard — Week YYYY-WW
 

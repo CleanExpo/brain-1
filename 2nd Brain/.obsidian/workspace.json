@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sources/A Field Guide to Fable Finding Your Unknowns.md",
+                "file": "Sources/I Asked Claude Fable 5 to Improve llama.cpp.. and It Did.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "A Field Guide to Fable Finding Your Unknowns"
+              "title": "I Asked Claude Fable 5 to Improve llama.cpp.. and It Did"
             }
           }
         ]
@@ -182,6 +182,7 @@
   },
   "active": "848b6ed6f0af2f06",
   "lastOpenFiles": [
+    "Sources/I Asked Claude Fable 5 to Improve llama.cpp.. and It Did.md",
     "2026-07-05.md",
     "Sources/A Field Guide to Fable Finding Your Unknowns.md",
     "Outcomes/2026-07-05-skool-silent-genius-pilot.md",
@@ -214,7 +215,6 @@
     "Specs/TASK_QUEUE_SCHEMA.md",
     "Specs/SPECIALIST_AGENT_ORG_CHART.md",
     "Specs/SEGMENTED_PROBLEM_BREAKDOWN.md",
-    "Specs/SANDBOX_AND_VERIFICATION_SPEC.md",
     "Specs",
     "_system/wiki-growth/drafts/personas-restoreassist",
     "_system/wiki-growth/drafts/obsidian-memory-rules",
