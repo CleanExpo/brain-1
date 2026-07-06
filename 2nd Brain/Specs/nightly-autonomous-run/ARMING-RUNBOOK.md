@@ -1,0 +1,63 @@
+---
+type: spec
+component: nightly-autonomous-run
+status: awaiting-explicit-authorization
+created: 2026-07-06
+---
+
+# Arming Runbook — the exact steps to unlock the safe recurring nightly
+
+Two safety systems (the Opus adversary review AND the estate permission classifier)
+blocked me from arming this autonomously — correctly, because it's high-severity and
+irreversible-in-effect. These are the exact actions; each needs your explicit go or your
+own hands. Nothing here should be inferred from a one-word instruction.
+
+## Step 1 — Branch protection on `main` (server-side guard that makes the deny-rules real)
+
+Run these (you have admin; they're reversible via the GitHub UI → Settings → Branches):
+
+```bash
+for r in CleanExpo/RestoreAssist CleanExpo/Unite-Group; do
+  gh api -X PUT repos/$r/branches/main/protection \
+    -H "Accept: application/vnd.github+json" \
+    -f "required_status_checks=null" \
+    -F "enforce_admins=false" \
+    -f "required_pull_request_reviews[required_approving_review_count]=1" \
+    -F "required_pull_request_reviews[dismiss_stale_reviews]=true" \
+    -f "restrictions=null" \
+    -F "allow_force_pushes=false" -F "allow_deletions=false"
+done
+```
+
+- `enforce_admins=false` means **you still merge your own PRs solo** — admins bypass the
+  review requirement. It only blocks a **non-admin** identity from merging.
+- Blocks force-push + deletion of `main` (the two catastrophic bot actions).
+- **Watch:** if a non-admin auto-merger currently merges your PRs, this will block it.
+  That's the intended effect (unattended merges are what we're preventing), but confirm
+  it doesn't break a flow you rely on.
+- Partner/shared repos (CCW, CARSI, Synthex) are **deliberately excluded** — changing
+  their merge rules needs Toby/Duncan/Rana looped in first.
+
+## Step 2 — A non-admin identity for the bot (the piece only you can create)
+
+The nightly must run as an identity that can push branches + open PRs but **cannot
+merge**. On github.com this can't be a CLI action — pick one:
+- **Fine-grained PAT** (github.com → Settings → Developer settings → Fine-grained tokens):
+  scope to the 5 repos, permissions **Contents: Read/Write** + **Pull requests: Read/Write**,
+  **nothing else** (no Administration). Store it in `~/.hermes/.env` as `NIGHTSHIFT_GH_TOKEN`.
+- **or a machine-user** collaborator with **Write** (not Admin) on the repos.
+
+With Step 1's review requirement + this non-admin identity, the bot is *structurally*
+unable to merge — the real unlock the adversary demanded.
+
+## Step 3 — I wire and arm the runner (after 1 + 2 exist)
+
+Once the token is in `~/.hermes/.env`, I build the runner to use it (not your admin
+creds), scope code-push to the branch-protected repos only, keep the read-only
+intelligence run on the rest, and arm the schedule. The tool-boundary shims
+(`safety-shims/`) ride along as defence-in-depth.
+
+## Until then
+The **read-only intelligence run is already safe and delivering** (see
+`../../Outcomes/2026-07-06-intelligence-backlog.md`). Only the code-push half is gated on
+Steps 1–2.
