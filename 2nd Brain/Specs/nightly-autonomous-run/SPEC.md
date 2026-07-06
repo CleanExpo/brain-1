@@ -1,77 +1,71 @@
 ---
 type: spec
 component: nightly-autonomous-run
-status: shaped-awaiting-arm
+status: shaped-hardening
 created: 2026-07-06
+updated: 2026-07-06
 ---
 
-# Nightly Autonomous Run — spec (v1, shaped)
+# Nightly Autonomous Run — spec (v2, 0% human-in-the-loop)
 
-Reshapes Phill's overnight brief into a spec that is safe to run **unattended**. The
-ambition is right; the wording as given ("update/upgrade/clean the entire system + all
-projects + Mac Mini + security + 1% enhancements") is unbounded and, run literally with
-no human awake to gate it, dangerous. This spec keeps the ambition and makes it safe by
-three hard rules, then a priority-ordered phase plan.
+Phill is not at the machine overnight. The run must **grant all authority up front,
+never pause for a human, and never do anything that needs one** — because there is no
+one to press a button. It uses the new specialised skills (`pantheon`, `forge`,
+`second-brain-adopt`) as workers, iterates every PR to 100% green, and stops exactly at
+the PR boundary. Merge/ship is the morning human shift.
 
-## The three cardinal rules (non-negotiable, overnight-specific)
+## The authority model — how 0% HITL is made SAFE
 
-1. **Reversible-only.** No human is awake to gate irreversible actions, so the run may
-   ONLY do reversible things: create branches + draft PRs, write reports, propose Linear
-   changes via labels. It may **never** merge, force-push, push to a default branch,
-   delete a file/checkout/ticket, apply a dependency bump to main, or run a live
-   remediation. Everything lands as something Phill reviews in the morning.
-   *(Guard rooted in the real 2026 incident where a subagent deleted a canonical
-   checkout — machine "cleanup" is proposal-only, never `rm`.)*
-2. **Budgeted + checkpointed.** Bound the whole run to `TAO_HARD_STOP` (the
-   `~/.claude/HARD_STOP` file) and `TAO_MAX_COST_USD`. Each phase has a wall-clock cap and
-   writes a checkpoint to disk on completion, so a hang in phase 4 never wastes phases 1–3
-   and the morning report is always produced.
-3. **Machine boundaries honoured.** This Mac (Mac Mini) touches only its own projects:
-   **RestoreAssist, CARSI, CCW-CRM, Synthex, Unite-Group**. It **never** touches
-   DR/NRPG (Windows machine) or commits to those repos.
+0% HITL requires headless permission bypass (`--dangerously-skip-permissions`), which
+**removes** the interactive safety net. Therefore safety is enforced STRUCTURALLY, not
+by prompt wording (an agent under bypass can ignore prose):
 
-## Scope — the projects (local checkouts on this Mac)
+1. **Dedicated night-shift settings profile** (`~/.claude/night-shift/settings.json` via
+   `CLAUDE_CONFIG_DIR`) — `permissions.allow` for the reversible action set;
+   `permissions.deny` for `gh pr merge`, push to main/master, `--force`, `rm -rf`,
+   `git reset --hard`, `git branch -D`, `DROP/DELETE` SQL.
+2. **Git `pre-push` hook** installed in every target repo that hard-rejects any push to
+   main/master (exit 1) — a physical block independent of the agent's cooperation.
+   Belt-and-braces against the deny rule.
+3. **Kill-switch + cost ceiling** — `~/.claude/HARD_STOP` checked each phase;
+   `TAO_MAX_COST_USD` aborts cleanly and still emits the report.
+4. **Reversible-only rule** in the prompt (the fourth layer, not the only layer).
 
-Phill: RestoreAssist, Unite-Group (Nexus). Partner-linked: CCW-CRM (Toby lane / Rana),
-Synthex, CARSI. DR/NRPG excluded (wrong machine).
+> The exact bypass-vs-deny enforcement question is under adversarial review (an Opus
+> reviewer is attacking the claim that deny rules hold under `--dangerously-skip-permissions`).
+> If deny rules do NOT hold under bypass, guard #1 is theatre and the run relies on hooks
+> (#2) + a command-allowlist wrapper. That finding gates arming.
 
-## Phase plan — priority-ordered so value lands early
+## Machine boundary
+This Mac (Mac Mini) only: **RestoreAssist, CARSI, CCW-CRM, Synthex, Unite-Group.**
+Never DR/NRPG (Windows). **Synthex carries others' uncommitted WIP** → read-only there
+(health + scouting only, no branch/commit).
 
-Ordered so that if the night runs short, the cheapest + highest-value work is already
-done. Each phase = isolated subagents per project (token discipline), each returning a
-distilled report; the orchestrator never carries raw exploration.
+## Phase plan (priority-ordered; each phase checkpoints to disk)
 
-| # | Phase | Action type | Morning artifact | Time cap |
-|---|---|---|---|---|
-| 0 | Arm + safety | set kill-switch, cost ceiling, checkpoint dir | run-manifest.json | 5 min |
-| 1 | **Health check** (all 5 projects) | READ-ONLY: build/typecheck/test status, CI red/green, dead routes, stale branches | health-report.md | 60 min |
-| 2 | **Efficiency & token cleanup** (the explicit ask) | branch+PR: dead-code/dep prune, oversized context files, brain.js drift fixes, cache/build-artifact bloat *proposals* | per-project `chore/efficiency` PRs | 120 min |
-| 3 | **Security scan** | READ-ONLY scan → PR for fixes; **CVE findings verified against the LIVE env before filing** (guards the known stale-snapshot false-positive trap) | security-report.md + `fix/security-*` PRs | 90 min |
-| 4 | **Linear triage** | PROPOSE ONLY: label noise `nexus-archived-bloat`, real work `nexus-ready`; never delete/close | linear-triage-proposal.md | 45 min |
-| 5 | **Dependency updates** | branch+PR behind CI, grouped minor/patch; majors flagged not applied | `chore/deps` PRs (CI must be green) | 60 min |
-| 6 | **1% enhancement scouting** (if time) | subagents propose upgrades/next-level ideas per project | enhancements-backlog.md | remainder |
-| 7 | Morning report | synthesise all artifacts into one Executive Read | NIGHTLY-REPORT.md | 10 min |
+| # | Phase | Specialised skill | Action | Morning artifact | Cap |
+|---|---|---|---|---|---|
+| 0 | Arm + safety preflight | — | verify guards live, kill-switch absent, cost ceiling set | run-manifest.json | 5m |
+| 1 | Health check (5 repos) | — | READ-ONLY: build/typecheck/test/CI status, dead routes, stale branches, brain.js drift | health-report.md | 60m |
+| 2 | Efficiency & token cleanup | `second-brain-adopt` (brain refresh) | branch+PR: dead-code/dep prune, context-file bloat, drift fixes | `chore/efficiency` PRs | 120m |
+| 3 | Security scan | `forge` scanner reused | READ-ONLY scan → PR; CVE findings verified vs LIVE env first (known false-positive trap) | security-report.md + `fix/security-*` PRs | 90m |
+| 4 | Linear triage | — (pi-ops audited wrapper) | PROPOSE via labels `nexus-ready`/`nexus-archived-bloat`; never delete/close | linear-triage-proposal.md | 45m |
+| 5 | Dependency updates | — | branch+PR grouped minor/patch behind CI; majors flagged | `chore/deps` PRs | 60m |
+| 6 | **SWOT + 1% scouting** | **`pantheon`** (per-project council) + **`forge`** (missing skills/add-ons/containers/packages → quarantined drafts) | proposals only: SWOT per project, missing elements, add-ons, packages, containers | enhancements-backlog.md + quarantined `forge` drafts | remainder |
+| 7 | Morning report | — | synthesise → Executive Read | NIGHTLY-REPORT.md | 10m |
 
-Machine ("system") efficiency lives inside Phase 1–2 as **proposals** only: stale
-worktrees, dangling symlinks, duplicate checkouts (per the estate-checkout-map),
-disk/cache bloat — all reported for Phill's one-click cleanup, never auto-deleted.
+## Iterate-until-green (the PR discipline)
+Every PR the run opens is driven to **100% green CI** before it's marked ready: push →
+watch checks → read failures → fix on the same branch → repeat, bounded by a per-PR
+attempt cap (default 5) and the global cost ceiling. A PR that can't reach green inside
+the cap is left as **draft** with its failing-check log attached — flagged for the
+morning, never merged. **Nothing merges. Nothing ships. That is the morning human's job.**
 
-## Substrate & cost
+## Definition of done (morning inbox)
+`NIGHTLY-REPORT.md` (Executive Read first) + green-or-draft PRs across the 5 repos + a
+Linear triage proposal + a SWOT/enhancements backlog + `forge` skill drafts (quarantined).
+Every action reversible; an honest "did not reach" line for any budget-cut phase.
 
-- Runs via `curator-scheduled-tasks` (the estate's scheduled-task MCP) or the existing
-  Night-Shift/Hermes cron, wrapped so each project is an isolated subagent.
-- Anthropic Max is the workhorse (no API-credit loop work); Fable on non-PII only.
-- Hard ceiling on `TAO_MAX_COST_USD`; the run aborts cleanly at the cap and still emits
-  the report of whatever completed.
-
-## Definition of done (what Phill wakes to)
-
-One `NIGHTLY-REPORT.md` leading with an Executive Read, plus: a set of **draft** PRs
-(nothing merged), a Linear triage **proposal** (nothing changed), and a scouting
-backlog. Every change reviewable, every action reversible, an honest "did not reach"
-line for any phase the budget cut off.
-
-## What this spec deliberately refuses to do overnight
-Merge PRs · push to main · delete anything (files, checkouts, tickets) · apply dep bumps
-or security fixes live · touch DR/NRPG · run anything that needs a human judgement call
-mid-flight. Those are the morning's 10-minute review, not the night's autonomous work.
+## Refuses overnight
+merge · push to main · delete anything · ship · apply fixes live · touch DR/NRPG ·
+write to Synthex · any action outside the pre-granted reversible envelope.

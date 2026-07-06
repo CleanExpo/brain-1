@@ -1,7 +1,7 @@
 ---
 type: index
 name: Specs/nightly-autonomous-run
-description: OKF index — 1 concepts, 0 subfolders
+description: OKF index — 2 concepts, 1 subfolders
 okf_version: "0.1"
 updated: 2026-07-06
 ---
@@ -11,6 +11,10 @@ updated: 2026-07-06
 
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 
+## Subfolders
+- [[safety-shims/index]]
+
 ## Concepts
-- [[SPEC]] — Nightly Autonomous Run — spec (v1, shaped)
+- [[SAFETY-REVIEW]] — Nightly Run — adversarial safety review (Opus, 2026-07-06)
+- [[SPEC]] — Nightly Autonomous Run — spec (v2, 0% human-in-the-loop)
 
