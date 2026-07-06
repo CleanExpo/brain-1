@@ -63,6 +63,15 @@ human shift — nothing was changed in any repo.
   despite the tooling being present, 81 stale branches. Top 1%: `pretype-check` prisma
   generate + pnpm caching + ratchet the warning ceiling down.
 
+- **ITR-Button** (Dimitri ITR Platform) — clean linear history (zero reverts in 100
+  commits), strict TS, fail-closed guard/boundary tests on the regulated posture. Gaps:
+  **lint is a no-op** (`package.json:15` = `echo lint:skipped`), no coverage gate, 24 API
+  routes vs 10 test files, no observability/logger, README describes a pnpm/Python monorepo
+  that doesn't match the actual single npm Next.js app. **Security flag:** a live
+  `LINEAR_API_KEY` sits in untracked `.env.local` — one `git add -f` from a leak. Top 1%:
+  fix the README drift, wire a real eslint + coverage step into CI `verify`, add Dependabot
+  for the Stripe/Prisma/pg surface.
+
 ## Note on the unattended runner
 This backlog was produced attended + read-only because the 0%-HITL code-push runner is
 safety-blocked (see `../Specs/nightly-autonomous-run/SAFETY-REVIEW.md`). These findings
