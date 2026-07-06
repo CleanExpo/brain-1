@@ -42,7 +42,17 @@ done
 - Partner/shared repos (CCW, CARSI, Synthex) are **deliberately excluded** — changing
   their merge rules needs Toby/Duncan/Rana looped in first.
 
-## Step 2 — ⚠️ TOKEN IS READ-ONLY, needs a 1-minute permission fix
+## Step 2 — ✅ TOKEN WRITES (2026-07-06 late) but ⚠️ HAS ADMIN — fix before unattended arming
+Regenerated token now writes both repos + has Workflows perm (verified via PUT /contents +
+a live workflow-file probe). Stored in 1Password item **yi4fmgxh** (NOT the old 37a5qf4a);
+`.env` `NIGHTSHIFT_GH_TOKEN_OP` rewired to it. **First real PR shipped: draft #1842**
+(RestoreAssist CI pnpm-cache), diff verified, converted to draft.
+**BUT the token has Administration granted** → with branch-protection `enforce_admins=false`,
+an admin-capable token could bypass the review gate and merge. **Before arming the UNATTENDED
+runner: edit token → Administration → No access.** (Attended shipping is safe — the operator
+gates merges.) Old blocker record below.
+
+## Step 2 (old) — TOKEN WAS READ-ONLY, needed a permission fix
 Fine-grained PAT created + stored in 1Password (Employee vault, item `37a5qf4a…`),
 readable headlessly via `op read "$NIGHTSHIFT_GH_TOKEN_OP"`. But a write probe
 (create-blob) returns **403 "Resource not accessible"** — Contents was left at
