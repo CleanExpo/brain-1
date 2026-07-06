@@ -89,6 +89,10 @@ THE MISSING INDEX LINE, not to silently fall through to tier 3 forever.
 | CCW-CRM | deferred | Margot's team owns in-flight work on `feat/margot-p0` (hands-off) — apply post-handback |
 | Pi-Dev-Ops | deliberately skipped | big md trees are machine-generated harness logs; indexing them = permanent autogit churn, no retrieval value. Skills already catalogued via agentskills manifests |
 | Synthex | no writes | carries others' uncommitted WIP (standing directive) |
+| CARSI / RestoreAssist / CCW-ERP / MARGOT knowledge bots | adopt on completion | Being built on other machines (2026-07-06). Vector: the [[../_system/ADOPTION|adoption kit]] in brain-1 `_system/` — self-serve via the starter prompt, or applied from this Mac the moment each repo is pullable (same flow as RestoreAssist PR #1831). MARGOT stays hands-off until its owners hand back. |
+
+Weekly drift cadence: `margot-align` Step 0 now runs `brain.js check` + `brain.js skills`
+as hard gates before every corpus sync.
 
 ## Verified state (2026-07-06)
 

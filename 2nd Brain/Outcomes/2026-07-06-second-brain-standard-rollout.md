@@ -40,6 +40,11 @@ everywhere they currently pay off.
   PR lane is the sanctioned path).
 - CCW-CRM gets its layer post-handback; per-project `brain-bench.json` suites when the
   next Margot project brain is cut.
-- Candidate routine: weekly `brain.js check` + `brain.js skills` alongside margot-align.
+- ~~Candidate routine: weekly drift gates alongside margot-align~~ DONE same day:
+  margot-align Step 0 now hard-gates on `brain.js check` + `brain.js skills`.
+- Adoption kit shipped for the in-flight knowledge bots (CARSI / RestoreAssist /
+  CCW-ERP / MARGOT, building on other machines): `_system/ADOPTION.md` +
+  `_system/okf-index.py` in brain-1; standing lane in memory
+  `knowledge-bots-adoption-lane`.
 
 **Approvals required:** PR merges (CI-gated), nothing else.

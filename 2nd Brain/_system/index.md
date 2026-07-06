@@ -1,7 +1,7 @@
 ---
 type: index
 name: _system
-description: OKF index — 0 concepts, 1 subfolders
+description: OKF index — 1 concepts, 1 subfolders
 okf_version: "0.1"
 updated: 2026-07-06
 ---
@@ -13,4 +13,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 
 ## Subfolders
 - [[wiki-growth/index]]
+
+## Concepts
+- [[ADOPTION]] — Second-Brain Adoption Kit
 
