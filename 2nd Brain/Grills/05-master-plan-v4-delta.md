@@ -79,4 +79,4 @@ Decision tree (dependency order): franchise-vs-association identity → revenue 
 
 **Appetite (Shape Up time budget):** 3d
 
-**Next step:** promote to `Pitches/05-master-plan-v4-delta.md`
+**Next step:** DONE — drafted as [[master-plan-2b-v4]] (v4 DRAFT) + [[board-memo-target-rebaseline-2026-07-06]] (2026-07-06); awaiting Board ratification of the target staircase, then v4 moves DRAFT → ratified.
