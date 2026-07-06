@@ -1,7 +1,7 @@
 ---
 type: index
 name: Sources
-description: OKF index — 19 concepts, 5 subfolders
+description: OKF index — 21 concepts, 5 subfolders
 okf_version: "0.1"
 updated: 2026-07-06
 ---
@@ -21,8 +21,10 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 ## Concepts
 - [[$100M AI Companies Are Officially Cooked (Fable 5)]] — $100M AI Companies Are Officially Cooked (Fable 5): Hyperagent is giving away $500 in credits to the first 500 people to sign up. Claim yours now: https://www.hyperagent.com/nickMore courses & support:https://www.skool.com/theaiaccelerator/aboutTran
 - [[2026-07-06-founder-directive-industry-takeover]] — Founder directive — industry takeover thesis (2026-07-06, verbatim)
+- [[2026-07-06-second-brain-arms-principles]] — Second Brain — ARMS framework + 5 build principles
 - [[Agents Building Agents - Alfonso Graziano, Nearform]] — Agents Building Agents - Alfonso Graziano, Nearform: Building an AI agent for a real team is not a prompt problem, it is a systems problem. In this session we walk through a practical, production-minded workflow for building an agent using a coding agen
 - [[Claude Code Club]] — Claude Code Club: Master Claude and the exact systems we use to grow income. Build Websites, Apps, Content & Tools to earn online. Templates and a community that ships.
+- [[Claude Fable 5 Built Me My Perfect Second Brain (and why you should too)]] — Claude Fable 5 Built Me My Perfect Second Brain (and why you should too): Get the PDF guide for free ➡️ https://www.skool.com/robonuggets-free search for R65Or get the import-ready Second Brain System here 🚀 https://www.skool.com/robonuggets/about?ref=c1365a0fede2445292bc
 - [[Claude Fable 5 Built a $10K Website in Minutes]] — Claude Fable 5 Built a $10K Website in Minutes: Claude Code Masterclass + JARVIS AI Assistant  👉 https://skool.com/aiworkshopFree prompt pack (FREE Skool Community) 👉 https://www.skool.com/aiworkshop-lite/classroom/5b3aa9e5?md=a9240b5361a3479ab
 - [[DeepSeek’s New AI Breakthrough Just Broke AI’s Limits]] — DeepSeek’s New AI Breakthrough Just Broke AI’s Limits: DeepSeek just upgraded V4 with DSpark, and this is not about making the model smarter. It is about making AI faster, cheaper, harder to overload, and easier to serve at massive scale. This may be one
 - [[Fable 5 + Karpathy’s LLM Wiki is Basically Cheating]] — Fable 5 + Karpathy’s LLM Wiki is Basically Cheating: My playbook for growing a $1M AI agency: https://app.aiautomationsociety.ai/opaa-ads-optinMy FREE resources: https://www.skool.com/ai-automation-society/about?el=fable-llm-wiki&hcategory=youtube-vide

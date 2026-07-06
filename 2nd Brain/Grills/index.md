@@ -1,7 +1,7 @@
 ---
 type: index
 name: Grills
-description: OKF index — 1 concepts, 0 subfolders
+description: OKF index — 2 concepts, 0 subfolders
 okf_version: "0.1"
 updated: 2026-07-06
 ---
@@ -13,4 +13,5 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 
 ## Concepts
 - [[05-master-plan-v4-delta]] — Grill transcript — master-plan v4 delta
+- [[07-margot-ccw]] — Grill transcript — Margot for CCW (omni-channel AI brand voice)
 

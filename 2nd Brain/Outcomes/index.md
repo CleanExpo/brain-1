@@ -1,7 +1,7 @@
 ---
 type: index
 name: Outcomes
-description: OKF index — 22 concepts, 5 subfolders
+description: OKF index — 25 concepts, 5 subfolders
 okf_version: "0.1"
 updated: 2026-07-06
 ---
@@ -37,8 +37,11 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-07-05-skool-silent-genius-pilot]] — Outcome — Skool silent-genius pilot batch 1 (2026-07-05)
 - [[2026-07-06-floorcare-field-tool-feasibility]] — Outcome — Floor-Care in RestoreAssist: feasibility answer (2026-07-06)
 - [[2026-07-06-industry-takeover-research]] — Outcome — industry-takeover thesis research (2026-07-06)
+- [[2026-07-06-margot-ccw-rnd]] — Outcome — Margot-for-CCW R&D + grill (2026-07-06)
 - [[2026-07-06-nexus-2b-empire-assessment]] — Outcome — /nexus $2b-empire assessment (2026-07-06)
+- [[2026-07-06-ollama-cloud-feasibility]] — Outcome — Self-hosted Ollama (Mac Mini / Docker / Hostinger) vs frontier subscriptions
 - [[2026-07-06-safe-cleanup-execution]] — Outcome — safe-tier cleanup execution (2026-07-06)
+- [[2026-07-06-second-brain-deterministic-retrieval]] — Outcome — Second-Brain upgrade from the ARMS source (2026-07-06)
 - [[daily_ops_template]] — Daily ops — YYYY-MM-DD
 - [[weekly_scorecard]] — Weekly scorecard — Week YYYY-WW
 

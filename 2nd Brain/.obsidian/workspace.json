@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sources/I Asked Claude Fable 5 to Improve llama.cpp.. and It Did.md",
+                "file": "Sources/Claude Fable 5 Built Me My Perfect Second Brain (and why you should too).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "I Asked Claude Fable 5 to Improve llama.cpp.. and It Did"
+              "title": "Claude Fable 5 Built Me My Perfect Second Brain (and why you should too)"
             }
           }
         ]
@@ -182,7 +182,13 @@
   },
   "active": "848b6ed6f0af2f06",
   "lastOpenFiles": [
+    "Outcomes/2026-07-06-second-brain-deterministic-retrieval.md",
+    "Wiki/second-brain-standard.md",
+    "_system/brain-bench.json",
+    "_system/brain.js",
+    "Sources/2026-07-06-second-brain-arms-principles.md",
     "Sources/I Asked Claude Fable 5 to Improve llama.cpp.. and It Did.md",
+    "Sources/Claude Fable 5 Built Me My Perfect Second Brain (and why you should too).md",
     "2026-07-05.md",
     "Sources/A Field Guide to Fable Finding Your Unknowns.md",
     "Outcomes/2026-07-05-skool-silent-genius-pilot.md",
@@ -211,13 +217,7 @@
     "_system/wiki-growth/REPORT-2026-07-04.md",
     "_system/wiki-growth/REPORT-2026-07-04-c.md",
     "_system/wiki-growth/REPORT-2026-07-04-b.md",
-    "_system/wiki-growth/APPLY-2026-07-04-c.md",
-    "Specs/TASK_QUEUE_SCHEMA.md",
-    "Specs/SPECIALIST_AGENT_ORG_CHART.md",
-    "Specs/SEGMENTED_PROBLEM_BREAKDOWN.md",
     "Specs",
-    "_system/wiki-growth/drafts/personas-restoreassist",
-    "_system/wiki-growth/drafts/obsidian-memory-rules",
     "Wiki/assets/margot/margot-canonical-avatar-2026-07-01.png",
     "Untitled.canvas",
     "Wiki/screenshots/2026-05-13-plan4-marketing-landing.png",

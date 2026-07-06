@@ -96,6 +96,21 @@ This vault is the substrate for the B.U.I.L.D. self-improving system — see
 file in `Outcomes/reviews/` (auto-apply OFF — tick the checkboxes). Compress the
 loop: after any fix-it conversation, say "improve this skill from this conversation".
 
+## Deterministic retrieval — check the index first, open files second
+
+Before Grep/Glob/Read for a known-fact lookup, run the deterministic path:
+
+```bash
+node "$HOME/2nd Brain/2nd Brain/_system/brain.js" find "<question>"   # 1 file, ~10ms
+node "$HOME/2nd Brain/2nd Brain/_system/brain.js" check               # index drift lint
+node "$HOME/2nd Brain/2nd Brain/_system/brain.js" bench               # prove-it gate (rerunnable)
+```
+
+It scores every index line (vault OKF indexes + MEMORY.md + skills/index.md) without
+opening files, opens the single best file, and returns the answering section. On a miss:
+fall back to Grep, then **add the missing index line** so next time is deterministic.
+Standard + retrieval ladder: [[Wiki/second-brain-standard]].
+
 ## How agents should use this vault
 
 - Read `Sources/` for primary material before shaping.
