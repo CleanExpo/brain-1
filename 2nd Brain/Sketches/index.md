@@ -18,3 +18,4 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[06-floorcare-field-tool]] — Sketch — Floor-Care field tool (Carpet Cleaning vertical)
 - [[07-margot-ccw]] — Margot for CCW — Omni-channel AI Brand Voice: R&D Report (draft)
 
+- [[08-prove-it-gate]] — Prove-It Gate (Cap 5 / RA-7014): eval-driven + self-healing ship gate; fat-marker sketch ready for grill

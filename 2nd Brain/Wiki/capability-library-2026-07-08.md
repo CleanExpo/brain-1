@@ -37,14 +37,19 @@ these; anything else is a **provisioning prerequisite**, not an assumption.
   (voice, REST). **Artlist AI Toolkit** (images, Nano Banana 2) via **`browser-harness`** — an
   in-browser substrate, **not an MCP/API** (`toolkit.artlist.io`). Secrets are brokered through
   **1Password CLI (`op`)** — inject via `op run`/`op inject`, never inline.
+- **Gemini — PROVISIONED 2026-07-08** (founder added `GEMINI_API_KEY` to Vercel env for
+  **Unite-Group, Synthex, Pi-Dev-Ops**). Live model IDs (ground-truthed at ai.google.dev):
+  `gemini-3.5-flash` (GA, agentic/coding), `gemini-omni-flash` (video gen/editing — unblocks Cap 4
+  video), `gemini-3.1-flash-image` = **Nano Banana 2** (same model Artlist wraps → an API image path
+  now exists alongside the browser-harness one), `gemini-3.1-pro-preview`. *Presence per founder
+  confirmation; not independently read (Vercel CLI dead-authed, MCP doesn't expose values) — build
+  step verifies at runtime.*
 - **NOT provisioned — do not assume; each needs a provisioning ticket first:** Blotato,
   Higgsfield (**banned — use Artlist**), Zapier (**banned — no third-party workflow tool adopted;
-  build on our own MCP/skills**), OpenRouter, Z.ai/Zhipu, MiniMax, Gemini/Veo.
+  build on our own MCP/skills**), OpenRouter, Z.ai/Zhipu, MiniMax.
 - **CLI auth state:** Vercel CLI is stale (dead `zenithfresh25-1436`, parked) and `doctl` has no
   token — neither can read prod env until re-authed to `unite-group`. This blocks env-driven build
   steps until fixed.
-- **Gemini watch (not adopted):** current models are Gemini 3.5 Flash (GA) / 3.1 Pro, with new
-  `thinking_level` + Managed Agents + Gemini CLI — reconsider only if Gemini is ever provisioned.
 
 ## The five capabilities
 
@@ -155,10 +160,10 @@ repeatably, per client brand.
   (extend the existing `.design.md ↔ BrandConfig` boundary). Image generation via **Artlist AI
   Toolkit** (Nano Banana 2) driven by **`browser-harness`** — **not Higgsfield** (banned); `margot`
   is the unattended fallback. Voice via **ElevenLabs** (provisioned, hermes env). Motion/stitch via
-  **Remotion** + ffmpeg (provisioned). **Video-to-video** (Gemini/Veo/Kling) and **multi-platform
-  posting** (Blotato) are **NOT provisioned** — hold behind the provisioning ticket; until then the
-  shippable slice is Artlist images + ElevenLabs voice + Remotion, distributed via the existing
-  YouTube-API path. Reuses faceless-video / brand-video / brand-guardian. **Net new (provisioned):**
+  **Remotion** + ffmpeg (provisioned). **Video-to-video is now UNBLOCKED** via `gemini-omni-flash`
+  (Gemini provisioned 2026-07-08) for the trigger+change / parallel-pick-winner loop. **Multi-platform
+  posting** (Blotato) remains **NOT provisioned** — hold behind RA-7015; until then distribute via the
+  existing YouTube-API path. Reuses faceless-video / brand-video / brand-guardian. **Net new (provisioned):**
   brand-voice schema, per-client SSOT loader, Mission Control approval card.
 - **Atomic steps (Synthex team):** (1) `brand-voice.md` schema + per-client SSOT loader; (2)
   Higgsfield MCP + carousel path (credit-cost logged/capped); (3) Blotato posting layer; (4)
