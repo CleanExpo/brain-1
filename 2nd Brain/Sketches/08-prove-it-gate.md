@@ -45,8 +45,10 @@ later appetite (L) — do NOT bundle.
 
 ## RABBIT HOLES (grill these — don't fake-answer)
 
-- **RABBIT HOLE:** which pilot agent — `pm-core` (my assumption) or a cheaper/narrower one with a
-  clearer pass/fail? The pilot sets the dataset conventions everything copies.
+- **RESOLVED (founder GO 2026-07-08):** pilot = **`provider_router`**, not `pm-core`. Ground truth:
+  `pm-core` is not in the Pi-Dev-Ops repo; `provider_router` is, is deterministic (clean code-checkable
+  golden cases, no judge), and is Cap 1's own surface — so the eval doubles as Cap 1's regression guard.
+  Slice 1 shipped: PR #525, 18 cases, CI-green non-blocking. Repo is Python/uv → DeepEval/pytest path.
 - **RABBIT HOLE:** judge model — a calibrated Sonnet-tier judge from the registry, or Opus for the
   gate? Cost vs stability trade; needs the calibration harness before it can gate.
 - **RABBIT HOLE:** online-eval trace store — self-host Langfuse on Railway (no vendor lock, more ops)
