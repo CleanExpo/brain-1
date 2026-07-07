@@ -1,7 +1,7 @@
 ---
 type: sketch
 component: prove-it-gate
-status: draft
+status: shaped
 created: 2026-07-08
 ---
 

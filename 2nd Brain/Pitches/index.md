@@ -16,3 +16,4 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[03-nexus-autonomous-onboarding-and-growth-os-v1]] — Unite-Group Nexus — Autonomous Onboarding + Client Growth Operating System v1
 - [[07-margot-ccw]] — Pitch — Margot for CCW: voice-live Brisbane pilot (first bet)
 
+- [[08-prove-it-gate]] — Pitch — Prove-It Gate: offline blocking regression gate (1w; slices 2–3)

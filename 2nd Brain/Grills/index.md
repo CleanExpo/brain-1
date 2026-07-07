@@ -15,3 +15,4 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[05-master-plan-v4-delta]] — Grill transcript — master-plan v4 delta
 - [[07-margot-ccw]] — Grill transcript — Margot for CCW (omni-channel AI brand voice)
 
+- [[08-prove-it-gate]] — Grill transcript — Prove-It Gate (Cap 5 / RA-7014)
