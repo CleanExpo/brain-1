@@ -29,20 +29,30 @@ classifier vetoed unattended agentic `claude -p` with broad Bash, correctly).
   route-safety / supabase-advisor-gate / sketch-e2e `cache: "pnpm"`) left in
   `queue/` for the 02:30 run — zero-touch draft PR expected by morning.
 
-## Live launchd batch test (PM session) — the op blocker, found and killed
+## Live launchd batch test (PM session) — op is TCC-blocked, keychain is the design
 
-`launchctl kickstart` of the real job surfaced the last permission blocker: plain
-`op read` under launchd hangs forever and raises the 1Password desktop
-authorization dialog (the "Ask for Permission" prompts the founder kept seeing),
-even with the service-account token set — the op cache daemon defers to the
-desktop app's system-auth session. Fix shipped in `run-work.sh`: `op --cache=false`
-primary + `timeout 30` + one retry. Proven by three consecutive kickstarts:
-hang (killed) → timeout+retry shipped **RestoreAssist draft PRs #1847 + #1848**
-(both queued payloads) → final run clean, silent, zero prompts, exit 0.
-Whole prepared queue is now shipped: UG #671/#672 fully green (all 9 checks incl.
-E2E); RA #1847/#1848 with the changed workflows themselves already passing.
-Rotation owed: the _NEXUS_AUDIT SA token leaked into a local session transcript
-during diagnosis — rotate it.
+`launchctl kickstart` of the real job surfaced the true blocker chain: under
+launchd, the `op` binary freezes inside a kernel `open()` on a TCC-guarded path at
+startup — regardless of `--cache=false`, isolated `--config`, or a valid service-
+account token (diagnostics proved the token was present). macOS raises "access
+data from other apps" dialogs (first pinned to Homebrew's unsigned gtimeout, then
+to op) and re-prompts per run; founder Allow-clicks unblocked individual runs but
+did not stick — early "--cache=false fixed it" conclusions were false positives
+riding those clicks. Design outcome, wired into `run-work.sh`:
+- **op and gtimeout are banned from the unattended path.**
+- Token source is the **macOS login keychain** via Apple-signed
+  `/usr/bin/security` (the mechanism claude's Max OAuth already uses headless);
+  the store step is founder-run (the auto-mode classifier correctly blocked the
+  agent from persisting credentials to .env or keychain itself).
+- op remains only as an attended-context fallback.
+Shipped through the pipeline during testing: **RestoreAssist draft PRs #1847 +
+#1848** (via founder-click-unblocked runs) — the changed workflows themselves
+passed CI. UG #671/#672 fully green (all 9 checks incl. E2E). Canary PR #673
+opened+closed as a pipeline test. The 02:00 **checks runner passed its launchd
+test clean** (2m20s, zero prompts, honest 2-repo report; the one red suite was a
+stale local `node_modules` — synced, suite now 8/8). Final hands-off write proof
+pending only the founder's keychain-store command. Rotation owed: the
+_NEXUS_AUDIT SA token leaked into a local session transcript — rotate it.
 
 ## Queue discipline (the operating model)
 
