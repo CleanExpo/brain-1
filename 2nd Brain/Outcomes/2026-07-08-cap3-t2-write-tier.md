@@ -38,9 +38,19 @@ The write tier's invariants are guarded by the 12 unit tests running in the bloc
 separate Prove-It golden eval was considered and **skipped as duplicative** (the Cap 1 no-duplication
 lesson) — the unit tests already gate the same invariants in the blocking suite.
 
+## Pane UI — SHIPPED (2026-07-08, PRs #532 + #533)
+- **Backend** (#532): `/api/terminal/sessions` + `/tail`, auth-gated, read-only, graceful-degrade,
+  wrapping the observer's redacted output.
+- **Frontend** (#533): `dashboard/components/control/TerminalPanel.tsx` — new sibling panel (kept the
+  471-line LiveActivityFeed under the file-size rule) polling sessions (5s) + tail (3s), session
+  picker, redacted pane view, live dot. Mounted as Panel 8 on `/control`.
+- **Headless-verified:** tsc clean, eslint clean (fixed a react-hooks/purity flag), Next.js prod build
+  compiled `/control`. All CI green on both PRs.
+- **RA-1109 visual gate (founder):** `/control` is auth-gated so the panel renders only when authed —
+  its live output is founder-visual-verified, not smoke-asserted. Click-test: log in → /control →
+  Terminal fleet panel → confirm sessions list + redacted pane stream.
+
 ## Still open on Cap 3 (RA-7012)
-- **Pane UI** — extend `dashboard/components/control/LiveActivityFeed.tsx` with a redacted
-  `capture-pane` live stream (separate ~3d frontend slice, poll-first). Not built.
 - Any-model bridge + forked-Hermes memory — deferred (grill Q5).
 
 ## Grounding
