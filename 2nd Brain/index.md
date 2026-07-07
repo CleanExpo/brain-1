@@ -3,7 +3,7 @@ type: index
 name: 2nd Brain
 description: OKF index — 3 concepts, 14 subfolders
 okf_version: "0.1"
-updated: 2026-07-06
+updated: 2026-07-07
 ---
 
 <!-- okf:generated -->

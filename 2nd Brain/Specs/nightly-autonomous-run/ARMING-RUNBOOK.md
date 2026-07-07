@@ -7,6 +7,22 @@ created: 2026-07-06
 
 # Arming Runbook — the exact steps to unlock the safe recurring nightly
 
+## STATUS 2026-07-07 — permanent infra VERIFIED end-to-end (all 6 tested)
+1. Headless 1Password: `~/.zshenv` → op runs as SERVICE_ACCOUNT, no biometric. ✓ fresh-shell tested.
+2. All operational GitHub tokens consolidated into Unite-Group-Infrastructure (0 left in
+   Employee/Personal). ✓ SA reads them headless.
+3. Nightshift token = `op://Unite-Group-Infrastructure/yggts5gc.../token`. ✓ write both
+   repos, admin DENIED (read+delete). Runner commits via GitHub REST API, not git-push.
+4. Branch protection live (review=1, force-push/delete blocked, admin-bypass so founder
+   merges solo). ✓
+5. Scheduled runner `ai.nightshift.checks` (02:00 nightly) → deterministic capture +
+   Claude summary → honest report. ✓ produces real facts, not "still running".
+6. Two draft PRs shipped through the safe pipeline: RestoreAssist #1842 (CI cache, CI
+   green) + #1844 (prisma pretype-check). ✓
+Recipe + gotchas: memory [[nightshift_autonomous_run]]. Owed cleanup: revoke ~9 duplicate
+CleanExpo tokens (canonical = yggts5gc) — founder decision, don't auto-revoke.
+
+
 Two safety systems (the Opus adversary review AND the estate permission classifier)
 blocked me from arming this autonomously — correctly, because it's high-severity and
 irreversible-in-effect. These are the exact actions; each needs your explicit go or your

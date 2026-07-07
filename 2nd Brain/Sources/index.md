@@ -3,7 +3,7 @@ type: index
 name: Sources
 description: OKF index — 21 concepts, 5 subfolders
 okf_version: "0.1"
-updated: 2026-07-06
+updated: 2026-07-07
 ---
 
 <!-- okf:generated -->

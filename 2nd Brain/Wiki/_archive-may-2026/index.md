@@ -3,7 +3,7 @@ type: index
 name: Wiki/_archive-may-2026
 description: OKF index — 78 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-06
+updated: 2026-07-07
 ---
 
 <!-- okf:generated -->

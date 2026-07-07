@@ -3,7 +3,7 @@ type: index
 name: Wiki/authority-intelligence
 description: OKF index — 17 concepts, 7 subfolders
 okf_version: "0.1"
-updated: 2026-07-06
+updated: 2026-07-07
 ---
 
 <!-- okf:generated -->
