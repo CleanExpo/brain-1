@@ -29,6 +29,21 @@ classifier vetoed unattended agentic `claude -p` with broad Bash, correctly).
   route-safety / supabase-advisor-gate / sketch-e2e `cache: "pnpm"`) left in
   `queue/` for the 02:30 run — zero-touch draft PR expected by morning.
 
+## Live launchd batch test (PM session) — the op blocker, found and killed
+
+`launchctl kickstart` of the real job surfaced the last permission blocker: plain
+`op read` under launchd hangs forever and raises the 1Password desktop
+authorization dialog (the "Ask for Permission" prompts the founder kept seeing),
+even with the service-account token set — the op cache daemon defers to the
+desktop app's system-auth session. Fix shipped in `run-work.sh`: `op --cache=false`
+primary + `timeout 30` + one retry. Proven by three consecutive kickstarts:
+hang (killed) → timeout+retry shipped **RestoreAssist draft PRs #1847 + #1848**
+(both queued payloads) → final run clean, silent, zero prompts, exit 0.
+Whole prepared queue is now shipped: UG #671/#672 fully green (all 9 checks incl.
+E2E); RA #1847/#1848 with the changed workflows themselves already passing.
+Rotation owed: the _NEXUS_AUDIT SA token leaked into a local session transcript
+during diagnosis — rotate it.
+
 ## Queue discipline (the operating model)
 
 Payloads are **prepared attended, applied unattended**. An attended session
