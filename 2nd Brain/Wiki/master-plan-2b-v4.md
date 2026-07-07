@@ -162,6 +162,13 @@ v3 §8 risks carry forward. Amended/added:
 - **NEW — evidence discipline on market claims:** Jim's corporate fee income (~$50–70M) is an
   UNSOURCED back-calculation; two market-sizing claims are single-source — none may be load-bearing
   until re-sourced (research outcome, evidence lens).
+- **NEW — single-model substrate dependency (mitigated 2026-07-08):** the estate ran entirely on the
+  Fable 5 model, a single closed-model rug-pull risk (Fable was pulled from Max plans then restored).
+  Mitigation shipped: **Fable Free** — default flipped to Opus 4.8, Fable 5 demoted to an explicit
+  per-route carve-out. This is **controlled by the nexus skill's tier ladder** (the model-routing
+  control surface — `orchestration-playbook.md` §"Tier ladder … Fable Free"), so every dispatched
+  seat honours it. Residual: provider-outage (Anthropic-wide) failover is a Board-gated pitch, not
+  yet built. See [[fable-free-orchestration-2026-07-08]] · [[cmux-multi-agent-orchestration-2026-07-06]].
 
 ## 9. Next 90 days
 
@@ -176,4 +183,5 @@ v3 §9's KR table is superseded where it assumed the May slope; PM-scaffold and 
 [[master-plan-2b-by-2028-v3]] · [[05-master-plan-v4-delta]] (grill) · [[2026-07-06-industry-takeover-research]] ·
 [[board-memo-target-rebaseline-2026-07-06]] · [[2026-07-06-nexus-2b-empire-assessment]] ·
 [[2026-07-06-floorcare-field-tool-feasibility]] · [[06-floorcare-field-tool]] · [[pathway-to-2b-2026-2028]] ·
-[[industry-association-vision-2026]] · [[association-launch-plan-2026]] · [[carsi]] · [[ccw]] · [[synthex]] · [[founder]]
+[[industry-association-vision-2026]] · [[association-launch-plan-2026]] · [[carsi]] · [[ccw]] · [[synthex]] · [[founder]] ·
+[[fable-free-orchestration-2026-07-08]] · [[cmux-multi-agent-orchestration-2026-07-06]]

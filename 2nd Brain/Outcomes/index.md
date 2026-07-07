@@ -47,6 +47,9 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-07-06-second-brain-adopt-first-run]] — Outcome — second-brain-adopt first live run (RestoreAssist Margot brain)
 - [[2026-07-06-second-brain-deterministic-retrieval]] — Outcome — Second-Brain upgrade from the ARMS source (2026-07-06)
 - [[2026-07-06-second-brain-standard-rollout]] — Outcome — Second-Brain Standard rolled out estate-wide (2026-07-06)
+- [[2026-07-07-nightly-runner-proof]] — Morning CI report (2026-07-07): RestoreAssist 1 suite-load error (missing @ai-sdk/openai), Unite-Group fully green
+- [[2026-07-07-nightshift-write-runner-armed]] — Nightshift write runner ARMED — deterministic 0-HITL pipeline live
+- [[2026-07-08-fable-free-orchestration]] — Fable Free: estate off a Fable-only substrate (default flipped to Opus 4.8, nexus-controlled; provider-outage failover Board-gated)
 - [[daily_ops_template]] — Daily ops — YYYY-MM-DD
 - [[weekly_scorecard]] — Weekly scorecard — Week YYYY-WW
 

@@ -299,8 +299,10 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[claude-income-strategy-2026-06]] — Claude-as-Content-Engine Income Plays (June 2026)
 - [[claude-seo-audit-critique-seojesus-2026-07-01]] — Can Claude Do an SEO Audit? — A 10-Year Agency SEO's Critique
 - [[claude-skills-patterns-2026-06]] — Claude Skills — usage patterns (June 2026)
+- [[cmux-multi-agent-orchestration-2026-07-06]] — CMUX: visible three-tier multi-agent orchestration (orchestrator→leads→workers), agentic access = send/read/open/close, race-and-notify across a heterogeneous model-agnostic fleet. Source of the "Fable Free" fallback thesis.
 - [[copilotkit-opentag-telegram-2026-06]] — CopilotKit OpenTag → Telegram for Pi-CEO
 - [[fable-5-three-use-cases-kochel-2026-07-03]] — Fable 5 — Three High-Leverage Use Cases Before It Goes Usage-Based
+- [[fable-free-orchestration-2026-07-08]] — Fable Free: get the estate off a Fable-only substrate. Default flipped to Opus 4.8 (shipped); refusal≠availability axes separated; provider-outage failover split into a separate pitch (ordered chain, not race). Resilience companion to the Fable launch page.
 - [[fable-unknowns-field-guide]] — Fable Unknowns Field Guide
 - [[hermes-agent-current-state-2026-05-20]] — Hermes Agent — Current State (2026-05-20)
 - [[log]] — Wiki Log
