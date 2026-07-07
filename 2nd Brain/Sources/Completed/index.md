@@ -53,3 +53,15 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[The Future Is Domain-Specific Agents - Justin Schroeder, StandardAgents]] — The Future Is Domain-Specific Agents - Justin Schroeder, StandardAgents: “Composition over inheritance” has always been a good engineering rule. It may also be the unlock for useful AI. A Gmail agent is fundamentally more powerful than a Gmail skill — and when composed wit
 - [[github-margot-README]] — margot — README.md
 - [[github-margot-tech-stack]] — margot Tech Stack
+- [[Claude Design FULL Tutorial Beginner to Pro]] — Claude Design FULL Tutorial Beginner to Pro
+- [[Claude Fable 5 Builds $15,000+ Animated Websites (in minutes)]] — Claude Fable 5 Builds $15,000+ Animated Websites (in minutes)
+- [[Claude Fable 5 Just Built the Ultimate Agent Harness]] — Claude Fable 5 Just Built the Ultimate Agent Harness
+- [[Claude Fable 5 Just Changed Design Forever]] — Claude Fable 5 Just Changed Design Forever
+- [[Claude Fable 5 Just Changed Viral videos Forever! (part 2)]] — Claude Fable 5 Just Changed Viral videos Forever! (part 2)
+- [[Claude Fable 5 Writes, Designs & Schedules All My Content Automatically]] — Claude Fable 5 Writes, Designs & Schedules All My Content Automatically
+- [[Fable 5 Is Back. Use It To Print With These $10K Websites]] — Fable 5 Is Back. Use It To Print With These $10K Websites
+- [[How I Make Opus Think Like Fable (5 easy steps)]] — How I Make Opus Think Like Fable (5 easy steps)
+- [[Master Claude for Marketing in 72 Minutes (FULL COURSE)]] — Master Claude for Marketing in 72 Minutes (FULL COURSE)
+- [[The BEST AI Video Strategy No One Is Using]] — The BEST AI Video Strategy No One Is Using
+- [[The Only 2 AI Agents I Sell to Make $48,583Month]] — The Only 2 AI Agents I Sell to Make $48,583Month
+- [[You're the Problem, Not Claude (6 Fixes to 10x Output)]] — You're the Problem, Not Claude (6 Fixes to 10x Output)
