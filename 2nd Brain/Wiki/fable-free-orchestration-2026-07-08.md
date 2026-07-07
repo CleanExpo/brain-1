@@ -87,6 +87,24 @@ be bundled under this page's name. Its shape, when built:
     ([[anthropic_api_key_state]]) — an auth SPOF that kills overnight loops independent of model
     availability. Provision the service token before claiming unattended resilience.
 
+## OpenRouter MoA / Fusion — evaluated as a Max-outage fallback (2026-07-08)
+
+Considered when Max (Anthropic OAuth) is unavailable. **OpenRouter Fusion** (`model:
+openrouter/fusion`) is the productised Mixture-of-Agents: fan the prompt to a panel, a judge
+extracts consensus, an aggregator synthesises one answer. Reported: the Budget preset (Gemini 3
+Flash + Kimi K2.6 + DeepSeek V4-Pro) lands within ~1% of Fable 5 quality at ~half Fable price;
+full-MoA framings cost up to ~80× a single Opus call.
+
+**Verdict: a RESERVED quality hop, not the default failover.** Two reasons it isn't the resilience
+answer: (1) it *is* the N×-compute panel/"race" pattern this page already rejected for resilience —
+an ordered chain is 1× in the happy path, MoA is 2–3× (Fusion) to ~80× (full) every call, which
+breaks the ~$15/day ceiling if routine; (2) it routes **through OpenRouter**, the exact SPOF flagged
+below — so it survives an *Anthropic* outage but not an *OpenRouter* one. Where it genuinely fits:
+a quality-preserving hop for the **high-stakes synthesis/orchestrator seat** when Max is gone —
+**not** for the binary Prove-It judge (Sonnet already calibrated at 0% disagreement; MoA there is
+pure cost for a solved problem). Adopting Fusion as a *primary* substrate is a Board call
+(strategic-substrate change); as one cost-capped fallback hop it's within the ordered-chain design.
+
 ## Residual single points of failure (honest)
 - The default flip de-risks the *model*, not the *provider* — Opus is still Anthropic. Only the
   separate outage-failover pitch addresses an Anthropic-wide outage.
