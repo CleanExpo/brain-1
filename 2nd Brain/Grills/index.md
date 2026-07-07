@@ -16,3 +16,4 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[07-margot-ccw]] — Grill transcript — Margot for CCW (omni-channel AI brand voice)
 
 - [[08-prove-it-gate]] — Grill transcript — Prove-It Gate (Cap 5 / RA-7014)
+- [[09-mission-control-live-fleet]] — Grill transcript — Mission Control Live Fleet (Cap 3 / RA-7012)
