@@ -6,7 +6,7 @@ This is an Obsidian-compatible markdown vault AND a git repo. Agents and humans 
 
 | Folder | What goes here | When |
 |---|---|---|
-| `Sources/` | Raw imported source material (books, articles, transcripts, PDFs extracted to text). Read-only after import. | When Phill drops a source in, or an agent pulls one via WebFetch. |
+| `Sources/` | Raw imported source material (books, articles, transcripts, PDFs extracted to text). Read-only after import; once distilled into `Wiki/`, the raw file is archived to `Sources/Completed/` (see Source lifecycle below). | When Phill drops a source in, or an agent pulls one via WebFetch. |
 | `Sketches/` | **Fat-marker sketches** of Nexus components (Shape Up §Ch4). One file per component. Low fidelity on purpose. | First artifact before any code. |
 | `Grills/` | Transcripts of `/grill-me` sessions on sketches. Q+A format. Includes decided/deferred summary at end. | Immediately after a sketch is drafted. |
 | `Pitches/` | Shape Up pitch documents — sketch + grill outcomes + rabbit holes + no-gos + appetite. Linear-epic-ready. | After grill resolves. |
@@ -14,6 +14,23 @@ This is an Obsidian-compatible markdown vault AND a git repo. Agents and humans 
 | `Personas/` | Per-product brand-essence charters (used by Pi-CEO `swarm/personas/*.py`). Authoritative source. | When a new product joins the Discovery loop. |
 | `Outcomes/` | Outcome notes — what shipped, what worked, what broke, revenue/usage signal. Feeds the board's next cycle. | After each shipped PR's first 14 days. |
 | `process/` | Machine-generated staging area for the self-improving loop. `process/sessions/` holds redacted OKF digests of Claude Code session history (written by `sync-claude-sessions`). `improve-system` reads these; not hand-edited. | Auto, via the data-ingestion routine. |
+
+### Source lifecycle (archive after ingest)
+
+`Sources/` is a staging area, not a permanent home. Once a raw source has been distilled into a
+`Wiki/` page (its knowledge captured), archive the raw file so the ingest queue stays clear:
+
+1. `git mv "Sources/<file>.md" "Sources/Completed/<file>.md"` — move, never delete (git history +
+   the archived copy both preserve it; Obsidian `[[wikilinks]]` resolve by basename, so inbound
+   links survive the move).
+2. Move its line from `Sources/index.md` to `Sources/Completed/index.md` (OKF hygiene — a file's
+   index line lives in its folder's index).
+3. Never archive a raw source until its content exists in a committed `Wiki/` page. Authored primary
+   material (founder directives, ratified notes) is archived only after confirming inbound references
+   still resolve.
+
+`Sources/Completed/` is an established archive subfolder (this is the "reason" the flat-folder rule
+allows) — it already holds the prior ingests and has its own `index.md`.
 
 ## File naming
 
