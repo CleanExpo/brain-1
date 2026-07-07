@@ -27,6 +27,25 @@ pass **grill → `/judge` → `/spm`** before any code. The Linear epic filed fr
 Shipit phase agentically" is satisfied by *specced + queued + gate-ready*, which is what the Shipit
 phase consumes.
 
+## Tool-stack constraint (founder-locked 2026-07-08) — build only on what we have
+
+Verified against 1Password (`op`, account `unite-groupnexus`) + installed CLIs. Specs must use
+these; anything else is a **provisioning prerequisite**, not an assumption.
+
+- **Provisioned (credential-backed):** Anthropic (`ANTHROPIC_API_KEY`), Supabase (full key set),
+  Semrush (`SEMRUSH_API_KEY`), Vercel (`VERCEL_OIDC_TOKEN`). **ElevenLabs** in `~/.hermes/.env`
+  (voice, REST). **Artlist AI Toolkit** (images, Nano Banana 2) via **`browser-harness`** — an
+  in-browser substrate, **not an MCP/API** (`toolkit.artlist.io`). Secrets are brokered through
+  **1Password CLI (`op`)** — inject via `op run`/`op inject`, never inline.
+- **NOT provisioned — do not assume; each needs a provisioning ticket first:** Blotato,
+  Higgsfield (**banned — use Artlist**), Zapier (**banned — no third-party workflow tool adopted;
+  build on our own MCP/skills**), OpenRouter, Z.ai/Zhipu, MiniMax, Gemini/Veo.
+- **CLI auth state:** Vercel CLI is stale (dead `zenithfresh25-1436`, parked) and `doctl` has no
+  token — neither can read prod env until re-authed to `unite-group`. This blocks env-driven build
+  steps until fixed.
+- **Gemini watch (not adopted):** current models are Gemini 3.5 Flash (GA) / 3.1 Pro, with new
+  `thinking_level` + Managed Agents + Gemini CLI — reconsider only if Gemini is ever provisioned.
+
 ## The five capabilities
 
 | # | Capability | Pi-Dev-Ops surface (git-verified) | Owning skill/agent | Effort |
@@ -66,6 +85,9 @@ no agent hard-codes a provider.
 - **Top risk:** silent quality regression from over-aggressive cost down-routing (no cheap oracle) —
   guardrail is per-task-class bar + autonomy-ladder block on irreversible actions. Unattended
   resilience is a false claim until step 5 (token) lands ([[anthropic_api_key_state]]).
+- **Provisioning gap:** only Anthropic is provisioned. The outage chain's **OpenRouter / Z.ai /
+  MiniMax keys are NOT in 1Password** — so L0 (Opus default) ships now, but the ordered failover
+  chain is blocked on the provisioning ticket. Do not claim outage resilience until those keys exist.
 - **Sources:** LiteLLM routing/reliability docs; Anthropic refusals-and-fallback; Z.ai + MiniMax
   Anthropic-compatible endpoints; Artificial Analysis index. Grounds:
   [[fable-free-orchestration-2026-07-08]], [[model-stack-glm-minimax-2026-06]],
@@ -78,14 +100,14 @@ hands to post to 9 social platforms, generate media, reach 9,000+ apps, and read
 per-integration rewiring.
 
 - **Extends:** `mcp/` — already present.
-- **Concrete build:** a **FastMCP 2.0** proxy (`FastMCP.as_proxy()` + namespaced `mount()`) reading a
-  `connectors.yaml` (`${ENV}` refs, hermes secret convention). Four are **real hosted remote MCP
-  servers**: Blotato `mcp.blotato.com/mcp` (API-key header), Higgsfield `mcp.higgsfield.ai/mcp`
-  (OAuth), Zapier `mcp.zapier.com/api/v1/connect` (Bearer, per-server token, attach app tool-sets),
-  Vercel `mcp.vercel.com` (OAuth, **read-only** — deploys still go via CLI). **Paper is local-only**
-  (`127.0.0.1:29979/mcp`, spawned by the desktop app) — register only in the design-machine's Claude
-  Code, not the hosted fabric. Blotato needs a **public media URL** (Supabase Storage bridge or
-  `create_presigned_upload_url`).
+- **Concrete build (reconciled to our stack):** a **FastMCP 2.0** proxy (`FastMCP.as_proxy()` +
+  namespaced `mount()`) whose secrets are injected by **1Password (`op run`/`op inject`)** — not raw
+  env, and **no Zapier** (banned). Connectors it fronts are limited to what we have provisioned:
+  **Supabase** (full key set), **Vercel** (`VERCEL_OIDC_TOKEN`, read-only), **Semrush**; plus
+  **ElevenLabs** (REST, hermes env) and **Artlist AI Toolkit** — but Artlist is a **browser-harness**
+  surface, *not* an MCP, so it's registered as a browser-driven node, not a mounted server. **Media
+  posting / social distribution has no provisioned tool** (Blotato/Zapier/Higgsfield are out) — that
+  is a **provisioning decision** (see the provisioning ticket), not a build assumption.
 - **Atomic steps:** (1) `connectors.yaml` + secret-ref schema; (2) FastMCP proxy core over the 4
   hosted connectors; (3) Blotato media-URL bridge (Supabase Storage); (4) per-connector health +
   edge-triggered alerts → Mission Control tile; (5) `connector-routing` skill contract
@@ -129,13 +151,15 @@ short-form video), routed through a Mission Control approval gate, auto-posted t
 repeatably, per client brand.
 
 - **Extends:** `marketing-studio/` + `remotion-studio/` — already present; Synthex owns delivery.
-- **Concrete build:** per-client `brand-voice.md` + `design.md` SSOT (extend the existing
-  `.design.md ↔ BrandConfig` boundary). Generation via **Higgsfield MCP** (Seedance/Kling/Veo/Nano
-  Banana). **Video-to-video** ad editing (the arbitrage play): scaffold real footage + trigger+change
-  prompt via **Gemini Omni** ($0.10/s) / **Veo 3.1** / Kling, generate ~5 in parallel (~20% hit),
-  seam-hide with a scene cut. Posting via **Blotato** (MCP + REST `backend.blotato.com/v2`, 9
-  platforms, schedule/next-free-slot). Reuses ElevenLabs / remotion / faceless-video / margot. **Net
-  new:** Higgsfield connector, Blotato posting, video-to-video step, brand-voice schema, approval card.
+- **Concrete build (reconciled to our stack):** per-client `brand-voice.md` + `design.md` SSOT
+  (extend the existing `.design.md ↔ BrandConfig` boundary). Image generation via **Artlist AI
+  Toolkit** (Nano Banana 2) driven by **`browser-harness`** — **not Higgsfield** (banned); `margot`
+  is the unattended fallback. Voice via **ElevenLabs** (provisioned, hermes env). Motion/stitch via
+  **Remotion** + ffmpeg (provisioned). **Video-to-video** (Gemini/Veo/Kling) and **multi-platform
+  posting** (Blotato) are **NOT provisioned** — hold behind the provisioning ticket; until then the
+  shippable slice is Artlist images + ElevenLabs voice + Remotion, distributed via the existing
+  YouTube-API path. Reuses faceless-video / brand-video / brand-guardian. **Net new (provisioned):**
+  brand-voice schema, per-client SSOT loader, Mission Control approval card.
 - **Atomic steps (Synthex team):** (1) `brand-voice.md` schema + per-client SSOT loader; (2)
   Higgsfield MCP + carousel path (credit-cost logged/capped); (3) Blotato posting layer; (4)
   video-to-video sub-skill (parallel-pick-winner + seam cut); (5) Mission Control approval card
