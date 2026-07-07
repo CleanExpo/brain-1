@@ -1,11 +1,20 @@
 ---
 type: spec
 component: nightly-autonomous-run
-status: awaiting-explicit-authorization
+status: armed
 created: 2026-07-06
 ---
 
 # Arming Runbook — the exact steps to unlock the safe recurring nightly
+
+## STATUS 2026-07-07 (PM) — WRITE RUNNER ARMED (founder-authorized "100% without-human-in-the-loop")
+Step 3 complete. `ai.nightshift.work` LaunchAgent (02:30) runs
+`~/.claude/night-shift/run-work.sh` → deterministic payload executor
+(`lib/apply_payload.py`): drift-guard → branch → PUT → draft PR. No model in the
+write path (classifier vetoed unattended agentic claude -p — deterministic-only is
+the accepted design). Proven live: UG draft PRs #671 (CI green on patched workflow)
++ #672. Token re-verified: write 201 both repos, admin 403, Workflows perm OK.
+Full record: `../../Outcomes/2026-07-07-nightshift-write-runner-armed.md`.
 
 ## STATUS 2026-07-07 — permanent infra VERIFIED end-to-end (all 6 tested)
 1. Headless 1Password: `~/.zshenv` → op runs as SERVICE_ACCOUNT, no biometric. ✓ fresh-shell tested.
