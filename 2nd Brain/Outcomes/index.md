@@ -53,3 +53,4 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[daily_ops_template]] — Daily ops — YYYY-MM-DD
 - [[weekly_scorecard]] — Weekly scorecard — Week YYYY-WW
 
+- [[2026-07-08-cap3-t2-write-tier]] — Cap 3 T2 write tier shipped: send/open/close verbs on tmux_writer (RA-7012, PRs #529/530/531)
