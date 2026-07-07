@@ -19,3 +19,4 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[07-margot-ccw]] — Margot for CCW — Omni-channel AI Brand Voice: R&D Report (draft)
 
 - [[08-prove-it-gate]] — Prove-It Gate (Cap 5 / RA-7014): eval-driven + self-healing ship gate; fat-marker sketch ready for grill
+- [[09-mission-control-live-fleet]] — Sketch — Mission Control Live Fleet (Cap 3 / RA-7012): T2 write tier onto the existing T1 observer + validator + audit + mesh; grounded delta, ready for grill
