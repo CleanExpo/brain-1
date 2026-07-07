@@ -2,7 +2,7 @@
 type: grill
 component: mission-control-live-fleet
 sketch: ../Sketches/09-mission-control-live-fleet.md
-status: in-progress
+status: resolved
 created: 2026-07-08
 ---
 
@@ -28,10 +28,37 @@ separate and maps to `autonomy-ladder`.
 because it's destructive and irreversible mid-run. A worker may write and spawn to make progress, but
 tearing down a session (potentially killing another agent's work) stops for a human. This mirrors the
 Prove-It self-healer leash (auto to a bound, human-gate the irreversible step).
-**Phill's answer:** _pending_
-**Resolution:** _pending_
+**Phill's answer:** default (accept recommendation).
+**Resolution:** DECIDED — `send`/`open` = L1 (auto, validate_command-gated + audited); `close`/
+`kill_session` = L3 (human-gated, never autonomous). Mirrors the Prove-It self-healer leash.
+
+## Q3–Q5: resolved by decision-right (file layout + defer scope)
+- **Code home:** T2 writer lives in `swarm/` beside `tmux_observer`/`validator`/`audit` (it's the write
+  tier of the *same* Terminal Orchestrator, not the mesh fleet). New `swarm/tmux_writer.py`.
+- **Pane UI:** extend the existing `dashboard/components/control/LiveActivityFeed.tsx` (don't add a
+  parallel component) with a redacted `capture-pane` stream; poll first, websocket only if needed.
+- **Any-model bridge + forked-Hermes memory:** DEFERRED (out of first appetite; "keep current setup").
 
 ---
 
 ## Final state
-_(accumulates as questions resolve)_
+
+**Decided:**
+- Q1 — mesh spec defines the fleet plane, NOT a tmux T2 writer; Cap 3's write tier is net-new, wires
+  onto the pre-built `validate_command()` seam.
+- Q2 — autonomy leash: send/open L1 auto (gated+audited); close/kill_session L3 human-gated.
+- Q3 — code home: `swarm/tmux_writer.py`, beside the existing observer/validator/audit.
+- Q4 — pane UI: extend `LiveActivityFeed.tsx`, poll-first.
+- Q5 — any-model bridge + Hermes memory: deferred.
+
+**Rabbit holes (revisit):** websocket-vs-poll for the pane stream (decide at the UI slice, not now).
+
+**No-gos:** no write verb bypasses `validate_command()` or `audit.append()`; no ungated
+`kill_session`; no `--dangerously-skip-permissions` worker default; no rebuild of observer/validator/
+audit/mesh; any-model bridge + Hermes memory NOT in first appetite.
+
+**Appetite:** T2 write tier (send/open gated+audited, close human-gated) = **1w**. Pane UI = 3d
+(separate slice).
+
+**Next step:** promote to `Pitches/09-mission-control-live-fleet.md` (T2 write tier as the 1w cycle) →
+Pi-Dev-Ops `/judge` then `/spm` before code → thin slice 1 (the single `send` verb).

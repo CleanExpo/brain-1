@@ -1,7 +1,7 @@
 ---
 type: sketch
 component: mission-control-live-fleet
-status: draft
+status: shaped
 created: 2026-07-08
 ---
 
