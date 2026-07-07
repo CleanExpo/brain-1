@@ -51,6 +51,14 @@ these; anything else is a **provisioning prerequisite**, not an assumption.
   token — neither can read prod env until re-authed to `unite-group`. This blocks env-driven build
   steps until fixed.
 
+## Status after the 2026-07-08 build session (real, verified)
+
+- **Cap 5 (Prove-It Gate) — SHIPPED + LIVE on main.** Blocking golden-regression gate (PRs #525/#526/#527, epic RA-7009→RA-7014). Guards two surfaces that genuinely lacked regression cover: `provider_router` routing + `model_policy` Opus-allowlist/effort. Binary Sonnet judge calibrated 0% disagreement (30×3 runs). Mutation-proven non-vacuous.
+- **Cap 1 (Model Router) — DE-SCOPED after /judge (RA-7010).** 3 of 4 proposed pieces already exist (`effort_for_role`+`ROLE_EFFORT`, threaded `task_class`, `cost_usd` telemetry); refusal-fallback is low-urgency (default off Fable); outage chain key-blocked. No unblocked high-leverage build remains — L0 default flip already shipped.
+- **Caps 2 & 4 (Connector Fabric, Synthex Content) — BLOCKED on RA-7015 provisioning** (no posting tool; Gemini provisioned but Blotato/social not; keys/re-auth pending). Cap 4 image/voice slice buildable on Artlist+ElevenLabs when picked up.
+- **Cap 3 (Mission Control Live Fleet) — the one genuinely unblocked remaining build** (libtmux + ambient auth, no keys). Non-trivial → needs grill → /judge → /spm before code.
+- **Gate-widening: at a natural stop.** Other critical surfaces (kill-switch cost caps, webhook HMAC, `_safe_sid` path-traversal, auth) are already unit-tested; the senior-agent financial gates ($1k/$5k/$100) run on **synthetic providers** today, so guarding them has no live-money blast radius yet — forward-scaffolding only.
+
 ## The five capabilities
 
 | # | Capability | Pi-Dev-Ops surface (git-verified) | Owning skill/agent | Effort |
