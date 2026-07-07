@@ -54,6 +54,21 @@ stale local `node_modules` — synced, suite now 8/8). Final hands-off write pro
 pending only the founder's keychain-store command. Rotation owed: the
 _NEXUS_AUDIT SA token leaked into a local session transcript — rotate it.
 
+## ZERO-TOUCH PROVEN (PM, final) — 100% hands-off
+
+Founder stored the bot PAT in the macOS login keychain (one attended command);
+the runner reads it via Apple-signed `/usr/bin/security`. Two consecutive real
+`launchctl kickstart` runs then completed in **6 seconds each, zero dialogs,
+zero founder actions**: canary draft PR UG #674 (opened + closed as proof) and
+the live fix RA #1849. External corroboration for banning op from launchd:
+[shell-plugins#606](https://github.com/1Password/shell-plugins/issues/606) (op
+probes Apple Events unconditionally; TCC Allow can never stick for the Homebrew
+binary) and [op-js#216](https://github.com/1Password/op-js/issues/216) (daemon
+spawning hangs op on macOS 26 even with SA token). Also fixed in passing:
+`.env` line-5 unquoted value; RestoreAssist emoji-guard break from #1846 (every
+open PR's Quality Checks red) — token-swap fix shipped as draft #1849 through
+the pipeline itself.
+
 ## Queue discipline (the operating model)
 
 Payloads are **prepared attended, applied unattended**. An attended session
