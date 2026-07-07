@@ -177,8 +177,9 @@ production failures are auto-diagnosed and folded back into that suite — so au
 ## Ship path (how this becomes real, gate-respecting)
 1. This library is the **shaping input**. Each capability → a Sketch → **grill** → **`/judge`** →
    **`/spm`** spec (vault Hard Rule 1). No code before the grill.
-2. Filed as a **Backlog** Linear epic (RA team → Pi-Dev-Ops project; capability 4 on Synthex team),
-   one gated sub-issue per capability. It does **not** auto-advance to `pm-core` build.
+2. Filed as a **Backlog** Linear epic **RA-7009** (RA team → Pi-Dev-Ops project) with one gated
+   sub-issue per capability — RA-7010 (router), RA-7011 (fabric), RA-7012 (fleet), RA-7013 (Synthex
+   content), RA-7014 (Prove-It gate). All Backlog; it does **not** auto-advance to `pm-core` build.
 3. On founder/Board go per capability, `ship-chain`/`tao-loop` build the atomic steps; **capability 5
    (Prove-It Gate) is the dependency that makes "shipped agentically" trustworthy** — sequence it
    early enough to gate the others.
