@@ -69,6 +69,26 @@ spawning hangs op on macOS 26 even with SA token). Also fixed in passing:
 open PR's Quality Checks red) — token-swap fix shipped as draft #1849 through
 the pipeline itself.
 
+## RECURRENCE HARDENING (final pass, founder-directed "every time")
+
+Deep-tested beyond kickstarts; every finding fixed and re-proven live:
+- **Timer-fire proven**: StartCalendarInterval fired the full pipeline at its
+  scheduled minute → draft PR UG #675 (opened + closed as proof). Kickstart ≠
+  calendar trigger; both now tested.
+- **zsh NULL_GLOB bug found+fixed**: empty-queue nights crashed exit-1 (unmatched
+  `queue/*/` glob aborts zsh). `setopt NULL_GLOB`; idle heartbeat re-proven exit 0.
+- **claude REMOVED from the night path**: the versioned claude binary raises a
+  TCC dialog on every calendar-fired run (observed live twice; same
+  unsigned-binary class as op). run-checks.sh now builds a deterministic report
+  (ANSI-stripped grep of the captured test output) — final calendar-fired test
+  17:08 completed exit 0, green counts, ZERO dialogs. op fallback also removed
+  from run-work.sh. The night path now contains no binary that can prompt.
+- **Environment audit**: pmset sleep=0, autorestart=1, keychain no-timeout, bot
+  PAT non-expiring (header-verified). FileVault ON → no auto-login → power-cut
+  reboot pauses nightshift until login; compensated with RunAtLoad=true on both
+  agents (missed nights self-heal at login; drift-guards make re-runs safe).
+- Emoji-guard fix #1849: all 8 checks green (Quality Checks gate unblocked).
+
 ## Queue discipline (the operating model)
 
 Payloads are **prepared attended, applied unattended**. An attended session
