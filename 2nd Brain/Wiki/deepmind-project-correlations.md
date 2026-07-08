@@ -49,3 +49,15 @@ The user's "mathematical equations that build our systems" — the batch yields 
 4. **Tournament ranking of candidates (Co-Scientist).** Maintain an Elo/Bradley-Terry score over candidates via pairwise "which is better" LLM judgements; promote the top of the ladder. Encode into `ceo-board` / `specialist-council` for decision-grade artifacts where single-shot scoring is noisy.
 
 These four are the concrete, buildable outputs — each maps to a named existing surface (`autonomy-ladder`, `evals/golden`, generator/`tao-judge`, `ceo-board`) and becomes a Phase-4 backlog item.
+
+## Phase-4 backlog (filed 2026-07-08)
+
+The board pass turned the equations + top correlations into routed Linear tickets. Each carries a `/judge` → `/spm` gate before implementation.
+
+| Ticket | Item | Project | Priority |
+|---|---|---|---|
+| RA-7020 | Correctness-first eval reward `R=𝟙[correct]·(α−β·cost)` (AlphaDev) → `evals/golden` + `tao_judge` selection | Pi-Dev-Ops | High |
+| RA-7021 | Affordance-gated action selection `a*=argmax[p_LM·p_afford]` (SayCan) → `autonomy-ladder` | Pi-Dev-Ops | High |
+| RA-7022 | Tournament/Elo ranking of candidates (Co-Scientist) → `ceo-board` / `specialist-council` | Pi-Dev-Ops | Medium |
+| RA-7023 | Sample-and-filter synthesis `top_k(rerank(cluster(sample_N)))` (AlphaCode) → generator→evals contract | Pi-Dev-Ops | Medium |
+| DR-933 | GenCast + GraphCast weather early-warning + response-planning surface | DR-NRPG | Medium |
