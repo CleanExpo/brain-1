@@ -61,3 +61,9 @@ The board pass turned the equations + top correlations into routed Linear ticket
 | RA-7022 | Tournament/Elo ranking of candidates (Co-Scientist) → `ceo-board` / `specialist-council` | Pi-Dev-Ops | Medium |
 | RA-7023 | Sample-and-filter synthesis `top_k(rerank(cluster(sample_N)))` (AlphaCode) → generator→evals contract | Pi-Dev-Ops | Medium |
 | DR-933 | GenCast + GraphCast weather early-warning + response-planning surface | DR-NRPG | Medium |
+
+## Ship status (updated 2026-07-08)
+
+- **RA-7020** — MERGED (PR #544). `app/server/tao_reward.py` + `evals/golden/reward_ranking.yaml` + golden test. Correctness-first reward with lexicographic `select_best`.
+- **RA-7021 / RA-7022 / RA-7023** — In Progress, PR #545 (gate-green: 120 passed/1 skipped, ruff clean). New modules `tao_affordance.py` (SayCan veto), `tao_tournament.py` (Co-Scientist Elo), `tao_sample_filter.py` (AlphaCode cluster→rerank→top_k), each with a golden YAML + pytest.
+- **DR-933** — decision-grade spec written: [[deepmind-weather-response-spec]]. Findings: model weights are CC BY-NC-SA (NonCommercial) → self-hosting rejected; licensed path is WeatherNext 2 outputs (BigQuery/Earth Engine); BOM stays the authoritative AU warning source, AI forecast is advance-signal only. Next step is a Phase-A WeatherNext-2 data spike in the DR-NRPG repo.

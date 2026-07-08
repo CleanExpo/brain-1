@@ -100,6 +100,7 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[deepmind-video]] — Phenaki (text-to-video), Genie 2 (foundation world model), PaLM-SayCan (affordance-gated action ≡ autonomy-ladder)
 - [[deepmind-computer]] — RT-2 (VLA actions-as-tokens ≡ computer-use), SIMA 2 (3D agent + self-improvement), AlphaEvolve (evolve-via-evals ≡ our loop), AlphaQubit, AlphaZero/MuZero lineage
 - [[deepmind-project-correlations]] — DeepMind technique × 9 portfolio projects; concrete load-bearing mechanisms + confidence tags; source of the enhancement backlog
+- [[deepmind-weather-response-spec]] — DR-933 decision-grade spec: GenCast/GraphCast → DR-NRPG weather early-warning surface; scopes the CC BY-NC-SA (NonCommercial) weight licence vs WeatherNext 2 managed outputs + the BOM authoritative-source liability boundary
 
 ## Audits
 - [[_archive-may-2026/spec-brain2-sync-infra-2026-05-15]] — Brain-2 Margot sync infra spec: 3 locked decisions (README-as-is, wiki_pages.brain column, recursive walker). One PR <=150 lines. Earliest fire Wed 20 May.
