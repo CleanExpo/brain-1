@@ -3,7 +3,7 @@ type: index
 name: Wiki/plaud
 description: OKF index — 21 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-07
+updated: 2026-07-08
 ---
 
 <!-- okf:generated -->

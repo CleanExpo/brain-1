@@ -37,3 +37,10 @@ Pi CEO is a private agentic engineering system that turns a GitHub repo URL plus
 - Security: HMAC-signed HttpOnly cookies, 30 req/min rate limit, bcrypt with SHA-256 migration, HMAC webhook verification, CSP/X-Frame headers
 - Key env: TAO_PASSWORD, ANTHROPIC_API_KEY, LINEAR_API_KEY (backend); PI_CEO_URL, PI_CEO_PASSWORD (dashboard)
 - Captured 2026-06-29 from GitHub README
+
+## Board Directives Log
+
+### 2026-07-08 — ADR-006 kill-date review: drop Langfuse, keep in-repo eval harness
+**Decision:** DROP Langfuse and close ADR-006 a week early — in-repo harness wins on demonstrated sufficiency plus forfeit (0.944 full-set / 0.917 dev-split; DSPy zero-lift 0.917=0.917=0.917; Langfuse half never stood up, workflow value unmeasured); DSPy likewise not adopted; Prove-It slice 4 redefined to in-repo redacted sampled JSONL, /judge-gated. Closure merged as Pi-Dev-Ops PR #537.
+**Directive to:** Engineering (ADR closure — done); Pi-Dev (widen golden set to a second agent, /judge-scoped — dispatched).
+**Condition for revisit:** ≥3 gated agents with judge-scored golden suites and measurable run-comparison friction → fresh market scan (Langfuse/Braintrust/LangSmith/Phoenix), no grandfathering.
