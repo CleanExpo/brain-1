@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "second-brain-mcp"
+version = "2.0.0"
+description = "Multi-wiki MCP server for the Unite-Group Second Brain (Obsidian vault)"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=2.0",
+]
+
+[tool.hatch.build.targets.wheel]
+# Flat-module project: server.py / store.py / registry.py / scope.py at root.
+include = ["*.py", "wikis.toml"]

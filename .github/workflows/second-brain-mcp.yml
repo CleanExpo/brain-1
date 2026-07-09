@@ -1,0 +1,77 @@
+# second-brain-mcp CI — the Docker definition-of-done, enforced on every push:
+#   1. docker build is green (the build stage runs ALL test suites)
+#   2. docker run --rm second-brain-mcp test re-runs them in the container
+#   3. the registry resolves the real vault, zero-config auto-detection works,
+#      and BOTH runtime modes actually boot (real MCP initialize over stdio)
+name: second-brain-mcp
+
+on:
+  push:
+    paths:
+      - "second-brain-mcp/**"
+      - ".github/workflows/second-brain-mcp.yml"
+  pull_request:
+    paths:
+      - "second-brain-mcp/**"
+      - ".github/workflows/second-brain-mcp.yml"
+
+jobs:
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: docker build (build == all suites green)
+        run: docker build -t second-brain-mcp second-brain-mcp
+
+      - name: docker run test (re-run suites in container)
+        run: docker run --rm second-brain-mcp test
+
+      - name: registry resolves real vault (namespaced mode)
+        run: |
+          docker run --rm -v "$PWD:/vault:ro" second-brain-mcp list-wikis \
+            | tee /tmp/wikis.txt
+          grep -q "unite_group.*role=main" /tmp/wikis.txt
+
+      - name: zero-config auto-detection (new Projects/*/Wiki appears)
+        run: |
+          # A fresh vault: main Wiki + a brand-new project folder, NO config
+          # edits. The container must resolve a 'foo' project scope. The
+          # mounted wikis.toml is the one the entrypoint prefers over the
+          # image's baked copy — this step also proves that wiring.
+          mkdir -p /tmp/dod-vault/Projects/Foo/Wiki /tmp/dod-vault/Wiki
+          cp -r second-brain-mcp /tmp/dod-vault/
+          echo "# seed" > /tmp/dod-vault/Wiki/seed.md
+          docker run --rm -v "/tmp/dod-vault:/vault:ro" second-brain-mcp list-wikis \
+            | tee /tmp/wikis-dod.txt
+          grep -Eq "^foo +role=project +\[detected\] +inherits=unite_group" /tmp/wikis-dod.txt
+
+      # NOTE: stdin must stay OPEN until the server has replied — closing it
+      # right after printf races the server's EOF shutdown against the
+      # buffered tools/list request (observed flake). The sleeps below hold
+      # the pipe open the way a real MCP client would.
+      - name: per-wiki mode boots (real MCP initialize over stdio)
+        run: |
+          { printf '%s\n' \
+              '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"ci","version":"1.0"}}}' \
+              '{"jsonrpc":"2.0","method":"notifications/initialized","params":{}}' \
+              '{"jsonrpc":"2.0","id":2,"method":"tools/list","params":{}}'
+            sleep 10
+          } | timeout 90 docker run --rm -i -v "$PWD:/vault:ro" \
+                -e SECOND_BRAIN_WIKI_ID=unite_group second-brain-mcp serve \
+            | tee /tmp/per-wiki.out
+          grep -q '"serverInfo"' /tmp/per-wiki.out
+          # Un-prefixed tool set proves per-wiki mode (not namespaced mode).
+          grep -q '"name":"search"' /tmp/per-wiki.out
+
+      - name: namespaced mode boots (real MCP initialize over stdio)
+        run: |
+          { printf '%s\n' \
+              '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"ci","version":"1.0"}}}' \
+              '{"jsonrpc":"2.0","method":"notifications/initialized","params":{}}' \
+              '{"jsonrpc":"2.0","id":2,"method":"tools/list","params":{}}'
+            sleep 10
+          } | timeout 90 docker run --rm -i -v "$PWD:/vault:ro" second-brain-mcp serve \
+            | tee /tmp/all-wikis.out
+          grep -q '"serverInfo"' /tmp/all-wikis.out
+          grep -q '"name":"unite_group_search"' /tmp/all-wikis.out
