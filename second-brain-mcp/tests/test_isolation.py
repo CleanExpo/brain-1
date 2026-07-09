@@ -112,6 +112,30 @@ def main() -> None:
     finally:
         client.close()
 
+    # ...but an EXPLICIT --all-wikis flag beats the env var: an exported
+    # selector must never silently shrink the namespaced tool surface.
+    client = StdioClient([sys.executable, server, "--all-wikis",
+                          "--vault", str(vault)],
+                         cwd=str(vault / "second-brain-mcp"), env=env)
+    try:
+        client.handshake()
+        names = client.tool_names()
+        check("explicit --all-wikis overrides SECOND_BRAIN_WIKI_ID env",
+              "unite_group_search" in names and "alpha_search" in names
+              and "search" not in names)
+    finally:
+        client.close()
+
+    # Symlink planted in one wiki pointing into a sibling: the read scan
+    # must refuse to cross the boundary (same rule as out-of-vault links).
+    link = scopes["alpha"].root / "peek.md"
+    os.symlink(scopes["beta"].root / "beta-scope.md", link)
+    try:
+        check("symlink into sibling wiki does not leak through search",
+              alpha.search("osprey") == [])
+    finally:
+        link.unlink()
+
     summary("test_isolation")
 
 

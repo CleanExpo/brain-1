@@ -18,6 +18,7 @@ import os
 import re
 import time
 import unicodedata
+import uuid
 from pathlib import Path
 
 # Folders/files inside a wiki root that are never treated as pages.
@@ -65,13 +66,20 @@ def parse_frontmatter(text: str) -> tuple[dict, str]:
     return meta, text[end + 5 :]
 
 
+def _fm_safe(value) -> str:
+    """Collapse newlines so caller-supplied values (e.g. MCP tool titles)
+    cannot inject frontmatter keys or terminate the block early."""
+    return re.sub(r"[\r\n]+", " ", str(value)).strip()
+
+
 def render_frontmatter(meta: dict) -> str:
     lines = ["---"]
     for key, value in meta.items():
+        key = _fm_safe(key)
         if isinstance(value, list):
-            lines.append(f"{key}: [{', '.join(str(v) for v in value)}]")
+            lines.append(f"{key}: [{', '.join(_fm_safe(v) for v in value)}]")
         else:
-            lines.append(f"{key}: {value}")
+            lines.append(f"{key}: {_fm_safe(value)}")
     lines.append("---")
     return "\n".join(lines) + "\n"
 
@@ -123,7 +131,10 @@ class WikiStore:
 
     def _inside_root(self, candidate: Path) -> Path:
         """Resolve `candidate` and prove it lives inside this wiki root."""
-        resolved = candidate.resolve()
+        try:
+            resolved = candidate.resolve()
+        except (OSError, ValueError) as exc:  # e.g. embedded NUL from JSON input
+            raise ScopeViolation(f"unresolvable path for wiki root {self.root}: {exc}")
         if not resolved.is_relative_to(self.root):
             raise ScopeViolation(
                 f"path {resolved} escapes wiki root {self.root}"
@@ -135,14 +146,45 @@ class WikiStore:
             raise ReadOnlyStore(f"store at {self.root} is read-only (inherited scope)")
 
     def _atomic_write(self, dest: Path, content: str) -> Path:
-        """Atomic write: tmp file in the same dir + os.replace."""
+        """Atomic write: unique tmp file in the same dir + os.replace.
+
+        The tmp name embeds pid AND a uuid so concurrent writers — other
+        devices, other processes, or threads of THIS process (FastMCP runs
+        sync tools in a thread pool) — can never share a tmp file.
+        """
         self._guard_write()
         dest = self._inside_root(dest)
         dest.parent.mkdir(parents=True, exist_ok=True)
-        tmp = dest.parent / f".{dest.name}.{os.getpid()}.tmp"
+        tmp = dest.parent / f".{dest.name}.{os.getpid()}.{uuid.uuid4().hex[:8]}.tmp"
         tmp.write_text(content, encoding="utf-8")
         os.replace(tmp, dest)  # atomic on the same filesystem
         return dest
+
+    def _create_new(self, folder: str, slug: str, content: str) -> tuple[str, Path]:
+        """Create a NEW page under a collision-free name, race-safely.
+
+        The name is reserved with os.open(O_CREAT|O_EXCL) — the only
+        atomic claim-this-filename primitive — so two writers racing on
+        the same slug (threads, processes, or synced devices) can never
+        both 'win' the same path and silently clobber each other. The
+        reserved (empty) file is then filled via _atomic_write.
+        """
+        self._guard_write()
+        base = self._inside_root(self.root / folder) if folder else self.root
+        base.mkdir(parents=True, exist_ok=True)
+        candidate, n = slug, 1
+        while True:
+            dest = base / f"{candidate}.md"
+            try:
+                fd = os.open(dest, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+                os.close(fd)
+                break  # name is ours
+            except FileExistsError:
+                n += 1
+                candidate = f"{slug}-{n}"
+        rel = f"{folder}/{candidate}" if folder else candidate
+        self._atomic_write(dest, content)
+        return rel, dest
 
     # ------------------------------------------------------------------ #
     # Reading                                                             #
@@ -155,6 +197,15 @@ class WikiStore:
         for path in sorted(self.root.rglob("*.md")):
             rel_parts = path.relative_to(self.root).parts
             if any(part in _IGNORED_DIRS or part.startswith(".") for part in rel_parts):
+                continue
+            # Same boundary as _inside_root: a symlinked .md (or a page in a
+            # symlinked dir) whose real target escapes this wiki root must
+            # never enter the read scope — search/similar/stats/regenerate
+            # would otherwise leak out-of-scope (even out-of-vault) content.
+            try:
+                if not path.resolve().is_relative_to(self.root):
+                    continue
+            except OSError:
                 continue
             files.append(path)
         return files
@@ -175,11 +226,13 @@ class WikiStore:
 
     def get(self, page_id: str) -> Page | None:
         path = self._inside_root(self.root / f"{page_id}.md")
-        if not path.is_file():
-            return None
-        text = path.read_text(encoding="utf-8")
+        try:
+            text = path.read_text(encoding="utf-8")
+            mtime = path.stat().st_mtime
+        except OSError:
+            return None  # missing, or deleted mid-read by another device
         meta, body = parse_frontmatter(text)
-        return Page(page_id, path, meta, body, path.stat().st_mtime)
+        return Page(page_id, path, meta, body, mtime)
 
     def search(self, query: str, limit: int = 10) -> list[dict]:
         """Rank pages by term frequency, with a title-match boost."""
@@ -205,8 +258,14 @@ class WikiStore:
 
     @staticmethod
     def _snippet(body: str, terms: list[str], width: int = 160) -> str:
-        lower = body.lower()
-        pos = min((lower.find(t) for t in terms if lower.find(t) != -1), default=0)
+        # Find match positions on the ORIGINAL string (str.lower() is not
+        # length-preserving for some unicode, so lowered offsets can drift).
+        positions = []
+        for term in terms:
+            match = re.search(re.escape(term), body, re.IGNORECASE)
+            if match:
+                positions.append(match.start())
+        pos = min(positions, default=0)
         start = max(0, pos - width // 4)
         return " ".join(body[start : start + width].split())
 
@@ -238,46 +297,39 @@ class WikiStore:
         return scored[:limit]
 
     def get_safe(self, page_id: str) -> bool:
-        """True if page_id resolves to an existing page WITHOUT raising."""
+        """True if page_id resolves to an existing page WITHOUT raising.
+
+        ValueError covers path-illegal input (e.g. NUL bytes — legal in
+        JSON, so reachable through any MCP tool taking free text).
+        """
         try:
-            return (self.root / f"{page_id}.md").resolve().is_relative_to(self.root) \
-                and (self.root / f"{page_id}.md").resolve().is_file()
-        except OSError:
+            resolved = (self.root / f"{page_id}.md").resolve()
+            return resolved.is_relative_to(self.root) and resolved.is_file()
+        except (OSError, ValueError):
             return False
 
     # ------------------------------------------------------------------ #
     # Writing                                                             #
     # ------------------------------------------------------------------ #
 
-    def _unique_dest(self, folder: str, slug: str) -> tuple[str, Path]:
-        """Collision-safe destination: suffix -2, -3… (concurrent writers)."""
-        base = self._inside_root(self.root / folder) if folder else self.root
-        candidate, n = slug, 1
-        while (base / f"{candidate}.md").exists():
-            n += 1
-            candidate = f"{slug}-{n}"
-        rel = f"{folder}/{candidate}" if folder else candidate
-        return rel, base / f"{candidate}.md"
-
     def capture(self, text: str, title: str | None = None) -> dict:
         """Create a note in the wiki inbox from raw captured text."""
         self._guard_write()
         title = title or (text.strip().splitlines() or ["Untitled"])[0][:80]
         slug = slugify(title)
-        page_id, dest = self._unique_dest("inbox", slug)
         meta = {
             "title": title,
             "created": time.strftime("%Y-%m-%d"),
             "source": "capture",
         }
-        self._atomic_write(dest, render_frontmatter(meta) + "\n" + text.strip() + "\n")
+        content = render_frontmatter(meta) + "\n" + text.strip() + "\n"
+        page_id, dest = self._create_new("inbox", slug, content)
         return {"page_id": page_id, "title": title, "path": str(dest)}
 
     def import_page(self, content: str, title: str, folder: str = "imported") -> dict:
         """Import external markdown as a page under `folder`."""
         self._guard_write()
         slug = slugify(title)
-        page_id, dest = self._unique_dest(folder, slug)
         meta_in, body = parse_frontmatter(content)
         meta = {
             "title": meta_in.get("title", title),
@@ -286,29 +338,51 @@ class WikiStore:
         }
         if "tags" in meta_in:
             meta["tags"] = meta_in["tags"]
-        self._atomic_write(dest, render_frontmatter(meta) + "\n" + body.strip() + "\n")
+        rendered = render_frontmatter(meta) + "\n" + body.strip() + "\n"
+        page_id, dest = self._create_new(folder, slug, rendered)
         return {"page_id": page_id, "title": meta["title"], "path": str(dest)}
 
+    # Our Related block is bounded by an explicit marker and matches ONLY
+    # marker + heading + wikilink bullets — never user-authored sections.
+    _RELATED_MARKER = "<!-- second-brain-mcp:related -->"
+    _RELATED_RE = re.compile(
+        r"\n*<!-- second-brain-mcp:related -->\n## Related\n(?:- \[\[[^\n]*\n?)*\n*"
+    )
+
     def enhance(self, page_id: str, related_provider=None) -> dict:
-        """Deterministic enhancement: refresh a '## Related' wikilink section.
+        """Deterministic enhancement: refresh the marker-bounded '## Related'
+        wikilink section.
 
         `related_provider` lets a scoped caller supply similar pages from a
         wider READ scope (own + inherited) while the write stays local.
-        Idempotent: the section is replaced, not appended twice.
+        Idempotent, and surgical: the ORIGINAL frontmatter block is spliced
+        back verbatim (no lossy parse/render round-trip), and only OUR
+        marker-bounded section is ever replaced — user content after any
+        '## Related' heading is untouched.
         """
         self._guard_write()
         page = self.get(page_id)
         if page is None:
             return {"error": f"page not found: {page_id}", "page_id": page_id}
+        try:
+            raw = page.path.read_text(encoding="utf-8")
+        except OSError:
+            return {"error": f"page vanished mid-enhance: {page_id}",
+                    "page_id": page_id}
+        # Preserve the raw frontmatter block byte-for-byte.
+        head = ""
+        body = raw
+        if raw.startswith("---\n"):
+            end = raw.find("\n---\n", 4)
+            if end != -1:
+                head, body = raw[: end + 5], raw[end + 5 :]
         related = (related_provider or self.find_similar)(page_id)
-        body = re.sub(r"\n## Related\n(?:.*\n?)*\Z", "", page.body).rstrip("\n")
+        body = self._RELATED_RE.sub("\n", body).rstrip("\n") + "\n"
         if related:
             links = "\n".join(f"- [[{r['page_id']}]] ({r.get('wiki', 'self')})"
                               for r in related[:3])
-            body = f"{body}\n\n## Related\n{links}\n"
-        else:
-            body += "\n"
-        self._atomic_write(page.path, render_frontmatter(page.meta) + body)
+            body = f"{body}\n{self._RELATED_MARKER}\n## Related\n{links}\n"
+        self._atomic_write(page.path, head + body)
         return {"page_id": page_id, "related_count": min(len(related), 3)}
 
     def regenerate(self) -> dict:
@@ -329,16 +403,21 @@ class WikiStore:
         return {"pages_indexed": len(pages)}
 
     def deliver(self, page_id: str) -> dict:
-        """Export a page to the wiki's _deliver/ staging folder."""
+        """Export a page to the wiki's _deliver/ staging folder.
+
+        Staged names flatten the FULL page id (inbox/report -> inbox--report)
+        so same-named pages in different folders never overwrite each other.
+        """
         self._guard_write()
         page = self.get(page_id)
         if page is None:
             return {"error": f"page not found: {page_id}", "page_id": page_id}
-        dest = self.root / "_deliver" / f"{page.path.stem}.md"
+        staged_name = page.page_id.replace("/", "--") + ".md"
+        dest = self.root / "_deliver" / staged_name
         # _deliver is inside the root, so the boundary check still applies.
         dest = self._inside_root(dest)
         dest.parent.mkdir(parents=True, exist_ok=True)
-        tmp = dest.parent / f".{dest.name}.{os.getpid()}.tmp"
+        tmp = dest.parent / f".{dest.name}.{os.getpid()}.{uuid.uuid4().hex[:8]}.tmp"
         tmp.write_text(render_frontmatter(page.meta) + page.body, encoding="utf-8")
         os.replace(tmp, dest)
         return {"page_id": page_id, "delivered_to": str(dest), "content": page.body}
@@ -358,7 +437,10 @@ class WikiStore:
             problems.append(f"{len(tmp_litter)} orphan tmp files (crashed writer?)")
         frontmatter_errors = 0
         for path in self._page_files():
-            text = path.read_text(encoding="utf-8", errors="replace")
+            try:
+                text = path.read_text(encoding="utf-8", errors="replace")
+            except OSError:
+                continue  # deleted mid-scan by another device — not an error
             if text.startswith("---\n") and text.find("\n---\n", 4) == -1:
                 frontmatter_errors += 1
         if frontmatter_errors:

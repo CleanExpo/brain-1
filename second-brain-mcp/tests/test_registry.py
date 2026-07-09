@@ -116,6 +116,47 @@ def main() -> None:
     check("wiki id folds punctuation/case", wiki_id_from("Café-Wiki 2!") == "cafe_wiki_2")
     check("wiki id never starts with digit", wiki_id_from("42nd Brain")[0].isalpha())
 
+    # --- hardening: role typos fail loudly, naming the value ----------------- #
+    write_config(vault, BASE + '[wikis.unite_group]\nroot = "./Wiki"\nrole = "Main"\n')
+    try:
+        load_registry(project)
+        check("role typo rejected with the offending value named", False)
+    except RegistryError as exc:
+        check("role typo rejected with the offending value named",
+              "Main" in str(exc) and "unite_group" in str(exc))
+
+    # --- hardening: overlapping/nested wiki roots are rejected ---------------- #
+    write_config(vault, BASE + MAIN +
+                 '[wikis.alpha_parent]\nroot = "./Projects/Alpha"\n')
+    try:
+        load_registry(project)
+        check("nested wiki roots rejected", False)
+    except RegistryError as exc:
+        check("nested wiki roots rejected", "overlap" in str(exc))
+
+    # --- hardening: registry override wins even via a non-identical path ------ #
+    write_config(vault, BASE + MAIN +
+                 '[wikis.alpha]\nroot = "./Projects/Alpha/../Alpha/Wiki"\n'
+                 'label = "Dotted Path Alpha"\n')
+    scopes5 = load_registry(project)
+    check("registry override matches detection by inode, not path string",
+          scopes5["alpha"].origin == "registry"
+          and sum(1 for s in scopes5.values()
+                  if s.root == scopes5["alpha"].root) == 1)
+
+    # --- hardening: colliding short ids -> stable path-derived ids or loud --- #
+    write_config(vault, BASE + MAIN)
+    (vault / "Areas" / "Beta" / "Wiki").mkdir(parents=True)
+    conf = ('[vault]\nroot = ".."\n\n'
+            '[detect]\ninclude_globs = ["Wiki", "Projects/*/Wiki", "Areas/*/Wiki"]\n'
+            'exclude_globs = ["2nd Brain/Wiki"]\n\n' + MAIN)
+    write_config(vault, conf)
+    scopes6 = load_registry(project)
+    check("short-id collision falls back to stable path-derived ids",
+          "projects_beta_wiki" in scopes6 and "areas_beta_wiki" in scopes6
+          and "beta" not in scopes6)
+    check("uncontested sibling keeps its short id", "alpha" in scopes6)
+
     summary("test_registry")
 
 

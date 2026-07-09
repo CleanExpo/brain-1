@@ -6,6 +6,7 @@ one line per check and a PASS/FAIL summary, exit code 0 only if all green.
 
 from __future__ import annotations
 
+import os
 import sys
 import tempfile
 from pathlib import Path
@@ -13,6 +14,12 @@ from pathlib import Path
 # Make the project root importable when running `python tests/foo.py`.
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(PROJECT_DIR))
+
+# Hermetic suites: an operator's exported server config must never leak
+# into fixtures — with these set, registry resolution (and therefore
+# WRITES) could target the real vault instead of the tmp fixture.
+for _var in ("SECOND_BRAIN_VAULT", "SECOND_BRAIN_WIKI_ID", "SECOND_BRAIN_CONFIG"):
+    os.environ.pop(_var, None)
 
 _passed = 0
 _failed = 0

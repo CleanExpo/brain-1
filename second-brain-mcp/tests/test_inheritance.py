@@ -70,6 +70,14 @@ def main() -> None:
                   for h in main_store.search("kestrel")))
     check("main health reads only itself", main_store.health()["reads"] == ["unite_group"])
 
+    # --- vault root propagates to project scopes (skills-lock.json) --------- #
+    # No explicit vault_root anywhere: the registry-stamped root must reach
+    # project stores, not degrade to the store's root-parent guess.
+    scopes_default = load_registry(vault / "second-brain-mcp")
+    alpha_default = ScopedStore(scopes_default["alpha"], scopes_default)
+    check("project wiki skills() finds vault skills-lock.json by default",
+          "wiki-ingest" in alpha_default.skills()["skills"])
+
     summary("test_inheritance")
 
 

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "second-brain": {
+      "command": "uv",
+      "args": [
+        "run", "--python", "3.12", "--with", "fastmcp>=2.0",
+        "second-brain-mcp/server.py", "--all-wikis"
+      ]
+    }
+  }
+}

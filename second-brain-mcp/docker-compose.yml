@@ -12,17 +12,20 @@ services:
     build: .
     image: second-brain-mcp
     stdin_open: true
+    # Linux hosts: uncomment so writes land as your uid, not 1001.
+    # user: "${UID:-1000}:${GID:-1000}"
     volumes:
       - ${VAULT_PATH:-..}:/vault:rw
     command: serve
 
-  second-brain-alpha:      # per-wiki process (opt-in mode), one per project
-    image: second-brain-mcp
+  second-brain-main:       # per-wiki process (opt-in mode), one per wiki —
+    image: second-brain-mcp   # duplicate per project (e.g. WIKI_ID=alpha)
     stdin_open: true
+    # user: "${UID:-1000}:${GID:-1000}"
     volumes:
       - ${VAULT_PATH:-..}:/vault:rw
     environment:
-      SECOND_BRAIN_WIKI_ID: alpha
+      SECOND_BRAIN_WIKI_ID: unite_group
     command: serve
 
   test:                    # suite re-run inside the container

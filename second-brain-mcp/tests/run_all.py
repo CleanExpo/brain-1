@@ -18,6 +18,7 @@ SUITES = [
     "test_registry.py",      # registry, auto-detect, loud failures
     "test_inheritance.py",   # read-down / write-local
     "test_isolation.py",     # sibling isolation, both server modes
+    "test_hardening.py",     # adversarial-review regressions
     "smoke_real_fastmcp.py", # real stdio handshake, both server modes
 ]
 

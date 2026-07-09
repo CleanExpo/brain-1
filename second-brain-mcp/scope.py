@@ -28,6 +28,10 @@ class ScopedStore:
         self.id = scope.id
         self.label = scope.label
         self.scope = scope
+        # The registry stamps the resolved vault root on every scope; an
+        # explicit argument overrides, but None must NOT degrade to the
+        # store's root-parent guess (wrong for Projects/*/Wiki wikis).
+        vault_root = vault_root or scope.vault_root
         self.own = WikiStore(scope.root, vault_root=vault_root)
         # chain[0] is self; parents are read-only by construction.
         self.inherited: list[tuple[str, WikiStore]] = [

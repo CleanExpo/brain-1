@@ -92,10 +92,12 @@ def make_tools(store: ScopedStore) -> dict[str, callable]:
 
 
 def build_server(vault_root: str | None = None, wiki_id: str | None = None,
-                 project_dir: Path | None = None) -> FastMCP:
+                 project_dir: Path | None = None,
+                 config_path: str | None = None) -> FastMCP:
     """Construct the FastMCP server for either mode. Fails loudly on bad config."""
     project_dir = project_dir or PROJECT_DIR
-    scopes = load_registry(project_dir, vault_root=vault_root)
+    scopes = load_registry(project_dir, vault_root=vault_root,
+                           config_path=config_path)
 
     if wiki_id is not None:
         # ---- per-wiki process: un-prefixed tools for ONE wiki ---------- #
@@ -122,29 +124,48 @@ def build_server(vault_root: str | None = None, wiki_id: str | None = None,
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
-    mode.add_argument("--all-wikis", action="store_true", default=True,
+    mode.add_argument("--all-wikis", action="store_true", default=False,
                       help="serve every registry wiki, namespaced (default)")
-    mode.add_argument("--wiki", metavar="ID",
-                      default=os.environ.get("SECOND_BRAIN_WIKI_ID") or None,
+    mode.add_argument("--wiki", metavar="ID", default=None,
                       help="serve ONE wiki with un-prefixed tools "
                            "(env: SECOND_BRAIN_WIKI_ID)")
     parser.add_argument("--vault", metavar="PATH",
                         default=os.environ.get("SECOND_BRAIN_VAULT") or None,
                         help="vault root override (env: SECOND_BRAIN_VAULT; "
                              "default: wikis.toml [vault].root, else project parent)")
+    parser.add_argument("--config", metavar="PATH",
+                        default=os.environ.get("SECOND_BRAIN_CONFIG") or None,
+                        help="wikis.toml override (env: SECOND_BRAIN_CONFIG; "
+                             "default: wikis.toml next to server.py)")
     parser.add_argument("--list-wikis", action="store_true",
                         help="print the resolved wiki registry and exit")
     args = parser.parse_args(argv)
 
+    # Mode precedence, explicit-beats-implicit: --wiki > --all-wikis >
+    # SECOND_BRAIN_WIKI_ID env > default all-wikis. An exported env var
+    # must never silently override an explicit --all-wikis flag.
+    env_wiki = os.environ.get("SECOND_BRAIN_WIKI_ID") or None
+    if args.wiki:
+        wiki_id = args.wiki
+    elif args.all_wikis:
+        if env_wiki:
+            print(f"second-brain-mcp: ignoring SECOND_BRAIN_WIKI_ID={env_wiki} "
+                  f"because --all-wikis was passed explicitly", file=sys.stderr)
+        wiki_id = None
+    else:
+        wiki_id = env_wiki
+
     try:
         if args.list_wikis:
-            scopes = load_registry(PROJECT_DIR, vault_root=args.vault)
+            scopes = load_registry(PROJECT_DIR, vault_root=args.vault,
+                                   config_path=args.config)
             for scope in scopes.values():
                 inherits = f" inherits={scope.inherits}" if scope.inherits else ""
                 print(f"{scope.id:24} role={scope.role:7} [{scope.origin}]"
                       f"{inherits}  {scope.root}  ({scope.label})")
             return
-        server = build_server(vault_root=args.vault, wiki_id=args.wiki)
+        server = build_server(vault_root=args.vault, wiki_id=wiki_id,
+                              config_path=args.config)
     except RegistryError as exc:
         print(f"second-brain-mcp: registry error: {exc}", file=sys.stderr)
         sys.exit(2)
