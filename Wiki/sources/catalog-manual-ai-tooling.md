@@ -101,3 +101,58 @@ Manual source captures (no pipeline frontmatter) promoted from the vault Sources
 - Agent OS + Obsidian Command Center Research
 - Matt Pocock's /grill-me skill — pattern + adaptation
 - Shape Up — fidelity, appetite, breadboarding, fat marker sketch
+
+
+## 2026-07-09 sweep — `2nd Brain/Sources` inbox cleared (47 captures)
+
+Catalogued at clearance; some items may repeat earlier entries (add-never-delete).
+Structural files (OKF indexes, READMEs, SOURCE-LIBRARY, authority-intelligence engine
+dirs, boardroom emails, _archived) were kept in place, not cleared.
+
+- Claude Code Club.md (Sources) — https://www.skool.com/claudecodeclub/about?utm_source=skooldotcom&utm_medium=website&utm_campaign=discovery_browse_group
+- STAGE 1 - START HERE (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- STAGE 2 - MEMORY (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- STAGE 3 - WEBSITES (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- STAGE 4 - LANDING PAGES (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- STAGE 5 - SKILLS & MCPS (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- STAGE 6 - BUILD A GAME (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- STAGE 7 - AGENTS (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- STAGE 8 - AI VIDEO MASTERY (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- STAGE 9 - SOCIAL MEDIA (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 🔄 Coming From Another Tool (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 🔬 MICRO-LESSONS (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 💰Costs Savings & Token Tips (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- PRO LVL 1 - Context Engineering (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- PRO LVL 2 - 3D WEBSITES (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 🎬 Youtube Videos (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 📝 CHEAT SHEET (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 💰 15 PROFITABLE BUILDS (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 📜 THE PROMPT VAULT (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- ⚡️ MCP SUPER PACK (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 🚀 SKILLS BOOSTER PACK (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- COACHING CALL (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 🦀 FULL OPEN CLAW SETUP (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 💰 Sales & Distribution (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 💸 EARN COMMISSIONS (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 🧠 Building Your Own OS (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 🔌 ULTIMATE CLAUDE KIT (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 🥚 Scavenger Hunt (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- MYSTERY MODULE (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 🧱 Level Unlock - Built Different (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 🚧  Level Unlock - Architect (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- Transcript (Completed) — https://www.youtube.com/watch?v=YtpQSmu794k&t=702s
+- Transcript (Completed) — https://www.youtube.com/watch?v=_CyWGSzwTu4&t=635s
+- Transcript (Completed) — https://www.youtube.com/watch?v=ZwgUSt72hw0
+- OpenTag: an open-source alternative to Claude in Slack (Completed) — https://github.com/CopilotKit/OpenTag
+- aicoding #agenticcoding #agenticengineering (Completed) — https://www.youtube.com/watch?v=cFYdiynrxpQ&t=365s
+- googlealgorithmupdate #searchengineoptimization #seo (Completed) — https://www.youtube.com/watch?v=x981_vBN5W4
+- Transcript (Completed) — https://www.youtube.com/watch?v=3UWxMPUko1k&t=22s
+- Transcript (Completed) — https://www.youtube.com/watch?v=4WBOmhI11rQ
+- Transcript (Completed) — https://www.youtube.com/watch?v=A4zMyjkL0Dc
+- Transcript (Completed) — https://www.youtube.com/watch?v=QSK4vf_ZTRA
+- Transcript (Completed) — https://www.youtube.com/watch?v=YAS4ojuhbW4
+- Transcript (Completed) — https://www.youtube.com/watch?v=C4vwvRMTlvc
+- ai #claudecode #anthropic #andrejkarpathy #aitools #aiautomation #artificialintelligence #productivity #aiagents #autore (Completed) — https://www.youtube.com/watch?v=4JpwNnw0-jI
+- Transcript (Completed) — https://www.youtube.com/watch?v=2lmBj_XQq0I&t=389s
+- Pi CEO — Autonomous DevOps Agent (Sources) — https://github.com/CleanExpo/Pi-Dev-Ops/blob/main/README.md
+- margot — Tech Stack (Sources) — https://github.com/CleanExpo/Pi-Dev-Ops
