@@ -14,6 +14,9 @@ FROM python:3.12-slim
 RUN useradd -m -u 1001 brain
 
 WORKDIR /app
+# Root-user pip is fine in a container build stage — silence the warning
+# so CI logs stay clean.
+ENV PIP_ROOT_USER_ACTION=ignore
 RUN pip install --no-cache-dir "fastmcp>=2.0"
 
 COPY store.py registry.py scope.py server.py wikis.toml ./
