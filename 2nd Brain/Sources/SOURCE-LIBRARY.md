@@ -3,6 +3,11 @@
 _Credibility-tiered index of ingested sources. One line per source. Started 2026-06-30._
 
 
+## Ingested 2026-07-03 (study batch → Wiki)
+- [Fable 5 Disappears In 5 Days — Do These 3 Things First (Sean Kochel)](Completed/Fable 5 Disappears In 5 Days — Do These 3 Things First.md) — tier-3 — fable-5-usage — ingested 2026-07-03 → [[fable-5-three-use-cases-kochel-2026-07-03]]
+- [Most AI Builders NEVER Get Clients (here's why) (Duncan Rogoff)](Completed/Most AI Builders NEVER Get Clients (here's why).md) — tier-3 — client-acquisition — ingested 2026-07-03 → [[ai-builders-getting-clients-rogoff-2026-07-02]]
+- [Can Claude Rank My Site #1 With SEO For FREE? (SEO Jesus)](Completed/Can Claude Rank My Site 1 With SEO For FREE?.md) — tier-3 — seo-audit — ingested 2026-07-03 → [[claude-seo-audit-critique-seojesus-2026-07-01]]
+
 ## Ingested 2026-06-30 (10 most-recent pilot)
 
 - [You NEED to try these 12 open-source AI projects RIGHT NOW (Matthew Berman)](Completed/You NEED to try these 12 open-source AI projects RIGHT NOW.md) — tier-3 — open-source-ai — ingested 2026-06-30

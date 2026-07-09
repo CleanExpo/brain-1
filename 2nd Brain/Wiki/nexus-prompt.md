@@ -132,3 +132,19 @@ changes". MARGOT surfaces are out of scope for the recalibration agent.
   (ingested 2026-07-02): act-on-enough-info, scope discipline, closed verification loop
   with grounded progress claims, boundaries/turn-ending, delegation with fresh-context
   verifiers, memory doctrine, outcome-first communication, per-tier calibration.
+
+- **v2.0 — orchestrator layer** (2026-07-05, Pi-Dev-Ops PR #519 — **MERGED + LIVE** at main
+  `80213e0`; the `~/.claude/skills/nexus` symlink now serves it in every project) — the WRAPPER
+  BODY above is UNCHANGED (still v1.1, ≤120 lines, byte-verified). What changed is the `nexus` *skill* on top
+  of it: `/nexus <goal>` is now a founder-facing **master orchestrator** (`disable-model-invocation:
+  true` fences it from the fleet — the fleet still reads this wrapper body directly and is
+  unaffected). Seven decline-by-default gates (appetite → frame → deep research → specialist
+  bench → lookahead → adversarial verify → Executive Read); default fan-out ZERO, bench is a
+  menu not a quota (cap ≤3); doctrine POINTS to FABLE_PLAYBOOK (no re-injection); research
+  integrity bar (credibility tiers + corroboration + gap-mining); every answer leads with an
+  Executive Read for the non-technical founder. Heavy method in `skills/nexus/references/
+  orchestration-playbook.md`. Origin: overnight Fable-5 ultracode build; v1 design scored 41/100
+  by a 5-critic judge panel and was rebuilt; final build passed a 4-auditor battle-test (all 8
+  blockers closed, restraint verified). Full audit trail: Pi-Dev-Ops `.spm/nexus-prime-upgrade.md`
+  + [[research-nexus-orchestrator-upgrade-2026-07-05]]. Deferred: Mission Control surface
+  (Unite-Group apps/web) — separate grounded ticket.

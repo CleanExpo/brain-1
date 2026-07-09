@@ -1,10 +1,13 @@
 ---
 type: registry-spec
 component: agent-registry
-status: active-draft
+status: retired
 created: 2026-06-04
 owner: hermes-ceo-orchestrator
 ---
+
+> **ARCHIVED 2026-07-04 (wiki-growth) — do not execute or cite as current.**
+> Superseded by: autonomy-ladder (the enforced L0-L5 authority model); .agentic_nexus agents.json was a name-only mirror. Evidence: _system/wiki-growth/REPORT-2026-07-04-b.md.
 
 # Agent Registry
 

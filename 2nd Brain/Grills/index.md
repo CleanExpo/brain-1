@@ -1,9 +1,9 @@
 ---
 type: index
 name: Grills
-description: OKF index — 1 concepts, 0 subfolders
+description: OKF index — 2 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-02
+updated: 2026-07-07
 ---
 
 <!-- okf:generated -->
@@ -12,5 +12,8 @@ updated: 2026-07-02
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 
 ## Concepts
-- [[02-tmux-agent-T1]] — Grill transcript — TMUX agent T1 (observer)
+- [[05-master-plan-v4-delta]] — Grill transcript — master-plan v4 delta
+- [[07-margot-ccw]] — Grill transcript — Margot for CCW (omni-channel AI brand voice)
 
+- [[08-prove-it-gate]] — Grill transcript — Prove-It Gate (Cap 5 / RA-7014)
+- [[09-mission-control-live-fleet]] — Grill transcript — Mission Control Live Fleet (Cap 3 / RA-7012)

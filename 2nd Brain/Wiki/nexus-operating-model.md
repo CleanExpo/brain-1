@@ -219,3 +219,10 @@ Board UNI-2235 + mandates). The 100/100 hard line is itself mandate OM-6, now im
 change to the judge/spm build band (PR pending). Next: step 1 — enable + wire the existing
 `tao_planner` lookahead. Fleet-optimizer stays shadow-only until it clears its own 100/100 gate +
 dry-run.
+
+## Board Directives Log
+
+### 2026-07-05 — Flip estate judgment gates to Claude Fable 5 (Wave 3)
+**Decision:** GO-WITH-CONDITIONS — Pi-Dev-Ops adversary role flips first as a 7-day canary behind the shipped refusal-fallback guards, gated on the claude_agent_sdk refusal-behaviour verification passing first; Unite spec-board critic env-flip rides the same day (env-reversible, internal specs only); RestoreAssist dispatch flip is DEFERRED pending a client-data classification (Covered-Model 30-day retention); a model-unavailability revert runbook is mandatory before the canary because refusal-fallback does NOT cover model-removal errors.
+**Directive to:** Engineering (SDK refusal verification + canary PR + revert runbook), then me (RA data-classification memo).
+**Condition for revisit:** Fable billed-output amplification on adversary workloads exceeding ~1,100 tok/1K visible chars (2× its interactive baseline) during the canary, or the Fable window closing (suspension precedent 2026-06-12).

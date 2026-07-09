@@ -46,7 +46,7 @@ Synthex automation delivers a 2.2x average engagement boost and 87% time savings
 ## Technology Stack
 
 - **Frontend:** Next.js 15 (App Router), TypeScript 5, Tailwind CSS, Framer Motion, Radix UI — WCAG 2.1 AA compliant
-- **Backend:** Node.js 22 LTS, Supabase (PostgreSQL + connection pooling), Prisma 6 (67 models), Redis via Upstash (serverless), Vercel multi-region edge deployment, BullMQ background job queues
+- **Backend:** Node.js 22 LTS, Supabase (PostgreSQL + connection pooling), Prisma 7.5.0 (~201 models per repo CLAUDE.md 2026-04-27), Redis via Upstash (serverless), Vercel multi-region edge deployment, BullMQ background job queues
 - **AI:** OpenRouter (primary gateway), Anthropic SDK, Google AI SDK, OpenAI SDK, Vercel AI SDK
 - **Integrations:** Stripe (subscription + webhooks), SendGrid + Resend (transactional email), OAuth 2.0 Google/GitHub via Supabase Auth (Synthex CLAUDE.md hard rule: Supabase only — never Clerk/NextAuth/Auth.js)
 - **Security:** SOC 2 Type II + GDPR compliant, end-to-end encryption, CRON_SECRET enforced on all 21 cron routes (v11.1)
@@ -272,9 +272,9 @@ SYNTHEX is an AI-powered social media management platform positioned as a "compl
 
 **Stack:**
 - Frontend: Next.js 16 (App Router), TypeScript 5, Tailwind CSS, Framer Motion, Radix UI
-- Backend/Infra: Supabase (PostgreSQL with connection pooling), Prisma 6 ORM (67 models), Redis via Upstash (serverless cache), Vercel multi-region edge deploy, BullMQ background job queues
+- Backend/Infra: Supabase (PostgreSQL with connection pooling), Prisma 7.5.0 ORM (~201 models per repo CLAUDE.md 2026-04-27), Redis via Upstash (serverless cache), Vercel multi-region edge deploy, BullMQ background job queues
 - AI: OpenRouter (primary multi-model gateway), Anthropic SDK (Claude), Google AI SDK (Gemini), OpenAI SDK (GPT), Vercel AI SDK (streaming + tool use)
-- Integrations: Stripe (subscriptions + webhooks), SendGrid + Resend (transactional email), OAuth 2.0 Google & GitHub via NextAuth.js, 9 social platforms
+- Integrations: Stripe (subscriptions + webhooks), SendGrid + Resend (transactional email), OAuth 2.0 Google & GitHub via Supabase Auth (CLAUDE.md hard rule: Supabase only — never Clerk/NextAuth/Auth.js), 9 social platforms
 - Runtime/prereqs: Node.js 22 LTS, PostgreSQL/Supabase, Redis/Upstash
 - License: MIT
 

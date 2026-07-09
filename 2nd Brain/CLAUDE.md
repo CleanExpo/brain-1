@@ -6,7 +6,7 @@ This is an Obsidian-compatible markdown vault AND a git repo. Agents and humans 
 
 | Folder | What goes here | When |
 |---|---|---|
-| `Sources/` | Raw imported source material (books, articles, transcripts, PDFs extracted to text). Read-only after import. | When Phill drops a source in, or an agent pulls one via WebFetch. |
+| `Sources/` | Raw imported source material (books, articles, transcripts, PDFs extracted to text). Read-only after import; once distilled into `Wiki/`, the raw file is archived to `Sources/Completed/` (see Source lifecycle below). | When Phill drops a source in, or an agent pulls one via WebFetch. |
 | `Sketches/` | **Fat-marker sketches** of Nexus components (Shape Up §Ch4). One file per component. Low fidelity on purpose. | First artifact before any code. |
 | `Grills/` | Transcripts of `/grill-me` sessions on sketches. Q+A format. Includes decided/deferred summary at end. | Immediately after a sketch is drafted. |
 | `Pitches/` | Shape Up pitch documents — sketch + grill outcomes + rabbit holes + no-gos + appetite. Linear-epic-ready. | After grill resolves. |
@@ -14,6 +14,23 @@ This is an Obsidian-compatible markdown vault AND a git repo. Agents and humans 
 | `Personas/` | Per-product brand-essence charters (used by Pi-CEO `swarm/personas/*.py`). Authoritative source. | When a new product joins the Discovery loop. |
 | `Outcomes/` | Outcome notes — what shipped, what worked, what broke, revenue/usage signal. Feeds the board's next cycle. | After each shipped PR's first 14 days. |
 | `process/` | Machine-generated staging area for the self-improving loop. `process/sessions/` holds redacted OKF digests of Claude Code session history (written by `sync-claude-sessions`). `improve-system` reads these; not hand-edited. | Auto, via the data-ingestion routine. |
+
+### Source lifecycle (archive after ingest)
+
+`Sources/` is a staging area, not a permanent home. Once a raw source has been distilled into a
+`Wiki/` page (its knowledge captured), archive the raw file so the ingest queue stays clear:
+
+1. `git mv "Sources/<file>.md" "Sources/Completed/<file>.md"` — move, never delete (git history +
+   the archived copy both preserve it; Obsidian `[[wikilinks]]` resolve by basename, so inbound
+   links survive the move).
+2. Move its line from `Sources/index.md` to `Sources/Completed/index.md` (OKF hygiene — a file's
+   index line lives in its folder's index).
+3. Never archive a raw source until its content exists in a committed `Wiki/` page. Authored primary
+   material (founder directives, ratified notes) is archived only after confirming inbound references
+   still resolve.
+
+`Sources/Completed/` is an established archive subfolder (this is the "reason" the flat-folder rule
+allows) — it already holds the prior ingests and has its own `index.md`.
 
 ## File naming
 
@@ -66,6 +83,28 @@ Outcomes/<date>-X.md ←  what happened in the first 14 days post-ship
 5. **Appetite is a number, not vibes.** Every pitch declares its time budget (1d, 3d, 1w, 2w, 6w). If you can't pick, the work isn't shaped.
 6. **One pitch per Linear epic.** A pitch maps to exactly one epic. If a pitch is too big for one epic, the pitch is too big — re-shape.
 
+## Agent write discipline
+
+Obsidian is memory, not intelligence: write only when it improves future retrieval,
+evidence, decisions, or execution. Targeted retrieval — never dump full vault context
+into a run.
+
+**Forbidden writes:**
+- secrets or API keys
+- invented evidence, fake metrics, or production-state claims without verification
+- public-publish artifacts without explicit approval
+- raw huge transcripts with no summary/evidence structure
+- duplicate docs when an existing doc should be patched
+- pitches that skip the grill (Hard rule 1 restated for writes)
+
+**Write-back after every agent task:** write or update exactly one Outcome note
+(`Outcomes/YYYY-MM-DD-slug.md`) covering: what was done, evidence paths, what is still
+missing, next action, and any approval requirement.
+
+**Hygiene:** patch the canonical doc instead of duplicating; searchable specific titles;
+wiki-links for related docs; relative paths in evidence; raw material stays in `Sources/`,
+conclusions go to `Outcomes/`.
+
 ## Self-improving loop
 
 This vault is the substrate for the B.U.I.L.D. self-improving system — see
@@ -73,6 +112,21 @@ This vault is the substrate for the B.U.I.L.D. self-improving system — see
 `process/sessions/`; `improve-system` scans the corpus and drops a graded review
 file in `Outcomes/reviews/` (auto-apply OFF — tick the checkboxes). Compress the
 loop: after any fix-it conversation, say "improve this skill from this conversation".
+
+## Deterministic retrieval — check the index first, open files second
+
+Before Grep/Glob/Read for a known-fact lookup, run the deterministic path:
+
+```bash
+node "$HOME/2nd Brain/2nd Brain/_system/brain.js" find "<question>"   # 1 file, ~10ms
+node "$HOME/2nd Brain/2nd Brain/_system/brain.js" check               # index drift lint
+node "$HOME/2nd Brain/2nd Brain/_system/brain.js" bench               # prove-it gate (rerunnable)
+```
+
+It scores every index line (vault OKF indexes + MEMORY.md + skills/index.md) without
+opening files, opens the single best file, and returns the answering section. On a miss:
+fall back to Grep, then **add the missing index line** so next time is deterministic.
+Standard + retrieval ladder: [[Wiki/second-brain-standard]].
 
 ## How agents should use this vault
 
@@ -84,9 +138,9 @@ loop: after any fix-it conversation, say "improve this skill from this conversat
 
 ## Where this vault lives
 
-- **Local canonical:** `/Users/phillmcgurk/2nd-brain/`
-- **Git remote:** (TBD — Phill to decide push target)
-- **Obsidian open-as-vault:** point Obsidian at `/Users/phillmcgurk/2nd-brain/` (the `.obsidian/` subdir holds settings)
+- **Local canonical:** `/Users/phill-mac/2nd Brain/2nd Brain/`
+- **Git remote:** `https://github.com/CleanExpo/brain-1.git` (origin, verified 2026-07-04)
+- **Obsidian open-as-vault:** point Obsidian at the local canonical path above (the `.obsidian/` subdir holds settings)
 
 ## Bootstrap status
 

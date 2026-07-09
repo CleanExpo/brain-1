@@ -1,21 +1,29 @@
 ---
 type: governance
 component: obsidian-memory-write-rules
-status: active-draft
+status: draft
 created: 2026-06-04
+merged: 2026-07-04
 owner: documentation-architect
+absorbs:
+  - OBSIDIAN_MEMORY_LAYER_SPEC.md
 links:
   - "[[EVIDENCE_LEDGER_SCHEMA]]"
   - "[[GAP_DETECTION_ENGINE]]"
 ---
 
-# Obsidian Memory Write Rules
+# Obsidian Memory Write Rules (merged)
 
 ## Principle
 
 Obsidian is memory, not intelligence. Agents may write to Obsidian only when the write improves future retrieval, evidence, decision-making, or execution.
 
-No random dumps. No unstructured “thoughts”. No claims without source labels. No pitch without grill. No external publishing.
+No random dumps. No unstructured "thoughts". No claims without source labels. No pitch without grill. No external publishing.
+
+<!-- Absorbed from OBSIDIAN_MEMORY_LAYER_SPEC.md — same principle, restated with control-plane framing:
+"Obsidian is the memory layer, not the intelligence layer. Agentic Nexus may read and write
+structured memory, but decisions and execution are governed by the control plane."
+No new content — kept here for provenance only. -->
 
 ## Allowed reads
 
@@ -33,6 +41,8 @@ Agents should load hot memory first:
 4. last 7-30 days outcomes
 5. targeted source search
 
+Agents must not dump full vault context into every run. Use targeted retrieval. <!-- from LAYER_SPEC read rules, restates the same constraint -->
+
 ## Allowed writes
 
 | Folder/file class | Allowed | Notes |
@@ -44,6 +54,7 @@ Agents should load hot memory first:
 | `Decisions/adr-*.md` | draft only unless ratified | significant decisions only |
 | requested root operating docs | yes | system docs named by Phill |
 | `Pitches/NN-*.md` | only after grill resolved | Shape Up rule |
+| command-center digests | yes | <!-- ABSORBED from OBSIDIAN_MEMORY_LAYER_SPEC.md "Write rules" list — the one item not already covered above. LAYER_SPEC gave no folder path, naming convention, or frontmatter type for this class. OPEN ITEM: needs a destination folder/slug convention and a decision on which `type:` value it uses before agents can act on it. --> |
 
 ## Forbidden writes
 
@@ -54,6 +65,10 @@ Agents should load hot memory first:
 - duplicate docs when an existing doc should be patched
 - production-state claims without verification
 - pitches that skip grill
+
+<!-- Absorbed from OBSIDIAN_MEMORY_LAYER_SPEC.md Forbidden writes — same set, no new items:
+secrets; unstructured dumps; fabricated evidence; public publishing artifacts marked as
+published without approval; pitches without grill/approval path. -->
 
 ## Required frontmatter
 
@@ -70,6 +85,16 @@ links: []
 evidence_paths: []
 ---
 ```
+
+<!-- RECONCILE: this 13-value `type:` enum (source | sketch | grill | pitch | decision |
+outcome | gap | research-brief | implementation-plan | qa-report | operating-model | schema |
+governance) conflicts with the root vault CLAUDE.md "Frontmatter convention" enum, which
+declares only 7 values:
+type: sketch | grill | pitch | decision | persona | source | outcome
+Root CLAUDE.md's enum is missing: gap, research-brief, implementation-plan, qa-report,
+operating-model, schema, governance. This doc's enum is missing: persona. Not silently
+resolved here — flagging for a human/ratifying decision on which enum is canonical, or
+whether CLAUDE.md's enum needs extending to cover the five templates below. -->
 
 Use extra fields when relevant:
 - `severity`
@@ -117,6 +142,9 @@ links: []
 ## Next actions
 ```
 
+<!-- OPEN ITEM: no `Research/` (or similarly named) folder exists anywhere in the vault
+top level. This template has no write destination. -->
+
 ## Decision record template
 
 ```markdown
@@ -149,6 +177,8 @@ evidence_paths: []
 
 ## Review date
 ```
+
+This one has a real destination: `Decisions/` exists in the vault.
 
 ## Gap report template
 
@@ -184,6 +214,9 @@ evidence_paths: []
 
 ## Definition of done
 ```
+
+<!-- OPEN ITEM: no `Gaps/` (or similarly named) folder exists anywhere in the vault
+top level. This template has no write destination. -->
 
 ## Implementation plan template
 
@@ -221,6 +254,9 @@ links: []
 ## Documentation updates
 ```
 
+<!-- OPEN ITEM: no `Implementation-plans/` (or similarly named) folder exists anywhere in
+the vault top level. This template has no write destination. -->
+
 ## QA report template
 
 ```markdown
@@ -249,6 +285,17 @@ links: []
 ## Required follow-up
 ```
 
+<!-- OPEN ITEM: no `QA/` (or similarly named) folder exists anywhere in the vault top
+level. This template has no write destination.
+
+Summary of the folder-path open item across all five templates above: Decision record
+is the only one of the five with a real vault folder (`Decisions/`). Research brief, gap
+report, implementation plan, and QA report all declare a `type:` and a template shape but
+no corresponding folder exists in the vault (no `Research/`, `Gaps/`, `Implementation-plans/`,
+or `QA/` directories were found at vault top level as of 2026-07-04). Until a folder
+convention is ratified, agents attempting to write one of these four types have no defined
+destination — flagged as an open item, not resolved here. -->
+
 ## Write-back rules after every agent task
 
 At completion, write or update exactly one of:
@@ -264,6 +311,10 @@ Every write must include:
 - what is still missing
 - next action
 - approval requirement if any
+
+<!-- Absorbed from OBSIDIAN_MEMORY_LAYER_SPEC.md "Evidence linking" section — same
+requirement set (linked task ID, evidence paths, confidence/evidence status, owner, next
+action), no new fields introduced. -->
 
 ## Hygiene rules
 

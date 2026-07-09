@@ -5,7 +5,7 @@ updated: 2026-05-12
 
 # Agent Memory & Context Patterns
 
-Hard-won patterns for managing context windows, memory, and sub-agent decomposition in production agent systems. Feeds [[pi-ceo-architecture]] (Margot research + Senior Engineer) and [AI Safety].
+Hard-won patterns for managing context windows, memory, and sub-agent decomposition in production agent systems. Feeds [[pi-ceo-architecture]] (Margot research + Senior Engineer) and [AI Safety]. The estate's enforced implementation of these patterns is [[second-brain-standard]].
 
 ## Core Concepts
 

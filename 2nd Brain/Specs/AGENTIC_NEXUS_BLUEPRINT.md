@@ -1,7 +1,7 @@
 ---
 type: blueprint
 component: agentic-nexus
-status: active-draft
+status: retired
 created: 2026-06-04
 owner: hermes-ceo-orchestrator
 links:
@@ -13,6 +13,9 @@ evidence_paths:
   - AGENTIC_INTELLIGENCE_LAYER_BLUEPRINT.md
   - Outcomes/2026-06-04-project-gap-analysis.md
 ---
+
+> **ARCHIVED 2026-07-04 (wiki-growth) — do not execute or cite as current.**
+> Superseded by: its own shipped v0 (Outcomes/2026-06-04-agentic-nexus-control-plane-v0.md) + installed skills + swarm/* code. Evidence: _system/wiki-growth/REPORT-2026-07-04-b.md.
 
 # Agentic Nexus Blueprint
 

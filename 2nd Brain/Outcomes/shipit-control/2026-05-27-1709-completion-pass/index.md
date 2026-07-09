@@ -3,7 +3,7 @@ type: index
 name: Outcomes/shipit-control/2026-05-27-1709-completion-pass
 description: OKF index — 4 concepts, 3 subfolders
 okf_version: "0.1"
-updated: 2026-07-02
+updated: 2026-07-07
 ---
 
 <!-- okf:generated -->

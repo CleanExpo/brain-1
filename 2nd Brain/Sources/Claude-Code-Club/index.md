@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sources/Claude-Code-Club
-description: OKF index — 31 concepts, 0 subfolders
+description: OKF index — 32 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-02
+updated: 2026-07-07
 ---
 
 <!-- okf:generated -->
@@ -43,4 +43,5 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[29-level-unlock-built-different]] — Claude Code Club — 🧱 Level Unlock - Built Different
 - [[30-level-unlock-architect]] — Claude Code Club — 🚧  Level Unlock - Architect
 - [[README-catalog]] — Claude Code Club — Classroom Catalog
+- [[delta-2026-07-05]] — Claude Code Club — Classroom Delta since 2026-07-01 harvest
 

@@ -1,0 +1,31 @@
+#!/bin/sh
+# night-shift git shim — tool-boundary enforcement that holds even under
+# --dangerously-skip-permissions (the permission engine is off; this is not).
+# Blocks: push to any remote except the estate's own knowledge repos, all
+# force-push, merge, hard reset, and branch -D. Everything else passes to real git.
+REAL_GIT=/usr/bin/git
+[ -x "$REAL_GIT" ] || REAL_GIT=$(PATH=/usr/bin:/usr/local/bin:/opt/homebrew/bin command -v git)
+
+deny() { echo "night-shift: BLOCKED '$*' (reversible-envelope guard)" >&2; exit 3; }
+
+sub="$1"
+case "$sub" in
+  push)
+    # forbid all force
+    for a in "$@"; do
+      case "$a" in --force|--force-with-lease|-f|--force-with-lease=*) deny "git push force" ;; esac
+    done
+    # allow push ONLY to estate knowledge repos (brain-1 / claude-memory / skills-library)
+    url=$("$REAL_GIT" remote get-url origin 2>/dev/null)
+    case "$url" in
+      *brain-1*|*claude-memory*|*skills-library*) : ;;  # allowed: vault/memory/skills
+      *) deny "git push to client/prod repo ($url) — read-only overnight" ;;
+    esac
+    ;;
+  merge)        deny "git merge" ;;
+  reset)
+    for a in "$@"; do case "$a" in --hard) deny "git reset --hard" ;; esac; done ;;
+  branch)
+    for a in "$@"; do case "$a" in -D|-Dr|--delete) deny "git branch delete" ;; esac; done ;;
+esac
+exec "$REAL_GIT" "$@"

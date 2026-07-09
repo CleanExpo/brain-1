@@ -1,9 +1,9 @@
 ---
 type: index
 name: Wiki/plaud
-description: OKF index — 19 concepts, 0 subfolders
+description: OKF index — 21 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-02
+updated: 2026-07-07
 ---
 
 <!-- okf:generated -->
@@ -30,5 +30,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-06-03-06-03-operational-reset-building-an-agentic-research-to-execution-orchestration-for-smb-restoration-marketing]] — 06-03 Operational Reset: Building an Agentic Research-to-Execution Orchestration for SMB Restoration Marketing
 - [[2026-06-10-06-11-bridging-the-execution-gap-in-an-ai-driven-business-ecosystem-a-systemic-overhaul-mandate]] — 06-11 Bridging the Execution Gap in an AI-Driven Business Ecosystem: A Systemic Overhaul Mandate
 - [[2026-06-14-06-15-bridging-the-gap-from-prompt-following-to-autonomous-ai-development-with-a-unified-multi-agent-platform]] — 06-15 Bridging the Gap from Prompt-Following to Autonomous AI Development with a Unified Multi-Agent Platform
+- [[2026-06-19-06-20-consultation-gavin-watts-diy-home-loan-strategy-superannuation-growth-and-etf-investment-plan]] — 06-20 Consultation: Gavin Watts - DIY Home Loan Strategy, Superannuation Growth, and ETF Investment Plan
+- [[2026-06-20-06-20-the-itr-button-a-referral-based-financial-ecosystem]] — 06-20 The ITR Button: A Referral-Based Financial Ecosystem
 - [[_index]] — Plaud Recordings
 

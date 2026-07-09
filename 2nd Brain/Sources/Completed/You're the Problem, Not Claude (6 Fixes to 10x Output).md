@@ -1,0 +1,162 @@
+---
+title: "You're the Problem, Not Claude (6 Fixes to 10x Output)"
+source: "https://www.youtube.com/watch?v=rs2fFITXd6g"
+author:
+  - "[[Austin Marchese]]"
+published: 2026-07-08
+created: 2026-07-08
+description: "Try Nexos Risk-Free for 14 days - https://nexos.ai/austinIn this video, I break down why Claude isn't the bottleneck; you are. These are the 6 Fixes I pulled from working directly with business owne"
+tags:
+  - "clippings"
+---
+![](https://www.youtube.com/watch?v=rs2fFITXd6g)
+
+Try Nexos Risk-Free for 14 days - https://nexos.ai/austin  
+  
+In this video, I break down why Claude isn't the bottleneck; you are. These are the 6 Fixes I pulled from working directly with business owners and their teams. Once you solve them, you'll 10x your output no matter what new AI feature comes next.  
+  
+Timestamps:  
+(0:00) - You're the Problem, Not Claude  
+(0:18) - Fix #1: Embrace Your Attention Limitations  
+(1:56) - Fix #2: Quality Over Quantity  
+(5:37) - Fix #3: Stop Prompting, Start Planning and Verifying  
+(7:58) - Fix #4: Stop Treating Everything Like a Nail  
+(10:48) - Fix #5: Bridge Abstract to Concrete  
+(12:08) - Fix #6: Ship Good, Not Perfect  
+  
+What to watch next ⤵️  
+\- Get in the top 1% of AI builders: https://www.youtube.com/watch?v=qO597Wf47aY  
+\- Claude Code loops to build 10x faster: https://www.youtube.com/watch?v=HGCHgD4uGgY  
+\- How Anthropic engineers use Claude Code: https://www.youtube.com/watch?v=qOvc9IUKEIc  
+  
+\--------  
+FOR INDIVIDUALS:  
+\- Free 5-day AI playbook (what I used to build a $25M+ startup): https://the-ai-playbook.com/ytp  
+\- Use BuildPartner to build 10x faster with Claude Code (try free): https://buildpartner.ai/ytp  
+  
+FOR BUSINESSES, Ways to work with me:  
+\- Apply for my Executive AI Coaching Program: https://www.theincubator.xyz/apply/ytp  
+\- Want to build a SaaS product without hiring a CTO? https://www.theincubator.xyz/eng/ytp  
+\--------  
+  
+LINKS MENTIONED IN THIS VIDEO:  
+\- Whisperflow (voice dictation): https://ref.wisprflow.ai/austin-marchese  
+\- Hex (voice dictation): https://github.com/kitlangton/Hex  
+  
+If you're new here, I'm Austin Marchese. How I got here...  
+16: First business (SAT Math Tutor)  
+22: Graduated Stevens Tech, 4.0, College Basketball, software engineering job at JPM  
+23: Bitcoin ATM company + building algorithms for a professional gambler (fun story)  
+24: Started creating content, grew 100k+ followers, built first agency, The Incubator  
+25: Scaled agency to 15+ team members, $75K/M while working full time  
+26: Quit my job, joined a startup called IYK  
+27: Became COO of a $25M+ tech startup, worked with Ed Sheeran, Chance the Rapper and more  
+28: Built a $20M+ real estate portfolio in the background  
+29: Transitioned from IYK, re-launched The Incubator, grew it to a 6-figure biz in 30 days. Now building BuildPartner.ai  
+  
+To everyone who's spending time learning and putting the work in, cheers. Anyone can make comments from the sidelines but not everyone can build...  
+  
+\- Austin  
+  
+Follow/Subscribe  
+  
+\- Instagram: https://www.instagram.com/austin.marchese/  
+\- Youtube: https://www.youtube.com/@austin.marchese
+
+## Transcript
+
+### You're the Problem, Not Claude
+
+**0:00** · There are hundreds of Claude code tutorials out there, but all of them are ignoring the most important factor. The reality is if you, the person watching this, doesn't use the tool properly, then nothing else matters. So today, I'm breaking down these six fixes you need to make to 10x your output. Each fix comes from problems that I've identified after working with hundreds of business owners and their employees. So fix number one is embrace your attention limitations. In the past 3 years, the ability for AI tools to create productive output has gone nuclear. Yet people's attention span has only gotten worse. So this divergence is the problem. Simon Wilson put it perfectly on Lenny's podcast.
+
+### Fix #1: Embrace Your Attention Limitations
+
+**0:31** · So the personal skill that we have to learn, which is finding our new limits. Like what is what is a responsible way for us to you to to not burn out.
+
+**0:39** · So how do you embrace your own limitation and set yourself up for success? First, you need to understand where AI excels and where you excel. AI is great at fast, continuous execution, pattern matching at scale. Whereas you're great at judgment, taste, and knowing when something's actually finished. With this in mind, put your tasks into high and low effort, where you want to put the intellectually complex stuff in your freshest hours.
+
+**0:59** · Then put the simpler repetitive stuff at the end of the day. My system for this is dead simple. Every day I have an AM slot for complex tasks and PM slot for chill stuff that I can do while watching Netflix. The second is that you want to consolidate your notifications.
+
+**1:11** · Different tools ping you in every direction will quickly draw down your attention. So I set up my workspace so that Slack is the central hub for my entire business. Every Claude automation and loop that I run reports back through Slack, reducing my context switch. I found that the easiest way to do this is using Slack webhooks and having specific channels for specific automations. The third is that you want to have Claude meet you with where you're at. Use Claude's dispatch to access your computer's file system from your phone.
+
+**1:36** · There's no need for you to sit at your desk all day. You can just do these things remotely. Also, a key factor here is use voice-first tools like Whisper flow or Hex so you don't have to type text in. Voice keeps it so that you're not typing all day, which will just burn you out. So attention reclaim is fix number one, but the next fix is an issue that 99% of people run into. Fix number two is quality over quantity. Since AI started taking off, producing things has become essentially free. So, just getting things done in a world of abundance is worthless. But, what is still valuable? Quality. Let's think about Nike for a second. They've spent decades building their brand.
+
+### Fix #2: Quality Over Quantity
+
+**2:07** · And every piece of content that they publish either improves the brand or it hurts it. There's really no neutral. So, if they just had 3 months of AI slop, then the brand would be cooked. And the same can be said for you. Yes, you can produce millions of things and hope that one sticks, but your personal brand equity will suffer in the process. And I'm not just talking about content creation. This matter is even if you've never created a piece of content in your life. People notice when you send them AI emails. They notice the AI generated reports that aren't thought through.
+
+**2:35** · That's that quantity that you're just producing things, and it doesn't provide value. So, how can we leverage AI to increase quality instead of focusing on increasing quantity? We want to AI time travel. And we do this by building a system that gives you feedback before the finalized version is ever submitted.
+
+**2:51** · This makes it so that you can take that feedback, improve it, and then the final version is that much better. For any high-level strategic task, you want to create a skill called ask the board.
+
+**2:59** · Find four or five thought leaders in your vertical with publicly available content. That's going to be your board of directors. For example, let's say Alex Hormozi, Mark Cuban, Andrej Karpathy. You would use this prompt to then scrape their public content and create their clones. Now, if that sounds like a lot to you, you can use my plugin buildpartner.ai and run this, which is already trained on the exact people I mentioned. Now, for anything that's customer-facing, you want to create an internal focus group skill. Have Claude interview to create a clone of the end user of whatever you're working on.
+
+**3:26** · Here's a prompt to help extract this information. And this applies really to anyone, right? A person marketing a $10 product on YouTube to a person presenting a financial report to investors. Trust me, this stuff really makes a difference. I used something similar at my last startup, which raised over $20 million. And the third way is for any day-to-day work task, create a skill called clone your manager. Am who runs growth at Anthropic cloned his manager from her blog posts, her Slack messages, and her emails. Now, he can get feedback from her before actually submitting anything to her.
+
+**3:53** · So as AI makes quality of production go parabolic, quality is at more of a premium, not less. Now before we get to the next fix, which is universally agreed upon, you may find that a lot of what we're covering feels a bit technical, which brings us to today's video sponsor, Nexus AI. Nexus AI is a AI platform which is a category of tools that I love. The reason being is that it removes all the technical skills that are normally needed to set up an AI agent system, and it can save you hundreds of dollars a month because you don't have to pay for five different AI tools. Now there are three specific features that I love.
+
+**4:22** · The first is that every flagship model is under a single Nexus login. So ChatGPT, Claude, Gemini, Grok, and 200 others can all be accessed at once. And this is important because there's really no single best AI model.
+
+**4:34** · Different ones are better at different things, and Nexus will automatically route the specific prompt you're using to the model that's best suited. The second is that it's all combined under one price. Instead of having to go out and pay for each tool separately, it stacks them all together and can save you up to $200 a month. And if you're watching this, you'll actually get 50% off Nexus, which is pretty dope. The third is their no-code AI agent builder.
+
+**4:55** · If you can use the internet, you can use Nexus to build an AI agent. You just describe what you want and Nexus will build the agent for you. And whether that's for one-time jobs, like I need to do deep research on this specific topic, or repetitive tasks like turning your notes into a weekly report automatically, Nexus will handle this for you. For me, I have a lot of products in my ecosystem for my YouTube, my newsletter, Build Partner, so it's hard to keep track of. I can create a weekly report that analyze my entire marketing funnel, connects to my Slack, and then sends an update message so my whole team can be on the same page. This is a task that I normally would never do just because I don't have time to do it.
+
+**5:25** · So to check out Nexus, click the first link in the description where you'll get a discount of 75% off annual plans. And to be honest, I'm not entirely sure how long this discount will last because I had to really push for it. So go check that out. Fix number three is stop prompting, start planning and empowering verification. Generally, I bucket people into two groups, sculptors and gardeners. The sculptor's hands-on, crafting the final product step-by-step.
+
+### Fix #3: Stop Prompting, Start Planning and Verifying
+
+**5:48** · They prompt, they wait for the response, they adjust it, they prompt again, they grind until that final product is ready.
+
+**5:53** · The gardener on the other hand, position plants to grow and waits, then it harvests the fruit at the end. So, they create a plan, they establish goals, and they make it clear how AI can verify the output. To build 10 times faster, you need to move from a sculptor to a gardener. I have videos on my channel where I dive deep into this, but the short version to become a gardener is we want to first plan, then have AI execute for us, and then use AI to verify the output. This general framework will allow AI to complete tasks efficiently.
+
+**6:19** · So, to plan anything, the simplest way to do this is {slash} plan I want to build task. Interview me to identify any gaps in my knowledge. And if you want a more robust scale, once the plan's created, you have AI execute it and then verify. If you get the plan right, execution is pretty straightforward. The differentiator is verification. Simply put, if you can have AI verify that the final product is correct, it'll know when it's incorrect and it'll keep going until it's correct. Anthropic actually said this directly, "Verification has had the most measurable impact on Claude's output quality internally. It's their highest single quality lever in their entire system."
+
+**6:48** · There are three ways to integrate verification into your work. The first is update your Claude MD with explicit verification language. Just add one sentence, "Before returning any work, verify that it works and the task is complete. If you can't verify it, fix it and rerun." That single line will force Claude to check its own output before handing it back to you.
+
+**7:06** · The second is you need to wire up MCP servers for the external systems you actually work with. So, for whatever systems you're using, they likely have an MCP or an API connection that Claude can connect directly to. By establishing this connection, you make it so that Claude can get real-world data, not just the data it's seeing on its computer. If you type {slash} MCP into Claude code, you'll see what's already connected.
+
+**7:27** · Then you can use this prompt to audit what's missing and what connections you can make to help improve your verification. The third, for non-technical work, you can use some of the skills that we made earlier in this video, the ask the board, the internal focus group, or you can use buildpartner.ai, the {slash} expert advice, which has experts to get feedback on whatever you're working on.
+
+**7:44** · So, let's say you were creating a sales email, you could see what Alex Hormozi would think about it and if it approved or does not approve it. In 2026, you need to become a gardener, not a sculptor, and the difference is whether the system catches its own mistakes before you have to. Fix number four is that you have to stop treating everything like a nail, and this is inspired by Elon's five-step productivity framework. If you hand someone a hammer, everything starts looking like a nail. If you hand someone Claude, everything starts looking like an AI problem. The reality is that most things you want to fix with Claude can be solved more effectively with a different lens.
+
+### Fix #4: Stop Treating Everything Like a Nail
+
+**8:14** · Before reaching for AI on any inefficiency run into, run my five-step AI enhancement framework.
+
+**8:21** · First, you need to question every requirement. Is this step in the process even necessary? Half of business processes exist because someone was too polite to delete them, or you just never told someone it's not needed. Step two is delete the part or process. If you can kill it, kill it. Elon puts it bluntly. The most common error of a smart engineer is to optimize the thing that should not exist. If you aren't deleting so many processes that you have to add back 10% of them, that means you're not deleting enough. And trust me, this applies to both business owners and employees. I've been on both sides of it.
+
+**8:50** · When I was at JP Morgan, I deleted so much bull that just wasn't \[music\] needed. Step three, simplify or optimize. If something is absolutely needed, now you want to try and simplify the process. Remove steps, reduce friction, combine tasks. Step four is skill-driven AI augmentation. Tackle a task with AI as your assistant, and if the process repeats, create a Claude skill based on what you just did, and then reuse that every time you run this process. Then, each time you use a skill, work on enhancing it so that every iteration it gets better. Step five is skill-driven AI automation.
+
+**9:18** · In step four, you created a skill that you know works because you actively used it. Only after you've done that is it time to actually automate something. If you're automating something that you haven't already systematized manually, then you're just wasting your time. Personally, I don't trust myself to run this check in my head, so I actually have an automation verification skill.
+
+**9:37** · If I'm debating building out a robust automation, this skill has to sign off on this decision based on everything it knows. Here's a prompt that you can use to build out a skill that you can just use as a sanity check whenever you're thinking about building out a crazy automation. If you just step right to four and five, you're going to be stuck working on things that you probably should have deleted or just replaced entirely. We've created a framework so that we can be a gardener, not a sculptor, and we understand not to use AI for everything. But once it's actually time to use AI, one problem people run into is that they feel overwhelmed with all of the new AI advancements.
+
+**10:07** · And before we get to what fixes this, which is something no other creator will talk about, if this is your first video of mine, welcome to channel.
+
+**10:14** · If it's your second or more, here is our anti-slop agreement. The visuals, the testing, all of the things that are going on on screen, this is built entirely for humans, not for AI scrapers. So, all I ask as part of this agreement is that you subscribe to this channel so that it can reach more people. Also, every video I give away a Claude Mac subscription, and this week's winner is Maygrab999.
+
+**10:33** · They're building a script to automate an old game. Honestly, hopefully that's RuneScape. Shout out my old character, Devils are back. And to enter the next giveaway, comment below with what you're building or a recent feature you built. And every new video you comment on will be an additional entry to this giveaway.
+
+**10:47** · So, let's go to fix number five, which is about bridging the abstract to concrete. Every new AI feature is new to everyone. So, no matter what, it's going to start off feeling very abstract. But each new feature or tool can be bridged to a concrete example for whatever you're working on. So, if you want to learn about Claude skills, build a skill you can use. If you want to learn about Claude loops, build a loop you can use.
+
+### Fix #5: Bridge Abstract to Concrete
+
+**11:08** · The faster you go from abstract to concrete, the faster you'll build. And so, how do you do this in practice?
+
+**11:13** · Well, first you want to do proof-based learning. Seeing results yourself is believing. So, concepts only stick when you've actually built something with them. So, you need a way to ground it to your work immediately for new concepts to stick. For example, when I wanted to learn about loops, I used this prompt.
+
+**11:27** · Look at my past sessions history and find tasks I've done multiple times where I'd benefit from a loop. Tell me how I could use this and why it's different than just calling skills. So, when I ran this on the project I was working on, you can see the response on screen. And at the bottom of it it says, "So, the loop does not replace a skill.
+
+**11:42** · It removes you as the trigger. Your three funnel digestion sessions across eight days are exactly the symptom. A recurring obligation you carry in your head. The skill answers what work happens. The loop {slash} schedule answers when and who remembers." This positions this new concept into the context of my project. And as a result, I'm able to understand how it applies to what I'm working on in minutes, not hours. The faster that you can bridge the abstract to the concrete, the faster you'll be able to build. Fix number six, ship good, not perfect.
+
+### Fix #6: Ship Good, Not Perfect
+
+**12:09** · One of my favorite quotes is from a French philosopher, "Perfect is the enemy of good." The truth is you can always make something better, but for most things, good is good enough. And any time you spend making it perfect is wasted. And I know what you're thinking, doesn't this contradict what I said earlier about quality over quantity? The answer is no for two reasons. The first is that the best builders know what needs to be good versus perfect, and they choose to build the minimum viable standard, which saves them time and money. The second, when using AI, there's a concept of asymptotic improvements.
+
+**12:39** · What this means is that AI is getting really good at getting you 80% of the way there. But no matter how many times you prompt it, it won't get you to that final 20%. So, you try and go from the 80% the good to the great the 100%. You may never actually get there by prompting AI. And there's a chance that you might actually see slight regression trying to make it perfect. So, I'm not saying deliver AI slop. Good is not slop. What I am saying is follow the 80/20 rule. 80% of your task should take 20% of the time. Lean on AI to get most of the way to that asymptote. 20% of your task should take the 80% of the time.
+
+**13:11** · That's where you want to focus your energy to bring good to great. And I can't stress this enough for people watching who run their own business or want to run their own business. Peter Levels, a famous indie hacker who launches products, said that only four out of 70 plus projects that he's launched ever made money and grew.
+
+**13:27** · So, about 95% of everything that he's done has failed. And this means in some cases, it's important to build things that are good and worry about making them perfect later. The reality is with all of this is that Claude is not the bottleneck. It's you. But if you apply these six fixes, you'll start building faster and more efficiently. Because the reality is, no matter what improvements come from AI, these bottlenecks will hold you back until you fix them. Now, if you like this video, you'll love this video where I walk through exactly what you can paste into Claude to start building 10 times faster.
+
+**13:55** · The fixes I cover here, paired with the tactical advice on that video, puts you in the top 1% of all AI builders. I'll see you over there. Peace.

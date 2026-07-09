@@ -1,3 +1,6 @@
+> **ARCHIVED 2026-07-04 (wiki-growth) — do not execute or cite as current.**
+> Superseded by: judge + spm (the routed pre-build gates). Evidence: _system/wiki-growth/REPORT-2026-07-04-b.md.
+
 # Agentic Diagnostic Layer Spec
 
 Status: diagnostic discovery output
