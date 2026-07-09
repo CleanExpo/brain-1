@@ -1,0 +1,37 @@
+# second-brain-mcp wiki registry
+#
+# One engine, many scoped wikis. Entries here OVERRIDE auto-detection for
+# the same path; new folders matching [detect] globs become working scopes
+# on next start with zero config changes.
+
+[vault]
+# Vault root, relative to this file. The project lives inside the vault,
+# so the vault is one level up. Override with SECOND_BRAIN_VAULT / --vault.
+root = ".."
+
+[detect]
+# A folder is auto-detected as a wiki if it matches include_globs
+# (relative to the vault root) and no exclude glob.
+include_globs = ["Wiki", "Projects/*/Wiki"]
+# "2nd Brain/Wiki" is a human-curated Obsidian subtree, not an agent wiki —
+# excluded per operator decision 2026-07-10.
+exclude_globs = ["2nd Brain/Wiki"]
+
+# ---------------------------------------------------------------------- #
+# Explicit wikis. Exactly one has role = "main".                          #
+# ---------------------------------------------------------------------- #
+
+[wikis.unite_group]
+label = "Unite-Group (main)"
+root = "./Wiki"
+role = "main"
+
+# Project wikis need no entry: Projects/<Name>/Wiki auto-detects with
+# role = "project", inherits = "unite_group", label = "<Name>".
+# Add an entry only to override role / inheritance / label, e.g.:
+#
+# [wikis.alpha]
+# label = "Project Alpha"
+# root = "./Projects/Alpha/Wiki"
+# role = "project"
+# inherits = "unite_group"   # or "" for a standalone wiki

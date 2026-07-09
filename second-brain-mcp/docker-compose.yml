@@ -1,0 +1,30 @@
+# Both runtime modes, same image. MCP is stdio-based, so these services
+# are templates for `docker compose run` (interactive), not long-running
+# daemons:
+#
+#   docker compose build                          # build == run all suites
+#   docker compose run --rm test                  # re-run suites
+#   docker compose run --rm second-brain          # namespaced, every wiki
+#   docker compose run --rm second-brain-alpha    # per-wiki process example
+
+services:
+  second-brain:            # namespaced single server (default mode)
+    build: .
+    image: second-brain-mcp
+    stdin_open: true
+    volumes:
+      - ${VAULT_PATH:-..}:/vault:rw
+    command: serve
+
+  second-brain-alpha:      # per-wiki process (opt-in mode), one per project
+    image: second-brain-mcp
+    stdin_open: true
+    volumes:
+      - ${VAULT_PATH:-..}:/vault:rw
+    environment:
+      SECOND_BRAIN_WIKI_ID: alpha
+    command: serve
+
+  test:                    # suite re-run inside the container
+    image: second-brain-mcp
+    command: test

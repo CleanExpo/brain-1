@@ -1,0 +1,48 @@
+# second-brain-mcp CI — the Docker definition-of-done, enforced on every push:
+#   1. docker build is green (the build stage runs ALL test suites)
+#   2. docker run --rm second-brain-mcp test re-runs them in the container
+#   3. both runtime modes resolve the registry from a fixture vault
+name: second-brain-mcp
+
+on:
+  push:
+    paths:
+      - "second-brain-mcp/**"
+      - ".github/workflows/second-brain-mcp.yml"
+  pull_request:
+    paths:
+      - "second-brain-mcp/**"
+      - ".github/workflows/second-brain-mcp.yml"
+
+jobs:
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: docker build (build == all suites green)
+        run: docker build -t second-brain-mcp second-brain-mcp
+
+      - name: docker run test (re-run suites in container)
+        run: docker run --rm second-brain-mcp test
+
+      - name: registry resolves real vault (namespaced mode)
+        run: |
+          docker run --rm -v "$PWD:/vault:ro" second-brain-mcp list-wikis \
+            | tee /tmp/wikis.txt
+          grep -q "unite_group.*role=main" /tmp/wikis.txt
+
+      - name: zero-config auto-detection (new Projects/*/Wiki appears)
+        run: |
+          mkdir -p /tmp/dod-vault/Projects/Foo/Wiki
+          cp -r second-brain-mcp /tmp/dod-vault/
+          mkdir -p /tmp/dod-vault/Wiki
+          echo "# seed" > /tmp/dod-vault/Wiki/seed.md
+          docker run --rm -v "/tmp/dod-vault:/vault:ro" second-brain-mcp list-wikis \
+            | tee /tmp/wikis-dod.txt
+          grep -q "^foo .*role=project" /tmp/wikis-dod.txt
+
+      - name: per-wiki mode boots against the real vault
+        run: |
+          docker run --rm -v "$PWD:/vault:ro" \
+            -e SECOND_BRAIN_WIKI_ID=unite_group second-brain-mcp list-wikis
