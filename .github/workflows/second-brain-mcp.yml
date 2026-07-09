@@ -46,13 +46,18 @@ jobs:
             | tee /tmp/wikis-dod.txt
           grep -Eq "^foo +role=project +\[detected\] +inherits=unite_group" /tmp/wikis-dod.txt
 
+      # NOTE: stdin must stay OPEN until the server has replied — closing it
+      # right after printf races the server's EOF shutdown against the
+      # buffered tools/list request (observed flake). The sleeps below hold
+      # the pipe open the way a real MCP client would.
       - name: per-wiki mode boots (real MCP initialize over stdio)
         run: |
-          printf '%s\n%s\n%s\n' \
-            '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"ci","version":"1.0"}}}' \
-            '{"jsonrpc":"2.0","method":"notifications/initialized","params":{}}' \
-            '{"jsonrpc":"2.0","id":2,"method":"tools/list","params":{}}' \
-            | timeout 90 docker run --rm -i -v "$PWD:/vault:ro" \
+          { printf '%s\n' \
+              '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"ci","version":"1.0"}}}' \
+              '{"jsonrpc":"2.0","method":"notifications/initialized","params":{}}' \
+              '{"jsonrpc":"2.0","id":2,"method":"tools/list","params":{}}'
+            sleep 10
+          } | timeout 90 docker run --rm -i -v "$PWD:/vault:ro" \
                 -e SECOND_BRAIN_WIKI_ID=unite_group second-brain-mcp serve \
             | tee /tmp/per-wiki.out
           grep -q '"serverInfo"' /tmp/per-wiki.out
@@ -61,11 +66,12 @@ jobs:
 
       - name: namespaced mode boots (real MCP initialize over stdio)
         run: |
-          printf '%s\n%s\n%s\n' \
-            '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"ci","version":"1.0"}}}' \
-            '{"jsonrpc":"2.0","method":"notifications/initialized","params":{}}' \
-            '{"jsonrpc":"2.0","id":2,"method":"tools/list","params":{}}' \
-            | timeout 90 docker run --rm -i -v "$PWD:/vault:ro" second-brain-mcp serve \
+          { printf '%s\n' \
+              '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"ci","version":"1.0"}}}' \
+              '{"jsonrpc":"2.0","method":"notifications/initialized","params":{}}' \
+              '{"jsonrpc":"2.0","id":2,"method":"tools/list","params":{}}'
+            sleep 10
+          } | timeout 90 docker run --rm -i -v "$PWD:/vault:ro" second-brain-mcp serve \
             | tee /tmp/all-wikis.out
           grep -q '"serverInfo"' /tmp/all-wikis.out
           grep -q '"name":"unite_group_search"' /tmp/all-wikis.out
