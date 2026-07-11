@@ -1,9 +1,9 @@
 ---
 type: index
 name: Outcomes
-description: OKF index — 30 concepts, 5 subfolders
+description: OKF index — 31 concepts, 5 subfolders
 okf_version: "0.1"
-updated: 2026-07-07
+updated: 2026-07-12
 ---
 
 <!-- okf:generated -->
@@ -50,6 +50,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-07-07-nightly-runner-proof]] — Morning CI report (2026-07-07): RestoreAssist 1 suite-load error (missing @ai-sdk/openai), Unite-Group fully green
 - [[2026-07-07-nightshift-write-runner-armed]] — Nightshift write runner ARMED — deterministic 0-HITL pipeline live
 - [[2026-07-08-fable-free-orchestration]] — Fable Free: estate off a Fable-only substrate (default flipped to Opus 4.8, nexus-controlled; provider-outage failover Board-gated)
+- [[2026-07-12-performance-audit]] — Performance audit: Obsidian-visible corpus regression and highest-leverage ignore-filter fix
 - [[daily_ops_template]] — Daily ops — YYYY-MM-DD
 - [[weekly_scorecard]] — Weekly scorecard — Week YYYY-WW
 
