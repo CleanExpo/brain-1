@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sources/Completed
-description: OKF index — 53 concepts, 1 subfolders
+description: OKF index — 55 concepts, 1 subfolders
 okf_version: "0.1"
-updated: 2026-07-08
+updated: 2026-07-11
 ---
 
 <!-- okf:generated -->
@@ -20,6 +20,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-07-06-founder-directive-industry-takeover]] — Founder directive — industry takeover thesis (2026-07-06, verbatim)
 - [[2026-07-06-second-brain-arms-principles]] — Second Brain — ARMS framework + 5 build principles
 - [[5 Claude AI Passive Income Ideas That Actually Work in 2026]] — 5 Claude AI Passive Income Ideas That Actually Work in 2026: 🔴 ONE-TIME YOUTUBE LIVE TRAINING THIS WEEK: 👉 https://go.thecontentgrowthengine.com/yt1livedes-06-30-2026🚀 Apply For 1:1 YouTube Coaching: 👉 https://go.thecontentgrowthengine.com/yt1vsldes-06-30-
+- [[AI Websites Are The Current Online Gold Rush (Not AI Agents)]] — AI Websites Are The Current Online Gold Rush (Not AI Agents): 🔥The FREE AI Masterclass On Demand Training - https://nickponte.ai/ai-cashflow-masterclass-eg (Where the prompts from this video are given)🎯 Claim your FREE 30 Day Trial of High Level + Our Bonus
 - [[Agents Building Agents - Alfonso Graziano, Nearform]] — Agents Building Agents - Alfonso Graziano, Nearform: Building an AI agent for a real team is not a prompt problem, it is a systems problem. In this session we walk through a practical, production-minded workflow for building an agent using a coding agen
 - [[Can Claude Rank My Site 1 With SEO For FREE?]] — Can Claude Rank My Site 1 With SEO For FREE?: Claude SEO Audit Test: Can AI Replace Your SEO Agency? (Real Audit of seojesus.com)FREE Skool Community: https://www.skool.com/church-of-seo-jesusFREE Strategy Call: https://seojesus.com/seo-strate
 - [[Claude Code Club]] — Claude Code Club: Master Claude and the exact systems we use to grow income. Build Websites, Apps, Content & Tools to earn online. Templates and a community that ships.
@@ -48,6 +49,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[I Built a Real AI Jarvis That Controls My Computer]] — I Built a Real AI Jarvis That Controls My Computer: Build a Custom Jarvis Voice Agent in Cursor (GPT Realtime 2 + Computer Control + Image Thumbnails)Github repo: https://github.com/rbrown101010/rileyjarvisAgents for Business: https://rileybrown.xy
 - [[I Stopped Prompting AI One Task At A Time. This Works Better.]] — I Stopped Prompting AI One Task At A Time. This Works Better.: Full post w/ Questionnaire:https://natesnewsletter.substack.com/p/ai-loop-managers?r=1z4sm5&utm_campaign=post&utm_medium=web&showWelcomeOnShare=trueAI agents get useful when you stop prompting one
 - [[I Was The Only Thing Connecting Claude, ChatGPT, and Codex. So I Built My Replacement.]] — I Was The Only Thing Connecting Claude, ChatGPT, and Codex. So I Built My Replacement.: How to Guide - Build Your Open Engine:https://natesnewsletter.substack.com/p/ai-agent-handoffs?r=1z4sm5&utm_campaign=post&utm_medium=web&showWelcomeOnShare=trueYour AI agents don't talk to each oth
+- [[I shipped sooo much with Fable 5, here's my workflow]] — I shipped sooo much with Fable 5, here's my workflow: In this video, I share with you how I shipped 75 prs using Fable + Loops in just a couple of days.Checkout Framer: https://rasmic.link/framer (Use code MICHAEL1 for a discount)Style UI: http://ras
 - [[If you're building with AI, watch this (System Design Overview)]] — If you're building with AI, watch this (System Design Overview): In this video, I break down how you design a system by sharing how I built Pluto... the decisions and tradeoffs I made... plus so much moreThank you Greptile for sponsoring! Check them out at https
 - [[MCP vs API Why traditional APIs are failing AI agents]] — MCP vs API: Why traditional APIs are failing AI agents: MCPs explained → https://goo.gle/4wjeLkaGoogle MCP repo → https://goo.gle/4aeGUA5   Model Context Protocol (MCP) → https://goo.gle/4uQk3D8 MCP vs API: What's the difference and why does it matter
 - [[Make Fable 5 80% Cheaper (& Other Usage Cheat Codes)]] — Make Fable 5 80% Cheaper (& Other Usage Cheat Codes): ⚡Master Claude Code, Build Your Agency, Land Your First Client⚡https://www.skool.com/chase-ai🔥FREE community🔥 https://www.skool.com/chase-ai-community💻 Need custom work? Book a consult 💻htt

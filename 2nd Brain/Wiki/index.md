@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-07-06
+updated: 2026-07-11
 ---
 
 
@@ -23,6 +23,14 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 
 - [[industry-association-vision-2026]] — ANZ Property Services Industry Association founding vision: expanded 2026-05-11 to biggest-ANZ-association-any-sector scope (cert + media + advocacy + events + member services); John Coutis confirmed as spokesman / podcast + YouTube host; Toby (CCW) co-founder; competitor stack mapped (IICRC, RIA, ISSA, Prime Creative, Endeavor B2B, National Media, Informa, COSBOA)
 - [[association-launch-plan-2026]] — 6–12 month execution roadmap (Waves 0–4): Coutis onboarding → YouTube + podcast launch → membership tier → events + awards → cross-trade scale; per-wave deliverables, owning skills, success metrics, risk flags
+- [[nrpg-owners-forum-program]] — Proposed 10-month NRPG Owners Forum founding pilot: 5–10 restoration/property-recovery owners, $434 validation price, trust/competition rules, Margot + interrupt-driven human-on-the-loop boundary, and binding session-3 gate
+- [[nrpg-owners-forum-session-outlines]] — Ten distinct 60-minute sessions from foundation and decision quality through systems, resilience, AI adoption and 90-day continuation
+- [[nrpg-owners-forum-platform-market-scan]] — Exa-discovered, official-source-verified platform decision: LiveKit owned room preferred; self-hosted Australian sovereignty destination; VideoSDK challenger; Zoom + Recall compatibility fallback
+- [[nrpg-owners-forum-livekit-phase0-setup]] — Sandbox-verified local LiveKit Phase 0: six named RTC participants, Margot audio, transcript-free speaker events, human controls, competition hard stop, ephemeral credentials, clean teardown and no production/member data
+- [[nrpg-owners-forum-zoom-package-architecture]] — Retained Zoom Pro + Recall compatibility fallback and Zoom RTMS inbound branch, with exact room controls and fail-safe tests
+- [[nrpg-owners-forum-forward-plan]] — Validated 18-move path from internal template approval to a synthetic five-person rehearsal and gated founding-pilot decision
+- [[authority-intelligence/margot-industry-knowledge-desk-standard]] — Reusable governed Industry Knowledge Desk: source hierarchy, answer/non-advice contract, referral boundary and 20-move sector replication spine
+- [[authority-intelligence/nrpg/nrpg-professional-cleaning-industry-domain-map]] — Broad Professional Cleaning vertical covering technical practice, WHS/OHS, AU/NZ standards, electrical/building/indoor-environment interfaces, Small Business Degree and qualified-professional routing
 - [[competitor-service-stack-2026-05-11]] — Full competitor service-stack map: 20 orgs across cert/trade/publisher/event archetypes; must-offer / strategic-differentiator / skip / pioneer-play ranking; identifies Member-Services-Stack (SEO + AI tools + leads) as the unowned whitespace; flags thesis correction (demote Media as Pillar 1, promote Member Services)
 - [[competitor-serpentspore-mould-assessment-2026-07-08]] — SerpentSpore (Sam) Zoho Forms mould-assessment tool QA findings: strong S500/S520 domain content but CRITICAL silent numeric corruption (8.25→85, -2.3→2) + 8 more defect classes; transferable data-integrity checklist driving RestoreAssist reporting-model verification + CARSI documentation-integrity training content
 - [[atia-brand-brief-v1]] — Australian Trade Industry Association brand identity brief v1 for external designer; 6 verticals; pending naming-conflict resolution
@@ -238,7 +246,7 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[authority-intelligence/evidence-ledgers/2026-06-09-minimax-harness-implementation-evidence]] — MiniMax-generated evidence ledger for the MiniMax harness implementation: operational proof rows, missing citation rows, unsafe claims, content assets, and Margot/Board compression
 - [[authority-intelligence/disaster-recovery/category-design-and-language-war-room]] — Disaster Recovery category design and language war room: replace restoration language, push 'Who do you call? Disaster Recovery', audience translation, flagship formats, and next command packets
 - [[authority-intelligence/unite-group-institution-category-engine-2026-06-09]] — Senior Category/World-Building strategy for manufacturing believable professional organisations across sectors: Industry Commons, CleanExpo247 Trade World, DisasterRecovery.com.au hub, discussion board, monthly rituals, standards chamber, awards, expert panels, trust architecture, growth loops, replication model and first 10 build mandates
-- [[authority-intelligence/nrpg/_index]] — NRPG authority engine: practitioner standards, contractor onboarding, member services, certification, and community intelligence
+- [[authority-intelligence/nrpg/_index]] — NRPG Industry Knowledge Desk: eight sourced feeds covering IICRC education, good/bad/ugly findings, current industry news, practical SME AI, industry/social events, seasonal/tax horizon alerts and verified portfolio pathways
 - [[authority-intelligence/restoreassist/_index]] — RestoreAssist authority engine: evidence-grade field reporting, inclusion-gap detection, report quality, and SaaS adoption
 - [[authority-intelligence/carsi/_index]] — CARSI authority engine: standards-to-learning, CPD/CEC pathways, course evidence, and certification demand
 - [[authority-intelligence/disaster-recovery/_index]] — Disaster Recovery authority engine: public emergency literacy, service-area authority, intake trust, and contractor routing
@@ -305,6 +313,7 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 ## Uncatalogued (auto-added 2026-07-06 by brain.js check repair — re-file into sections via wiki-growth)
 
 - [[ai-builders-getting-clients-rogoff-2026-07-02]] — Why Most AI Builders Never Get Clients — Three Mistakes + The Fix
+- [[ai-websites-gold-rush-ponte-2026-07-08-ingest]] — AI Websites — sell the website (agent + automation under the hood), not "an AI agent"; Ponte's GoHighLevel install-AI GTM + build-upfront liquidation offer; Tier 3 creator/affiliate, figures unverified
 - [[board-memo-target-rebaseline-2026-07-06]] — Board Memo — Re-baseline the $2B target curve (2026-07-06)
 - [[claude-code-cinematic-ads-2026-06]] — Claude Code: URL-to-Cinematic-Ad Pipeline (June 2026)
 - [[claude-income-strategy-2026-06]] — Claude-as-Content-Engine Income Plays (June 2026)
@@ -333,6 +342,7 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[fable-5-paper-agent-design-riley-brown-2026-07-08b-ingest]] — Claude Code + Fable 5 driving Paper (agent-native Figma) over MCP; HTML-native canvas with editable text; thumbnails/IG-graphics/decks/deploy-to-Vercel off one board; frame-link + copy-link asset-pointer convention; skills carry capability
 - [[fable-5-viral-channel-remix-skill-rogoff-2026-07-08b-ingest]] — Fable 5 in Claude Code to remix an ENTIRE viral IG channel into a reusable "Format DNA" skill; Advisor mode + /goal + watch-skill + Higgsfield stack; THIN SOURCE (chapter list only) — re-ingest if load-bearing
 - [[video-to-video-editing-pipeline-saraev-2026-07-08b-ingest]] — Nick Saraev's video-to-video pipeline: scaffold real footage (don't generate from scratch), hyper-specific trigger+change prompt, Gemini Omni/Kling, hide the 720p seam with a scene cut, generate-in-parallel-pick-winner (~20% hit), proceduralize via Higgsfield MCP under Claude Code
+- [[fable-5-loops-ship-75-prs-rasmic-2026-07-11-ingest]] — Ras Mic's two-loop "master loop" that shipped 75 PRs building Pluto: Linear ticket (expected-vs-actual) → MCP → cloud agent (Cursor Cloud/Devin) with desktop; Loop 1 = build + computer-use test + record video as ground-truth eval until a success recording exists; Loop 2 = Greptile confidence score with `/gp loop` skill refining until 5/5; human writes the ticket + reviews the video. Meta-lesson: build the loop by hand, then codify to a skill; the eval must be easy to check/identify/state (ticket desired-state + computer-use video). Steal: computer-use video as eval signal, score-gated review loop
 - [[content-automation-blotato-higgsfield-zubair-2026-07-08b-ingest]] — No-code social autopilot: Fable 5 brain + Higgsfield MCP (visuals) + Blotato MCP (9-platform posting), brand-voice.md as SSOT with per-platform tailoring; set-once, approve-from-chair; $500-2,500/mo service angle
 - [[claude-marketing-full-course-mesarich-2026-07-08b-ingest]] — Full non-technical Claude-Cowork marketing curriculum: CLAUDE.md/memory workspace, 4 voice skills -> content-repurposing orchestrator, connector map (Gmail/Firecrawl/Higgsfield/Clay/Supabase/Zapier/Blotato/Semrush), live-artifact dashboards, AI-SEO/GEO
 - [[agency-voice-agent-offers-turri-2026-07-08b-ingest]] — Non-technical AI-agency sales playbook (Angelo Turri): delegation model (keep 80-85%), sell-on-pain filter, voice-agent offers (inbound/after-hours/speed-to-lead/reactivation) + bundled workflow automations, value-based pricing, $700k-$10M home-service ICP
