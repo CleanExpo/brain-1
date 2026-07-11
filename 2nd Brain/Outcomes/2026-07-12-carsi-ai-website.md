@@ -42,7 +42,21 @@ LLM advisor, a real student CRM + unified inbox, the enrolment-automation backen
 triggers), real click-to-call / phone number, and hosting on carsi.com.au. This mirrors the estate
 `ai-website` skill's Phase-2 (Unite-Group `apps/web` agent/CRM/drip).
 
+## Production build — SHIPPED (branch `feat/carsi-ai-website`, CleanExpo/CARSI)
+Founder said "build it out into the production version." Built as a real, flag-gated feature of the CARSI
+Next 16 app (not a static demo), **zero new dependencies**:
+- Route `/ai-website` (`app/(public)/ai-website`) — marketing front-end, scoped design, site light/dark.
+- AI Course Advisor — `POST /api/ai-website/advisor` + `src/lib/ai-website/advisor.ts`: deterministic,
+  catalogue-grounded, licence-correct; works with no LLM key; LLM-upgrade seam documented.
+- Lead → CRM — `POST /api/ai-website/lead` writes a real `AiWebsiteLead`; `runEnrolmentFlow` records
+  `AiWebsiteEvent` steps behind a notifier interface (email/SMS pluggable, off by default).
+- Prisma: `AiWebsiteLead` + `AiWebsiteEvent` (additive; migration founder-applied).
+- Flag `AI_WEBSITE_ENABLED` (default OFF) — route + APIs 404 until set; merge/deploy is inert until on.
+
+**Verified:** `npm run type-check` clean; `npm run build` EXIT 0 with all three routes compiled. Pushed
+branch (no PR — dark by default). Go-live steps: `docs/ai-website/RUNBOOK.md` (migration → flag → deploy;
+optional live-LLM / email-SMS / scheduled-dispatch upgrades).
+
 ## Next action
-Founder review of the live Artifact → decide: (a) evolve this front-end into the production build on the
-estate `ai-website` pipeline, or (b) keep as the concept/demo. No approval blockers — build was explicitly
-requested; Artifact is private until Phill shares it.
+Founder: apply the migration + set `AI_WEBSITE_ENABLED=true` + deploy to go live (runbook). Then optionally
+wire the live LLM advisor and a real email/SMS provider. Artifact prototype stays as the design reference.
