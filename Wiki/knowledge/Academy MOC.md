@@ -33,6 +33,7 @@ backlinks on its member pages. Open a thread to see how the same idea recurs in 
 - [[thread-positioning-and-category]] — positioning & category design (business · marketing · branding)
 - [[thread-persuasion-and-buyer-psychology]] — influence & anchoring (selling · marketing · branding)
 - [[thread-customer-centred-product]] — JTBD & the buying journey (business · selling · marketing)
+- [[thread-worker-protection-ppe]] — PPE & respiratory protection across hazards (asbestos · lead · silica · bloodborne · particulates)
 - [[thread-rag-grounding-and-evals]] — how the Academy trains our LLMs (AI/LLM meta-thread)
 
 ## Domains at a glance
@@ -86,4 +87,4 @@ backlinks on its member pages. Open a thread to see how the same idea recurs in 
 - [x] **YouTube-lecture distillations** (principles, not verbatim) per domain — Phase 2 done
 - [x] Deepen thinner domains **8 → 15** sources — Phase 2 done (all domains now 15+)
 - [ ] **Corpus push** on the Margot host → live RAG grounding (`scripts/push_academy_to_corpus.py --upload`)
-- [x] Cross-domain `[[ ]]` links — 10 thread notes in threads/ (knit 60+ page memberships across domains)
+- [x] Cross-domain `[[ ]]` links — 11 thread notes in threads/ (105+ memberships incl. worker-protection/PPE across hazards)
