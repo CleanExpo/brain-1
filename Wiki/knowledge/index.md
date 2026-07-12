@@ -6,7 +6,7 @@ One line per page: `- [[knowledge/<domain>/<slug>]] — title · institution (gr
 
 Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info … F6 = unreliable/unverifiable).
 
-**325 sources across 9 domains** · seeded 2026-07-12.
+**356 sources across 11 domains** · seeded 2026-07-12.
 
 ## Remediation & Restoration
 ### water-damage
@@ -356,3 +356,38 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 - [[knowledge/ai-llm/universal-transferable-adversarial-attacks-llms]] — Universal and Transferable Adversarial Attacks on Aligned Language Models · Carnegie Mellon University / Center for AI Safety (A2)
 - [[knowledge/ai-llm/vision-transformer-vit-dosovitskiy-2020]] — An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale (Vision Transformer / ViT) · Google Research (Brain Team) (A1)
 - [[knowledge/ai-llm/vllm-pagedattention-llm-serving]] — Efficient Memory Management for Large Language Model Serving with PagedAttention · UC Berkeley (Sky Computing Lab) / Stanford / UCSD / Independent (A1)
+
+## Video Editing & AI Production
+- [[knowledge/video-editing/animatediff-2307-04725]] — AnimateDiff: Animate Your Personalized Text-to-Image Diffusion Models without Specific Tuning · Shanghai AI Laboratory / CUHK / Stanford (A2)
+- [[knowledge/video-editing/blender-2d-tracking-cgcookie]] — Intro to 2D Compositing and Tracking in Blender · CG Cookie (B2)
+- [[knowledge/video-editing/comfyui-step-by-step-tutorial-stratvert]] — How to Use ComfyUI (Step-by-Step Tutorial) · Kevin Stratvert (YouTube) (C3)
+- [[knowledge/video-editing/davinci-resolve-color-grading-blackmagic]] — DaVinci Resolve 15 — The Art of Color Grading · Blackmagic Design (A2)
+- [[knowledge/video-editing/digital-compositing-brinkmann]] — The Art and Science of Digital Compositing · Morgan Kaufmann / Elsevier (A1)
+- [[knowledge/video-editing/easy-i2v-animatediff-comfyui-koala-nation]] — Easy Image to Video with AnimateDiff (in ComfyUI) · Koala Nation (YouTube) (C3)
+- [[knowledge/video-editing/ebu-r128-loudness-normalisation]] — EBU R128: Loudness Normalisation and Permitted Maximum Level of Audio Signals · European Broadcasting Union (EBU) (A1)
+- [[knowledge/video-editing/elevenlabs-text-to-speech-documentation]] — ElevenLabs Text to Speech Documentation · ElevenLabs (B3)
+- [[knowledge/video-editing/film-editing-pacing-insidetheedit]] — Pacing in Film Editing: The Framework Pro Editors Use · Inside The Edit (B2)
+- [[knowledge/video-editing/founder-note-ai-video-agency-playbook]] — AI Video Agency Playbook — 5 Critical Things + The Dream Team · Unite-Group (founder note) (C3)
+- [[knowledge/video-editing/ip-adapter-2308-06721]] — IP-Adapter: Text Compatible Image Prompt Adapter for Text-to-Image Diffusion Models · Tencent AI Lab (A2)
+- [[knowledge/video-editing/lora-low-rank-adaptation-2106-09685]] — LoRA: Low-Rank Adaptation of Large Language Models · Microsoft (A2)
+- [[knowledge/video-editing/nuke-rotoscoping-actionvfx-hogan]] — Introduction To Nuke Compositing — Chapter 03: Rotoscoping Workflow with Machine Learning · ActionVFX (B2)
+- [[knowledge/video-editing/object-based-audio-rendering-surrey]] — Object-Based Audio Rendering · University of Surrey — Centre for Vision, Speech and Signal Processing (S3A Future Spatial Audio programme) (B2)
+- [[knowledge/video-editing/us-copyright-office-ai-part2-copyrightability]] — Copyright and Artificial Intelligence, Part 2: Copyrightability · United States Copyright Office / Library of Congress (A1)
+- [[knowledge/video-editing/walter-murch-ica-masterclass-art-of-edit]] — Frames of Representation: The Art of the Edit — A Masterclass with Walter Murch · Institute of Contemporary Arts (ICA) London — Frames of Representation Festival (C3)
+
+## Copywriting
+- [[knowledge/copywriting/breakthrough-advertising-schwartz]] — Breakthrough Advertising · Titans Marketing (Brian Kurtz, steward of the Schwartz estate) (B2)
+- [[knowledge/copywriting/copyhackers-copywriting-formulas-ultimate-guide]] — Copywriting Formulas: The Ultimate Guide (AIDA, PAS, 4 Ps, FAB) · Copyhackers (B2)
+- [[knowledge/copywriting/donald-miller-building-a-storybrand]] — Building a StoryBrand: Clarify Your Message So Customers Will Listen · HarperCollins Leadership (B2)
+- [[knowledge/copywriting/gary-halbert-direct-marketing-secrets-seminar]] — Direct Marketing Secrets Seminar — Gary Halbert (\"The Prince of Print\") · YouTube (uploader: CopyWriting Secrets; recording of Gary Halbert's live copywriting seminar) (C3)
+- [[knowledge/copywriting/google-search-central-helpful-content]] — Creating Helpful, Reliable, People-First Content · Google (A2)
+- [[knowledge/copywriting/hubspot-marketing-email-copy-tips]] — How to Write a Marketing Email: 28 Tips for Writing Compelling Email Copy · HubSpot (C2)
+- [[knowledge/copywriting/joanna-wiebe-conversion-copywriting-masterclass-video]] — Writing for More Conversions: A Masterclass in Conversion Copywriting · Churnkey (Subscription Heroes) / Copyhackers (B3)
+- [[knowledge/copywriting/nng-how-users-read-on-the-web]] — How Users Read on the Web · Nielsen Norman Group (B2)
+- [[knowledge/copywriting/nng-three-is-of-microcopy]] — The 3 I's of Microcopy: Inform, Influence, and Interact · Nielsen Norman Group (A2)
+- [[knowledge/copywriting/ogilvy-on-advertising]] — Ogilvy on Advertising · Vintage Books (Random House) (B2)
+- [[knowledge/copywriting/oli-gardner-unbounce-conversion-centered-design]] — The 7 Principles of Conversion-Centered Design · Unbounce (B2)
+- [[knowledge/copywriting/robert-collier-letter-book]] — The Robert Collier Letter Book · Robert Collier Publications (B3)
+- [[knowledge/copywriting/scientific-advertising-hopkins]] — Scientific Advertising · Internet Archive (Snowball Publishing reprint ed.; originally Lord & Thomas, 1923) (B2)
+- [[knowledge/copywriting/tested-advertising-methods-caples]] — Tested Advertising Methods · Prentice-Hall (B2)
+- [[knowledge/copywriting/youtube-ann-handley-marketing-writing]] — Author Ann Handley on the Secrets of Great Marketing Writing · Think with Google (C3)

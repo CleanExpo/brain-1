@@ -9,10 +9,10 @@ evergreen **Academy** knowledge layer (`knowledge/`) — see its own map.
 
 ## Academy (evergreen knowledge)
 The curriculum-grade, evidence-graded knowledge base for self-learning + LLM grounding.
-Full page map in [[knowledge/index]]. Seeded 2026-07-12: **325 canonical sources across 9 domains** (Phases 0-8: standards/papers → lectures/videos → deep specialisation across every domain).
+Full page map in [[knowledge/index]]. Seeded 2026-07-12: **356 canonical sources across 11 domains** (Phases 0-8: standards/papers → lectures/videos → deep specialisation across every domain).
 - **Start here in Obsidian:** [[Academy MOC]] — Map of Content cockpit (transcludes all domain overviews) · [[Academy Dashboard]] — live Dataview tables (needs Dataview plugin)
 - [[knowledge/index]] — Academy index (all domains) · [[knowledge/README]] — doctrine, schema, rules
-- Domains: [[knowledge/remediation-restoration/_domain]] (72) · [[knowledge/indoor-environmental/_domain]] (30) · [[knowledge/cleaning-chemistry/_domain]] (30) · [[knowledge/property-durability/_domain]] (30) · [[knowledge/business/_domain]] (31) · [[knowledge/selling/_domain]] (30) · [[knowledge/marketing/_domain]] (29) · [[knowledge/branding/_domain]] (28) · [[knowledge/ai-llm/_domain]] (45)
+- Domains: [[knowledge/remediation-restoration/_domain]] (72) · [[knowledge/indoor-environmental/_domain]] (30) · [[knowledge/cleaning-chemistry/_domain]] (30) · [[knowledge/property-durability/_domain]] (30) · [[knowledge/business/_domain]] (31) · [[knowledge/selling/_domain]] (30) · [[knowledge/marketing/_domain]] (29) · [[knowledge/branding/_domain]] (28) · [[knowledge/ai-llm/_domain]] (45) · [[knowledge/video-editing/_domain]] (16) · [[knowledge/copywriting/_domain]] (15)
 
 ## Analyst
 - [[analyst/2026-06-23-what-does-the-evidence-say-about-ccw-churn-risk]] — CCW churn-risk evidence review (23 Jun)
