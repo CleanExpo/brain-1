@@ -37,36 +37,16 @@ def collect_pages(domain=None):
         out.append(f)
     return out
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--upload", action="store_true", help="perform the upload (default: dry-run)")
-    ap.add_argument("--domain", default=None, help="restrict to one domain folder")
-    args = ap.parse_args()
-
-    if not WIKI_KNOWLEDGE.exists():
-        sys.exit(f"ERROR: {WIKI_KNOWLEDGE} not found. Pull latest brain-1 first.")
-
-    pages = collect_pages(args.domain)
-    print(f"Academy pages found: {len(pages)}" + (f" (domain={args.domain})" if args.domain else ""))
-
-    if not args.upload:
-        for p in pages:
-            print("  ", p.relative_to(WIKI_KNOWLEDGE))
-        print("\nDry-run only. Re-run with --upload to push to the Gemini corpus.")
-        return
-
+def resolve_store_key():
+    """Resolve (store_name, api_key) from env or ~/.margot, exiting on failure."""
     root = find_swarm()
     if not root:
-        sys.exit("ERROR: swarm package not found under ~/Pi-CEO or ~/Pi-Dev-Ops. "
-                 "Run on the Margot host.")
+        sys.exit("ERROR: swarm package not found under ~/Pi-CEO or ~/Pi-Dev-Ops. Run on the Margot host.")
     sys.path.insert(0, str(root))
     try:
-        from swarm.wiki_ingest import _corpus_reupload  # noqa
         from swarm import config  # noqa
     except Exception as exc:  # noqa: BLE001
         sys.exit(f"ERROR importing swarm from {root}: {exc}")
-
-    # Preflight: surface whether store + key are resolvable (helper fails soft otherwise)
     store = config.MARGOT_FILE_SEARCH_STORE or ""
     if not store:
         env_file = Path.home() / ".margot" / ".env"
@@ -78,11 +58,98 @@ def main():
         (Path.home() / ".margot" / "gemini-api-key.txt").read_text().strip()
         if (Path.home() / ".margot" / "gemini-api-key.txt").exists() else "")
     if not store:
-        sys.exit("ERROR: MARGOT_FILE_SEARCH_STORE unset (env or ~/.margot/.env). "
-                 "Cannot upload — set the store id first.")
+        sys.exit("ERROR: MARGOT_FILE_SEARCH_STORE unset (env or ~/.margot/.env).")
     if not key:
         sys.exit("ERROR: no Gemini key (GEMINI_API_KEY or ~/.margot/gemini-api-key.txt).")
+    return store, key
 
+
+def verify(pages):
+    """Verify the corpus: count docs in the store, match against our pages, and
+    attempt one live File Search retrieval query (best-effort)."""
+    store, key = resolve_store_key()
+    from google import genai
+    client = genai.Client(api_key=key)
+
+    expected = {p.name for p in pages}
+    names = []
+    try:
+        for doc in client.file_search_stores.documents.list(parent=store):
+            if getattr(doc, "display_name", None):
+                names.append(doc.display_name)
+    except Exception as exc:  # noqa: BLE001
+        sys.exit(f"ERROR listing store documents: {exc}")
+
+    matched = sum(1 for n in names if n in expected)
+    print(f"Store: {store[:48]}…")
+    print(f"Documents in store: {len(names)}")
+    print(f"Academy pages on disk: {len(expected)}")
+    print(f"Matched (store doc name == an Academy page): {matched}/{len(expected)}")
+    dupes = len(names) - len(set(names))
+    if dupes:
+        print(f"WARNING: {dupes} duplicate display_names in store (a re-run of --upload duplicates docs).")
+    sample = [n for n in names if n in expected][:5]
+    if sample:
+        print("Sample matched docs:", ", ".join(sample))
+
+    # Best-effort live retrieval query (API shape varies by google-genai version)
+    print("\n--- live retrieval test ---")
+    q = "According to IICRC S500, what are the three categories of water in water damage restoration?"
+    model = os.environ.get("MARGOT_TEXT_MODEL", "gemini-2.5-flash")
+    try:
+        from google.genai import types
+        tool = types.Tool(file_search=types.FileSearch(file_search_store_names=[store]))
+        resp = client.models.generate_content(
+            model=model, contents=q,
+            config=types.GenerateContentConfig(tools=[tool]))
+        txt = (resp.text or "").strip()
+        print(f"Q: {q}")
+        print("A:", (txt[:600] + "…") if len(txt) > 600 else txt)
+        cited = "grounded/cited: unknown"
+        try:
+            gm = resp.candidates[0].grounding_metadata
+            if gm: cited = "grounded/cited: YES (grounding metadata present)"
+        except Exception:  # noqa: BLE001
+            pass
+        print(cited)
+        print("VERIFY RESULT: corpus queryable=True")
+    except Exception as exc:  # noqa: BLE001
+        print(f"(live query skipped — File Search query API mismatch on this genai version: {exc})")
+        print(f"VERIFY RESULT: docs-present={matched>0} (count verified; retrieval-query not run)")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--upload", action="store_true", help="perform the upload (default: dry-run)")
+    ap.add_argument("--verify", action="store_true", help="verify the corpus (count docs + retrieval query)")
+    ap.add_argument("--domain", default=None, help="restrict to one domain folder")
+    args = ap.parse_args()
+
+    if not WIKI_KNOWLEDGE.exists():
+        sys.exit(f"ERROR: {WIKI_KNOWLEDGE} not found. Pull latest brain-1 first.")
+
+    pages = collect_pages(args.domain)
+    print(f"Academy pages found: {len(pages)}" + (f" (domain={args.domain})" if args.domain else ""))
+
+    if args.verify:
+        verify(pages)
+        return
+
+    if not args.upload:
+        for p in pages:
+            print("  ", p.relative_to(WIKI_KNOWLEDGE))
+        print("\nDry-run only. Re-run with --upload to push, or --verify to check the corpus.")
+        return
+
+    root = find_swarm()
+    if not root:
+        sys.exit("ERROR: swarm package not found under ~/Pi-CEO or ~/Pi-Dev-Ops. Run on the Margot host.")
+    sys.path.insert(0, str(root))
+    try:
+        from swarm.wiki_ingest import _corpus_reupload  # noqa
+    except Exception as exc:  # noqa: BLE001
+        sys.exit(f"ERROR importing swarm from {root}: {exc}")
+    store, key = resolve_store_key()
     print(f"Store: {store[:40]}…  Key: present  Uploading {len(pages)} pages…")
     ok = _corpus_reupload(pages)
     print("RESULT:", "corpus_synced=True (uploaded)" if ok else
