@@ -35,3 +35,7 @@ Sources/Completed/*.mp3
 
 # Claude Code ephemeral agent worktrees (not vault content)
 .claude/worktrees/
+
+# Python bytecode cache (regenerates on every run)
+__pycache__/
+*.pyc
