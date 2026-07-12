@@ -1,0 +1,157 @@
+---
+type: wiki
+updated: 2026-07-09
+---
+
+# Complete source catalog: 5-9 July 2026 (145 items)
+
+Zero-loss listing of the Sources/ inbox cleared on 2026-07-09 (recovery: see git history
+of this vault). Signal syntheses: [[sources/signals-restoreassist-2026-07-09]],
+[[sources/signals-carsi-2026-07-09]], [[sources/signals-synthex-seo-2026-07-09]],
+[[sources/signals-ai-tooling-2026-07-09]], [[sources/signals-unite-group-2026-07-09]].
+
+- 4 ways digital displays are shaping the future of construction jobsites — https://www.constructiondive.com/spons/4-ways-digital-displays-are-shaping-the-future-of-construction-jobsites/822875/
+- Agent-Carrier Relationships Improving, Survey Shows — https://www.insurancejournal.com/news/national/2026/07/06/876231.htm
+- AI Poses Biggest Security Challenge of Decade, UK’s Cooper Warns — https://www.insurancejournal.com/news/international/2026/07/06/876246.htm
+- Alabama DOI Lifts 16-Month Moratorium on New Captive Insurers in the State — https://www.insurancejournal.com/news/southeast/2026/07/06/876222.htm
+- AM Best Places Credit Ratings of Topa in California Under Review — https://www.insurancejournal.com/news/west/2026/07/06/876199.htm
+- Co-Owner of Maine Lumber Mill Dies of Injuries From Fire and Explosion — https://www.insurancejournal.com/news/east/2026/07/06/876257.htm
+- FBI Probes Whether Alarum Unit Is Behind Co-Opted Home Devices — https://www.insurancejournal.com/news/national/2026/07/06/876235.htm
+- From Cleanup to Compliance: How Contractors Manage Jobsite Waste Regulations — https://constructionexec.com/article/from-cleanup-to-compliance-how-contractors-manage-jobsite-waste-regulations/?utm_so
+- GM on ‘100 deadliest days’ and crash safety efforts — https://www.repairerdrivennews.com/2026/07/06/gm-on-100-deadliest-days-and-crash-safety-efforts/
+- NHTSA proposes removing requirement for manual brakes in autonomous vehicles — https://www.repairerdrivennews.com/2026/07/06/nhtsa-proposes-removing-requirement-for-manual-brakes-in-autonomous-vehicl
+- See What’s Inside the Latest Edition of INCLEAN Magazine — https://cleanfax.com/see-whats-inside-the-latest-edition-of-inclean-magazine/
+- Supreme Court to Weigh If States’ Assault Weapons Bans Violate Second Amendment — https://www.insurancejournal.com/news/east/2026/07/06/876139.htm
+- Tiger’s Hospital Records to be Handed Over to Prosecutors in DUI Case — https://www.insurancejournal.com/news/southeast/2026/07/06/876266.htm
+- When a Cleaning Job Becomes a Restoration Job: A Field Guide to Spotting Hidden Water and Mold — https://cleanfax.com/when-a-cleaning-job-becomes-a-restoration-job-a-field-guide-to-spotting-hidden-water-and-mold/
+- Why megaprojects are becoming career accelerators in construction — https://www.constructiondive.com/spons/why-megaprojects-are-becoming-career-accelerators-in-construction/823600/
+- Allstate’s SquareTrade Europe Launches Licensed Insurer Headquartered in Brussels — https://www.insurancejournal.com/news/international/2026/07/06/876324.htm
+- Arvind Raman Confirmed as the 18th NIST Director — https://www.nist.gov/news-events/news/2026/07/arvind-raman-confirmed-18th-nist-director
+- Automotive Recyclers Association Welcomes ‘Freedom to Fix’ Memo, Renews Push on Recycled Catalytic Converters — https://collisionweek.com/2026/07/06/automotive-recyclers-association-welcomes-freedom-fix-memo-renews-push-recycled-cat
+- Banks’ Exposure to Heat-Related Losses Faces Scrutiny in EU — https://www.insurancejournal.com/news/international/2026/07/07/876435.htm
+- BASF Coatings now officially Surventis — https://www.repairerdrivennews.com/2026/07/07/basf-coatings-now-officially-surventis/
+- Building envelope is key to electrifying buildings, expert says — https://www.constructiondive.com/news/building-envelope-key-electrifying-retrofit-upgrade/824446/
+- California Autobody Association LA/OC Chapter Plans July 15 Meeting on Fair Claims Practices, Appraisal Rights — https://collisionweek.com/2026/07/06/california-autobody-association-la-oc-chapter-plans-july-15-meeting-fair-claims-pra
+- Deadly Screwworm’s Leap Into the US Mystifies Health Experts — https://www.insurancejournal.com/news/southcentral/2026/07/06/876317.htm
+- Effects of Solar Wind Plasma Noise on Stochastic Gravitational Wave Background Searches with the LISA-Taiji Network — https://arxiv.org/abs/2607.05368v1
+- Europe Faces Weeks of Extreme Heat as Fire and Power Risks Build — https://www.insurancejournal.com/news/international/2026/07/06/876291.htm
+- Farmers to Pay $2.8M to Settle TPCA Class Action Lawsuit — https://www.insurancejournal.com/news/southcentral/2026/07/07/876354.htm
+- Fatal Boat Capsizing Claims Three Lives in Wisconsin’s Geneva Lake — https://www.insurancejournal.com/news/midwest/2026/07/06/876336.htm
+- Financial Services’ AI Dangers Highlighted by Regulator’s Review — https://www.insurancejournal.com/news/international/2026/07/07/876406.htm
+- First Onsite Property Restoration Miami Branch Becomes Relief Hub for Venezuela Earthquake Survivors — https://cleanfax.com/first-onsite-property-restoration-miami-branch-becomes-relief-hub-for-venezuela-earthquake-survivor
+- Flood Risk Doesn’t Matter as Bargain Houses Tempt NZ Buyers — https://www.insurancejournal.com/news/international/2026/07/07/876398.htm
+- Fluor, Walsh JV reach substantial completion on $2.1B Chicago transit project — https://www.constructiondive.com/news/fluor-walsh-substantial-completion-chicago-red-line/824503/
+- From Fixed to Free Cameras: Calibration-Free View-Robust Vision-Language-Action Model — https://arxiv.org/abs/2607.05396v1
+- Graph Classification via Network Usable Information: From Representation Evaluation to Structure Selection — https://arxiv.org/abs/2607.03587v1
+- Hellman & Friedman’s Hub International Seeks $3 Billion in IPO — https://www.insurancejournal.com/news/national/2026/07/06/876302.htm
+- IBIS Global Summit 2027 Flagship Event Set for Lisbon — https://collisionweek.com/2026/07/06/ibis-global-summit-2027-flagship-event-set-lisbon/?utm_source=rss&utm_medium=rss&ut
+- Insurers Avoid €580 Million Hit From Nord Stream Pipeline Blasts — https://www.insurancejournal.com/news/international/2026/07/06/876311.htm
+- Interpretable Human-Label-Free Deep Learning for Real-Bogus Classification with Uncertainty Quantification — https://arxiv.org/abs/2607.05393v1
+- Iowa Insurance Agent Charged With Identity Theft, Fraud — https://www.insurancejournal.com/news/midwest/2026/07/06/876339.htm
+- LLM-as-a-Verifier: A General-Purpose Verification Framework — https://arxiv.org/abs/2607.05391v1
+- Louisiana Order Suspends Insurance Cancellations After Tropical Storm Arthur — https://www.insurancejournal.com/news/southcentral/2026/07/07/876364.htm
+- Lucid announces ‘leadership actions to improve execution’ — https://www.repairerdrivennews.com/2026/07/07/lucid-announces-leadership-actions-to-improve-execution/
+- Missouri Officials Advise Drivers on How to Prevent Auto Theft — https://www.insurancejournal.com/news/midwest/2026/07/07/876375.htm
+- Nearly $13M in Grants for Worker Safety, Health Training — https://cleanfax.com/nearly-13m-in-grants-for-worker-safety-health-training/
+- P&C Specialist reports claims department layoffs at Farmers Insurance — https://www.repairerdrivennews.com/2026/07/07/pc-specialist-reports-claims-department-layoffs-at-farmers-insurance/
+- People Moves: AIG Nabs Aon’s Williams for New Client, Broker Relationships Role — https://www.insurancejournal.com/news/national/2026/07/06/876236.htm
+- People Moves: Shepherd Insurance Names Hill as CIO — https://www.insurancejournal.com/news/midwest/2026/07/06/876332.htm
+- Powering Profitability With Connected Construction Workflows — https://constructionexec.com/article/powering-profitability-with-connected-construction-workflows/?utm_source=rss&utm_me
+- Rays pitch CMAR arrangement for $2.3B ballpark — https://www.constructiondive.com/news/rays-cmar-construction-manager-search-ballpark-builder/824515/
+- Register: Risky Future AI Tools for Underwriting ‘Demo Day’ on July 8 — https://www.insurancejournal.com/news/national/2026/07/07/876352.htm
+- Repairify and Opus IVS Complete Combination of Diagnostics Businesses — https://collisionweek.com/2026/07/06/repairify-opus-ivs-complete-combination-diagnostics-businesses/?utm_source=rss&utm_
+- Repairify, Opus IVS announce offical combining of businesses — https://www.repairerdrivennews.com/2026/07/07/repairify-opus-ivs-announce-offical-combining-of-businesses/
+- SATA Invests in Robotics Startup CurveRobot to Automate Paint Application in Collision Repair — https://collisionweek.com/2026/07/06/sata-invests-robotics-startup-curverobot-automate-paint-application-collision-repai
+- Skanska completes first phase of $400M Florida ER expansion — https://www.constructiondive.com/news/skanska-completes-first-phase-florida-jackson-er/824436/
+- SynCity 3000: Bootstrapping Scene-Scale 3D Diffusion — https://arxiv.org/abs/2607.05392v1
+- Teacher Supervision over Representation Equivalence Classes — https://arxiv.org/abs/2607.03572v1
+- Texas Doesn’t Require Training for All Emergency Coordinators — https://www.insurancejournal.com/news/southcentral/2026/07/06/876327.htm
+- The Operational Plan — https://cleanfax.com/the-operational-plan/
+- Turner scores $282M arena modernization contract in South Carolina — https://www.constructiondive.com/news/turner-bon-secours-wellness-arena-south-carolina/824536/
+- US Cyber Agency Is Using Anthropic’s Mythos to Audit Government Code: Sources — https://www.insurancejournal.com/news/national/2026/07/07/876444.htm
+- Viewpoint: Methuselah Mutuals — https://www.insurancejournal.com/news/national/2026/07/06/876298.htm
+- Weak-to-Strong Generalization via Direct On-Policy Distillation — https://arxiv.org/abs/2607.05394v1
+- Why Construction Firms Need Specialized CPAs — https://constructionexec.com/article/why-construction-firms-need-specialized-cpas/?utm_source=rss&utm_medium=rss&utm_cam
+- Wildfire & Heat Across Colorado Make Air Quality Worse — https://cleanfax.com/wildfire-heat-across-colorado-make-air-quality-worse/
+- Zachry Construction affiliate nabs $89M Texas water job — https://www.constructiondive.com/news/zachry-construction-affiliate-texas-water-prairie-creek/824522/
+- 2D Transport in an in-plane magnetic field — https://arxiv.org/abs/2607.06561v1
+- AkzoNobel Halves Operational Carbon Emissions Four Years Ahead of 2030 Target — https://collisionweek.com/2026/07/07/akzonobel-halves-operational-carbon-emissions-four-years-ahead-2030-target/?utm_sou
+- Allianz Unit to Cut as Many as 1,800 Jobs in Push to Adopt AI — https://www.insurancejournal.com/news/international/2026/07/08/876625.htm
+- Allstate Sued by Oklahoma for Alleged Scheme to Underpay Claims — https://www.insurancejournal.com/news/southcentral/2026/07/08/876585.htm
+- Andha-Dhun: A First Look at Audio Descriptions in Hindi — https://arxiv.org/abs/2607.06457v1
+- ANV Completes Acquisition of London-Based Iris Insurance Brokers — https://www.insurancejournal.com/news/international/2026/07/07/876463.htm
+- CISA Adds One Known Exploited Vulnerability to Catalog — https://www.cisa.gov/news-events/alerts/2026/07/07/cisa-adds-one-known-exploited-vulnerability-catalog
+- CISA Adds Three Known Exploited Vulnerabilities to Catalog — https://www.cisa.gov/news-events/alerts/2026/07/07/cisa-adds-three-known-exploited-vulnerabilities-catalog
+- Connecticut Seeks Consultant to Explore Nonprofit Liability Insurance Options — https://www.insurancejournal.com/news/east/2026/07/08/876651.htm
+- Danus: Orchestrating Mathematical Reasoning Agents with Fact-Graph Memory — https://arxiv.org/abs/2607.06447v1
+- Digi International PortServer TS, Digi One SP IA — https://www.cisa.gov/news-events/ics-advisories/icsa-26-188-07
+- ELSA3D: Elastic Semantic Anchoring for Unified 3D Understanding and Generation — https://arxiv.org/abs/2607.06565v1
+- Embodied Human-Robot Interaction via Acoustics: A MARL Approach with AcoustoBots for Spatial Data Physicalization — https://arxiv.org/abs/2607.06563v1
+- Faster, Fiercer Wildfires Are Testing Evacuation Plans — https://www.insurancejournal.com/news/west/2026/07/07/876466.htm
+- Feds to target tip credits, child labor, EEO-1 reports and more in new rules — https://www.constructiondive.com/news/feds-target-tip-credits-child-labor-eeo-1-reports/824573/
+- FirstService Residential Launches Resilience First to Help Communities Prepare for Water, Fire and Storm Losses — https://cleanfax.com/firstservice-residential-launches-resilience-first-to-help-communities-prepare-for-water-fire-and-s
+- Ford rehires 350 engineers after AI fails at quality — https://www.repairerdrivennews.com/2026/07/08/ford-rehires-350-engineers-after-ai-fails-at-quality/
+- Hitachi Energy e-mesh EMS — https://www.cisa.gov/news-events/ics-advisories/icsa-26-188-03
+- Hitachi Energy PROMOD V — https://www.cisa.gov/news-events/ics-advisories/icsa-26-188-02
+- Hydro-Québec Le Circuit Electrique charging station backend — https://www.cisa.gov/news-events/ics-advisories/icsa-26-188-01
+- Iran Tells UN It Has Right to Control ‘Parts’ of Hormuz Strait — https://www.insurancejournal.com/news/international/2026/07/08/876543.htm
+- Judge Approves $46.75 Million Payout for 23andMe Data Breach Victims — https://www.insurancejournal.com/news/national/2026/07/07/876569.htm
+- Labcenter Proteus 9 — https://www.cisa.gov/news-events/ics-advisories/icsa-26-188-06
+- Labor Crunch Tests Growth Limits for US Data Center Builders — https://www.insurancejournal.com/news/national/2026/07/08/876657.htm
+- Life Style Levels: Neighborhood Delineation using Geospatial Data — https://arxiv.org/abs/2607.06529v1
+- Lift3D-VLA: Lifting VLA Models to 3D Geometry and Dynamics-Aware Manipulation — https://arxiv.org/abs/2607.06564v1
+- LNG Tanker at Risk of Exploding After Two Vessels Struck Near Strait of Hormuz — https://www.insurancejournal.com/news/international/2026/07/07/876503.htm
+- London Moves to Expand Influence in $140 Billion ILS Market — https://www.insurancejournal.com/news/international/2026/07/08/876601.htm
+- Merger Suits Stall Under DOJ Boss Who Opposes Blocking Deals — https://www.insurancejournal.com/news/national/2026/07/08/876574.htm
+- Meta Says States Seek $1.4 Trillion in Penalties in August Youth Safety Trial — https://www.insurancejournal.com/news/national/2026/07/07/876450.htm
+- Midtown Manhattan Buildings Evacuated After Collapse Warning — https://www.insurancejournal.com/news/east/2026/07/07/876507.htm
+- Nonresidential Construction Retains Hiring Momentum in June Jobs Report — https://constructionexec.com/article/nonresidential-construction-retains-hiring-momentum-in-june-jobs-report/?utm_source
+- NTSB Finds No Engine Failure in Deadly Missouri Skydiving Plane Crash — https://www.insurancejournal.com/news/midwest/2026/07/07/876518.htm
+- OpenRoad Collision Expands in Oklahoma with 3 Repair Center Acquisition — https://collisionweek.com/2026/07/07/openroad-collision-expands-oklahoma-3-repair-center-acquisition/?utm_source=rss&utm
+- Organized Jewelry Theft Ringleader in California Handed 16-Year Sentence — https://www.insurancejournal.com/news/west/2026/07/07/876474.htm
+- People Moves: AXA XL Appoints Rodliff as Chief Claims Officer, Americas — https://www.insurancejournal.com/news/national/2026/07/07/876485.htm
+- People Moves: Chesapeake Employers’ Names Barnett to Leadership — https://www.insurancejournal.com/news/east/2026/07/08/876489.htm
+- Rethinking Indic AI from a Lens of Cultural Heritage Preservation — https://arxiv.org/abs/2607.06544v1
+- RynnWorld-4D: 4D Embodied World Models for Robotic Manipulation — https://arxiv.org/abs/2607.06559v1
+- Sequel Insurance Agencies Acquires Texas’ Watkins — https://www.insurancejournal.com/news/southcentral/2026/07/08/876589.htm
+- Siemens Mendix Studio Pro — https://www.cisa.gov/news-events/ics-advisories/icsa-26-188-04
+- Siemens SINEC OS — https://www.cisa.gov/news-events/ics-advisories/icsa-26-188-05
+- Skipping the rungs! Calibrating distance indicators through their clustering with galaxies — https://arxiv.org/abs/2607.06567v1
+- Sompo to Acquire Service Insurance Companies to Expand US Workers Comp — https://www.insurancejournal.com/news/national/2026/07/07/876511.htm
+- Structural columns buckle on 21st floor of Manhattan adaptive reuse project — https://www.constructiondive.com/news/structural-columns-buckle-manhattan-adaptive-reuse-project/824632/
+- Supreme Court Lets Texas’ Age App Verification Law Stand — https://www.insurancejournal.com/news/southcentral/2026/07/08/876522.htm
+- The Chiral Random-Matrix Ensemble of the Type-IIB Axion--Dilaton Wormhole Partition Function — https://arxiv.org/abs/2607.06566v1
+- The Doan Group Marks 45th Anniversary — https://collisionweek.com/2026/07/07/doan-group-marks-45th-anniversary/?utm_source=rss&utm_medium=rss&utm_campaign=doan-
+- The power of collaboration: How we can reduce traffic congestion — https://research.google/blog/the-power-of-collaboration-how-we-can-reduce-traffic-congestion/
+- Toyota expands Texas campus to open second Tacoma assembly line — https://www.repairerdrivennews.com/2026/07/08/toyota-expands-texas-campus-to-open-second-tacoma-assembly-line/
+- U.S. Declines to Renew USMCA at First Joint Review as Auto Industry Presses for Extension — https://collisionweek.com/2026/07/07/u-s-declines-renew-usmca-first-joint-review-auto-industry-presses-extension/?utm_so
+- Vision as Unified Multimodal Generation — https://arxiv.org/abs/2607.06560v1
+- What 124 Future Business Leaders Really Think About AI and Work — https://www.insurancejournal.com/news/east/2026/07/07/876446.htm
+- When Construction Backlog Thins, Fast Project Starts Win — https://constructionexec.com/article/when-construction-backlog-thins-fast-project-starts-win/?utm_source=rss&utm_medium=
+- Why Cintra targets critical infrastructure for P3s — https://www.constructiondive.com/news/why-cintra-targets-critical-infrastructure-p3/824511/
+- Accurate, Interdisciplinary and Transparent Structure-property Understanding with Deep Native Structural Reasoning — https://arxiv.org/abs/2607.07708v1
+- AM Best Revises Outlook to Stable for Brotherhood Mutual — https://www.insurancejournal.com/news/midwest/2026/07/08/876722.htm
+- Business Moves: ALKEME Expands in US With Addition of 8 Agencies — https://www.insurancejournal.com/news/national/2026/07/08/876671.htm
+- Changes in Policy Language, Provisions Suppressing Claim Volume, Report Shows — https://www.insurancejournal.com/news/national/2026/07/08/876680.htm
+- Clash of Florida Titans Pits Powerful Tribe Against Homebuilder Lennar — https://www.insurancejournal.com/news/southeast/2026/07/08/876668.htm
+- Contech Company Cyvl Uses Vehicle-Mounted AI Sensors to Collect Fresh Data for Some of America’s Biggest Cities — https://constructionexec.com/article/contech-company-cyvl-uses-vehicle-mounted-ai-sensors-to-collect-fresh-data-for-some
+- Crash Champions Recognizes 59 STEP Apprenticeship Graduates in 2026 — https://collisionweek.com/2026/07/08/crash-champions-recognizes-59-step-apprenticeship-graduates-2026/?utm_source=rss&ut
+- Data centers dominate construction’s latest economic reports — https://www.constructiondive.com/news/data-center-constructions-latest-economic-reports/824682/
+- Deere Settles Lawsuit by FTC, States Over Equipment Repair Restrictions — https://www.insurancejournal.com/news/national/2026/07/09/876761.htm
+- Environmental groups sue EPA over US Steel air permit — https://www.constructiondive.com/news/environmental-groups-sue-epa-over-us-steel-gary-works-air-permit-indiana/824684/
+- EPA ‘Freedom to Fix’ Guidance Recognizes NASTF as Collaboration Model — https://collisionweek.com/2026/07/08/epa-freedom-fix-guidance-recognizes-nastf-collaboration-model/?utm_source=rss&utm_m
+- Exploiting Spanning Trees for Directed Acyclicity — https://arxiv.org/abs/2607.07705v1
+- Guidance Breaks the Fitted Operator: A Terminal-Fitted Repair for Classifier-Free Guidance — https://arxiv.org/abs/2607.07665v1
+- How AI could reduce struck-bys in road work zones — https://www.constructiondive.com/news/texas-am-ai-reduce-struck-bys-construction-jobsites/824722/
+- I-CAR Publishes Facility and Equipment Best Practice for Collision Repair Industry — https://collisionweek.com/2026/07/08/car-publishes-facility-equipment-best-practice-collision-repair-industry/?utm_sourc
+- Mobility Global Completes Separation From S&P Global — https://collisionweek.com/2026/07/08/mobility-global-completes-separation-sp-global/?utm_source=rss&utm_medium=rss&utm_c
+- NYC to Publicly Identify Buildings Testing Positive for Legionnaires’ Bacteria — https://www.insurancejournal.com/news/east/2026/07/08/876682.htm
+- Private Nonresidential Construction Spending Slides Again in May — https://constructionexec.com/article/private-nonresidential-construction-spending-slides-again-in-may/?utm_source=rss&ut
+- Q&A With NYC Mayor and Officials on Structurally Compromised Midtown Building — https://www.insurancejournal.com/news/east/2026/07/08/876705.htm
+- Radio emission from close-in exoplanets: Can we extend the radio-magnetic scaling law to the sub-Alfvénic stellar wind r — https://arxiv.org/abs/2607.07704v1
+- SkillCenter: A Large-Scale Source-Grounded Skill Library for Autonomous AI Agents — https://arxiv.org/abs/2607.07676v1
+- Small Matrices with Large Inverses: Unimodular $4 \times 4$ Cases — https://arxiv.org/abs/2607.07688v1
+- Some War Insurers Advise Shipowners to Pause Hormuz Voyages After Attacks: Sources — https://www.insurancejournal.com/news/international/2026/07/08/876716.htm
+- UK Water Regulator Finds Severn Trent Breached Wastewater Duties — https://www.insurancejournal.com/news/international/2026/07/09/876703.htm
+- Wildfire Risk Rises Across US West as Winds, Dry Lightning Build — https://www.insurancejournal.com/news/west/2026/07/08/876665.htm
+- Wisconsin Residents Affected by April Storms Eligible for FEMA Aid — https://www.insurancejournal.com/news/midwest/2026/07/08/876700.htm

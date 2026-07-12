@@ -368,3 +368,33 @@ Encircle Floor Plan offers a workflow to convert simple smartphone videos into p
 
 ---
 *(Note: The original list of standards was integrated into a structured appendix/reference section for clarity.)*
+
+## Repo-confirmed facts (ingested 2026-06-30 — from GitHub extraction)
+
+_Source: `Sources/Completed/github-restoreassist-*.md` — Tier 2 (vendor's own repo), captured 2026-06-29/30._
+
+
+### restoreassist — Tech Stack (package.json digest)  ·  _tech-stack_
+
+A package.json/tech-stack digest of CleanExpo/RestoreAssist, the Unite-Group RestoreAssist product. It is a Next.js application (ESM, private, v1.0.0) backed by Prisma + Supabase, with Anthropic AI wiring via the Vercel AI SDK (@ai-sdk/anthropic ^3.0.78). The repo carries extensive CI/audit tooling — AI call-site audits, RLS audits, API-route audits, Supabase advisor gates, route-safety security scans, and a verifier ledger — plus Playwright smoke tests run against prod (restoreassist.app) and a sandbox Vercel alias. It also includes a Remotion tutorial-video render pipeline. Deploy target is Vercel; pnpm manages dependencies with heavy security overrides.
+
+**Stack:**
+- Node 20.x || 22.x, npm >=10.0.0
+- Next.js (next dev/start/build; App Router implied)
+- TypeScript (tsc --noEmit), ESLint
+- Prisma ORM (prisma generate/migrate deploy/studio; postinstall prisma generate)
+- Supabase (RLS audits, supabase-advisor-gate CI)
+- AI: @ai-sdk/anthropic ^3.0.78 (Vercel AI SDK + Anthropic)
+- pnpm with overrides (vite >=6.4.2, esbuild >=0.28.1, mermaid >=11.15.0, nodemailer >=9.0.1, etc.)
+- Playwright smoke tests (@smoke) against https://restoreassist.app and restoreassist-sandbox.vercel.app
+- Remotion video render pipeline (remotion studio/preview, render-all.ts)
+- tsx for script execution
+- Deploy target: Vercel
+
+**Key facts:**
+- Repo: CleanExpo/RestoreAssist; product name 'restoreassist', version 1.0.0, private, type module
+- Production domain: restoreassist.app; sandbox: restoreassist-sandbox.vercel.app
+- Strong CI/security posture: audit:ai, audit:rls, audit:api, audit:advisors, security:scan, verifier:ledger, check:no-emoji, test:parity
+- Build uses 8GB max-old-space-size; lint allows up to 851 warnings
+- Account-token encryption backfill + trial-credits scripts present
+- File captured 2026-06-29; dependencies list truncated after @ai-sdk/anthropic

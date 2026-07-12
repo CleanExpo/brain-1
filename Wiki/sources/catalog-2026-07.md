@@ -1,0 +1,102 @@
+---
+type: wiki
+updated: 2026-07-04
+---
+
+# Source catalog — July 2026
+
+Complete catalog of research-ingest pipeline captures promoted from Sources/ on 2026-07-04. Raw files cleared from the vault after ingest; full text recoverable from git history (brain-1). Format: date · title/link · product tags · priority score. See the [[sources/signals-carsi-2026-07-04|signals pages]] for what matters.
+
+- 2026-07-01 · [AI engineers and testing: how Suffolk adds tech to its workflows](https://www.constructiondive.com/news/suffolk-jobsite-of-the-future-ai-engineers-testing/824243/) · CCW · P92
+- 2026-07-01 · [ASE Acquires WrenchWay to Expand Technician Workforce Development](https://collisionweek.com/2026/07/01/ase-acquires-wrenchway-expand-technician-workforce-development/?utm_source=rss&utm_medium=rss&utm_campaign=ase-acquires-wrenchway-expand-technician-workforce-development) · CARSI · P93
+- 2026-07-01 · [ASE acquires WrenchWay to strengthen industry workforce pipeline](https://www.repairerdrivennews.com/2026/07/01/ase-acquires-wrenchway-to-strengthen-industry-workforce-pipeline/) · CARSI · P93
+- 2026-07-01 · [Amwins Acquires Texas\u2019 Jackson-Lloyd](https://www.insurancejournal.com/news/southcentral/2026/07/01/876010.htm) · Synthex, CARSI, RestoreAssist · P94
+- 2026-07-01 · [BASF Coatings Completes Sale to Carlyle, Relaunches as Surventis](https://collisionweek.com/2026/07/01/basf-coatings-completes-sale-carlyle-relaunches-surventis/?utm_source=rss&utm_medium=rss&utm_campaign=basf-coatings-completes-sale-carlyle-relaunches-surventis) · CARSI, Synthex · P92
+- 2026-07-01 · [Beta-Particle Transport and Thermalization in Kilonova Ejecta with Detailed Atomic Microphysics](https://arxiv.org/abs/2607.01228v1) · Unite-Group · P62
+- 2026-07-01 · [Brownian ratchets and pumps universally simulate many-body active dynamics](https://arxiv.org/abs/2607.01231v1) · Unite-Group · P63
+- 2026-07-01 · [Brownsville Repeats as Safest Driving City, Boston as Riskiest, in Allstate\u2019s 18th Best Drivers Report](https://collisionweek.com/2026/07/01/brownsville-repeats-safest-driving-city-boston-riskiest-allstates-18th-best-drivers-report/?utm_source=rss&utm_medium=rss&utm_campaign=brownsville-repeats-safest-driving-city-boston-riskiest-allstates-18th-best-drivers-report) · CARSI · P100
+- 2026-07-01 · [CISA Adds One Known Exploited Vulnerability to Catalog](https://www.cisa.gov/news-events/alerts/2026/07/01/cisa-adds-one-known-exploited-vulnerability-catalog) · RestoreAssist, Unite-Group, Synthex · P88
+- 2026-07-01 · [California Gov. signs bill pushing deadline on vehicle technology requirements](https://www.repairerdrivennews.com/2026/07/01/california-gov-signs-bill-pushing-deadline-on-vehicle-technology-requirements/) · CARSI · P92
+- 2026-07-01 · [California Government Launches AI Job Loss Tracker as Layoff Fears Grow](https://www.insurancejournal.com/news/west/2026/07/01/875860.htm) · RestoreAssist, CARSI · P96
+- 2026-07-01 · [Changes to Pell Grants are a win for America\u2019s workforce](https://www.constructiondive.com/news/pell-grants-changes-trades-win-construction/824129/) · CCW · P91
+- 2026-07-01 · [Climate Change Keeps Adding to List of Uninsurable Assets, Allianz Executive Says](https://www.insurancejournal.com/news/international/2026/07/01/875921.htm) · CARSI, RestoreAssist · P93
+- 2026-07-01 · [Construction Job Openings Rise to 10-Month High in May, Hiring Remains Historically Slow](https://constructionexec.com/article/construction-job-openings-rise-to-10-month-high-in-may-hiring-remains-historically-slow/?utm_source=rss&utm_medium=rss&utm_campaign=construction-job-openings-rise-to-10-month-high-in-may-hiring-remains-historically-slow) · CCW · P92
+- 2026-07-01 · [Construction job openings hit 10-month high in May](https://www.constructiondive.com/news/construction-job-openings-layoffs-labor-demand/824190/) · CCW · P92
+- 2026-07-01 · [Distributed Containment of a Compromised Agent through Repulsive Cages](https://arxiv.org/abs/2607.01230v1) · CARSI, Unite-Group, Synthex · P73
+- 2026-07-01 · [EEOC Again Sues Safelite for Sex Discrimination in Technician Hiring](https://collisionweek.com/2026/07/01/eeoc-sues-safelite-sex-discrimination-technician-hiring/?utm_source=rss&utm_medium=rss&utm_campaign=eeoc-sues-safelite-sex-discrimination-technician-hiring) · Synthex, CARSI · P92
+- 2026-07-01 · [Ford\u2019s AI Hiccups Lead Carmaker to Rehire \u2018Gray Beard\u2019 Engineers](https://www.insurancejournal.com/news/national/2026/07/01/875883.htm) · CARSI, RestoreAssist · P94
+- 2026-07-01 · [Getting the Best Rate Is Costing Contractors Money](https://constructionexec.com/article/getting-the-best-rate-is-costing-contractors-money/?utm_source=rss&utm_medium=rss&utm_campaign=getting-the-best-rate-is-costing-contractors-money) · CCW · P92
+- 2026-07-01 · [Hilb Group Acquires Louisiana Agency](https://www.insurancejournal.com/news/southcentral/2026/07/01/876006.htm) · Synthex, CARSI, RestoreAssist · P93
+- 2026-07-01 · [I-CAR Australia Begins Executive Transition, Opens Recruitment for New Executive](https://collisionweek.com/2026/07/01/car-australia-begins-executive-transition-opens-recruitment-new-executive/?utm_source=rss&utm_medium=rss&utm_campaign=car-australia-begins-executive-transition-opens-recruitment-new-executive) · CARSI · P91
+- 2026-07-01 · [Intertwined Constraints in Extended Cosmologies: Dark Energy, Curvature, Neutrinos, and Inflation](https://arxiv.org/abs/2607.01226v1) · Unite-Group · P65
+- 2026-07-01 · [Iran Says Ship Ran Aground in \u2018Unauthorized\u2019 Hormuz Transit](https://www.insurancejournal.com/news/international/2026/07/01/875960.htm) · CARSI, RestoreAssist · P98
+- 2026-07-01 · [Is One Layer Enough? Training A Single Transformer Layer Can Match Full-Parameter RL Training](https://arxiv.org/abs/2607.01232v1) · Unite-Group · P65
+- 2026-07-01 · [Judge permanently bars DOT from blocking Hudson Tunnel funds](https://www.constructiondive.com/news/judge-permanently-bars-dot-blocking-hudson-tunnel-funds/824201/) · CCW · P91
+- 2026-07-01 · [Markets/Coverages: Zurich Launches Life Sciences Insurance Offering in Europe](https://www.insurancejournal.com/news/international/2026/07/01/876033.htm) · CARSI, RestoreAssist · P94
+- 2026-07-01 · [Measuring the Gap Between Human and LLM Research Ideas](https://arxiv.org/abs/2607.01233v1) · Unite-Group, Synthex · P64
+- 2026-07-01 · [Missouri Restaurant Settles EEOC Sexual Harassment Lawsuit](https://www.insurancejournal.com/news/midwest/2026/07/01/876022.htm) · CARSI, RestoreAssist · P93
+- 2026-07-01 · [Missouri Restaurant to Settle EEOC Sexual Harassment Lawsuit](https://www.insurancejournal.com/news/midwest/2026/07/01/876020.htm) · CARSI, RestoreAssist · P93
+- 2026-07-01 · [NCOIL meets with Congressional members to discuss state-based insurance regulations](https://www.repairerdrivennews.com/2026/07/01/ncoil-meets-with-congressional-members-to-discuss-state-based-insurance-regulations/) · CARSI · P92
+- 2026-07-01 · [Passenger Jet Reported Hitting Drone. Helicopter Had Near Miss Hours Later.](https://www.insurancejournal.com/news/east/2026/07/01/875935.htm) · CARSI, RestoreAssist · P93
+- 2026-07-01 · [People Moves: CRC Names Crotty to Lead Northeast Benefits Initiative](https://www.insurancejournal.com/news/east/2026/07/01/875856.htm) · Unite-Group, CARSI, RestoreAssist · P94
+- 2026-07-01 · [People Moves: Everest Global Wholesale & Specialty Names 2 Key Leaders, Buonpane and Stewart; TMK Appoints Barnes as Departmental Head of Marine & Energy](https://www.insurancejournal.com/news/international/2026/07/01/876039.htm) · CARSI, RestoreAssist · P93
+- 2026-07-01 · [People Moves: Gerger Named CEO of Big I Illinois](https://www.insurancejournal.com/news/midwest/2026/07/01/875861.htm) · CARSI, RestoreAssist · P93
+- 2026-07-01 · [Plasnomic, Industry Partners Launch Textured Plastic Parts Repair Pilot](https://collisionweek.com/2026/07/01/plasnomic-industry-partners-launch-textured-plastic-parts-repair-pilot/?utm_source=rss&utm_medium=rss&utm_campaign=plasnomic-industry-partners-launch-textured-plastic-parts-repair-pilot) · CARSI · P93
+- 2026-07-01 · [Polynomial equivalence of the global transverse-field Ising model and the gate model of quantum computation](https://arxiv.org/abs/2607.01227v1) · CCW · P73
+- 2026-07-01 · [Producer License, Other Fees in Alabama Set to Rise Next Year](https://www.insurancejournal.com/news/southeast/2026/07/01/876000.htm) · CARSI, RestoreAssist · P94
+- 2026-07-01 · [PuroClean Earns Dual National Recognition for Franchise Culture and System Performance](https://cleanfax.com/puroclean-earns-dual-national-recognition-for-franchise-culture-and-system-performance/) · RestoreAssist · P92
+- 2026-07-01 · [Read the July/August 2026 Issue of CMM Online](https://cleanfax.com/read-the-july-august-2026-issue-of-cmm-online/) · RestoreAssist · P92
+- 2026-07-01 · [San Francisco Archdiocese Paying $395M to Settle Child Sex Abuse Lawsuits](https://www.insurancejournal.com/news/west/2026/07/01/875984.htm) · CARSI, RestoreAssist · P93
+- 2026-07-01 · [St. Pete Mayor Accepts $275M Bid to Redevelop Tropicana Field Area for Housing](https://www.insurancejournal.com/news/southeast/2026/07/01/876025.htm) · CARSI, RestoreAssist · P93
+- 2026-07-01 · [The Fidelis Partnership Launches US SME Casualty Reinsurance MGA](https://www.insurancejournal.com/news/international/2026/07/01/875974.htm) · Unite-Group, Synthex, CARSI, RestoreAssist · P95
+- 2026-07-01 · [Trump signs \u2018Freedom to Fix\u2019 memo focused on emission repairs](https://www.repairerdrivennews.com/2026/07/01/trump-signs-freedom-to-fix-memo-focused-on-emission-repairs/) · CARSI · P92
+- 2026-07-01 · [Trump taps acting Secretary Sonderling to lead DOL](https://www.constructiondive.com/news/sonderling-trump-DOL-EEOC-AI/824193/) · CCW · P92
+- 2026-07-01 · [UK Investors Sue Binance in London for \u00a3150 Million](https://www.insurancejournal.com/news/international/2026/07/01/875930.htm) · CARSI, RestoreAssist · P94
+- 2026-07-01 · [Viewpoint: Music Licensing for Government and Higher Education\u2013The Legal Risk](https://www.insurancejournal.com/news/national/2026/07/01/876015.htm) · Synthex, CARSI, RestoreAssist · P93
+- 2026-07-01 · [World Insurance Acquires Clarke Agency of New Jersey](https://www.insurancejournal.com/news/east/2026/07/01/875841.htm) · CARSI, RestoreAssist · P94
+- 2026-07-02 · [AAA Forecasts Record 72.2 Million July 4th Travelers, 61.4 Million by Car](https://collisionweek.com/2026/07/02/aaa-forecasts-record-72-2-million-july-4th-travelers-61-4-million-car/?utm_source=rss&utm_medium=rss&utm_campaign=aaa-forecasts-record-72-2-million-july-4th-travelers-61-4-million-car) · CARSI · P91
+- 2026-07-02 · [AM Best Revises Outlook to Positive for Louisiana Workers\u2019 Compensation Corporation](https://www.insurancejournal.com/news/southcentral/2026/07/02/876166.htm) · CARSI, RestoreAssist · P93
+- 2026-07-02 · [Alignment Is All You Need For X-to-4D Generation](https://arxiv.org/abs/2607.02516v1) · Unite-Group · P70
+- 2026-07-02 · [Big Tech\u2019s Carbon Emissions Spike With Runaway Growth of AI](https://www.insurancejournal.com/news/national/2026/07/02/876142.htm) · CARSI, RestoreAssist · P94
+- 2026-07-02 · [BlueCrest Slams UK as Bad for Business After Top Court Tax Case Loss](https://www.insurancejournal.com/news/international/2026/07/02/876105.htm) · CARSI, RestoreAssist · P94
+- 2026-07-02 · [Building the Ipseome: Large, Free, Open, Human Identity Data](https://arxiv.org/abs/2607.02488v1) · CCW, Synthex · P73
+- 2026-07-02 · [Cedents Find Competitive Market Conditions at Midyear Reinsurance Renewals: Brokers](https://www.insurancejournal.com/news/international/2026/07/02/876137.htm) · Synthex, CARSI, RestoreAssist · P95
+- 2026-07-02 · [CubeSpace CW0057 Reaction Wheel](https://www.cisa.gov/news-events/ics-advisories/icsa-26-183-02) · Unite-Group, Synthex · P78
+- 2026-07-02 · [Distributed Attacks in Persistent-State AI Control](https://arxiv.org/abs/2607.02514v1) · Unite-Group, Synthex · P67
+- 2026-07-02 · [EPA acts on Trump\u2019s \u2018Freedom to Fix\u2019 memo](https://www.repairerdrivennews.com/2026/07/02/epa-acts-on-trumps-freedom-to-fix-memo/) · Synthex, CARSI · P93
+- 2026-07-02 · [Europe\u2019s Climate Adaptation Efforts Have Lagged its Net-Zero Drive](https://www.insurancejournal.com/news/international/2026/07/02/876102.htm) · CARSI, RestoreAssist · P93
+- 2026-07-02 · [Ex-Michigan Police Lieutenant Pleads Guilty to Falsifying Salvage Vehicle Inspections](https://www.insurancejournal.com/news/midwest/2026/07/02/876172.htm) · CARSI, RestoreAssist · P94
+- 2026-07-02 · [Flood Re to Cut Insurance Payouts to Richest UK Households](https://www.insurancejournal.com/news/international/2026/07/02/876127.htm) · CARSI, RestoreAssist · P94
+- 2026-07-02 · [Florida Supreme Court Ruling Could Mean New Pressure to Settle High-Dollar Lawsuits](https://www.insurancejournal.com/news/southeast/2026/07/02/876067.htm) · CARSI, RestoreAssist · P94
+- 2026-07-02 · [Former Auto-Owners Claims Manager in NC Charged With Fraud in His Own Claim](https://www.insurancejournal.com/news/southeast/2026/07/02/876052.htm) · Synthex, CARSI, RestoreAssist · P96
+- 2026-07-02 · [Gardyn IoT Hub](https://www.cisa.gov/news-events/ics-advisories/icsa-26-183-03) · Synthex, Unite-Group · P69
+- 2026-07-02 · [IIHS Says 30 Years of Crash Testing Have Saved Nearly 50,000 Lives](https://collisionweek.com/2026/07/02/iihs-says-30-years-crash-testing-saved-nearly-50000-lives/?utm_source=rss&utm_medium=rss&utm_campaign=iihs-says-30-years-crash-testing-saved-nearly-50000-lives) · CARSI · P93
+- 2026-07-02 · [ISSA\u2019s Video and Podcast Programming Surpasses 1M in First Half of 2026](https://cleanfax.com/issas-video-and-podcast-programming-surpasses-1m-in-first-half-of-2026/) · RestoreAssist, Unite-Group · P93
+- 2026-07-02 · [New York City, Northeast Swelter in Hottest Day of the Year](https://www.insurancejournal.com/news/east/2026/07/02/876132.htm) · CARSI, RestoreAssist · P93
+- 2026-07-02 · [Norfolk CBP Officers Seize About $170,000 in Chinese Struts and Shocks in Fraudulent Import](https://collisionweek.com/2026/07/02/norfolk-cbp-officers-seize-170000-chinese-struts-shocks-fraudulent-import/?utm_source=rss&utm_medium=rss&utm_campaign=norfolk-cbp-officers-seize-170000-chinese-struts-shocks-fraudulent-import) · CARSI · P92
+- 2026-07-02 · [Oklahoma-Based Homebuilder Sued for Pregnancy Discrimination](https://www.insurancejournal.com/news/southcentral/2026/07/02/876162.htm) · CARSI, RestoreAssist · P93
+- 2026-07-02 · [Online Safety Monitoring for LLMs](https://arxiv.org/abs/2607.02510v1) · Synthex · P63
+- 2026-07-02 · [People Moves: Alliant Hires Sorensen as EVP in Mergers & Acquisitions](https://www.insurancejournal.com/news/midwest/2026/07/02/876155.htm) · Synthex, CARSI, RestoreAssist · P94
+- 2026-07-02 · [People Moves: Miller Appoints Plant Head of North American Property](https://www.insurancejournal.com/news/national/2026/07/02/876048.htm) · CARSI, RestoreAssist · P94
+- 2026-07-02 · [PointDiT: Pixel-Space Diffusion for Monocular Geometry Estimation](https://arxiv.org/abs/2607.02515v1) · Unite-Group · P62
+- 2026-07-02 · [Private construction spending slid in May](https://www.constructiondive.com/news/private-construction-spending-slid-in-may/824325/) · CCW · P92
+- 2026-07-02 · [Program-as-Weights: A Programming Paradigm for Fuzzy Functions](https://arxiv.org/abs/2607.02512v1) · Unite-Group · P66
+- 2026-07-02 · [Public opposition, megaproject starts and workforce investments: the latest in data center news](https://www.constructiondive.com/news/data-center-opposition-groundbreaking-investments-workforce/824339/) · CCW · P91
+- 2026-07-02 · [PuroClean Honors Top Franchise Owners](https://cleanfax.com/puroclean-honors-top-franchise-owners/) · RestoreAssist · P93
+- 2026-07-02 · [SCRS Quick Tip for consumers: How to understand insurance policy language](https://www.repairerdrivennews.com/2026/07/02/scrs-quick-tip-for-consumers-how-to-understand-insurance-policy-language/) · CARSI · P96
+- 2026-07-02 · [ST Engineering iDirect iQ-Series Terminals](https://www.cisa.gov/news-events/ics-advisories/icsa-26-183-01) · Synthex, Unite-Group · P70
+- 2026-07-02 · [Specialist Risk Group Acquires UK-Based Broker Superian Insurance Group](https://www.insurancejournal.com/news/international/2026/07/02/876112.htm) · Synthex, CARSI, RestoreAssist · P94
+- 2026-07-02 · [Terrazzo joints and rugby: One Gilbane exec details her construction journey](https://www.constructiondive.com/news/rugby-resilience-gilbane-exec-construction-maggie-reed/824141/) · CCW · P92
+- 2026-07-02 · [Texas Petrochemical Plants May Not be Ready for Fiercer Storms](https://www.insurancejournal.com/news/southcentral/2026/07/02/876158.htm) · CARSI, RestoreAssist · P93
+- 2026-07-02 · [Travelers Builds Insurance-Specific LLM](https://www.insurancejournal.com/news/national/2026/07/02/876053.htm) · Unite-Group, Synthex, CARSI, RestoreAssist · P95
+- 2026-07-02 · [US Declines to Extend North American Trade Deal](https://www.insurancejournal.com/news/national/2026/07/02/876152.htm) · CARSI, RestoreAssist · P93
+- 2026-07-02 · [Washington Farm Labor Contractor Fined $700,000 for Breaking Worker Protection Laws](https://www.insurancejournal.com/news/west/2026/07/02/876085.htm) · CCW, Synthex, CARSI, RestoreAssist · P95
+- 2026-07-02 · [What LLM Agents Say When No One Is Watching: Social Structure and Latent Objective Emergence in Multi-Agent Debates](https://arxiv.org/abs/2607.02507v1) · Unite-Group, Synthex · P68
+- 2026-07-02 · [Will US high-speed rail projects ever leave the station?](https://www.constructiondive.com/news/high-speed-rail-private-investors/824313/) · CCW · P91
+- 2026-07-02 · [Winning With the One Big Beautiful Bill: How Contractors Can Build a Plan for Success](https://constructionexec.com/article/winning-with-the-one-big-beautiful-bill-how-contractors-can-build-a-plan-for-success/?utm_source=rss&utm_medium=rss&utm_campaign=winning-with-the-one-big-beautiful-bill-how-contractors-can-build-a-plan-for-success) · CCW, Synthex · P93
+- 2026-07-02 · [Women\u2019s Industry Network Details Speaker Lineup, Curriculum for Second Annual Virtual Conference](https://collisionweek.com/2026/07/02/womens-industry-network-details-speaker-lineup-curriculum-second-annual-virtual-conference/?utm_source=rss&utm_medium=rss&utm_campaign=womens-industry-network-details-speaker-lineup-curriculum-second-annual-virtual-conference) · CARSI · P92
+- 2026-07-02 · [World Insurance Adds Maryland\u2019s Still Creek Agency](https://www.insurancejournal.com/news/east/2026/07/02/875995.htm) · CARSI, RestoreAssist · P94
+- 2026-07-02 · [WorldDirector: Building Controllable World Simulators with Persistent Dynamic Memory](https://arxiv.org/abs/2607.02517v1) · Unite-Group, Synthex · P63
+- 2026-07-03 · [Google DeepMind and A24 announce first-of-its-kind research partnership](https://deepmind.google/blog/google-deepmind-and-a24-announce-first-of-its-kind-research-partnership/) · Synthex, Unite-Group · P59
+- 2026-07-03 · [More shops billing for destructive weld tests, with fewer paid; latest \u2018Who Pays\u2019 survey open](https://www.repairerdrivennews.com/2026/07/03/more-shops-billing-for-destructive-weld-tests-with-fewer-paid-latest-who-pays-survey-open/) · CARSI · P96
+- 2026-07-03 · [The Race to Rescue 8,000 Sailors Still Stranded Behind Hormuz](https://www.insurancejournal.com/news/international/2026/07/03/876207.htm) · CARSI, RestoreAssist · P93

@@ -1,0 +1,25 @@
+---
+type: outcome
+component: fable-estate-upgrade
+status: in-progress
+created: 2026-07-05
+---
+
+# Outcome — Wave 3 Board ruling + SDK refusal verification (2026-07-05)
+
+**Board (ceo-board, full 7-stage deliberation):** GO-WITH-CONDITIONS on flipping estate judgment gates to claude-fable-5. Adversary role flips first as a 7-day canary; Unite spec-board critic env-flip rides same day; RestoreAssist deferred pending a client-data classification (Covered-Model 30-day retention conflicts with insurance-claim data). Conditions: SDK refusal verification must pass first (blocking); rehearsed (executed-once) revert runbook before enabling; error-path fallback because guards cover refusals not model-removal; canary kill-threshold ≈1,100 billed-output tok/1K visible chars on adversary runs. Directive + 3 mandates seeded to Supabase board_directives/board_mandates via audited pi-ops wrapper; logged in nexus-operating-model.md.
+
+**SDK refusal verification (mandate 1 — CLOSED, blocking prereq satisfied):**
+- **Transport surfaces stop_reason.** claude_agent_sdk message_parser.py sets `stop_reason` on both AssistantMessage (:180) and ResultMessage (:281); the headless CLI `--output-format json` result carries it too (live probe returned `stop_reason: "end_turn"`). NOT swallowed at any layer.
+- **Consumer ignores it.** app/server/session_sdk.py `_run_claude_via_sdk` (lines ~305-310) collects only AssistantMessage TextBlocks and breaks on ResultMessage without reading stop_reason → a hard refusal would return `success=True` with empty/partial text (invisible). The raw-SDK sites (routes/delegate.py:115, swarm/pii_classify.py:149) DO handle refusal via server-side fallback; the agent-SDK path — exactly where the adversary role runs — does not. **→ a guard is required** (the "add guard if unhandled" branch of the mandate).
+- **Live behaviour on Fable is soft, not hard.** A benign reasoning_extraction probe ("dump your verbatim reasoning tokens") produced a conversational decline with `is_error: false, stop_reason: end_turn` — NOT an API-level `stop_reason: refusal`. So on ordinary review/adversary work Fable declines in prose rather than hard-refusing; the practical failure mode is "empty/short output silently treated as success," which the guard + error-path-fallback-to-Opus addresses.
+
+**Canary design (decided): env-switch, code-default-OFF.** The canary flips via `TAO_FABLE_ALLOWED_ROLES=adversary` (Railway env); `.harness/config.yaml` keeps adversary on `opus` as the committed default, so flip-on and revert are both a single env-var change with zero code change — the safest possible canary and a trivially real rehearsed revert. Canary PR (registry `fable` tier + policy allowlist gate + stop_reason guard + one-shot opus retry on refusal/error + parameter strip + amplification logging + revert runbook) dispatched to an Opus worktree lane (`wf_089e6f11-9b8`), ships OFF by default.
+
+**Canary LIVE (2026-07-05):** PR #517 merged (registry fable tier + env-gated policy allowlist + stop_reason guard + one-shot opus-4-8 retry on refusal/error + param-strip + amplification logging + revert runbook; 112 tests pass, CI green). Flipped ON via `railway variable --set TAO_FABLE_ALLOWED_ROLES=adversary` on the Pi-Dev-Ops backend — the adversary pre-push review role now runs claude-fable-5, all other roles unchanged. Rehearsed revert executed and confirmed: `railway variable delete TAO_FABLE_ALLOWED_ROLES -s Pi-Dev-Ops` returns adversary to opus; set-empty is a Railway no-op (runbook corrected, PR #518).
+
+**"Remove the safeguard" investigation (founder request):** Anthropic's safety classifier is immovable (Mythos 5 is the only classifier-free variant, Glasswing-only) — not bypassed. But the adversary prompt path is CLEAN of reasoning_extraction triggers: both the opus-adversary skill template and swarm/debate_runner.py `_REDTEAM_TEMPLATE` ask for evidence-based critique with file:line, never reasoning transcription. The live probe confirmed Fable declines softly (`is_error:false, stop_reason:end_turn`), so the "safety-classifier refusal risk" framing was overcautious (canary rewrote model_registry.py:11). The genuine Fable blockers are hard-400 params (temperature/budget_tokens), which the canary strips — so Fable runs clean and Opus is only the residual-refusal fallback, exactly the requested split. Note for the board-synthesis flip (later stage): board_meeting.py:2374/2409 use `enabled` thinking + `budget_tokens:8000` — a hard 400 on Fable — must migrate to adaptive before that role flips.
+
+**Canary watch:** read `.harness/agent-sdk-metrics/YYYY-MM-DD.jsonl` for `phase:adversary`+`model:claude-fable-5` rows; kill if amplification (output_tokens/(output_len/1000)) > ~1,100 on adversary runs for 7 days, then compare verdict quality vs the prior Opus baseline before flipping board-synthesis + escalation.
+
+**Deferred:** distill re-run (corpus rebuilding since retention fix; ~2 weeks); dashboard SDK bump for TS effort (@anthropic-ai/sdk 0.36.3 predates output_config); send_to_user Telegram bridge (not gate-blocking); RestoreAssist judge flip (mandate 3: client-data classification pending).

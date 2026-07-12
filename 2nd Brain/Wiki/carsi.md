@@ -118,3 +118,42 @@ Authority anchor: [[founder|Phill]]'s IAQ Magazine Australia editorial committee
 ## Cross-refs
 
 [[businesses-overview]] · [[dr-nrpg]] · [[restoration-industry-context]] · [[voice-klark-brown]] · [[iaq-building-science-initiative]] · [[iicrc-content-initiative]] · [[founder]]
+
+## Repo-confirmed tech stack (ingested 2026-06-30)
+
+_Additive note from the live GitHub repo — Tier 2 (vendor's own repo). Does not override the build-state audit above._
+
+
+### carsi Tech Stack (package.json)
+_Source: `Sources/Completed/github-carsi-tech-stack.md`_
+
+A captured package.json from the CleanExpo/carsi repo documenting the tech stack of CARSI, a learning platform for courses, enrollments, and progress. The stack is Next.js + Prisma + PostgreSQL + Stripe on Node 22.x / npm >=10, type:module, MIT-licensed and private. The scripts section reveals an extensive content-seeding and media-automation pipeline: dozens of tsx seed scripts for WordPress/WXR/DOCX/TXT course imports, CEC-hour enrichment, plus automated voiceover, brand-video, lesson-video and demo-video generation (plan/submit/poll/generate phases). Testing is via Playwright (e2e + accessibility) and Vitest (unit), with SEO tooling (IndexNow submit, SEO surface audit) and a Stripe webhook idempotency test. Authored by Philip McGurk with Rana Muzamil as Technical Lead & Manager.
+
+**Key facts:**
+- package name CARSI, version 1.0.0, license MIT, private:true
+- engines: node 22.x, npm >=10.0.0, type:module
+- Stack: Next.js, Prisma, PostgreSQL, Stripe
+- Author Philip McGurk; contributor Rana Muzamil (Technical Lead & Manager)
+- Prisma generate runs on postinstall, build, dev; start runs prisma migrate deploy
+- Testing: Playwright (test:e2e, test:a11y) and Vitest (test:unit)
+- Media automation scripts: voice:plan/generate, video:brand:plan/submit/poll/generate, video:lessons, video:demo:plan/record/composite/upload
+- SEO scripts: seo:submit-indexnow, seo:audit-surface
+- Stripe idempotency test: test:stripe-webhook
+- Content seeding from WordPress export (WXR), DOCX, and TXT sources incl. CEC hours, specialty drying, microbial, air-quality, WHS compliance
+
+
+### CARSI — Online Training LMS (CleanExpo/carsi README)
+_Source: `Sources/Completed/github-carsi-README.md`_
+
+The README for the CARSI repo (CleanExpo/carsi) documents an IICRC-aligned online training LMS for Australian cleaning and restoration professionals, covering the full flow of courses → enrolment → lessons → progress tracking → certificates. The tech stack is Next.js 16 (App Router) + React 19 + TypeScript + Tailwind, PostgreSQL with Prisma 7 ORM, Stripe payments/webhooks, and Docker + DigitalOcean App Platform deployment. It includes a WordPress/WooCommerce import pipeline to keep course data in sync, an admin analytics dashboard, and a public SEO-first catalogue. Notably it states an explicit AI posture: LLMs are treated as "bounded assistants, not the product's source of truth" — auth, payments, enrolments, certificates, discounts, admin permissions, and IICRC reporting all stay deterministic application logic, with an evidence-first independent-verifier and audit layer. AI features (OpenAI chat assistant, Google AI/Gemini image generation) are optional and gated by env vars.
+
+**Key facts:**
+- Repo: CleanExpo/carsi, source README captured 2026-06-29, MIT license
+- Stack: Next.js 16 App Router, React 19, TypeScript, Tailwind; PostgreSQL 15; Prisma 7 ORM; Stripe payments
+- Deployment: Docker multi-stage + Next.js standalone output on DigitalOcean App Platform (app.yaml, Dockerfile)
+- Production build runs prisma generate → prisma migrate deploy → next build
+- AI posture: LLMs are bounded assistants, NOT source of truth; auth/payments/enrolments/certificates/discounts/admin/IICRC reporting remain deterministic
+- AI integration points: app/api/lms/public/chat/route.ts assistant, src/ai/model-registry/ model policy, src/lib/agents/independent-verifier.ts, src/lib/audit/
+- Canonical public URL: https://carsi.com.au; NEXT_PUBLIC_FRONTEND_URL must be a real absolute URL
+- Optional AI env vars: OPENAI_API_KEY, OPENAI_CHAT_MODEL, GOOGLE_AI_API_KEY; WordPress sync via WC_CONSUMER_KEY/WC_CONSUMER_SECRET
+- Some secrets needed at build time (RUN_AND_BUILD_TIME) for Prisma client gen and SEO/static metadata

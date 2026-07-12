@@ -73,3 +73,58 @@ See [[pi-ceo-architecture]] §"CCW First-Client Treatment" for the full data pat
 ## Cross-refs
 
 [[unite-crm]] · [[synthex]] · [[businesses-overview]] · [[operational-priorities-q2-2026]] · [[bulcs-holdings]]
+
+
+## Repo-confirmed tech stack (ingested 2026-06-30)
+
+_Additive note from the live GitHub repo — Tier 2 (vendor's own repo). Does not override the build-state audit above._
+
+
+### ccw-crm Tech Stack (CleanExpo/CCW-CRM package.json)
+_Source: `Sources/Completed/github-ccw-crm-tech-stack.md`_
+
+A captured snapshot (2026-06-29) of the package.json from the CleanExpo/CCW-CRM GitHub repo, internally named "ccw-online-erp" v1.0.0 — described as an "Equipment Supplier ERP System built with Next.js". It documents the exact dependency stack: Next.js 16.2.6 on React 19, Prisma 7.7.0 with the pg adapter against Postgres, Radix UI primitives + Tailwind v4 + shadcn-style component tooling, react-hook-form/zod forms, jose+bcryptjs auth, and recharts/reactflow for data viz. Notably it bundles AI-agent tooling: @composio/core, @composio/openai-agents and @openai/agents (devDeps), plus mcp-linear as a runtime dependency. Testing/QA stack is Vitest + Playwright with axe-core accessibility, Percy visual regression, and Lighthouse CI. The clipping is truncated mid-devDependencies (cuts off at @types/bcryptjs).
+
+**Key facts:**
+- Repo: CleanExpo/CCW-CRM; package name "ccw-online-erp" v1.0.0, license MIT, author CCW
+- Described as "Equipment Supplier ERP System built with Next.js"
+- next 16.2.6, react ^19.0.0, react-dom ^19.0.0
+- Prisma ^7.7.0 (@prisma/client, prisma, @prisma/adapter-pg ^7.7.0) + pg ^8.16.0; postinstall runs prisma generate; db:migrate = prisma migrate dev
+- dev script uses webpack (next dev --webpack); start uses scripts/production-start.mjs
+- AI-agent tooling: @composio/core ^0.6.3, @composio/openai-agents ^0.6.3, @openai/agents ^0.1.3 (devDeps); mcp-linear ^0.1.8 (runtime dep)
+- Auth: jose ^5.10.0, bcryptjs ^3.0.3; forms: react-hook-form ^7.54.1 + zod ^3.24.1 + @hookform/resolvers
+- UI: Radix UI primitives, Tailwind v4 (@tailwindcss/postcss ^4.1.18), framer-motion ^12.25.0, lucide-react, recharts ^3.5.1, reactflow ^11.11.4, next-intl ^4.8.2
+- Testing/QA: vitest, @playwright/test ^1.49.1, @axe-core/playwright, @percy/playwright, @lhci/cli ^0.15.1; custom audit:ccw-seo script
+- captured 2026-06-29; clipping truncated mid-devDependencies at @types/bcryptjs
+
+
+### CCW-CRM — docs/README.md (CCW-Online ERP Documentation Index)
+_Source: `Sources/Completed/github-ccw-crm-docs-README.md`_
+
+This is the documentation index README from the CleanExpo/CCW-CRM GitHub repo, describing the "CCW-Online ERP" system. It reveals the actual tech stack: a pnpm monorepo with a FastAPI/Python backend (apps/backend, uvicorn, SQLAlchemy, Alembic migrations) and a Next.js/TypeScript frontend (apps/web), backed by PostgreSQL via docker compose, with Redis for caching/clustering. It documents recent schema work (as of 2026-02-02): Migration 001 added an approval workflow system (approvals, approval_steps tables) and Migration 002 added semantic search via pgvector (products.embedding column), with current schema version 002_add_semantic_search. The doc also catalogs planned/existing docs across database, API, infra (auto-scaling, load balancer, SSL), security/compliance, AI agent system (AGENT_PRD_SYSTEM.md, AI_PROVIDERS.md), and operations runbooks.
+
+**Key facts:**
+- Repo: CleanExpo/CCW-CRM, doc file docs/README.md, captured 2026-06-29; doc Last Updated 2026-02-02, Version 1.0.0, maintained by CCW Development Team
+- System name: CCW-Online ERP
+- Stack: Next.js frontend (apps/web, TypeScript), FastAPI backend (apps/backend, Python via uvicorn src.api.main:app), PostgreSQL (docker compose), Redis, SQLAlchemy + Alembic migrations, pnpm monorepo
+- Migration 001: Approval workflow system (approvals, approval_steps tables)
+- Migration 002: Semantic search with pgvector (products.embedding column); current schema version = 002_add_semantic_search
+- Dev commands: pnpm dev (all), uvicorn backend, alembic upgrade head, pytest, pnpm run type-check && pnpm run lint, scripts/health-check.ps1
+- Has AI integration docs: AGENT_PRD_SYSTEM.md (AI agent system) and AI_PROVIDERS.md (AI provider integrations)
+- Doc To-Do still open: API endpoint specs for all routes, frontend component library docs, testing strategy, CI/CD pipeline docs, ADRs
+
+
+### CCW-Online ERP — CleanExpo/CCW-CRM README
+_Source: `Sources/Completed/github-ccw-crm-README.md`_
+
+The README for CleanExpo/CCW-CRM positions the product as "CCW-Online ERP," an integrated ERP+CRM platform for equipment suppliers (wholesalers/distributors), built around the quote-to-cash lifecycle. It targets Australian cleaning-equipment wholesalers specifically but generalizes to SKU-led, B2B-quoting, warehouse-aware equipment-supply businesses. Documented capability areas span sales/CRM, SKU catalogue, inventory/procurement/warehouse, finance/reconciliation (Xero-style), customer service/field work, integrations (Cin7, Xero, Shopify, payments, AI/media), AI-assisted workflows, i18n, and ops/security runbooks. The README is candid that maturity varies by module and that integration lists are a "capability map" — some production-ready, some partial or gated. Local run is standard npm install / npm run dev with env vars in .env.example.
+
+**Key facts:**
+- Product name in README is 'CCW-Online ERP'; repo is CleanExpo/CCW-CRM, source https://github.com/CleanExpo/CCW-CRM/blob/main/README.md, captured 2026-06-29
+- Designed around the quote-to-cash lifecycle for equipment suppliers (wholesalers/distributors)
+- Strong stated fit for Australian cleaning-equipment wholesalers/distributors
+- Named integrations: inventory/ERP bridges (Cin7-oriented), accounting (Xero), e-commerce (Shopify), payments, AI/media providers
+- Integration lists framed as a 'capability map' — some production-ready, others partial or gated; maturity varies by module
+- Capability areas: Sales/CRM (customers, quotes, orders, dashboards), SKU catalogue, inventory/PO/receiving/stock-movements/transfers/reorder, finance/invoicing/reconciliation, service requests/activities/workshop, i18n, ops (deployment, monitoring, backups, DR, secrets, security)
+- Local run: `npm install` then `npm run dev`; env vars in .env.example (separate backend/frontend files where applicable)
+- Docs index at docs/README.md and docs/PRODUCT-OVERVIEW.md; legacy notes in docs/project-root/
