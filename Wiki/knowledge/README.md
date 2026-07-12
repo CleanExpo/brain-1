@@ -6,6 +6,8 @@ and to *ground/train our LLMs* (RestoreAssist, CARSI, Synthex, Nexus) on evidenc
 knowledge distilled from the best available sources: university lectures (Stanford,
 Harvard, Oxford, Adelaide, Monash…), papers, studies, standards, whitepapers, and talks.
 
+> **Start here in Obsidian:** [[Academy MOC]] (cockpit) · [[Academy Dashboard]] (Dataview) · [[index]] (raw map).
+
 ## Two layers of one brain
 | Layer | Path | Content | Cadence |
 |---|---|---|---|

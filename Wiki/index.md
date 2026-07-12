@@ -10,6 +10,7 @@ evergreen **Academy** knowledge layer (`knowledge/`) — see its own map.
 ## Academy (evergreen knowledge)
 The curriculum-grade, evidence-graded knowledge base for self-learning + LLM grounding.
 Full page map in [[knowledge/index]]. Seeded 2026-07-12: **101 canonical sources across 9 domains**.
+- **Start here in Obsidian:** [[Academy MOC]] — Map of Content cockpit (transcludes all domain overviews) · [[Academy Dashboard]] — live Dataview tables (needs Dataview plugin)
 - [[knowledge/index]] — Academy index (all domains) · [[knowledge/README]] — doctrine, schema, rules
 - Domains: [[knowledge/remediation-restoration/_domain]] (35) · [[knowledge/indoor-environmental/_domain]] (8) · [[knowledge/cleaning-chemistry/_domain]] (8) · [[knowledge/property-durability/_domain]] (8) · [[knowledge/business/_domain]] (8) · [[knowledge/selling/_domain]] (8) · [[knowledge/marketing/_domain]] (8) · [[knowledge/branding/_domain]] (8) · [[knowledge/ai-llm/_domain]] (10)
 
