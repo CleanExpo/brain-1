@@ -21,6 +21,20 @@ tags, and transcluded domain overviews. See [[README]] for doctrine and [[index]
 - **Local Graph** on any source page (depth 2) reveals cross-domain neighbours (e.g. RAG ↔ RestoreAssist grounding).
 - **Optional upgrade:** install the **Dataview** community plugin to turn [[Academy Dashboard]] into auto-updating tables (see that note).
 
+## Cross-domain threads
+Conceptual threads that knit related pages **across** domains — each creates graph edges and
+backlinks on its member pages. Open a thread to see how the same idea recurs in different domains.
+- [[thread-moisture-and-dampness]] — the master variable (restoration · IEQ · durability)
+- [[thread-mould-science-to-remediation]] — science → standard → remediation
+- [[thread-ventilation-and-iaq]] — ventilation & indoor air quality
+- [[thread-particulates-vocs-combustion]] — PM, VOCs, PAHs, soot
+- [[thread-disinfection-and-pathogen-control]] — chemistry meets biohazard standards
+- [[thread-evidence-based-marketing]] — Ehrenberg-Bass (marketing ↔ branding)
+- [[thread-positioning-and-category]] — positioning & category design (business · marketing · branding)
+- [[thread-persuasion-and-buyer-psychology]] — influence & anchoring (selling · marketing · branding)
+- [[thread-customer-centred-product]] — JTBD & the buying journey (business · selling · marketing)
+- [[thread-rag-grounding-and-evals]] — how the Academy trains our LLMs (AI/LLM meta-thread)
+
 ## Domains at a glance
 | Domain | Sources | Grounds | Overview |
 |---|---|---|---|
@@ -72,4 +86,4 @@ tags, and transcluded domain overviews. See [[README]] for doctrine and [[index]
 - [x] **YouTube-lecture distillations** (principles, not verbatim) per domain — Phase 2 done
 - [x] Deepen thinner domains **8 → 15** sources — Phase 2 done (all domains now 15+)
 - [ ] **Corpus push** on the Margot host → live RAG grounding (`scripts/push_academy_to_corpus.py --upload`)
-- [ ] Cross-domain `[[ ]]` links where sources overlap (e.g. Ehrenberg-Bass in [[marketing/_domain]] ↔ [[branding/_domain]])
+- [x] Cross-domain `[[ ]]` links — 10 thread notes in threads/ (knit 60+ page memberships across domains)
