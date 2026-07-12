@@ -3,7 +3,7 @@ type: wiki
 updated: 2026-05-14
 ---
 
-# CCW-CRM Board Synthesis — 2026-05-14
+# [[ccw]]-CRM Board Synthesis — 2026-05-14
 
 CEO synthesis of three independent [[pi-ceo-architecture]] Board reviews against the underlying discovery audit. Inputs:
 
@@ -16,9 +16,9 @@ Repo: `/Users/phill-mac/pi-seo-workspace/CCW-CRM/`. Tech Lead: Rana Muzamil. **C
 
 ## 1. CEO headline
 
-CCW-CRM is a prototype mid-pivot wearing an enterprise skin: 223 API routes, 155 page files, 37 Prisma models, but only 3 trivial test files, zero e2e specs, and **`npm run build` / `lint` / `tsc --noEmit` all currently FAIL** because nobody re-ran `prisma generate` after the last three migrations on 2026-05-10 → 2026-05-12 (`ProductLocationStock`, `StockReservation`, `Cin7BomMaster` etc.). 91 of 223 routes have no auth gate — ~30 of those are unintentional, including the `/api/auth/register` endpoint that **auto-promotes every public self-signup to `admin`** (`api/auth/register/route.ts:34`), exposing CCW's production data to anyone who finds the homepage. The `/contact` page mailtos `sales@ccwequipment.com.au` on a site whose canonical domain is `ccwonline.com.au` (3-way identity drift). Zero conversion analytics — `trackTelemetry` is defined and never called. 18 half-finished features, 10 dead UI buttons, 8 entire page-trees (marketplace, marketing, workshop, service-requests, contractors, autonomous, prd, tasks) with no backend at all. **Verdict: NO — CCW-CRM is not shippable to Toby for billing demo by Mon 18 May 10:00 AEST.** The three hard blockers: (1) public signup → admin must be killed before any external link goes live; (2) Stripe is zero-LOC so any "billing demo" must be Xero-only or scoped out; (3) the build is red. Demo-ready in the **scope-reduced "internal ERP" framing** is achievable by Mon 18 May — billing-platform-demo is not.
+[[ccw]]-CRM is a prototype mid-pivot wearing an enterprise skin: 223 API routes, 155 page files, 37 Prisma models, but only 3 trivial test files, zero e2e specs, and **`npm run build` / `lint` / `tsc --noEmit` all currently FAIL** because nobody re-ran `prisma generate` after the last three migrations on 2026-05-10 → 2026-05-12 (`ProductLocationStock`, `StockReservation`, `Cin7BomMaster` etc.). 91 of 223 routes have no auth gate — ~30 of those are unintentional, including the `/api/auth/register` endpoint that **auto-promotes every public self-signup to `admin`** (`api/auth/register/route.ts:34`), exposing [[ccw]]'s production data to anyone who finds the homepage. The `/contact` page mailtos `sales@ccwequipment.com.au` on a site whose canonical domain is `ccwonline.com.au` (3-way identity drift). Zero conversion analytics — `trackTelemetry` is defined and never called. 18 half-finished features, 10 dead UI buttons, 8 entire page-trees (marketplace, marketing, workshop, service-requests, contractors, autonomous, prd, tasks) with no backend at all. **Verdict: NO — [[ccw]]-CRM is not shippable to Toby for billing demo by Mon 18 May 10:00 AEST.** The three hard blockers: (1) public signup → admin must be killed before any external link goes live; (2) Stripe is zero-LOC so any "billing demo" must be Xero-only or scoped out; (3) the build is red. Demo-ready in the **scope-reduced "internal ERP" framing** is achievable by Mon 18 May — billing-platform-demo is not.
 
-**Mon 18 May ship target (revised):** Toby sees a green-build, auth-gated, scope-cut CCW workflow demo (quote → order → invoice → Xero) on a feature branch, with the public-signup hole closed and the contact form working. Stripe and customer portal are post-Mon-18.
+**Mon 18 May ship target (revised):** Toby sees a green-build, auth-gated, scope-cut [[ccw]] workflow demo (quote → order → invoice → Xero) on a feature branch, with the public-signup hole closed and the contact form working. Stripe and customer portal are post-Mon-18.
 
 ## 2. P0 — must ship before Mon 18 May 10:00 AEST
 
@@ -36,7 +36,7 @@ Hard cap 8. Listed in execution order. Each P0 traces directly to an unblock for
 - **File:line:** `src/app/api/auth/register/route.ts:34` — `const isFirst = (await countAppUsers()) === 0; const defaultRole = isFirst ? 'owner' : 'admin';`
 - **Owner:** Rana. **Effort:** 2-3 hours (route change + remove "Sign up" link from `MarketingHeader` + redirect `/register` page to `/login` with note + smoke test invite-flow).
 - **Acceptance:** Anonymous POST to `/api/auth/register` (without invite token) returns 403. "Sign up" button removed from homepage header. `/register` page either deleted or 308-redirects to `/login`. Invite flow via `/api/team/invite` produces a working onboarding for a new staffer.
-- **Blast radius if skipped:** Anyone who finds the production URL becomes admin on CCW's customer + financial data. Security catastrophe.
+- **Blast radius if skipped:** Anyone who finds the production URL becomes admin on [[ccw]]'s customer + financial data. Security catastrophe.
 - **Reviewer attribution:** Raised by **Market Strategist** (U-1); Tech Architect missed this. Cross-confirmed by Product Strategist Q1 ("schizophrenic SaaS/single-tenant" framing).
 
 ### P0-3 — Fix `/contact` mailto + domain identity drift
@@ -59,7 +59,7 @@ Hard cap 8. Listed in execution order. Each P0 traces directly to an unblock for
 - **Action:** Delete the following page-trees + sidebar links + any `/api/*` calls into them: `/(dashboard)/marketplace/*`, `/(dashboard)/marketing/*`, `/(dashboard)/service-requests`, `/(dashboard)/contractors`, `/(dashboard)/autonomous`, `/(dashboard)/autonomous-dev`, `/(dashboard)/prd/*`, `/(dashboard)/tasks`. Also delete `/(dashboard)/settings/integrations/ap2/page.tsx` + all 10 AP2 stub routes + 5 HeyGen stub routes (gated by Phill Q3 — recommended default = kill).
 - **Files:** ~3,000 LOC of orphan UI + 15 stub API routes per [[ccw-crm-review-product-strategist-2026-05-14]] §2 + §6 Q4-Q5.
 - **Owner:** Rana. **Effort:** 1 day (careful deletes + sidebar audit + visual QA across remaining pages).
-- **Acceptance:** `find src/app/(dashboard) -name page.tsx | wc -l` drops by ~40. Sidebar shows only CCW-workflow surfaces (CRM, inventory, operations, finance, settings). `npm run build` still green.
+- **Acceptance:** `find src/app/(dashboard) -name page.tsx | wc -l` drops by ~40. Sidebar shows only [[ccw]]-workflow surfaces (CRM, inventory, operations, finance, settings). `npm run build` still green.
 - **Blast radius if skipped:** Toby's first demo wanders into broken empty pages — credibility shot. Also: these dead trees account for ~40 of the 91 unauthed routes; deleting them reduces P0-4 workload.
 - **Reviewer attribution:** Product Strategist top-3 unblocker #3; cross-confirms Tech Architect P0-6 (IA dedup).
 
@@ -84,7 +84,7 @@ Hard cap 8. Listed in execution order. Each P0 traces directly to an unblock for
 - **File:line:** `src/app/api/webhooks/route.ts:1-50`.
 - **Owner:** Rana. **Effort:** 30 min (delete + smoke test that nothing in the UI references it).
 - **Acceptance:** `find src/app/api/webhooks -name route.ts` returns empty. No `/api/webhooks` references in `src/`.
-- **Blast radius if skipped:** Log injection + DoS via unbounded log volume.
+- **Blast radius if skipped:** [[log]] injection + DoS via unbounded [[log]] volume.
 - **Reviewer attribution:** Tech Architect P0-2; Product Strategist §2.
 
 **Stripe in v1: GATED on Phill Q2 (see §5).** Default recommendation = NO for Mon 18 May (no time to wire SDK + Checkout Session + webhook + Subscription model + UI in 4 days). If Phill picks YES, Stripe shoves out P0-5 scope-cut and one of P0-6 or P0-7 must slip to P1. Honest call: Toby's billing can demo via existing Xero integration; full SaaS Stripe billing is a Sprint 2 problem.
@@ -97,7 +97,7 @@ Hard cap 12.
 Delete one of `/(auth)/onboarding/page.tsx` (5-step `OnboardingWizard`) or `/dashboard/settings/welcome` (single-screen). Per [[ccw-crm-review-product-strategist-2026-05-14]] §5: register-form.tsx:61 redirects to `/settings/welcome` but the proper wizard at `/onboarding` is never reached. Recommend: **keep `/onboarding` wizard**, change `register-form.tsx:61` to redirect there, delete `/settings/welcome`. Effort: 4 hours. Owner: Rana.
 
 ### P1-2 — Wire customer portal backend (`/api/portal/*`)
-Highest product ROI for CCW per [[ccw-crm-review-product-strategist-2026-05-14]] §2: 5 polished pages exist (`/portal/{,orders,invoices,certifications,service}`) all calling 5 GET routes + 1 POST that don't exist. Models already in Prisma (`Customer`, `Order`, `Invoice`). Effort: 1 week. Owner: Rana + senior-agent assist.
+Highest product ROI for [[ccw]] per [[ccw-crm-review-product-strategist-2026-05-14]] §2: 5 polished pages exist (`/portal/{,orders,invoices,certifications,service}`) all calling 5 GET routes + 1 POST that don't exist. Models already in Prisma (`Customer`, `Order`, `Invoice`). Effort: 1 week. Owner: Rana + senior-agent assist.
 
 ### P1-3 — Login rate-limit + lockout
 `src/app/api/auth/login/route.ts:14-46` has no throttling. Add `AppUserLoginAttempt(email, ip, ts, success)` model, deny logins >5 fails in 15min per email-or-IP. Effort: 4 hours. Owner: Rana.
@@ -109,7 +109,7 @@ Highest product ROI for CCW per [[ccw-crm-review-product-strategist-2026-05-14]]
 `src/lib/pos/mock-store.ts` is process-local; Vercel cold start = data evaporates. Add 3 Prisma models, FK from `PosTransaction`, rewrite 7 routes. Effort: 2 days. Owner: Rana.
 
 ### P1-6 — Install PostHog + wire `trackTelemetry` to fire
-`src/lib/telemetry.ts` defines `trackTelemetry()` and the 13-event allowlist, but `grep` returns zero call sites. Pick PostHog (self-hosted, no ad spend per Phill's rule), wire 5 events: `landing_view`, `cta_click_hero`, `register_submit` (post-P0-2: now invite-token-flow), `login_submit`, `contact_form_submit`. Effort: 1 day. Owner: Rana. Reviewer: Market Strategist U-4.
+`src/lib/telemetry.ts` defines `trackTelemetry()` and the 13-event allowlist, but `grep` returns zero call sites. Pick PostHog (self-hosted, no ad spend per Phill's rule), wire 5 events: `landing_view`, `cta_click_hero`, `register_submit` (post-P0-2: [[now]] invite-token-flow), `login_submit`, `contact_form_submit`. Effort: 1 day. Owner: Rana. Reviewer: Market Strategist U-4.
 
 ### P1-7 — Add `FAQPage` JSON-LD on `/` + per-marketing-page
 `LandingFaq` has 6 well-formed Q&A pairs; emit as structured data via existing `<JsonLd>` component pattern from `layout.tsx`. Free organic uplift. Effort: 2 hours. Owner: Rana. Reviewer: Market Strategist U-5.
@@ -176,27 +176,27 @@ Exactly five. Each gates work above.
 ### Q2 — Stripe in v1 (by Mon 18 May)? **Recommend NO**
 - **YES** → ~3 days work: install `stripe`, add `Subscription` model, `POST /api/billing/checkout-session` + `POST /api/webhooks/stripe` (HMAC-verified), wire `/settings/billing` page. Forces dropping P0-5 (scope-cut) or P0-7 (sitemap/robots) from the 4-day plan.
 - **NO** → Bill via Xero (already wired); delete `/settings/billing` UI + remove `STRIPE_*` placeholders from `.env.example`. Demo to Toby is "the ERP works"; SaaS-style self-serve billing is a Sprint 2 problem.
-- **Implication if YES:** see [[stripe-milestone-invoice]] skill — but that skill provisions Stripe for Unite-Group invoicing of *clients*, not for CCW's own Toby-pays-Phill SaaS revenue. Two different Stripe wirings; don't conflate.
+- **Implication if YES:** see [[stripe-milestone-invoice]] skill — but that skill provisions Stripe for Unite-Group invoicing of *clients*, not for [[ccw]]'s own Toby-pays-Phill SaaS revenue. Two different Stripe wirings; don't conflate.
 
 ### Q3 — HeyGen + AP2 — kill or wire? **Recommend KILL**
 - **KILL** → Inside P0-5. Removes 15 stub routes + 2 settings UIs (one of them ~50KB+). Saves auth-gate work in P0-4. Reversible later.
 - **WIRE** → ~1 week HeyGen alone. AP2 spec pre-1.0; don't wire regardless.
-- **Implication:** Pure cost-of-mental-real-estate decision. CCW is a carpet-cleaning-supplies distributor — neither feature has a business case.
+- **Implication:** Pure cost-of-mental-real-estate decision. [[ccw]] is a carpet-cleaning-supplies distributor — neither feature has a business case.
 
-### Q4 — CCW-only ERP or multi-tenant SaaS? **Recommend CCW-ONLY**
+### Q4 — [[ccw]]-only ERP or multi-tenant SaaS? **Recommend [[ccw]]-ONLY**
 - The "schizophrenic" question per [[ccw-crm-review-product-strategist-2026-05-14]] §6 Q1. Code has `AppUser.workspaceId`, multi-tenant scoping, `/settings/billing`, `/pricing` public page — all SaaS-shaped. But Toby is the only customer.
-- **CCW-ONLY** → P0-5 deletes billing UI + pricing public page CTAs + public register flow. Aligns with Q2=NO + Q5=invite-only. Cleanest demo story for Toby.
-- **MULTI-TENANT SAAS** → Half the SaaS plumbing is missing (Stripe, plan gating, tenant-level config). 4+ weeks to legitimise. CCW is the wrong first paying SaaS tenant (he's an internal stakeholder, not a SaaS buyer).
-- **Implication:** This is the deepest architectural question. If CCW-only wins, Q2 and Q5 follow automatically (NO Stripe + invite-only).
+- **[[ccw]]-ONLY** → P0-5 deletes billing UI + pricing public page CTAs + public register flow. Aligns with Q2=NO + Q5=invite-only. Cleanest demo story for Toby.
+- **MULTI-TENANT SAAS** → Half the SaaS plumbing is missing (Stripe, plan gating, tenant-level config). 4+ weeks to legitimise. [[ccw]] is the wrong first paying SaaS tenant (he's an internal stakeholder, not a SaaS buyer).
+- **Implication:** This is the deepest architectural question. If [[ccw]]-only wins, Q2 and Q5 follow automatically (NO Stripe + invite-only).
 
 ### Q5 — Self-register signup — keep or invite-only? **Recommend INVITE-ONLY**
 - **INVITE-ONLY** → P0-2 closes the admin-promotion hole. `/api/team/invite` already exists; wire `/register` to consume an invite token. Removes "Sign up" from `MarketingHeader`.
 - **KEEP SELF-REGISTER** → Forces the multi-tenant SaaS framing in Q4. Also still must fix the admin-promotion: signups must default to a `pending` role with email-domain verification.
-- **Implication:** If Q4 = CCW-ONLY (recommended), this answer is forced INVITE-ONLY. Listing as a separate question because it's the most urgent security vector — Phill should explicitly bless the kill of public signup before Mon 18 May.
+- **Implication:** If Q4 = [[ccw]]-ONLY (recommended), this answer is forced INVITE-ONLY. Listing as a separate question because it's the most urgent security vector — Phill should explicitly bless the kill of public signup before Mon 18 May.
 
 ## 6. The exact 4-day plan (Wed 14 May → Mon 18 May 10:00 AEST)
 
-Surgical. Test-pass gate per day. Assumes Phill answers Q1=single-app, Q2=NO, Q3=kill, Q4=CCW-only, Q5=invite-only by Wed 14 May EOD.
+Surgical. Test-pass gate per day. Assumes Phill answers Q1=single-app, Q2=NO, Q3=kill, Q4=[[ccw]]-only, Q5=invite-only by Wed 14 May EOD.
 
 ### Wed 14 May (today) — Build green + security bleed stopped
 - **AM:** Phill answers the 5 questions (§5).
@@ -223,14 +223,14 @@ Surgical. Test-pass gate per day. Assumes Phill answers Q1=single-app, Q2=NO, Q3
 
 ### Sat 17 May — Buffer + manual QA + demo dry-run
 - **AM:** Manual click-through of the full Toby demo path: marketing landing → contact form → invite-flow signup (via test invite) → onboarding → create quote → convert to order → invoice → Xero sync. Fix anything broken. No new features.
-- **PM:** Write a 5-minute Loom of the demo path. Stage the feature branch for Mon 18 May review. Open a PR titled "CCW-CRM: Mon 18 May demo cut" with the 4-day diff summary. Run [[opus-adversary]] on the PR for pre-merge gate.
+- **PM:** Write a 5-minute Loom of the demo path. Stage the feature branch for Mon 18 May review. Open a PR titled "[[ccw]]-CRM: Mon 18 May demo cut" with the 4-day diff summary. Run [[opus-adversary]] on the PR for pre-merge gate.
 
 ### Sun 18 May — DO NOT TOUCH PROD
 - Reserve for emergency fixes only. Final smoke test 09:00 AEST.
 
 ### Mon 18 May 10:00 AEST — Demo to Toby
 - Walk Toby through the demo cut. Use the Loom as backup if live demo flakes.
-- Frame: "Here's the CCW workflow we're shipping. Stripe billing and customer portal are next sprint."
+- Frame: "Here's the [[ccw]] workflow we're shipping. Stripe billing and customer portal are next sprint."
 
 **Test-pass gates summary:**
 - Day 1: `npm run check:all` exits 0.
@@ -242,4 +242,4 @@ Surgical. Test-pass gate per day. Assumes Phill answers Q1=single-app, Q2=NO, Q3
 
 ## 7. Cross-refs
 
-[[ccw]] · [[ccw-crm-discovery-audit-2026-05-14]] · [[ccw-crm-review-technical-architect-2026-05-14]] · [[ccw-crm-review-product-strategist-2026-05-14]] · [[ccw-crm-review-market-strategist-2026-05-14]] · [[project-ccw-holiday-window]] · [[unite-crm]] · [[unite-group-nexus-architecture]] · [[feedback-no-slack]] · [[feedback-no-repeating-alerts]] · [[feedback-make-calls-not-questions]] · [[feedback-quality-over-quantity]] · [[feedback-audit-verification]] · [[feedback-model-routing-max-first]] · [[reference-1password-index]] · [[stripe-milestone-invoice]] · [[playbook-client-onboarding-7stage]] · [[operational-priorities-q2-2026]] · [[swot-saas-cluster-2026]] · [[opus-adversary]]
+[[ccw]] · [[ccw-crm-discovery-audit-2026-05-14]] · [[ccw-crm-review-technical-architect-2026-05-14]] · [[ccw-crm-review-product-strategist-2026-05-14]] · [[ccw-crm-review-market-strategist-2026-05-14]] · [[project-[[ccw]]-holiday-window]] · [[unite-crm]] · [[unite-group-nexus-architecture]] · [[feedback-no-slack]] · [[feedback-no-repeating-alerts]] · [[feedback-make-calls-not-questions]] · [[feedback-quality-over-quantity]] · [[feedback-audit-verification]] · [[feedback-model-routing-max-first]] · [[reference-1password-index]] · [[stripe-milestone-invoice]] · [[playbook-client-onboarding-7stage]] · [[operational-priorities-q2-2026]] · [[swot-saas-cluster-2026]] · [[opus-adversary]]

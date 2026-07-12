@@ -3,11 +3,11 @@ type: wiki
 updated: 2026-05-19
 ---
 
-# Synthex Marketing Agency Runtime Lifecycle
+# [[synthex]] Marketing Agency Runtime Lifecycle
 
 ## Decision
 
-[[synthex|Synthex]] Marketing Agency uses the existing Synthex application stack:
+[[synthex|Synthex]] Marketing Agency uses the existing [[synthex]] application stack:
 Next.js App Router, Prisma, Supabase/Postgres, Vercel, and service modules under
 `lib/marketing-agency/*`. Convex wording in implementation prompts is translated
 to the portfolio-wide [[service-layer-architecture-2026-05-18]] pattern: entry
@@ -18,7 +18,7 @@ mechanics; provider adapters own external tool mechanics.
 
 Current Obsidian `Sources/` material pulled into this note:
 
-- `Sources/github-synthex-docs-README.md` confirms Synthex as an AI-powered
+- `Sources/github-synthex-docs-README.md` confirms [[synthex]] as an AI-powered
   marketing automation platform with deployment, environment, testing, and
   integration docs.
 - `Sources/Agent approvals & security – Codex.md` establishes sandbox,
@@ -48,11 +48,11 @@ Current Obsidian `Sources/` material pulled into this note:
 
 ## Runtime Reconciliation
 
-Use this before any Synthex Marketing Agency task:
+Use this before any [[synthex]] Marketing Agency task:
 
 - Confirm the application repo is `/Users/phill-mac/Documents/Synthex`.
 - Confirm the operating sandbox is `/Users/phill-mac/Documents/Marketing Team`.
-- Read the nearest `AGENTS.md` and Synthex repo guidance before editing.
+- Read the nearest `AGENTS.md` and [[synthex]] repo guidance before editing.
 - Check `git status --short --branch` and preserve dirty user work.
 - Read current `docs/marketing-agency/*` before adding new concepts.
 - Classify each dependency as route, service, repository, provider adapter, or
@@ -62,9 +62,9 @@ Use this before any Synthex Marketing Agency task:
 
 ## Deployment Lifecycle
 
-Synthex Marketing Agency uses the ADLC loop:
+[[synthex]] Marketing Agency uses the ADLC loop:
 
-1. **Assess** - pull vault/source context, read Synthex docs, confirm branch,
+1. **Assess** - pull vault/source context, read [[synthex]] docs, confirm branch,
    check provider gates.
 2. **Design** - translate non-technical intent into affected layers and minimum
    service-module change.
@@ -72,7 +72,7 @@ Synthex Marketing Agency uses the ADLC loop:
    mechanics in services/adapters.
 4. **Code** - make the smallest tested change; do not duplicate app code into
    the Marketing Team sandbox.
-5. **Verify** - run targeted Synthex checks and route smoke tests when a URL is
+5. **Verify** - run targeted [[synthex]] checks and route smoke tests when a URL is
    available.
 6. **Deploy** - separate sandbox, preview, and production; never conflate mock
    readiness with live provider readiness.
@@ -106,7 +106,7 @@ own domain policy.
 
 Chorus is classified as an external operator cockpit, not an in-app runtime.
 Use it for research, planning, diagrams, campaign drafts, and supervised agent
-work. Do not wire Chorus MCP/API calls into Synthex until `CHORUS_URL`, auth
+work. Do not wire Chorus MCP/API calls into [[synthex]] until `CHORUS_URL`, auth
 prefix, and endpoint contract are verified.
 
 ## Provider Gates

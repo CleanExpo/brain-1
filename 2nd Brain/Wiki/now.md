@@ -1,11 +1,20 @@
 ---
 type: wiki
-updated: 2026-05-13
+updated: 2026-07-02
 ---
 
 # Now — What's Firing Right Now
 
 Last refreshed: **2026-05-13** (morning+midday+afternoon — Margot model switch from Gemma 4 → qwen3:14b after Llama 70B OOM + RestoreAssist sandbox DB recovery; see [[pathway-to-2b-2026-2028]] for the $2B operating filter all agents now read). This page is updated frequently. For 90-day horizon see [[operational-priorities-q2-2026]]; for multi-quarter horizon see [[wave-roadmap]].
+
+## Evidence-audit layer live — boards are now honest (2026-07-02)
+
+The Linear Done columns were reconciled against merge evidence portfolio-wide: 928 unevidenced
+"Done" tickets labelled `unverified-complete` with 8 burn-down ledgers (RA-6909, SYN-1055, GP-436,
+UNI-2238/2239, DR-914/915/916); a daily 06:33 AEST gate now blocks new false-completes and flags
+14-day zombie In-Progress across all 10 projects; 761 dead branches deleted across 6 repos.
+**RestoreAssist go-live = two runtime verifications:** Stripe TEST E2E (RA-6791) + one human prod
+pass to an opened PDF (RA-6792) — code already merged. Full system: [[linear-evidence-audit-2026-07-02]].
 
 ## RestoreAssist sandbox recovered (2026-05-13 afternoon)
 
@@ -15,10 +24,10 @@ Sandbox `restoreassist-sandbox` was down for ~5h with `P1001: Can't reach databa
 
 Llama 3.3 70B (39.6GB) OOMs this 24GB Mac mini — `model runner has unexpectedly stopped`. Deleted from disk. Gemma 4 (latest, 26b) hallucinates over its own in-context data — invents pathway content. Switched to qwen3:14b (8.6GB, 40K context) — passes 7/7 verbatim pathway-quote test. See [[pi-ceo-architecture]] §Margot Model Selection.
 
-## Founder Directive 2026-05-13 — Captured in [[pathway-to-2b-2026-2028]] (NEW)
+## [[founder]] Directive 2026-05-13 — Captured in [[pathway-to-2b-2026-2028]] (NEW)
 
 Five non-negotiable operating constraints, codified across all senior-agent SKILL.md files:
-1. **NO AD SPEND.** CMO bot blocks every adspend request via `TAO_NO_AD_SPEND=1` default; Synthex is the in-house marketing engine.
+1. **NO AD SPEND.** CMO bot blocks every adspend request via `TAO_NO_AD_SPEND=1` default; [[synthex]] is the in-house marketing engine.
 2. **VETTED CLIENTS ONLY.** Phill personally vets every onboarding.
 3. **VIDEO-FIRST for Phill** (learning-difficulty accessibility) — NotebookLM 7am brief + Margot ElevenLabs voice + the new 7:15am audit cron.
 4. **AGENTS EXECUTE.** Phill = ideas man; Margot → Pi-CEO Board → 25 senior agents own execution.
@@ -30,7 +39,7 @@ T1-T6 from the plan all landed on `Pi-Dev-Ops:feat/internal-pivot-2026-05-11`:
 - T1 — Margot model bumped `gemma4:latest → gemma4:26b` via `TAO_CHEAP_LOCAL_MODEL` (Llama 3.3 70B pull in flight, ~89%; flip to that once landed).
 - T2 — Pathway hot-pin via `swarm/margot_context.py`: every Margot turn now has the $2B PATHWAY block at the top of the system prompt. Filesystem + Supabase wiki_pages fallback.
 - T3 — Decision-rights quick-reference tables in `skills/{cs-tier1,cfo,cmo-growth,cto}/SKILL.md` showing autonomous vs HITL boundary per action class.
-- T4 — `swarm/scout/internalisation_pipeline.py` — Scout-tagged Linear tickets → Synthex content brief in our voice (Pillar 2 of pathway). TDD scaffold; Phase B wires LLM calls.
+- T4 — `swarm/scout/internalisation_pipeline.py` — Scout-tagged Linear tickets → [[synthex]] content brief in our voice (Pillar 2 of pathway). TDD scaffold; Phase B wires LLM calls.
 - T5 — `~/.hermes/scripts/notebooklm_daily_audit.py` + cron at 07:15 AEST — silent on pass, 🚨 on miss/short/corrupt.
 - T6 — `swarm/board/{personas,wiring}.py` — Wave 5.4 Pi-CEO Board (9-persona) scaffold. dispatch() is stub; Phase B will wire LLM calls per persona.
 
@@ -46,9 +55,9 @@ Commits: `a114da9 → 9968b3c → f5d93aa → c6725b8` (and earlier `6ce346c` fo
 
 Public-facing landing pages shipped to prod and accessible at `/en`, `/en/about`, `/en/services`, `/en/services/{crm,cert,disputes,leads}`, `/en/contact`. All open on a named human (Karen / Phill / Toby / a foreman in Bondi) per Nexus Human Voice Spec v1. Brand-guardian linter at 0 violations across all 7 marketing files. Per-page metadata + og: tags inherit the voice (no more "Empire Command Center" social cards). Empire sidebar hidden on public + auth pages via root-layout `headers().get('x-pathname')` check. Robots `noindex` preserved during soft-launch — flip when Phill approves copy. The voice tasks (T5-T8, T10) were shipped as plan-spec drafts; you red-line specific lines via git anytime. See [[nexus-human-voice-2026-05-11]] for the spec and [[unite-group-nexus-architecture]] for the route map.
 
-## Wave 5.2 CCW First-Client — LIVE (2026-05-13 morning)
+## Wave 5.2 [[ccw]] First-Client — LIVE (2026-05-13 morning)
 
-CS-tier1 + 6-pager now have a real CCW data path:
+CS-tier1 + 6-pager now have a real [[ccw]] data path:
 - `ccw_support_tickets` table on Unite-Group Supabase (RLS service-role, updated_at trigger)
 - `~/.hermes/scripts/toby-watch.py` extended to persist every new Toby email via Composio Gmail → Supabase; single-shot Telegram alert preserved
 - New provider `swarm/providers/ccw_supabase.py` (Pi-Dev-Ops) emits `business_id="ccw-crm"` per CS cycle from open-ticket count + avg first-response + escalated count
@@ -63,7 +72,7 @@ Margot now speaks via ElevenLabs (`compose_margot_voice_reply` in `swarm/voice_c
 
 ## Pi-CEO Observability of Engineering (2026-05-13)
 
-Plan 3 (Developer Activity View) fully shipped + visually verified. Live page `/en/empire/developers` renders per-developer commit cadence, per-repo split, open-PR queue, and branch→ticket map across the empire. First developer wired = Rana Muzamil (`mmlrana00@gmail.com` — git author, `ranamuzamil1199@gmail.com` — profile key). Live snapshot 2026-05-13: 953 commits/30d (CCW-CRM 807 + CARSI 146), 95 today. Wave D's branch-map seeder runs daily inside the GitHub cron, populating `developer_branch_map` automatically; Linear ticket linkage requires `[A-Z]{2,5}-\d+` in branch name — Rana's current `feature/<slug>` pattern means LINEAR column is empty until a ticket-keyed convention is adopted (flag for Toby on Mon 18 May / Tue 19 May cadence call — corrected 2026-05-14). See [[pi-ceo-architecture]].
+Plan 3 (Developer Activity View) fully shipped + visually verified. Live page `/en/empire/developers` renders per-developer commit cadence, per-repo split, open-PR queue, and branch→ticket map across the empire. First developer wired = Rana Muzamil (`mmlrana00@gmail.com` — git author, `ranamuzamil1199@gmail.com` — profile key). Live snapshot 2026-05-13: 953 commits/30d ([[ccw]]-CRM 807 + [[carsi]] 146), 95 today. Wave D's branch-map seeder runs daily inside the GitHub cron, populating `developer_branch_map` automatically; Linear ticket linkage requires `[A-Z]{2,5}-\d+` in branch name — Rana's current `feature/<slug>` pattern means LINEAR column is empty until a ticket-keyed convention is adopted (flag for Toby on Mon 18 May / Tue 19 May cadence call — corrected 2026-05-14). See [[pi-ceo-architecture]].
 
 ## Active Linear Epics
 
@@ -107,13 +116,13 @@ Two events landed today:
 
 Wave-0 (this week) deliverables: Coutis contract drafted, BrandConfig + design.md merged, landing page live, first Coutis video published, ≥50 interest-list signups.
 
-## CCW Holiday Window (11–17 May 2026 — Toby back Mon 18 May)
+## [[ccw]] Holiday Window (11–17 May 2026 — Toby back Mon 18 May)
 
-**No outreach until Mon 18 May.** Toby Bredhauer (CCW POC, future Industry Association co-founder) on holidays 11–17 May 2026 (corrected 2026-05-14 from previous "back 26 May" assumption — a week earlier than first thought). First weekly cadence call must be moved from Tue 26 May to **Mon 18 May or Tue 19 May 10am AEST**. Demo-readiness deadline collapsed by 8 days; Stripe-in-v1 and the CCW scope-cut sprint must finish by Mon 18 May 10am AEST. Telegram alerts on [[ccw]] tickets remain on; nothing proactive goes out the door. See [[ccw]] and [[ccw-crm-board-synthesis-2026-05-14]].
+**No outreach until Mon 18 May.** Toby Bredhauer ([[ccw]] POC, future Industry Association co-[[founder]]) on holidays 11–17 May 2026 (corrected 2026-05-14 from previous "back 26 May" assumption — a week earlier than first thought). First weekly cadence call must be moved from Tue 26 May to **Mon 18 May or Tue 19 May 10am AEST**. Demo-readiness deadline collapsed by 8 days; Stripe-in-v1 and the [[ccw]] scope-cut sprint must finish by Mon 18 May 10am AEST. Telegram alerts on [[ccw]] tickets remain on; nothing proactive goes out the door. See [[ccw]] and [[ccw-crm-board-synthesis-2026-05-14]].
 
 ## Production Status
 
-**Green.** Vercel git integration re-linked to `CleanExpo/Unite-Group` (was pointed at the old `Unite-Hub` repo and silently failing webhook deploys); push → deploy chain restored 2026-05-13. 9 integration crons live (github, vercel, railway, linear, digitalocean, stripe, supabase, composio, onepassword via Hermes). GitHub cron `maxDuration` bumped 60s→300s after Wave D seeder began enumerating branches per-repo. `.limit(5000)` cap with warn-log added to commits query (Rana at 953/30d, was 50 commits away from silent PostgREST truncation).
+**Green.** Vercel git integration re-linked to `CleanExpo/Unite-Group` (was pointed at the old `Unite-Hub` repo and silently failing webhook deploys); push → deploy chain restored 2026-05-13. 9 integration crons live (github, vercel, railway, linear, digitalocean, stripe, supabase, composio, onepassword via Hermes). GitHub cron `maxDuration` bumped 60s→300s after Wave D seeder began enumerating branches per-repo. `.limit(5000)` cap with warn-[[log]] added to commits query (Rana at 953/30d, was 50 commits away from silent PostgREST truncation).
 
 ## Cross-refs
 

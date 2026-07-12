@@ -7,7 +7,7 @@ updated: 2026-05-11
 
 GitHub MCP Registry launched May 2026 with 97 official servers — the canonical source for Model Context Protocol integrations. Registry at `github.com/mcp`.
 
-**Marketplace distinction (2026-05-11 ingest):** `github.com/marketplace` now lists models (GPT-5, DeepSeek-V3-0324, Llama 4 Scout 17B) and apps (Linear, Vercel, Render, CodeRabbit, OpenCode) alongside MCP servers. Treat Marketplace apps as second-class to the MCP Registry — they're CI/PR integrations, not agent tool surfaces. Linear and Vercel are the only Marketplace apps we use; CodeRabbit reviewed and skipped (duplicates Anthropic-internal review pass).
+**Marketplace distinction (2026-05-11 ingest):** `github.com/marketplace` [[now]] lists models (GPT-5, DeepSeek-V3-0324, Llama 4 Scout 17B) and apps (Linear, Vercel, Render, CodeRabbit, OpenCode) alongside MCP servers. Treat Marketplace apps as second-class to the MCP Registry — they're CI/PR integrations, not agent tool surfaces. Linear and Vercel are the only Marketplace apps we use; CodeRabbit reviewed and skipped (duplicates Anthropic-internal review pass).
 
 ## Tier 1 — Already in use or directly relevant
 

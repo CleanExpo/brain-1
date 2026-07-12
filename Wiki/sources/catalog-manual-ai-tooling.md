@@ -1,0 +1,158 @@
+---
+type: wiki
+updated: 2026-07-04
+---
+
+# Source catalog — manual: AI tooling & agents
+
+Manual source captures (no pipeline frontmatter) promoted from the vault Sources/ folders on 2026-07-04; raw files cleared, recoverable from git history.
+
+- "/handoff is my new favourite skill"
+- "3 Claude Memory Systems to Get You Ahead of 99% of People"
+- "5 FREE Upgrades to Makes Herme Agent 10X Better!"
+- "5 Skills to Build an AI Operating System Like The 1% (Full Guide)"
+- "8 Critical Questions To Stop Your AI Agents From Lying To You"
+- "Advanced Configuration – Codex"
+- "Agent approvals & security – Codex"
+- "AI Spokesperson Video Creator"
+- "Anthropic Just Dropped Claude for Small Businesses (31 Skills)"
+- "App Server – Codex"
+- "App – Codex | OpenAI Developers"
+- "Architecture of Deterministic Chatbots"
+- "Browser Harness, Clearly Explained (and how it 10x’d my agent)"
+- "Browser Use"
+- "Build Agents That Run for Hours (Without Losing the Plot) — Ash Prabaker & Andrew Wilson, Anthropic"
+- "Claude Code for FREE + Hermes AI Browser Agent"
+- "Claude Code is 1000x better when you use this tool"
+- "Claude Fable 5 in Claude Code The Hardest Coding Test Yet"
+- "CLI – Codex | OpenAI Developers"
+- "CloakBrowser made Claude agents undetectable (15k stars on GitHub)"
+- "Configuration Reference – Codex"
+- "Cooking with Agents in VS Code — Liam Hampton, Microsoft"
+- "Custom instructions with AGENTS.md – Codex"
+- "Fable Playbook Technique — Research Dossier"
+- "GitHub Action – Codex"
+- "GPT-5.5 Model | OpenAI API"
+- "Hooks – Codex | OpenAI Developers"
+- "How to Keep Shipping When You Walk Away from Your Desk — Zack Proser, WorkOS"
+- "How to Use /goal to Build a Self-Improving OS"
+- "How to Use Your Claude Code Projects in Codex in 5 Mins"
+- "I Built an AI Cybersecurity Research Factory (for CTFs & Vulnerabilities)"
+- "I exploited Copilot and burned $46,000 (it cost $40)"
+- "I Jailbroke Claude to Remove Censorship… So You Don’t Have To"
+- "I stopped using /grill-me for coding. Here’s what I use instead:"
+- "IDE extension – Codex"
+- "Inside Anthropic's $100 Billion Al Compute Commitment | CFO Krishna Rao"
+- "Learn anything with the /teach skill"
+- "Make ANY Model Think Like Fable in Minutes"
+- "Managed Service for Apache Spark"
+- "Master Hermes Agent in 41 mins"
+- "mattpocock - Overview"
+- "Model Context Protocol – Codex"
+- "My Full Claude Cowork Setup (steal my workflows!)"
+- "New FREE Hermes Agent Update is CRAZY!"
+- "New Update Makes Claude 10X More Powerful"
+- "OpenAI API Platform Documentation"
+- "OpenAI Developers"
+- "OpenAI Developers"
+- "OpenAI Developers"
+- "OpenAI Developers"
+- "Pi to Pi: Two-Way Agent Orchestration with the Pi Coding Agent"
+- "Pinecone Just Demoted Vector Search. Here's the Knowledge Layer."
+- "Plugins – Codex | OpenAI Developers"
+- "Quick Start"
+- "Remote connections – Codex"
+- "Rules – Codex | OpenAI Developers"
+- "SDK – Codex | OpenAI Developers"
+- "Self-healing harness that enables LLMs to complete any task."
+- "Speed – Codex | OpenAI Developers"
+- "Stop Picking Between Claude Code and Codex | Do This Instead"
+- "Stop Prompting Claude. Use Karpathy's Method Instead."
+- "Stop Vibe Coding, Start Agentic Engineering – Micky"
+- "Subagents – Codex | OpenAI Developers"
+- "The BEST New AI Opportunity Nobody Is Talking About (Codex + Cursor)"
+- "The Third Level Actually Separates Your AI Design From The Rest"
+- "This AI Just Replaced Financial Advisors"
+- "This AI Tool Maps Any Codebase Before You Touch It (Understand-Anything)"
+- "Use Codex with the Agents SDK"
+- "Web – Codex | OpenAI Developers"
+- "Why Your AI UX Is Broken (and It's Not the Model's Fault) — Mike Christensen, Ably"
+- "You are using Claude Fable 5 wrong"
+- "Your Agent Can Now Train Models — Merve Noyan, Hugging Face"
+- "Your Coding Agent Should Do AI System Engineering — Ben Burtenshaw, Hugging Face"
+- 2026-05-17 - hermes - margot-conversation-os-directive
+- 2026-06-04-obsidian-agentic-second-brain-research
+- 2026-06-15-fable-playbook-gpt5.5
+- 2026-06-16-capability-cline-cline
+- 2026-06-16-capability-coleam00-linear-coding-agent-harness
+- 2026-06-16-capability-decoupled-mixture-of-experts-for-parametric-knowledge-injection
+- 2026-06-16-capability-from-shield-to-target-denial-of-service-attacks-on-llm-based-agent-guardrails
+- 2026-06-16-capability-learning-to-reason-by-analogy-via-retrieval-augmented-reinforcement-fine-tuning
+- 2026-06-16-capability-marker-inc-korea-autorag
+- 2026-06-16-capability-max-sixty-worktrunk
+- 2026-06-16-capability-microsoft-agent-framework
+- 2026-06-16-capability-microsoft-playwright-mcp
+- 2026-06-16-capability-mschwarzmueller-ai-agents-workflows-course
+- 2026-06-16-capability-punkpeye-awesome-mcp-servers
+- 2026-06-16-capability-pydantic-pydantic-ai
+- 2026-06-16-capability-regulating-the-machine-contributor-governance-and-policy-alignment-in-open-source
+- 2026-06-16-capability-selective-agentic-recovery-for-uav-autonomy-with-a-persistent-mission-runtime
+- 2026-06-16-capability-tasr-training-free-adaptive-stopping-for-iterative-retrieval
+- Agent OS + Obsidian Command Center Research
+- Matt Pocock's /grill-me skill — pattern + adaptation
+- Shape Up — fidelity, appetite, breadboarding, fat marker sketch
+
+
+## 2026-07-09 sweep — `2nd Brain/Sources` inbox cleared (47 captures)
+
+Catalogued at clearance; some items may repeat earlier entries (add-never-delete).
+Structural files (OKF indexes, READMEs, SOURCE-LIBRARY, authority-intelligence engine
+dirs, boardroom emails, _archived) were kept in place, not cleared.
+
+- Claude Code Club.md (Sources) — https://www.skool.com/claudecodeclub/about?utm_source=skooldotcom&utm_medium=website&utm_campaign=discovery_browse_group
+- STAGE 1 - START HERE (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- STAGE 2 - MEMORY (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- STAGE 3 - WEBSITES (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- STAGE 4 - LANDING PAGES (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- STAGE 5 - SKILLS & MCPS (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- STAGE 6 - BUILD A GAME (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- STAGE 7 - AGENTS (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- STAGE 8 - AI VIDEO MASTERY (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- STAGE 9 - SOCIAL MEDIA (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 🔄 Coming From Another Tool (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 🔬 MICRO-LESSONS (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 💰Costs Savings & Token Tips (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- PRO LVL 1 - Context Engineering (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- PRO LVL 2 - 3D WEBSITES (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 🎬 Youtube Videos (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 📝 CHEAT SHEET (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 💰 15 PROFITABLE BUILDS (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 📜 THE PROMPT VAULT (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- ⚡️ MCP SUPER PACK (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 🚀 SKILLS BOOSTER PACK (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- COACHING CALL (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 🦀 FULL OPEN CLAW SETUP (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 💰 Sales & Distribution (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 💸 EARN COMMISSIONS (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 🧠 Building Your Own OS (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 🔌 ULTIMATE CLAUDE KIT (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 🥚 Scavenger Hunt (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- MYSTERY MODULE (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 🧱 Level Unlock - Built Different (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- 🚧  Level Unlock - Architect (Claude-Code-Club) — https://www.skool.com/claudecodeclub/classroom
+- Transcript (Completed) — https://www.youtube.com/watch?v=YtpQSmu794k&t=702s
+- Transcript (Completed) — https://www.youtube.com/watch?v=_CyWGSzwTu4&t=635s
+- Transcript (Completed) — https://www.youtube.com/watch?v=ZwgUSt72hw0
+- OpenTag: an open-source alternative to Claude in Slack (Completed) — https://github.com/CopilotKit/OpenTag
+- aicoding #agenticcoding #agenticengineering (Completed) — https://www.youtube.com/watch?v=cFYdiynrxpQ&t=365s
+- googlealgorithmupdate #searchengineoptimization #seo (Completed) — https://www.youtube.com/watch?v=x981_vBN5W4
+- Transcript (Completed) — https://www.youtube.com/watch?v=3UWxMPUko1k&t=22s
+- Transcript (Completed) — https://www.youtube.com/watch?v=4WBOmhI11rQ
+- Transcript (Completed) — https://www.youtube.com/watch?v=A4zMyjkL0Dc
+- Transcript (Completed) — https://www.youtube.com/watch?v=QSK4vf_ZTRA
+- Transcript (Completed) — https://www.youtube.com/watch?v=YAS4ojuhbW4
+- Transcript (Completed) — https://www.youtube.com/watch?v=C4vwvRMTlvc
+- ai #claudecode #anthropic #andrejkarpathy #aitools #aiautomation #artificialintelligence #productivity #aiagents #autore (Completed) — https://www.youtube.com/watch?v=4JpwNnw0-jI
+- Transcript (Completed) — https://www.youtube.com/watch?v=2lmBj_XQq0I&t=389s
+- Pi CEO — Autonomous DevOps Agent (Sources) — https://github.com/CleanExpo/Pi-Dev-Ops/blob/main/README.md
+- margot — Tech Stack (Sources) — https://github.com/CleanExpo/Pi-Dev-Ops

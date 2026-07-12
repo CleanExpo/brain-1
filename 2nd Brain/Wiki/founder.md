@@ -12,7 +12,7 @@ updated: 2026-05-11
 ## Industry Credentials & Affiliations
 
 - **IAQ Magazine Australia — Editorial Committee** ([iaqmagazine.com.au](https://www.iaqmagazine.com.au/)) — primary E.E.A.T. authority signal for the portfolio; binds [[dr-nrpg]], [[restore-assist]], [[carsi]] author bios + schema.org `Person` markup. See [[iaq-building-science-initiative]].
-- Co-founding ANZ Property Services Industry Association with Toby Bredhauer (CCW), with John Coutis (Australia's leading inspirational speaker, "Half a Body, Full of Life", confirmed 2026-05-11) as spokesman / podcast + YouTube host — see [[industry-association-vision-2026]] + [[association-launch-plan-2026]].
+- Co-founding ANZ Property Services Industry Association with Toby Bredhauer ([[ccw]]), with John Coutis (Australia's leading inspirational speaker, "Half a Body, Full of Life", confirmed 2026-05-11) as spokesman / podcast + YouTube host — see [[industry-association-vision-2026]] + [[association-launch-plan-2026]].
 
 ## Goals (2026)
 

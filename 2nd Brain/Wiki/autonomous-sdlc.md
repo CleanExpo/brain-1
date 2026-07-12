@@ -24,7 +24,7 @@ The ability of a single model to process and generate information across multipl
 The capacity to perform complex, multi-step reasoning, including planning, problem-solving, and synthesizing information from disparate sources.
 
 ### System Integration
-The ability to connect and operate across multiple external systems and APIs, allowing for real-world action execution (e.g., booking flights, updating databases). This capability now critically includes managing external media assets, such as hosting and integrating video backgrounds into web designs, which requires dedicated hosting services.
+The ability to connect and operate across multiple external systems and APIs, allowing for real-world action execution (e.g., booking flights, updating databases). This capability [[now]] critically includes managing external media assets, such as hosting and integrating video backgrounds into web designs, which requires dedicated hosting services.
 
 ### Security and Governance
 The implementation of robust guardrails, ethical filters, and compliance checks to ensure the integrity and security of AI-driven outputs.

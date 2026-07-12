@@ -5,7 +5,7 @@ updated: 2026-05-12
 
 # Agent Memory & Context Patterns
 
-Hard-won patterns for managing context windows, memory, and sub-agent decomposition in production agent systems. Feeds [[pi-ceo-architecture]] (Margot research + Senior Engineer) and [AI Safety].
+Hard-won patterns for managing context windows, memory, and sub-agent decomposition in production agent systems. Feeds [[pi-ceo-architecture]] (Margot research + Senior Engineer) and [AI Safety]. The estate's enforced implementation of these patterns is [[second-brain-standard]].
 
 ## Core Concepts
 
@@ -82,13 +82,13 @@ If actor + judge share model, context, prompt style → shared blind spots. **Mi
 
 ### How this maps to our stack
 - **[[pi-ceo-architecture]] TAO.** Opus 4.7 Orchestrator naturally fits the judge persona. Currently the Orchestrator plans + reviews + acts in one pass — split the review step into a distinct judge invocation at every tool-call boundary in Specialist/Worker tiers. Don't let Specialists (Sonnet) self-approve external actions.
-- **PM-Core autonomous PR pipeline.** Today PM-Core claims a ticket → implements → opens PR with auto-merge:false (human review). That's class-4 high-risk by Nate's taxonomy — correct. But Synthex/CCW external email + Linear comment actions need a judge layer interposed. Currently no judge sits between agent and external action.
+- **PM-Core autonomous PR pipeline.** Today PM-Core claims a ticket → implements → opens PR with auto-merge:false (human review). That's class-4 high-risk by Nate's taxonomy — correct. But [[synthex]]/[[ccw]] external email + Linear comment actions need a judge layer interposed. Currently no judge sits between agent and external action.
 - **Margot Telegram bridge.** External-action class (class 3). Bridge currently dormant ([[log]] 2026-05-11) — when re-enabled, must route through judge on every outbound send, not just "send if cron fires".
 - **Builder (autonomous swarm).** Merging code = class 4. Auto-merge:false is the human-approval rail. Judge layer should also block self-evident bad PRs before they reach human review (saves trust-eroding noise).
 - **Action-proposal format.** Adopt a typed proposal schema per action class (outbound email / PR / CRM update / payment) so the judge sees structured evidence, not raw model output. Substack article has full schema spec.
 
 ### Agents-as-managed-workers framing
-The first wave of products focused on standing up agent workers. The next wave (now) is the **management layer**: task assignment, communication, context, permission, supervision, correction, work record. Pi-CEO's Margot → Board → Senior Agents is the management layer in our stack. LLM-as-judge is the missing in-line supervision primitive.
+The first wave of products focused on standing up agent workers. The next wave ([[now]]) is the **management layer**: task assignment, communication, context, permission, supervision, correction, work record. Pi-CEO's Margot → Board → Senior Agents is the management layer in our stack. LLM-as-judge is the missing in-line supervision primitive.
 
 ### Action items (queue for [[wave-roadmap]] Wave 6)
 1. Classify every existing agent tool call (across Pi-CEO swarm + Margot + Hermes) into one of the four action-risk classes. Output: table per agent.

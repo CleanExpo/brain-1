@@ -1,0 +1,56 @@
+---
+type: index
+name: Outcomes
+description: OKF index — 30 concepts, 5 subfolders
+okf_version: "0.1"
+updated: 2026-07-07
+---
+
+<!-- okf:generated -->
+# Outcomes — index
+
+_Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
+
+## Subfolders
+- [[research-ingest/index]]
+- [[reviews/index]]
+- [[shipit-control/index]]
+- [[synthex-content/index]]
+- [[work-discovery/index]]
+
+## Concepts
+- [[2026-05-26-nexus-daily-brief]] — Nexus Daily Operating Brief — 2026-05-26
+- [[2026-05-27-nexus-daily-brief]] — Nexus Daily Operating Brief — 2026-05-27
+- [[2026-05-28-nexus-daily-brief]] — Unite-Group Nexus Daily Operating Brief — 2026-05-28
+- [[2026-06-01-nexus-daily-brief]] — Nexus Daily Operating Brief — 2026-06-01
+- [[2026-06-02-nexus-daily-brief]] — Nexus Daily Operating Brief — 2026-06-02
+- [[2026-06-04-agentic-command-center]] — Agentic Command Center Digest — 2026-06-04
+- [[2026-06-04-agentic-nexus-control-plane-v0]] — Agentic Nexus Control Plane v0 Outcome
+- [[2026-06-04-nexus-daily-brief]] — Nexus Daily Operating Brief — 2026-06-04
+- [[2026-06-04-nexus-kb-architecture-research]] — Agentic Knowledge-Base Architecture — Operating Brain Research
+- [[2026-06-04-obsidian-second-brain-10x-research]] — Outcome — Obsidian 2nd Brain 10x Research + Shape
+- [[2026-06-04-project-gap-analysis]] — Project Gap Analysis — 2026-06-04
+- [[2026-06-04-restoreassist-video-pipeline-failure]] — Video Pipeline Failure → Mechanical Fix
+- [[2026-07-05-fable-upgrade-wave1]] — Outcome — Gap-closer 1 + Wave 1 executed (2026-07-05)
+- [[2026-07-05-fable-upgrade-wave2]] — Outcome — Wave-1 merges + Wave 2 executed and merged (2026-07-05)
+- [[2026-07-05-fable-upgrade-wave3-board]] — Outcome — Wave 3 Board ruling + SDK refusal verification (2026-07-05)
+- [[2026-07-05-skool-silent-genius-pilot]] — Outcome — Skool silent-genius pilot batch 1 (2026-07-05)
+- [[2026-07-06-floorcare-field-tool-feasibility]] — Outcome — Floor-Care in RestoreAssist: feasibility answer (2026-07-06)
+- [[2026-07-06-industry-takeover-research]] — Outcome — industry-takeover thesis research (2026-07-06)
+- [[2026-07-06-intelligence-backlog]] — Morning Intelligence Backlog — first pass (2026-07-06)
+- [[2026-07-06-margot-ccw-rnd]] — Outcome — Margot-for-CCW R&D + grill (2026-07-06)
+- [[2026-07-06-nexus-2b-empire-assessment]] — Outcome — /nexus $2b-empire assessment (2026-07-06)
+- [[2026-07-06-ollama-cloud-feasibility]] — Outcome — Self-hosted Ollama (Mac Mini / Docker / Hostinger) vs frontier subscriptions
+- [[2026-07-06-pantheon-forge-build]] — Outcome — Pantheon Engine & Skill Forge (approved build)
+- [[2026-07-06-prepared-fixes]] — Prepared fixes — turnkey for the morning (or the runner once the token can write)
+- [[2026-07-06-safe-cleanup-execution]] — Outcome — safe-tier cleanup execution (2026-07-06)
+- [[2026-07-06-second-brain-adopt-first-run]] — Outcome — second-brain-adopt first live run (RestoreAssist Margot brain)
+- [[2026-07-06-second-brain-deterministic-retrieval]] — Outcome — Second-Brain upgrade from the ARMS source (2026-07-06)
+- [[2026-07-06-second-brain-standard-rollout]] — Outcome — Second-Brain Standard rolled out estate-wide (2026-07-06)
+- [[2026-07-07-nightly-runner-proof]] — Morning CI report (2026-07-07): RestoreAssist 1 suite-load error (missing @ai-sdk/openai), Unite-Group fully green
+- [[2026-07-07-nightshift-write-runner-armed]] — Nightshift write runner ARMED — deterministic 0-HITL pipeline live
+- [[2026-07-08-fable-free-orchestration]] — Fable Free: estate off a Fable-only substrate (default flipped to Opus 4.8, nexus-controlled; provider-outage failover Board-gated)
+- [[daily_ops_template]] — Daily ops — YYYY-MM-DD
+- [[weekly_scorecard]] — Weekly scorecard — Week YYYY-WW
+
+- [[2026-07-08-cap3-t2-write-tier]] — Cap 3 T2 write tier shipped: send/open/close verbs on tmux_writer (RA-7012, PRs #529/530/531)

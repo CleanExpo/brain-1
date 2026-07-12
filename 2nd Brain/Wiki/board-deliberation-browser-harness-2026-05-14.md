@@ -11,13 +11,13 @@ updated: 2026-05-14
 - `Sources/Browser Harness, Clearly Explained (and how it 10x'd my agent).md` — full David Ondrej × Magnus Mueller transcript
 - `Sources/Self-healing harness that enables LLMs to complete any task..md` — README clipping
 - Live `github.com/browser-use/browser-harness` README + architecture (~1k lines, 4 core files, MIT, free Cloud tier)
-- `browser-use.com/posts/bitter-lesson-agent-harnesses` (Gregor Zunic, not Magnus — co-founder)
+- `browser-use.com/posts/bitter-lesson-agent-harnesses` (Gregor Zunic, not Magnus — co-[[founder]])
 - [[autonomy-gap-audit-2026-05-14]] — current swarm L1.6 → L4.2 target by Q2 2028
 - [[pi-ceo-architecture]] · [[mcp-ecosystem]] · [[hermes-agent]] · [[computer-use-integration-2026-05-13]]
 - [[master-plan-2b-by-2028-v3]] · [[exit-thesis]] · [[project-contextbot-platform]]
 - Memory anchors: [[feedback-no-slack]] · [[feedback-model-routing-max-first]] · [[feedback-make-calls-not-questions]] · [[feedback-design-preferences]] · [[feedback-quality-over-quantity]] · [[feedback-autonomous-mandate]] · [[feedback-no-repeating-alerts]] · [[feedback-secrets-handling]] · [[feedback-audit-verification]]
 
-**Verification posture per [[feedback-audit-verification]]:** Magnus is selling. The "Hugging Face founder said no task fails" claim (transcript L42) is N=1 and unnamed. Treat marketing as marketing.
+**Verification posture per [[feedback-audit-verification]]:** Magnus is selling. The "Hugging Face [[founder]] said no task fails" claim (transcript L42) is N=1 and unnamed. Treat marketing as marketing.
 
 ---
 
@@ -26,7 +26,7 @@ updated: 2026-05-14
 ARR-zero. Browser-harness is operator tooling, not a revenue line. The only revenue lens is **hours saved across the swarm that today need Phill**. Let me $-value it:
 
 - Margot weekly research × 5 + 3 daily research crons — today the wiki-first preflight ([[autonomy-gap-audit-2026-05-14]] §6 item #6) saves more than a browser harness would. Browser-harness substitutes for `mcp__chrome-devtools__*`, which is already in the environment for free. Marginal hours saved: < 2 h/week portfolio-wide.
-- CCW Cin7 sync (currently `swarm/scripts/toby-watch.py` polling Composio Gmail) — Composio Gmail is the live path. A browser-harness Cin7 driver would add an alternate path, not replace one. Marginal hours saved: 0–1 h/week.
+- [[ccw]] Cin7 sync (currently `swarm/scripts/toby-watch.py` polling Composio Gmail) — Composio Gmail is the live path. A browser-harness Cin7 driver would add an alternate path, not replace one. Marginal hours saved: 0–1 h/week.
 - RestoreAssist scraper unblock (IICRC + insurance carrier portals) — genuinely browser-bound, not API-able. This is the only line item with real $-value: 4–6 h/week of Phill or RA dev manual fetches. At $250/h opportunity cost, that's $1,000–$1,500/week = $4–6k/month.
 
 Aggregate envelope: **$4–7k/month saved IF and ONLY IF we route RA's restricted-portal work through it.** Everything else is cosmetic on top of Chrome DevTools MCP.
@@ -65,9 +65,9 @@ Per-product gain assessment:
 |---|---|---|
 | **RestoreAssist** | **HIGH** | IICRC portals, insurance carrier TPA portals, ANZ certification bodies — all browser-only, all iframe-heavy, all the failure modes Magnus describes (transcript L222 — "cross-origin iframe", L224 — "signature field"). RA is the one product that genuinely cannot be API'd through these counterparties. |
 | **NRPG / DR** | MED | Restoration-industry data scraping (Gold Coast Bulletin, IAQ Magazine archive, IICRC ANZ CPD listings) for [[iicrc-content-initiative]] and [[iaq-building-science-initiative]] content. Useful, not unique. |
-| **CARSI** | LOW | API-first; LMS data is in Supabase; no scraping need. |
-| **CCW-CRM** | LOW | Cin7 + Shopify + Xero are API-bound. Toby's flow is email + Composio. No browser surface. |
-| **Synthex** | LOW | Marketing-automation output; consumption layer not extraction. |
+| **[[carsi]]** | LOW | API-first; LMS data is in Supabase; no scraping need. |
+| **[[ccw]]-CRM** | LOW | Cin7 + Shopify + Xero are API-bound. Toby's flow is email + Composio. No browser surface. |
+| **[[synthex]]** | LOW | Marketing-automation output; consumption layer not extraction. |
 | **Unite-Group internal CRM** | LOW | Internal data, Supabase + Linear API. |
 | **Margot research** | MED | Wiki-first preflight ([[autonomy-gap-audit-2026-05-14]] #6) and `mcp__margot__deep_research` already cover this. BH would add stealth scraping on JS-rendered SERPs. Marginal. |
 
@@ -81,7 +81,7 @@ Per-product gain assessment:
 
 I'm steelmanning the no, and there are six knives in my drawer today.
 
-**Knife 1 — Magnus's own absorption admission (transcript L248):** *"Yes, definitely 100%. Like this works so magically and so reliable. I mean 100% cloud codeex they will 100% do exactly the same thing here."* The founder of the company says the underlying LLM platforms will absorb this in <12 months. Per [[feedback-audit-verification]], take the seller at their word when they downside-disclose. If we integrate now and Claude Code ships native CDP-self-heal in Q3 2026, we have integration-deletion work, not integration value. The breakeven calculus: if the pilot saves $4–6k/month (Revenue's number) and Anthropic absorbs in 6 months, total value captured is $24–36k. Engineering integration + maintenance is probably $8–15k of swarm cycles. Margin is real but thin, and we lose the value when Anthropic ships.
+**Knife 1 — Magnus's own absorption admission (transcript L248):** *"Yes, definitely 100%. Like this works so magically and so reliable. I mean 100% cloud codeex they will 100% do exactly the same thing here."* The [[founder]] of the company says the underlying LLM platforms will absorb this in <12 months. Per [[feedback-audit-verification]], take the seller at their word when they downside-disclose. If we integrate [[now]] and Claude Code ships native CDP-self-heal in Q3 2026, we have integration-deletion work, not integration value. The breakeven calculus: if the pilot saves $4–6k/month (Revenue's number) and Anthropic absorbs in 6 months, total value captured is $24–36k. Engineering integration + maintenance is probably $8–15k of swarm cycles. Margin is real but thin, and we lose the value when Anthropic ships.
 
 **Knife 2 — N=1 reliability claim.** Transcript L42: *"One of the founders of hugging face, he told me he didn't find a single task which does not work."* That is a single anonymous anecdote, repeated in marketing copy. Compare to our verified reality from [[autonomy-gap-audit-2026-05-14]] §1.2: `screen_dispatch` times out at 90s, osascript silently no-ops, Telegram desktop can't be driven. Production reliability of self-healing harnesses is unknown in our hands. The Hugging Face anecdote is not evidence.
 
@@ -117,7 +117,7 @@ Compounding lens — does this asset grow stronger every run, or depreciate?
 
 I read the transcript. The bit that locked me in is L222–229 — Magnus describing the signature-field edge case. *"There's like a signature field okay I cannot my agent cannot sign on this website because you need to draw. And like impossible... This agent here can just create its own tool to do such kind of movements and then solve any edge case."* That is exactly RA's insurance carrier portal failure mode. We hit a sign-pad widget, we lose, we Phill-touches-the-laptop. BH self-heal might genuinely close that. Genuinely.
 
-Now the autonomy delta against my [[autonomy-gap-audit-2026-05-14]] rubric:
+[[now]] the autonomy delta against my [[autonomy-gap-audit-2026-05-14]] rubric:
 
 | Domain | Current | With BH scoped | Delta |
 |---|---|---|---|
@@ -128,7 +128,7 @@ Now the autonomy delta against my [[autonomy-gap-audit-2026-05-14]] rubric:
 
 **BH moves us +1 level on ONE domain.** That's a real delta on the restoration vertical's data-pipeline autonomy, which is the only product line where the gap is browser-substrate-bound and not scoping-bound (PM-Senior-Scoper is the bigger lever per the CEO synthesis).
 
-What BH does NOT touch: PM-Senior-Scoper (#2 fix), macOS perms (#3 fix), cfo_bot (#4), the missing PM bots (#5), wiki preflight (#6), Mac mini health (#7), op session cache (#8), CCW reply drafter (#9), weekly OKR emitter (#10). Nine of the top ten autonomy gates are untouched.
+What BH does NOT touch: PM-Senior-Scoper (#2 fix), macOS perms (#3 fix), cfo_bot (#4), the missing PM bots (#5), wiki preflight (#6), Mac mini health (#7), op session cache (#8), [[ccw]] reply drafter (#9), weekly OKR emitter (#10). Nine of the top ten autonomy gates are untouched.
 
 So the question is: does +1 on one domain justify the integration overhead, with the explicit knowledge that nine more impactful gates remain?
 
@@ -140,9 +140,9 @@ I sleep on this. I come back: **only if it ships in the same week as #1–3 from
 
 ## 7. Market Strategist
 
-GTM lens on Synthex and Unite-Group's marketing surface.
+GTM lens on [[synthex]] and Unite-Group's marketing surface.
 
-**Synthex as BH wrapper risk:** if Synthex's product story becomes "we use browser-harness to automate your X", we are a commodity wrapper on an MIT-licensed tool. That's the agency trap [[autonomous-operations-2026]] warns about — clients can fork the tool and skip us. Synthex stays canonical because of the [[marketing-brain-system]] (DataForSEO + cannibalisation ledger + BEAST plan + brand-guardian + qa-lead). BH would be invisible plumbing inside one workflow at most. Never positioned externally.
+**[[synthex]] as BH wrapper risk:** if [[synthex]]'s product story becomes "we use browser-harness to automate your X", we are a commodity wrapper on an MIT-licensed tool. That's the agency trap [[autonomous-operations-2026]] warns about — clients can fork the tool and skip us. [[synthex]] stays canonical because of the [[marketing-brain-system]] (DataForSEO + cannibalisation ledger + BEAST plan + brand-guardian + qa-lead). BH would be invisible plumbing inside one workflow at most. Never positioned externally.
 
 **Unite-Group demo upside:** the swipe-yes/no interface Magnus shows (transcript L24, L78) — "I tell the agent and it suggests, I tap accept" — is genuinely magnetic in a sales context. *Our* Margot Telegram already does swipe-style approval (transcript-equivalent: Phill's one-tap-send pattern). We don't need Magnus's harness for the demo wow factor; we already have the wow.
 
@@ -161,10 +161,10 @@ The biggest swing the harness enables is not RA scraping. It is **24/7 portfolio
 **The moonshot version:** spin up a Browser Use Cloud fleet (free tier = 3 concurrent, we'd burn into paid quickly here, accept the cost). Each senior PM bot ([[agency-blueprint]] roster) gets its own stealth browser running continuously. Margot dispatches research targets:
 
 - PM-Restoration watches IICRC ANZ cert listings, gowithcore.com franchise expansion, CORE Restoration job postings in Australia (covert competitor per [[project-disaster-recovery-positioning]])
-- PM-Carpet watches CCW competitors (Carpet Court, Choices, etc.) pricing pages and product launches
+- PM-Carpet watches [[ccw]] competitors (Carpet Court, Choices, etc.) pricing pages and product launches
 - PM-IEP watches Bulcs competitors and IAQ Magazine masthead
 - PM-ATIA watches IICRC, RIA, ISSA, Prime Creative editorial calendars (competitor stack per [[competitor-service-stack-2026-05-11]])
-- PM-CARSI watches IICRC syllabus changes
+- PM-[[carsi]] watches IICRC syllabus changes
 - A meta-bot crawls Y Combinator + ProductHunt + Hacker News daily for adjacent-space launches
 
 Each bot files findings into `Wiki/intel/` as date-stamped markdown. Margot synthesises the weekly intel digest at Saturday 7am AEST.
@@ -194,7 +194,7 @@ The 8 personas converge tightly. Revenue says only RA's $4–6k/month is real; e
 
 **The single biggest risk I'm consciously accepting if I adopt:** Anthropic ships native CDP-self-heal in Claude Code in 3–9 months and our integration becomes deletion-work. Magnus said this on the record (L248). I accept it because $4–6k/month × 6 months = $24–36k captured before the deletion event, and the IICRC/insurance-carrier domain-skills folder built during that window is the durable asset that survives uninstall.
 
-**The single biggest opportunity I'm consciously declining if I skip:** the Wave 7 competitive-intel fleet moonshot — 6 senior-PM bots running stealth-cloud BH browsers continuously across CORE Restoration / IICRC / CCW competitors / Bulcs market / ATIA competitor stack. That's a $2B-exit moat amplifier ([[exit-thesis]]) we'd be deferring 12+ months. I accept the defer because the substrate isn't validated in our hands yet, and starting the moonshot before the autonomy bedrock is closed is exactly the wiki-rich/execution-poor failure mode.
+**The single biggest opportunity I'm consciously declining if I skip:** the Wave 7 competitive-intel fleet moonshot — 6 senior-PM bots running stealth-cloud BH browsers continuously across CORE Restoration / IICRC / [[ccw]] competitors / Bulcs market / ATIA competitor stack. That's a $2B-exit moat amplifier ([[exit-thesis]]) we'd be deferring 12+ months. I accept the defer because the substrate isn't validated in our hands yet, and starting the moonshot before the autonomy bedrock is closed is exactly the wiki-rich/execution-poor failure mode.
 
 **No engineering work in the next 14 days.** PM-ATIA scaffolding + Forks 2 and 6 ratification take the window. Browser-harness install is a Week 3 task at earliest.
 

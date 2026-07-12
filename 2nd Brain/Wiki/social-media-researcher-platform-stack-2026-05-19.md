@@ -135,7 +135,7 @@ planning.
 
 Brandwatch is a candidate enterprise API layer for consumer intelligence. Its
 developer/API material includes Analysis API, Data Upload API, Consumer Research
-API, Measure API, Publish API, and Engage API. Use it when Synthex needs
+API, Measure API, Publish API, and Engage API. Use it when [[synthex]] needs
 integrated listening, owned-channel metrics, inbox/conversation exports, and
 system-to-system reporting.
 
@@ -159,7 +159,7 @@ influencers, clusters, URLs, hashtags, and sentiment by community.
   research engine, with creative pattern analytics, rapid-response content,
   authenticity, fragmented identities, LinkedIn's creative shift, and social SEO
   as major themes.
-- DataReportal's Digital 2026 material says social media user identities now
+- DataReportal's Digital 2026 material says social media user identities [[now]]
   represent a supermajority-level global layer and notes GWI survey data showing
   96.9% of internet users aged 16+ use at least one social platform monthly.
 - Sprout Social's 2026 content strategy research surveyed 2,300 consumers and
@@ -169,7 +169,7 @@ influencers, clusters, URLs, hashtags, and sentiment by community.
   differentiator, with 80% of marketers using AI for content creation and 75%
   using it for media production; human taste and point of view remain the moat.
 
-## Synthex Operating Pattern
+## [[synthex]] Operating Pattern
 
 For every client or portfolio project:
 

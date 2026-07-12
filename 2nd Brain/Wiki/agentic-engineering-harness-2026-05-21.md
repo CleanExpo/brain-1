@@ -5,7 +5,7 @@ updated: 2026-05-21
 
 # Agentic Engineering Harness
 
-Purpose: turn the latest Source notes on large-codebase agent work into a durable operating standard for Unite-Group, Synthex, Pi-CEO, RestoreAssist, DR/NRPG, CARSI, and client builds.
+Purpose: turn the latest Source notes on large-codebase agent work into a durable operating standard for Unite-Group, [[synthex]], Pi-CEO, RestoreAssist, DR/NRPG, [[carsi]], and client builds.
 
 ## Core Thesis
 
@@ -26,7 +26,7 @@ For Unite-Group work this means every serious repo needs an explicit AI layer be
 1. Keep global rules lean; put project-specific detail in the current folder or wiki page.
 2. Give agents code maps before asking them to infer a large repo from scratch.
 3. Prefer scoped verification commands over broad, slow checks when the change surface is narrow.
-4. Add new skills only when a workflow repeats or removes meaningful founder re-input.
+4. Add new skills only when a workflow repeats or removes meaningful [[founder]] re-input.
 5. Use symbol/search tools for large codebases; string search is the baseline, not the ceiling.
 6. Use subagents for parallel discovery or bounded files, then integrate in the main session.
 7. Every completed loop updates Wiki, Linear/CRM where relevant, and the health surface.

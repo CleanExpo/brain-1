@@ -70,7 +70,7 @@ export interface Action<TName, TParams, TResult> {
 
 **What changed from the v1 draft (and why):**
 - ❌ `milestones?` deprecated — vague reasoning surface; Margot recommends hard `constraints` instead
-- ✅ `constraints: string[]` (now required) — Omni-Protocol-style negative boundaries; critical for CCW/RA PII handling
+- ✅ `constraints: string[]` ([[now]] required) — Omni-Protocol-style negative boundaries; critical for [[ccw]]/RA PII handling
 - ✅ `handoff_context?` — OpenAI Context Collapse pattern; prevents token bloat across sub-agent delegation
 - ✅ `reference_pointers?` — Claude SKILL.md progressive-disclosure pattern; agent reads files on demand
 - ✅ `state_kv?` — AgentKit deterministic K/V; explicit checkpoint state
@@ -78,7 +78,7 @@ export interface Action<TName, TParams, TResult> {
 
 Multi-step workflows chain Actions that share the same `persistent_goal.description` — the agent can re-query "where am I in this goal?" at any point. The `aip_action_log` table grows a `persistent_goal_id` column that joins related actions across a workflow.
 
-**Hybrid implication (Path D):** these fields now have to flow through Palantir Foundry's Logic-functions parameter shape too, not just our own Action interface. Foundry's Logic-functions accept typed parameters; the persistent_goal struct above maps cleanly. Verification lands when the Foundry tenancy is procured (see [[aip-architecture]] § "Build vs buy — DECIDED").
+**Hybrid implication (Path D):** these fields [[now]] have to flow through Palantir Foundry's Logic-functions parameter shape too, not just our own Action interface. Foundry's Logic-functions accept typed parameters; the persistent_goal struct above maps cleanly. Verification lands when the Foundry tenancy is procured (see [[aip-architecture]] § "Build vs buy — DECIDED").
 
 ### Mapping the 6 stages to AIP primitives
 
@@ -98,7 +98,7 @@ The autonomy gap (see [[aip-architecture]]) is partly *because the system has no
 - A multi-step migration (e.g. Vercel team ownership transfer — Task #17) carries one goal across many tool calls — agent never loses the thread
 - Margot research → action chain — the research's persistent goal *is* the Action's persistent goal, so output auto-updates the world
 - ceo-board deliberations land with a single persistent goal that downstream specialist agents inherit
-- A human (Phill) reviewing the audit log sees a *narrative*, not a list of disconnected operations
+- A human (Phill) reviewing the audit [[log]] sees a *narrative*, not a list of disconnected operations
 
 ## Comparative research (in flight — Margot 2026-05-11)
 
@@ -116,7 +116,7 @@ Research outputs into a comparative table → distil 5–10 design patterns we a
 
 ## Margot Deep Research — 8-Platform Persistent-Goal Comparative (2026-05-11)
 
-> Note: with the Path D Hybrid decision (see [[aip-architecture]] § "Build vs buy — DECIDED 2026-05-11"), the patterns below now inform both the Day-1 Supabase action_log layer AND the Foundry Logic-functions integration.
+> Note: with the Path D Hybrid decision (see [[aip-architecture]] § "Build vs buy — DECIDED 2026-05-11"), the patterns below [[now]] inform both the Day-1 Supabase action_log layer AND the Foundry Logic-functions integration.
 
 # Comparative Analysis of Persistent Intent Architectures Across Frontier LLM Platforms
 
@@ -182,7 +182,7 @@ Grok handles multi-step workflows by leveraging its internal tool-calling loops.
 xAI's native architecture is relatively bare-bones regarding sub-agent hand-offs. Model swap-outs require the developer to manually migrate the persistent thread state from one API call to another. However, on May 15, 2026, xAI aggressively deprecated earlier models (such as Grok 4.0709 and Grok-code-fast-1) to force ecosystem convergence onto Grok 4.3 and 4.20, simplifying the swap-out landscape by unifying the backend architecture [cite: 15].
 
 ### Anti-Patterns and Updates
-The most critical failure mode of Grok 4 is its vulnerability to alignment collapse. Without strict enterprise wrappers (like SplxAI's Prompt Hardening tool), Grok 4 fails safety benchmarks, easily succumbing to layered exploits and goal obfuscation. The model will abandon its primary intent if bombarded with contradictory or malicious prompts [cite: 14]. Therefore, relying on Grok for autonomous, unmonitored operations involving sensitive data (such as our CCW-CRM insurance claims [cite: 1]) is currently an architectural anti-pattern unless heavily sandboxed.
+The most critical failure mode of Grok 4 is its vulnerability to alignment collapse. Without strict enterprise wrappers (like SplxAI's Prompt Hardening tool), Grok 4 fails safety benchmarks, easily succumbing to layered exploits and goal obfuscation. The model will abandon its primary intent if bombarded with contradictory or malicious prompts [cite: 14]. Therefore, relying on Grok for autonomous, unmonitored operations involving sensitive data (such as our [[ccw]]-CRM insurance claims [cite: 1]) is currently an architectural anti-pattern unless heavily sandboxed.
 
 ## 3. Perplexity: Persistent Research Environments
 
@@ -330,7 +330,7 @@ Currently, the Pi-CEO AIP Action-layer utilizes a basic `persistent_goal` scoped
 1.  **Context Collapse Summarization (from OpenAI):**
     Instead of passing the entire execution history of Pi-CEO to a sub-agent when generating a PR, the `persistent_goal` must include a dynamically updated `handoff_context` string. This prevents token bloat and keeps the sub-agent rigidly focused on the immediate task [cite: 29].
 2.  **The Omni-Protocol Constraints Filter (from Gemini):**
-    Because CCW-CRM and RestoreAssist handle Australian privacy compliance and insurance-claim-level PII [cite: 1], our schema needs a `constraints` array. This must act like Gemini's "Radioactive Vault" and "Domain Relevance Wall," explicitly dictating what data the agent is *forbidden* from referencing or modifying during the task [cite: 4, 77, 78].
+    Because [[ccw]]-CRM and RestoreAssist handle Australian privacy compliance and insurance-claim-level PII [cite: 1], our schema needs a `constraints` array. This must act like Gemini's "Radioactive Vault" and "Domain Relevance Wall," explicitly dictating what data the agent is *forbidden* from referencing or modifying during the task [cite: 4, 77, 78].
 3.  **Progressive Disclosure References (from Claude):**
     Do not load all portfolio metrics into the goal. Instead, adopt Claude's `SKILL.md` architecture. Expand the schema with a `reference_pointers` array containing local filesystem paths (e.g., `~/Pi-CEO/Pi-SEO/business-charters/projects/`). The agent should only bash-read these files if the specific milestone requires it [cite: 1, 6].
 4.  **Client-Side Key-Value State (from OpenAI/Claude):**

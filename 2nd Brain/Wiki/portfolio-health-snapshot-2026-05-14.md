@@ -9,7 +9,7 @@ Read-only sweep across Vercel + Railway + Supabase for the active portfolio. Sin
 
 ## 1. Headline
 
-**4 GREEN / 2 YELLOW / 4 RED** across 10 production deployments audited (6 Vercel + 4 Supabase prod). Single biggest fire: **CCW-CRM is in `ERROR` state on Vercel** — root cause is a stale `rootDirectory` config (`apps/web` no longer exists), and the last deployment that failed shipped a SECRETS rewrite (commit 26a547a7) — so the CCW client portal is currently serving the previous successful build. Secondary fires: **CARSI build error** (npm build exit 1), **DR-NRPG cache file >1GB** blowing the Vercel upload limit, and **Phills CRM Supabase has 118 SECURITY ERROR lints** (96 tables with RLS disabled, 13 sensitive-column exposures) — the database is currently world-readable via PostgREST.
+**4 GREEN / 2 YELLOW / 4 RED** across 10 production deployments audited (6 Vercel + 4 Supabase prod). Single biggest fire: **[[ccw]]-CRM is in `ERROR` state on Vercel** — root cause is a stale `rootDirectory` config (`apps/web` no longer exists), and the last deployment that failed shipped a SECRETS rewrite (commit 26a547a7) — so the [[ccw]] client portal is currently serving the previous successful build. Secondary fires: **[[carsi]] build error** (npm build exit 1), **DR-NRPG cache file >1GB** blowing the Vercel upload limit, and **Phills CRM Supabase has 118 SECURITY ERROR lints** (96 tables with RLS disabled, 13 sensitive-column exposures) — the database is currently world-readable via PostgREST.
 
 Per [[feedback-audit-verification]], every finding below traces to a real Vercel `/v13/deployments` errorMessage or a Supabase `get_advisors` lint — no inference.
 
@@ -20,18 +20,18 @@ Team: `Unite-Group` (`team_KMZACI5rIltoCRhAtGCXlxUf`). 6 active production proje
 | Project | State | Last deploy (UTC) | Domain | Issues |
 |---|---|---|---|---|
 | `unite-group` | READY | 2026-05-14 | unite-group-g0htcjwji-unite-group.vercel.app | none |
-| `synthex` | READY | 2026-05-13 | synthex-axm1qej7d-unite-group.vercel.app | none |
+| `synthex` | READY | 2026-05-13 | [[synthex]]-axm1qej7d-unite-group.vercel.app | none |
 | `disaster-recovery` | READY | 2026-05-06 | disaster-recovery-4f17i46ua-unite-group.vercel.app | stale (>1wk) |
 | `ato-app` | READY | 2026-04-23 | ato-8vpxw0mex-unite-group.vercel.app | stale (>3wk) |
 | `unite-group-ops` | READY | 2026-04-26 | unite-group-7ztwtalyt-unite-group.vercel.app | stale (>2wk) |
 | `restoreassist-sandbox` | BUILDING | 2026-05-14 | restoreassist-sandbox-eoawu4fav-unite-group.vercel.app | in-flight |
 | `restoreassist` | BUILDING | 2026-05-14 | restoreassist-nhwcvbql5-unite-group.vercel.app | in-flight |
-| `ccw-crm-web` | **ERROR** | 2026-05-14 | ccw-crm-ajzkh562a-unite-group.vercel.app | `NOW_SANDBOX_WORKER_ROOTDIR_NOT_EXIST` — Root Directory `apps/web` does not exist. SHA `26a547a7` |
-| `ccw-crm-sandbox` | **ERROR** | 2026-05-14 | ccw-crm-sandbox-ffyorm5oy-unite-group.vercel.app | same root-dir error, mirror of prod |
-| `carsi-web` | **ERROR** | 2026-05-12 | carsi-739gxin7w-unite-group.vercel.app | `BUILD_UTILS_SPAWN_1` — `npm run build` exited 1. SHA `0060d6f9` (admin_users / RA-3027) |
+| `ccw-crm-web` | **ERROR** | 2026-05-14 | [[ccw]]-crm-ajzkh562a-unite-group.vercel.app | `NOW_SANDBOX_WORKER_ROOTDIR_NOT_EXIST` — Root Directory `apps/web` does not exist. SHA `26a547a7` |
+| `ccw-crm-sandbox` | **ERROR** | 2026-05-14 | [[ccw]]-crm-sandbox-ffyorm5oy-unite-group.vercel.app | same root-dir error, mirror of prod |
+| `carsi-web` | **ERROR** | 2026-05-12 | [[carsi]]-739gxin7w-unite-group.vercel.app | `BUILD_UTILS_SPAWN_1` — `npm run build` exited 1. SHA `0060d6f9` (admin_users / RA-3027) |
 | `dr-nrpg-platform` | **ERROR** | 2026-05-12 | dr-nrpg-platform-3h9jgzcvn-unite-group.vercel.app | webpack cache `1.pack` = 1073744576 B exceeds 1GB upload cap. SHA `a3860d3e` |
 
-**Note on impact:** Vercel keeps the previous successful build serving when a new deploy errors, so the public-facing CCW / CARSI / DR-NRPG URLs still respond. The block is on shipping new code, not on availability.
+**Note on impact:** Vercel keeps the previous successful build serving when a new deploy errors, so the public-facing [[ccw]] / [[carsi]] / DR-NRPG URLs still respond. The block is on shipping new code, not on availability.
 
 ## 3. Railway
 
@@ -117,14 +117,14 @@ Ranked by **blast-radius x ease**.
 
 | # | Target | Fix | Effort | Owner |
 |---|---|---|---|---|
-| 1 | Vercel `ccw-crm-web` + `ccw-crm-sandbox` | Open Project Settings → Build & Development → set `rootDirectory` to the new package path (was `apps/web`, likely now `apps/ccw-crm-web` or repo root after a monorepo restructure). Redeploy. | 15 min | Phill (config-only, no code) |
+| 1 | Vercel `ccw-crm-web` + `ccw-crm-sandbox` | Open Project Settings → Build & Development → set `rootDirectory` to the new package path (was `apps/web`, likely [[now]] `apps/ccw-crm-web` or repo root after a monorepo restructure). Redeploy. | 15 min | Phill (config-only, no code) |
 | 2 | Supabase `unite-group-ops` (Margot DB) | Enable RLS + restrictive default-deny policies on 6 `margot_*` tables. Margot is currently leaking client conversation history to anon. Use `alter table ... enable row level security; create policy "deny all" on ... for all using (false);` then add explicit allow policies. | 30 min | Senior Agent (DB engineer) |
 | 3 | Supabase `Phills CRM` + `restoreassist-prod-2026` | Bulk RLS enable on 213 tables. Run the standard `enable_rls_on_all_public_tables.sql` migration pattern from [[unite-group-rls-audit-2026-05-12]]. Two projects share the same disease. | 2 hours | Senior Agent (DB engineer) |
 | 4 | Vercel `dr-nrpg-platform` | Add `.next/cache/webpack/` to `.vercelignore` OR set `experimental: { webpackBuildWorker: true, serverComponentsExternalPackages: [...] }` to split chunks <1GB. Or move heavy deps to external CDN. | 45 min | Senior Agent (frontend) |
-| 5 | Vercel `carsi-web` | Pull build logs for SHA `0060d6f9` (admin_users / RA-3027) — TypeScript or env-var failure most likely given the secrets-rewrite PRs going through CCW the same day. Per [[curator-security-unknown]] this is the recurring pattern: env-var misread after secrets refactor. | 30 min | Senior Agent (frontend) |
+| 5 | Vercel `carsi-web` | Pull build logs for SHA `0060d6f9` (admin_users / RA-3027) — TypeScript or env-var failure most likely given the secrets-rewrite PRs going through [[ccw]] the same day. Per [[curator-security-unknown]] this is the recurring pattern: env-var misread after secrets refactor. | 30 min | Senior Agent (frontend) |
 
 Not in top-5 but worth noting:
-- 6,000+ Supabase WARN lints across Unite-Group + Synthex (mostly RLS init-plan + multiple-permissive-policy) — high blast-radius but high effort. Schedule for the next refactor sprint, not Monday.
+- 6,000+ Supabase WARN lints across Unite-Group + [[synthex]] (mostly RLS init-plan + multiple-permissive-policy) — high blast-radius but high effort. Schedule for the next refactor sprint, not Monday.
 - 8 stale/unused Supabase projects (`My Project`, `Unite-Group Test`, `NodeJS Starter V1`, `Bronwyns Guide`, `Unite-Group-Project`, `cool-moser`, etc.) — prune to reduce cognitive load and free org-tier slots.
 - 12 stale/unused Vercel projects under the `unite-group` team — same.
 - 17 likely-abandoned Railway projects with auto-generated names — Railway free tier limits are at risk.

@@ -5,11 +5,11 @@ updated: 2026-05-21
 
 # Portfolio Voice Intake
 
-Purpose: convert the new Plaud recordings into a durable instruction set for Margot, Unite-Group CRM, Synthex, RestoreAssist, and DR/NRPG.
+Purpose: convert the new Plaud recordings into a durable instruction set for Margot, Unite-Group CRM, [[synthex]], RestoreAssist, and DR/NRPG.
 
 ## Voice Intake Mandate
 
-Plaud, Telegram, and future phone/voice-agent inputs are not note dumps. They are raw founder intent. The system must transform them into:
+Plaud, Telegram, and future phone/voice-agent inputs are not note dumps. They are raw [[founder]] intent. The system must transform them into:
 
 - a structured brief
 - linked business context
@@ -19,7 +19,7 @@ Plaud, Telegram, and future phone/voice-agent inputs are not note dumps. They ar
 - CRM/Linear/Kanban task
 - verification gate
 
-The first durable write remains [[unite-crm]] or the operating Wiki. Synthex receives the work only when the classifier says the task is marketing, campaign, content, SEO/AEO/GEO, or client-presentation related.
+The first durable write remains [[unite-crm]] or the operating Wiki. [[synthex]] receives the work only when the classifier says the task is marketing, campaign, content, SEO/AEO/GEO, or client-presentation related.
 
 ## Meeting Cockpit Pattern
 
@@ -57,7 +57,7 @@ Value stack:
 
 ## Personalized Content Dashboard
 
-Unite-Group should develop a founder/member learning surface that recommends podcasts, audiobooks, books, and industry content based on listening/reading history and declared objectives.
+Unite-Group should develop a [[founder]]/member learning surface that recommends podcasts, audiobooks, books, and industry content based on listening/reading history and declared objectives.
 
 Initial content lanes:
 

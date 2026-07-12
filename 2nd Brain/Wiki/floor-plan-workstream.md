@@ -58,7 +58,7 @@ Cross-ref filed in [[tech-drops-q2-2026]] (system-design notes section).
 
 ## Open Risks
 
-- RA-2951 (listing scrape) — realestate.com.au / domain.com.au ToS risk; founder-gated, never autonomous
+- RA-2951 (listing scrape) — realestate.com.au / domain.com.au ToS risk; [[founder]]-gated, never autonomous
 - IICRC standards copyright — overlay categories reference S500/S520/S540 nomenclature; safe within fair use, but verbatim text in tooltips needs the [[iicrc-content-initiative]] safe-harbour ruling
 
 ## Educational Resources

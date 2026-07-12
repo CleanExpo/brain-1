@@ -22,7 +22,7 @@ Owning-agent IDs are drawn from the live skill catalogue (108 skills, May 2026).
 2. **Coutis BrandConfig + design.md authored** at `Synthex/packages/brand-config/src/brands/coutis.ts` plus `.design.md`. Already in flight (separate agent: `remotion-brand-codify`). This page does not author — it depends.
 3. **Association working name + provisional brand** — temporary name until governance entity registered. Brand-config seeds typography, palette, voice. Owner: `remotion-brand-codify`.
 4. **Landing-page mock** at `unitegroup.in/association` or a holding domain. Single page: "ANZ's industry association for property services — coming soon, hosted by John Coutis." Lead-capture form to start a member-interest list. Owner: `frontend-design` + `marketing-copywriter`.
-5. **First content commitment piece** — a 60–90s Coutis-to-camera video introducing the association concept. Distributed on LinkedIn + YouTube + Telegram (founder channel). Owner: `remotion-orchestrator` chain (`remotion-marketing-strategist` → `remotion-screen-storyteller` → `remotion-composition-builder` → `remotion-render-pipeline`).
+5. **First content commitment piece** — a 60–90s Coutis-to-camera video introducing the association concept. Distributed on LinkedIn + YouTube + Telegram ([[founder]] channel). Owner: `remotion-orchestrator` chain (`remotion-marketing-strategist` → `remotion-screen-storyteller` → `remotion-composition-builder` → `remotion-render-pipeline`).
 6. **Wiki + AIP entity seeding** — create stub entries for the association entity, the Coutis spokesperson record, and an interest-list mailbox. AIP ontology extensions deferred to a separate task (see report).
 7. **Founding-partners memo** — Phill + Toby + Coutis sign a one-page intent doc. Not legally binding; cultural-alignment instrument. Owner: `ceo-board` to draft.
 
@@ -36,7 +36,7 @@ Owning-agent IDs are drawn from the live skill catalogue (108 skills, May 2026).
 
 ### Risk flags (Wave 0)
 
-- **Coutis brand mismatch risk** — his current brand is consumer-keynote-circuit, our audience is B2B trade. If the framing is wrong, his presence reads as gimmicky to contractors. Mitigation: brand-guardian gates every Coutis-anchored asset; first video tone-tested with 3 CCW contractor contacts before public publish.
+- **Coutis brand mismatch risk** — his current brand is consumer-keynote-circuit, our audience is B2B trade. If the framing is wrong, his presence reads as gimmicky to contractors. Mitigation: brand-guardian gates every Coutis-anchored asset; first video tone-tested with 3 [[ccw]] contractor contacts before public publish.
 - **Exclusivity gap** — if we don't lock category exclusivity in the contract, a competitor could pay him to host their podcast next quarter.
 - **Brand-config rework risk** — if `Synthex/packages/brand-config/src/brands/coutis.ts` lands with wrong voice/motion, downstream remotion-orchestrator output will be off-brand. Hard dependency.
 
@@ -47,10 +47,10 @@ Owning-agent IDs are drawn from the live skill catalogue (108 skills, May 2026).
 ### Deliverables
 
 1. **YouTube channel live** — branded, scheduled, with first 3 episodes published. Coutis-hosted. Cadence: 2×/week initially, daily by month 3. Owner: `marketing-channel-strategist` (cadence) + `remotion-orchestrator` (production).
-2. **First 5 podcast episodes scoped** — guests selected (mix of contractors, an insurer, an IICRC office-bearer if accessible, an IAQ Magazine editor, Toby on CCW story). Format locked: 30 min weekly, audio + video, available on Apple/Spotify/YouTube. Owner: `marketing-copywriter` (briefs) + `remotion-screen-storyteller` (scripts).
+2. **First 5 podcast episodes scoped** — guests selected (mix of contractors, an insurer, an IICRC office-bearer if accessible, an IAQ Magazine editor, Toby on [[ccw]] story). Format locked: 30 min weekly, audio + video, available on Apple/Spotify/YouTube. Owner: `marketing-copywriter` (briefs) + `remotion-screen-storyteller` (scripts).
 3. **Member-interest list grown to 250+** — paid LinkedIn + organic Coutis distribution + IAQ Magazine cross-promo. Owner: `marketing-social-content`.
 4. **Founding-member tier proposition drafted** — what does $X/year get you in the first 12 months? Includes: certified-firm status (deferred to Wave 2), branded marketing assets, podcast advertising spot, conference seat, member-only newsletter. Owner: `marketing-positioning` + `marketing-icp-research`.
-5. **IAQ Magazine Australia cross-promo locked** — leverage Phill's editorial seat for masthead promo of the association launch. Owner: founder direct.
+5. **IAQ Magazine Australia cross-promo locked** — leverage Phill's editorial seat for masthead promo of the association launch. Owner: [[founder]] direct.
 6. **Pricing model approved by ceo-board** — three tiers (Individual / Firm / Enterprise) with bundle of cert + member services. Owner: `ceo-board`.
 
 ### Success metrics (Wave 1)
@@ -75,7 +75,7 @@ Owning-agent IDs are drawn from the live skill catalogue (108 skills, May 2026).
 1. **Membership tier launch — paid signups open.** Three tiers live with payment processing via [[unite-crm]] + Stripe. Founding-member discount for first 100 signups. Owner: `pm-core` (build) + `marketing-launch-runbook` (launch sequence).
 2. **First cert program live** — repackage existing NRPG 100-point system as the association's flagship cert. Available through [[carsi]] LMS. Owner: existing NRPG team + `marketing-positioning` for re-framing.
 3. **Marketing-services offering launched** — Marketing-as-a-Service package (powered by [[synthex]]) sold to members. Three sub-tiers: Done-for-You social, Done-with-You campaigns, Audit-only. Owner: `marketing-orchestrator` for package design.
-4. **COSBOA affiliation submitted** — apply for COSBOA membership as a small-business industry association. Unlocks federal policy access. Owner: founder direct + `ceo-board` for go/no-go.
+4. **COSBOA affiliation submitted** — apply for COSBOA membership as a small-business industry association. Unlocks federal policy access. Owner: [[founder]] direct + `ceo-board` for go/no-go.
 5. **First case-study content from members** — 3–5 member spotlights published in podcast + YouTube + magazine. Owner: `marketing-copywriter` + `remotion-orchestrator`.
 6. **Telegram + LinkedIn member community live** — closed channels for members. Owner: `marketing-channel-strategist`.
 
@@ -89,7 +89,7 @@ Owning-agent IDs are drawn from the live skill catalogue (108 skills, May 2026).
 
 ### Risk flags (Wave 2)
 
-- **Member-services delivery capacity** — if 5+ contracts sell but Synthex back-end isn't ready to deliver, we churn members and damage brand. Hard gate: only sell what Synthex can deliver this week.
+- **Member-services delivery capacity** — if 5+ contracts sell but [[synthex]] back-end isn't ready to deliver, we churn members and damage brand. Hard gate: only sell what [[synthex]] can deliver this week.
 - **COSBOA application reject** — they may require existing membership base to admit us. Have a Plan B (apply to AICCM as alternative? <!-- TODO verify --> ).
 
 ## Wave 3 — Months 4–6 (Sep – Nov 2026)
@@ -101,8 +101,8 @@ Owning-agent IDs are drawn from the live skill catalogue (108 skills, May 2026).
 1. **Annual conference Year 1 scheduled** — late 2026 / early 2027 date. Venue, sponsors, agenda. Coutis as opening keynote. Owner: `marketing-campaign-planner` + new event-ops capacity (likely a hire).
 2. **Annual ANZ industry awards announced** — categories, nomination period, judges, gala dinner at conference. Owner: `marketing-campaign-planner`.
 3. **Publishing platform — owned masthead launched** — separate from IAQ Magazine. Monthly digital magazine, weekly newsletter, podcast back-catalog hub. Owner: `frontend-design` + `marketing-copywriter` + `marketing-seo-researcher`.
-4. **Advocacy positioning established** — first government-affairs submission. Topic: insurer–restorer equity (RIA AGA template), or industry licensing standard. Owner: `marketing-positioning` + founder direct.
-5. **First insurer panel placement deal** — secure one major AU insurer to recognise NRPG-certified firms in their preferred-supplier panel. Owner: founder direct + `ceo-board` for pricing/strategy.
+4. **Advocacy positioning established** — first government-affairs submission. Topic: insurer–restorer equity (RIA AGA template), or industry licensing standard. Owner: `marketing-positioning` + [[founder]] direct.
+5. **First insurer panel placement deal** — secure one major AU insurer to recognise NRPG-certified firms in their preferred-supplier panel. Owner: [[founder]] direct + `ceo-board` for pricing/strategy.
 6. **Branding-services offering launched** — packaged via brand-config + remotion-orchestrator pipeline. Owner: `remotion-orchestrator` (entry) + `marketing-orchestrator` (sales).
 
 ### Success metrics (Wave 3)
@@ -166,5 +166,5 @@ Owning-agent IDs are drawn from the live skill catalogue (108 skills, May 2026).
 - [[marketing-agency-blueprint-2026]] — feeds the member-services marketing layer
 - [[exit-thesis]] — $2B by June 2028
 - [[wave-roadmap]] — multi-quarter horizon
-- [[now]] — what's firing right now
+- [[now]] — what's firing right [[now]]
 - [[loss-adjusters]] — counterparty for advocacy work

@@ -4,10 +4,10 @@ updated: 2026-05-16
 status: abr-verified-ready-for-phill-sign
 ---
 
-# Statement of Work — CCW Synthex Marketing Retainer — 2026-05-16
+# Statement of Work — [[ccw]] [[synthex]] Marketing Retainer — 2026-05-16
 
 **Document version:** v1.1-ABR-verified · **Drafted:** 2026-05-16 · **Status:** ABR-verified both parties · Ready for Phill signature + Toby send.
-**Phase:** 3b of Synthex Finalisation Arc — first paid external Synthex pilot.
+**Phase:** 3b of [[synthex]] Finalisation Arc — first paid external [[synthex]] pilot.
 
 > **ABR verification — completed 2026-05-16.** Both parties verified active + GST-registered via the Australian Business Register. "Carpet Cleaners Warehouse" is a registered business name (since 09 Jan 2001) of the underlying legal entity **ABERFORD HOLDINGS PTY LTD** (ACN 086 503 317). All invoicing and signature must be against the legal entity, not the business name.
 
@@ -17,8 +17,8 @@ status: abr-verified-ready-for-phill-sign
 
 | Role | Legal Entity | ABN | ACN | GST registered | Address |
 |---|---|---|---|---|---|
-| **Service Provider** ("Unite-Group" / "Synthex") | UNITE-GROUP NEXUS PTY LTD | 95 691 477 844 | 691 477 844 | from 01 Oct 2025 | QLD 4305, Australia |
-| **Client** ("CCW") | ABERFORD HOLDINGS PTY LTD trading as CARPET CLEANERS WAREHOUSE | 94 086 503 317 | 086 503 317 | from 01 Jul 2000 | QLD 4034, Australia |
+| **Service Provider** ("Unite-Group" / "[[synthex]]") | UNITE-GROUP NEXUS PTY LTD | 95 691 477 844 | 691 477 844 | from 01 Oct 2025 | QLD 4305, Australia |
+| **Client** ("[[ccw]]") | ABERFORD HOLDINGS PTY LTD trading as CARPET CLEANERS WAREHOUSE | 94 086 503 317 | 086 503 317 | from 01 Jul 2000 | QLD 4034, Australia |
 
 Both parties are GST-registered Australian Private Companies. All amounts in this SOW are AUD and **GST-exclusive**; 10% GST applied on each invoice and remitted to the ATO by Unite-Group.
 
@@ -26,17 +26,17 @@ Both parties are GST-registered Australian Private Companies. All amounts in thi
 
 **Primary contacts:**
 - Unite-Group: Phill McGurk · `contact@unite-group.in`
-- CCW: Toby Bredhauer · `tobyb@ccwarehouse.com.au`
+- [[ccw]]: Toby Bredhauer · `tobyb@ccwarehouse.com.au`
 
 ---
 
 ## 2. Background & Engagement Overview
 
-CCW is an established Australian wholesaler of carpet-cleaning and restoration-trade equipment (`ccwonline.com.au`), operating on a Shopify e-commerce + WordPress stack. CCW is the **first paying client** of the Unite-Group `ccw-crm` SaaS product (live since 2026-05-03; `[[ccw]]`).
+[[ccw]] is an established Australian wholesaler of carpet-cleaning and restoration-trade equipment (`ccwonline.com.au`), operating on a Shopify e-commerce + WordPress stack. [[ccw]] is the **first paying client** of the Unite-Group `ccw-crm` SaaS product (live since 2026-05-03; `[[ccw]]`).
 
-This SOW governs a **separate, additional engagement**: a **productised monthly marketing retainer** delivered through the Synthex skill substrate (`Synthex/packages/brand-config/src/brands/ccw.ts` codifies the voice + visual tokens that govern every asset produced under this SOW). The retainer covers content production, channel publication, performance reporting, and brand-aligned QA.
+This SOW governs a **separate, additional engagement**: a **productised monthly marketing retainer** delivered through the [[synthex]] skill substrate (`Synthex/packages/brand-config/src/brands/ccw.ts` codifies the voice + visual tokens that govern every asset produced under this SOW). The retainer covers content production, channel publication, performance reporting, and brand-aligned QA.
 
-This retainer does NOT cover: the existing `ccw-crm` SaaS subscription (governed under separate agreement), paid-ad spend (Client funds directly), or development of new Synthex platform features.
+This retainer does NOT cover: the existing `ccw-crm` SaaS subscription (governed under separate agreement), paid-ad spend (Client funds directly), or development of new [[synthex]] platform features.
 
 ---
 
@@ -50,22 +50,22 @@ This is a **monthly recurring retainer**, not a milestone build. Per the Maveric
 |---|---|---|---|
 | 1 × long-form blog/article (700-1,500 words) | Weekly | `ccwonline.com.au` blog | brand-guardian + manual editorial review |
 | 4 × short-form social posts | Weekly | LinkedIn primary; X / Instagram Reels / Threads as `marketing-channel-strategist` directs | brand-guardian + manual editorial review |
-| 1 × newsletter / email broadcast | Weekly | CCW's existing email list (Shopify / external provider) | brand-guardian + manual editorial review |
+| 1 × newsletter / email broadcast | Weekly | [[ccw]]'s existing email list (Shopify / external provider) | brand-guardian + manual editorial review |
 
-All content is generated against the canonical CCW BrandConfig (`Synthex/packages/brand-config/src/brands/ccw.ts`): voice tones `warm` + `urgent`, cadence `short`, forbidden words enforced (no `cheap`, `discounted`, no second-person pronouns from `FORBIDDEN_PRONOUNS`), brand palette `#D62828` / `#003049` / `#F77F00`, Outfit + Inter typography.
+All content is generated against the canonical [[ccw]] BrandConfig (`Synthex/packages/brand-config/src/brands/ccw.ts`): voice tones `warm` + `urgent`, cadence `short`, forbidden words enforced (no `cheap`, `discounted`, no second-person pronouns from `FORBIDDEN_PRONOUNS`), brand palette `#D62828` / `#003049` / `#F77F00`, Outfit + Inter typography.
 
 ### 3.2 Performance scorecard (monthly)
 
 Delivered by the 7th business day of the following month. Includes:
 - Channel-level reach, engagement, click-through, conversion (where tracked)
-- Blog SEO performance (keyword movement via the Synthex `seo` skill substrate against tracked CCW keyword set)
+- Blog SEO performance (keyword movement via the [[synthex]] `seo` skill substrate against tracked [[ccw]] keyword set)
 - Newsletter delivery + open + click rates
 - Brand-guardian autonomous pass-rate for the month (see §3.3)
 - One-page commentary + recommended next-month focus
 
 ### 3.3 Brand-guardian autonomous QA — phased ramp (per `[[synthex-mavericks-ratification-2026-05-16]]` Q3)
 
-The brand-guardian autonomous pass-rate ramps in phases. The "85%" figure from public marketing copy is **NOT a constitutional gate today** — the underlying telemetry substrate ships in Synthex Wave 5.5. Operating phases:
+The brand-guardian autonomous pass-rate ramps in phases. The "85%" figure from public marketing copy is **NOT a constitutional gate today** — the underlying telemetry substrate ships in [[synthex]] Wave 5.5. Operating phases:
 
 | Phase | Window | Brand-guardian role | Manual review |
 |---|---|---|---|
@@ -79,7 +79,7 @@ Phase advancement is communicated in the monthly scorecard. The Client is not ch
 
 ## 4. Pricing
 
-> **Grandfathered pricing — not a constitutional floor.** This contract carries CCW at AUD $2,750/month. The public Synthex marketing-copy floor is AUD $5,000/month, ratified as the **minimum published external price** (not a contractual floor) in `[[synthex-mavericks-ratification-2026-05-16]]` Q2. CCW is grandfathered against that floor by virtue of being the first paying external pilot. Future price changes to this contract are negotiated bilaterally and do NOT automatically inherit any uplift in the public marketing floor. This footnote is contractually binding so future raises do not accidentally upgrade CCW to $5K.
+> **Grandfathered pricing — not a constitutional floor.** This contract carries [[ccw]] at AUD $2,750/month. The public [[synthex]] marketing-copy floor is AUD $5,000/month, ratified as the **minimum published external price** (not a contractual floor) in `[[synthex-mavericks-ratification-2026-05-16]]` Q2. [[ccw]] is grandfathered against that floor by virtue of being the first paying external pilot. Future price changes to this contract are negotiated bilaterally and do NOT automatically inherit any uplift in the public marketing floor. This footnote is contractually binding so future raises do not accidentally upgrade [[ccw]] to $5K.
 
 | Item | Amount (GST exclusive) |
 |---|---|
@@ -137,15 +137,15 @@ The cadence in §3 is the contracted volume. Additional asks are handled as foll
 | 2-8 hours | Mini-SOW addendum approved via magic-link portal | $`<TBD>` AUD/hour (GST exclusive) |
 | > 8 hours | Separate SOW | Per separate SOW |
 
-**Out-of-scope at signing:** paid-ad creative for media buys >AUD $500/month spend, video production beyond short-form social formats, photography, podcast production, public-relations / journalist outreach, custom integrations to CCW systems beyond the existing `ccw-crm` data flow, white-label resale of Synthex outputs.
+**Out-of-scope at signing:** paid-ad creative for media buys >AUD $500/month spend, video production beyond short-form social formats, photography, podcast production, public-relations / journalist outreach, custom integrations to [[ccw]] systems beyond the existing `ccw-crm` data flow, white-label resale of [[synthex]] outputs.
 
 ---
 
 ## 8. Intellectual Property
 
 - **Client IP — all blog posts, social posts, newsletter copy, scorecard data:** owned 100% by Carpet Cleaners Warehouse, transferred on payment of the monthly invoice in which they were delivered. The Client receives the source files (Markdown, image assets, video source where applicable) via the approval portal.
-- **Unite-Group IP — the Synthex skill substrate, brand-config schema, brand-guardian lint, marketing-orchestrator, sub-skills, telemetry pipeline:** retained by Unite-Group. The Client receives a perpetual, royalty-free, non-exclusive licence to use the delivered assets for its own commercial purposes; no licence to resell, white-label, or operate Unite-Group's internal Synthex tooling.
-- **Brand assets — CCW logo, palette, typography licences:** remain the Client's property. The BrandConfig codification at `Synthex/packages/brand-config/src/brands/ccw.ts` is Unite-Group's machine-readable representation of those assets for production purposes.
+- **Unite-Group IP — the [[synthex]] skill substrate, brand-config schema, brand-guardian lint, marketing-orchestrator, sub-skills, telemetry pipeline:** retained by Unite-Group. The Client receives a perpetual, royalty-free, non-exclusive licence to use the delivered assets for its own commercial purposes; no licence to resell, white-label, or operate Unite-Group's internal [[synthex]] tooling.
+- **Brand assets — [[ccw]] logo, palette, typography licences:** remain the Client's property. The BrandConfig codification at `Synthex/packages/brand-config/src/brands/ccw.ts` is Unite-Group's machine-readable representation of those assets for production purposes.
 
 ---
 
@@ -153,17 +153,17 @@ The cadence in §3 is the contracted volume. Additional asks are handled as foll
 
 Each party agrees to keep the other's commercial-in-confidence information confidential for 5 years from the signing date. Specifically:
 
-- CCW customer data, mailing-list contacts, and commercial pricing data are the Client's confidential information. Unite-Group accesses only what is required for delivery and only with documented Client approval.
-- Unite-Group's Synthex skill prompts, brand-guardian aggregator logic, and the per-skill telemetry methodology are Unite-Group's confidential information.
+- [[ccw]] customer data, mailing-list contacts, and commercial pricing data are the Client's confidential information. Unite-Group accesses only what is required for delivery and only with documented Client approval.
+- Unite-Group's [[synthex]] skill prompts, brand-guardian aggregator logic, and the per-skill telemetry methodology are Unite-Group's confidential information.
 - Either party may disclose to its professional advisers under equivalent confidentiality obligations.
 
 ---
 
 ## 10. Compliance & Regulatory
 
-- All content produced is subject to the *Australian Consumer Law* (ACL) — no misleading or deceptive conduct, no false price claims. The "trade pricing" framing in the CCW brand-config is the contractually-approved phrasing; Unite-Group will not use "cheapest" or "discounted" per the BrandConfig `forbiddenWords` list.
-- Marketing emails comply with the *Spam Act 2003* (Cth): every newsletter carries a functional unsubscribe link, sender identification, and is sent only to addresses on CCW's existing opted-in list.
-- Privacy: any personal data handled in newsletter delivery is governed by the *Privacy Act 1988* (Cth); Unite-Group does NOT export CCW customer data outside the agreed marketing platforms.
+- All content produced is subject to the *Australian Consumer Law* (ACL) — no misleading or deceptive conduct, no false price claims. The "trade pricing" framing in the [[ccw]] brand-config is the contractually-approved phrasing; Unite-Group will not use "cheapest" or "discounted" per the BrandConfig `forbiddenWords` list.
+- Marketing emails comply with the *Spam Act 2003* (Cth): every newsletter carries a functional unsubscribe link, sender identification, and is sent only to addresses on [[ccw]]'s existing opted-in list.
+- Privacy: any personal data handled in newsletter delivery is governed by the *Privacy Act 1988* (Cth); Unite-Group does NOT export [[ccw]] customer data outside the agreed marketing platforms.
 
 ---
 

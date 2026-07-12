@@ -11,7 +11,7 @@ Plan-agent output 2026-05-11. Companion to [[aip-architecture]]. Grounded in tod
 - ✅ Architectural decisions LOCKED (see § below)
 - ✅ Day-1 scaffold shipped — `feat/aip-day-1-scaffold` merged to `main` at `4c5cd03`, migrations applied to Pi-CEO Supabase (`zbryrmxmgfmslqzizsto`)
 - 🔁 **Days 2-5 PAUSED — pivoted per Margot's Path D Hybrid recommendation** (see [[aip-architecture]] § "Build vs buy — DECIDED"). Custom action runtime / MCP server / file-watcher work re-shaped to fire through Palantir Foundry's Logic-functions API once Foundry is procured. Day-1 typed primitives + Supabase tables retain their role as the **transactional / hot-path layer** in the hybrid architecture.
-- ⏳ Critical path is now Foundry procurement (AU sales contact, Foundry-AU region confirmation, contract). Day-1 work is operational; no further Day-2+ code until procurement track produces a Foundry tenancy.
+- ⏳ Critical path is [[now]] Foundry procurement (AU sales contact, Foundry-AU region confirmation, contract). Day-1 work is operational; no further Day-2+ code until procurement track produces a Foundry tenancy.
 
 ## 1. Ontology primitives (the vocabulary)
 
@@ -120,7 +120,7 @@ Five concrete kinds:
 - `GcpProjectEntity` — project_number, project_id, owner_identity_uri, billing_account?
 - `VercelProjectEntity` — vercel_project_id, slug, team_id, current_git_sha?, framework
 - `OAuthClientEntity` — client_id, secret_rotated_at?, authorized_origins[], authorized_redirect_uris[], status, gcp_project_uri
-- `PortfolioServiceEntity` — slug (dr/nrpg/carsi/ccw/synthex/unite/ra), brand_name, current_git_sha?, status, wiki_page_path?
+- `PortfolioServiceEntity` — slug (dr/nrpg/[[carsi]]/[[ccw]]/[[synthex]]/unite/ra), brand_name, current_git_sha?, status, wiki_page_path?
 
 Per-kind Postgres views (auto-generated, exposed as `/rest/v1/v_google_identity` etc.).
 
@@ -211,7 +211,7 @@ Three calls that thread through every entity, every relationship, every log row.
 
 1. **URI scheme — `aip://unite-group/{kind}/{id}`** (opaque, MCP-routed). Reason: mirrors Foundry's URN pattern, doesn't trap us into HTTP, works locally without DNS, and an HTTPS resolver can be added later without breaking existing references. Reverse migration would be much harder.
 2. **Wiki ↔ Entity bridge — frontmatter + fenced ```aip block** (single-file). Reason: preserves the "one place to read" Obsidian principle, no sidecar clutter, existing INGEST/LINT patterns keep working unchanged. v1 is Wiki→Entity only; if v2 Entity→Wiki write-back proves brittle, sidecar is the documented escape hatch.
-3. **Permission model — Supabase RLS now, `aip_grants` later.** Reason: ship the slice in week-1 on the auth surface that's already mature. Plan an explicit upgrade path to per-Entity `aip_grants` when role-based scoping starts to bite (multi-tenant, fine-grained delegation, or Foundry-parity audit demands).
+3. **Permission model — Supabase RLS [[now]], `aip_grants` later.** Reason: ship the slice in week-1 on the auth surface that's already mature. Plan an explicit upgrade path to per-Entity `aip_grants` when role-based scoping starts to bite (multi-tenant, fine-grained delegation, or Foundry-parity audit demands).
 
 ## Critical files (for the build agent to scaffold once approved)
 

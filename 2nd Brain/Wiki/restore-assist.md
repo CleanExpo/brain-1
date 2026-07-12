@@ -1,6 +1,8 @@
 ---
 type: wiki
-updated: 2026-05-18
+updated: 2026-06-09
+last_review_by: Margot overnight-prep 2026-06-09
+last_delta: No body change. 13 open questions pending [[founder]] review at line 162 (Apple IAP pass-through, AU state content variants, NRPG content tier). 4 Dependabot PRs (#1215, #1218, #1219, #1227) awaiting batch action.
 ---
 
 # RestoreAssist (RA)
@@ -21,7 +23,7 @@ Phill set the `/goal` directive for "100% green CI + production-ready + paying-c
 **Headline reality from the audits:** the app was ~95% production-ready before this session. type-check, build, pnpm audit, prod 200s, sandbox 200s, 17/17 crons all green. The 5% gap was narrow and well-defined.
 
 **Shipped 2 PRs to close the gate:**
-- **#1144** — welcome-email loginUrl fallback fix. Was pointing to dead `app.restoreassist.com.au`; now `restoreassist.app`. One-line fix in `app/api/setup/activate/route.ts:139`. Only affected envs where `NEXTAUTH_URL` was unset.
+- **#1144** — welcome-email loginUrl fallback fix. Was pointing to dead `app.restoreassist.com.au`; [[now]] `restoreassist.app`. One-line fix in `app/api/setup/activate/route.ts:139`. Only affected envs where `NEXTAUTH_URL` was unset.
 - **#1145** — 100% vitest-green gate. Bundle of: .nvmrc → 20.18.0; engines.node widened to `"20.x || 22.x"`; minimatch pinned to `>=9.0.5` in pnpm.overrides (fixes ESLint config-array crash on newer Node); 17 integration tests gated behind `describe.skipIf(!process.env.DATABASE_URL)`; vitest-4 mock-shape fix on model-router test (`.mockReset()` per mock vs broken `vi.restoreAllMocks()`); 2 middleware assertion-drift tests aligned to current prod behaviour (SP-3 T15 hard-paywall hotfix; P1 #16 login-redirect addition).
 
 **Suite delta:** 220 files / 1858 tests · 20 failing files / 25 failing tests → **0 failing**, 1776 passing + 82 legitimately skipped without DATABASE_URL (CI has it set, integration tests still run there).
@@ -34,12 +36,12 @@ Phill set the `/goal` directive for "100% green CI + production-ready + paying-c
 
 ## Anthropic gateway fallback closure (2026-05-18 evening, PRs #1121–#1128)
 
-Closed the last bypass path in the AI Service Layer: `tryClaudeModels` (multi-model retry chain) is now consumed via the gateway, not directly. After this batch, **zero task services construct their own `new Anthropic({apiKey})`**.
+Closed the last bypass path in the AI Service Layer: `tryClaudeModels` (multi-model retry chain) is [[now]] consumed via the gateway, not directly. After this batch, **zero task services construct their own `new Anthropic({apiKey})`**.
 
-- **#1121** docs telemetry pattern — services surface `usage` from `Anthropic.Message.usage`; routes log via `logAiUsage` / `prisma.usageEvent.create`. Gateway stays telemetry-free.
+- **#1121** docs telemetry pattern — services surface `usage` from `Anthropic.Message.usage`; routes [[log]] via `logAiUsage` / `prisma.usageEvent.create`. Gateway stays telemetry-free.
 - **#1122** `callAnthropicWithFallback` helper in `lib/services/ai/anthropic-gateway.ts` — wraps `tryClaudeModels` with the same `ServiceResult<Anthropic.Message, AnthropicReason>` envelope as `callAnthropic`. 8 tests.
 - **#1123–#1127** five consumer migrations (one PR each, atomic): `generate-interview-question`, `suggest-next-interview-question`, `validate-interview-response`, `analyse-technician-report`, `generate-enhanced-report`. Each ~100 LOC removed, behaviour-preserving (cache prompts / fallback chains / agentName / temperature / graceful-PARSE-fail semantics).
-- **#1128** STANDARDS.md cleanup — removed the "pragmatic deviation" caveat that pointed to future Phase-4 work; that work is now done.
+- **#1128** STANDARDS.md cleanup — removed the "pragmatic deviation" caveat that pointed to future Phase-4 work; that work is [[now]] done.
 
 Verified on main 2026-05-18 05:35 UTC: 19 task services; `grep -rn "new Anthropic" lib/services/ai/` returns only the 3 gateway sites; `tryClaudeModels` no longer called by any task service; only `webhooks/github/route.ts` still imports `@anthropic-ai/sdk` (signature verification, intentional).
 
@@ -118,7 +120,7 @@ Smoke-tested 2026-05-15: all 21 Cloudinary URLs return 200 OK + all 8 `/help/<ca
 
 ## Senior Briefing Pattern — operating posture (2026-05-15)
 
-Pi-CEO Board deliberation 2026-05-15 produced operating standard for all Claude conversations + every dispatched subagent. **AskUserQuestion is banned for any question whose answer is discoverable via available tools in ≤ 3 tool calls.** Only allowed for (a) stakeholder preferences between distinct valid options, (b) confirmation gates before irreversible actions. Every dispatched agent returns a 3-component briefing: *investigated / decided-with-evidence / shipped-or-blocked-with-reason*. Memory: `feedback_use_tools_dont_ask_questions.md`. Board directive logged at [[operational-priorities-q2-2026]] Board Directives Log.
+Pi-CEO Board deliberation 2026-05-15 produced operating standard for all Claude conversations + every dispatched subagent. **AskUserQuestion is banned for any question whose answer is discoverable via available tools in ≤ 3 tool calls.** Only allowed for (a) stakeholder preferences between distinct valid options, (b) confirmation gates before irreversible actions. Every dispatched agent returns a 3-component briefing: *investigated / decided-with-evidence / shipped-or-blocked-with-reason*. Memory: `feedback_use_tools_dont_ask_questions.md`. Board directive logged at [[operational-priorities-q2-2026]] Board Directives [[log]].
 
 ## P0 incident chain — iOS Google native sign-in (2026-05-15 evening)
 
@@ -165,7 +167,7 @@ PR #1096 (spec draft) + #1097 (Margot research integration) merged to sandbox. T
 
 PR #1095 — 6 Remotion videos for the SP-8 Help categories without tutorial coverage: inspections, reports, clients-and-portal, billing, team, compliance. ~$10 ElevenLabs cost (50% of $20 budget). 75s each, 7.4-7.9MB MP4 at 1920×1080 with Sarah AU/UK voiceover. Shipped via `localPath` fallback (new optional field on `VIDEO_REGISTRY.RegistryEntry`) because YouTube upload pipeline requires admin OAuth session not available to worktree agents. Post-merge swap to `youtubeId` is a 6-line follow-up PR after running `/api/auth/youtube-consent` flow. Storyboards live off-repo at `Pi-CEO/Pi-Dev-Ops/remotion-studio/src/storyboards/ra-help-{category}-75s-2026-05-15.json`.
 
-**VideoExplainer component extended:** `components/setup/VideoExplainer.tsx:48-66` now branches on `localPath` vs `youtubeId`. Renders native `<video controls preload="metadata" playsInline>` for local fallback. Same brand-matching wrapper.
+**VideoExplainer component extended:** `components/setup/VideoExplainer.tsx:48-66` [[now]] branches on `localPath` vs `youtubeId`. Renders native `<video controls preload="metadata" playsInline>` for local fallback. Same brand-matching wrapper.
 
 **MDX integration:** Each of 6 SP-8 articles (`content/help/<category>/*.mdx`) embeds `<VideoExplainer slug="help-{category}" />` after intro paragraph.
 
@@ -230,7 +232,7 @@ Schema: 4 nullable cocoa columns on `InspectionPhoto` (`cocoaSha256`, `cocoaCapt
 Pre-existing scaffolding much further along than expected:
 - `router.ts`, `context-engine.ts` (tracks `missingFields`, `capturedPhotoCount`, `hasLidarScan`), `claude-cloud.ts`, `types.ts` (TeacherContext, TeacherStage `arrival → walkthrough → moisture → classification → scope → submission`, WaterCategory, TeacherTurn).
 - 6 tools already built: `capture-photo`, `check-report-gaps`, `fill-scope-item`, `flag-whs-hazard`, `start-lidar-scan`, `take-reading`.
-- Missing (SP-G scope): UI surface (bottom-sheet panel), 3 new tools (`lookup-iicrc`, `method-recommendation`, `analyse-photo`), `TeacherSession` + `TeacherTurnRecord` Prisma models (append-only per rule 22), voice mode (Web Speech API push-to-talk), cost gating (rules 8/9), audit-log integration, storage hook for transcripts to BYOK Drive at close.
+- Missing (SP-G scope): UI surface (bottom-sheet panel), 3 new tools (`lookup-iicrc`, `method-recommendation`, `analyse-photo`), `TeacherSession` + `TeacherTurnRecord` Prisma models (append-only per rule 22), voice mode (Web Speech API push-to-talk), cost gating (rules 8/9), audit-[[log]] integration, storage hook for transcripts to BYOK Drive at close.
 
 ## iOS Sign-In Diagnostic (PR #1012, 2026-05-14)
 
@@ -238,7 +240,7 @@ User reported Google + Apple sign-in buttons doing nothing on the iOS app. **Roo
 
 **Fix shipped (PR #1012):**
 1. Visible diagnostic — `console.error` + `window.alert` in `lib/oauth-native.ts` `ensureSocialLoginInitialised` + login catch blocks (cancel messages still suppressed).
-2. Regenerated `ios/App/CapApp-SPM/Package.swift` via `pnpm install && npx cap sync ios` — now references `@capgo+capacitor-social-login@8.3.22_@capacitor+core@8.3.3` paths correctly.
+2. Regenerated `ios/App/CapApp-SPM/Package.swift` via `pnpm install && npx cap sync ios` — [[now]] references `@capgo+capacitor-social-login@8.3.22_@capacitor+core@8.3.3` paths correctly.
 
 **LESSON LOCKED:** after ANY pnpm dep update touching `@capgo/*` or `@capacitor/*` packages, MUST run `npx cap sync ios` before iOS rebuild. The Package.swift is auto-generated but only refreshes via `cap sync`; the comment in the file ("DO NOT MODIFY THIS FILE - managed by Capacitor CLI commands") is misleading because it IS checked into git and DOES drift if `cap sync` is skipped.
 
@@ -256,7 +258,7 @@ Vercel `restoreassist-sandbox` prod env had its `DATABASE_URL` blanked out (caus
 
 Resolution: `~/fix-ra-db.zsh` — one-command recovery script. Takes the password via hidden `read -s`, probes both candidate Supabase projects via the regional pooler (`aws-1-ap-southeast-2.pooler.supabase.com:6543`), URL-encodes the password, writes both `DATABASE_URL` (port 6543 transaction-mode pooler) + `DIRECT_URL` (port 5432 session-mode pooler — `db.{ref}.supabase.co` is IPv6-only and rejected from the Mac mini's IPv4-only LAN), stores in 1P, triggers redeploy. Defaults to sandbox; `~/fix-ra-db.zsh prod` targets production. Active sandbox Supabase: `udooysjajglluvuxkijp` (named "restoreassist-prod-2026" but functionally sandbox).
 
-**Sandbox now LIVE at `https://restoreassist-sandbox.vercel.app`.** Prod (`restoreassist`) `DATABASE_URL` still empty; needs the prod-Supabase password — separate fix when ready.
+**Sandbox [[now]] LIVE at `https://restoreassist-sandbox.vercel.app`.** Prod (`restoreassist`) `DATABASE_URL` still empty; needs the prod-Supabase password — separate fix when ready.
 
 ## Current State (2026-05-08)
 
@@ -366,3 +368,33 @@ Encircle Floor Plan offers a workflow to convert simple smartphone videos into p
 
 ---
 *(Note: The original list of standards was integrated into a structured appendix/reference section for clarity.)*
+
+## Repo-confirmed facts (ingested 2026-06-30 — from GitHub extraction)
+
+_Source: `Sources/Completed/github-restoreassist-*.md` — Tier 2 (vendor's own repo), captured 2026-06-29/30._
+
+
+### restoreassist — Tech Stack (package.json digest)  ·  _tech-stack_
+
+A package.json/tech-stack digest of CleanExpo/RestoreAssist, the Unite-Group RestoreAssist product. It is a Next.js application (ESM, private, v1.0.0) backed by Prisma + Supabase, with Anthropic AI wiring via the Vercel AI SDK (@ai-sdk/anthropic ^3.0.78). The repo carries extensive CI/audit tooling — AI call-site audits, RLS audits, API-route audits, Supabase advisor gates, route-safety security scans, and a verifier ledger — plus Playwright smoke tests run against prod (restoreassist.app) and a sandbox Vercel alias. It also includes a Remotion tutorial-video render pipeline. Deploy target is Vercel; pnpm manages dependencies with heavy security overrides.
+
+**Stack:**
+- Node 20.x || 22.x, npm >=10.0.0
+- Next.js (next dev/start/build; App Router implied)
+- TypeScript (tsc --noEmit), ESLint
+- Prisma ORM (prisma generate/migrate deploy/studio; postinstall prisma generate)
+- Supabase (RLS audits, supabase-advisor-gate CI)
+- AI: @ai-sdk/anthropic ^3.0.78 (Vercel AI SDK + Anthropic)
+- pnpm with overrides (vite >=6.4.2, esbuild >=0.28.1, mermaid >=11.15.0, nodemailer >=9.0.1, etc.)
+- Playwright smoke tests (@smoke) against https://restoreassist.app and restoreassist-sandbox.vercel.app
+- Remotion video render pipeline (remotion studio/preview, render-all.ts)
+- tsx for script execution
+- Deploy target: Vercel
+
+**Key facts:**
+- Repo: CleanExpo/RestoreAssist; product name 'restoreassist', version 1.0.0, private, type module
+- Production domain: restoreassist.app; sandbox: restoreassist-sandbox.vercel.app
+- Strong CI/security posture: audit:ai, audit:rls, audit:api, audit:advisors, security:scan, verifier:ledger, check:no-emoji, test:parity
+- Build uses 8GB max-old-space-size; lint allows up to 851 warnings
+- Account-token encryption backfill + trial-credits scripts present
+- File captured 2026-06-29; dependencies list truncated after @ai-sdk/anthropic

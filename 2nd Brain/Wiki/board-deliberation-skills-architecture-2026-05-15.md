@@ -9,7 +9,7 @@ Pi-CEO Board deliberation on the [[skills-architecture-audit-2026-05-15]] PM syn
 
 ## Verdict (1 word): **SPLIT-WAVES**
 
-W-NOW (today, no substrate touch): Forks 2 + 3 + 4 + 5 ship.
+W-[[now]] (today, no substrate touch): Forks 2 + 3 + 4 + 5 ship.
 W-AFTER (Tue 19 May 18:00 AEST onwards): Fork 1 cutover with mandatory audit-verification gate.
 
 ## Locked decisions
@@ -22,7 +22,7 @@ W-AFTER (Tue 19 May 18:00 AEST onwards): Fork 1 cutover with mandatory audit-ver
 
 ## The single biggest risk accepted
 
-The PM audit's KEEP/CONSOLIDATE/DELETE column may have more wrong rows than just `agent-shopping-safe-checkout` (Contrarian catch). Mitigation: audit-verification rule is now MANDATORY pre-cut; any skill with ≥1 last-30-day invocation comes off the delete list and surfaces for re-review.
+The PM audit's KEEP/CONSOLIDATE/DELETE column may have more wrong rows than just `agent-shopping-safe-checkout` (Contrarian catch). Mitigation: audit-verification rule is [[now]] MANDATORY pre-cut; any skill with ≥1 last-30-day invocation comes off the delete list and surfaces for re-review.
 
 ## The single biggest opportunity declined
 

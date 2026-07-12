@@ -2,9 +2,9 @@
 type: implementation-note
 date: 2026-05-19
 status: active
-project: synthex
+project: [[synthex]]
 tags:
-  - synthex
+  - [[synthex]]
   - unite-group
   - obsidian
   - palantir-ontology
@@ -12,11 +12,11 @@ tags:
   - hermes
 ---
 
-# Synthex Karpathy Research Council
+# [[synthex]] Karpathy Research Council
 
 ## Decision
 
-Synthex and Unite-Group should use a **research council** pattern before any
+[[synthex]] and Unite-Group should use a **research council** pattern before any
 high-value campaign, product, media, or platform decision moves into build or
 production.
 
@@ -41,7 +41,7 @@ This is an adaptation of:
 - `multica-ai/andrej-karpathy-skills` — think first, keep code simple, make
   surgical edits, and verify against explicit goals.
 
-## Applied To Synthex
+## Applied To [[synthex]]
 
 The app-side implementation lives in:
 
@@ -58,7 +58,7 @@ It adds a service-layer research council packet with:
 - production-blocking gate when evidence is missing
 - learning-loop keep/discard criteria
 
-Routing now sends Obsidian, Hermes, Palantir/ontology, evidence, source, and
+Routing [[now]] sends Obsidian, Hermes, Palantir/ontology, evidence, source, and
 Karpathy-style commands to `research-council`.
 
 ## Source Integration
@@ -111,11 +111,11 @@ Hermes remains the always-on operator substrate for:
 - draft command-packet creation.
 
 Hermes must not directly publish, spend, deploy, or commit. It routes evidence
-and draft commands into Synthex/Unite-Group review gates.
+and draft commands into [[synthex]]/Unite-Group review gates.
 
 ## Unite-Group Link
 
-Synthex produces campaign, media, and research command packets.
+[[synthex]] produces campaign, media, and research command packets.
 
 Unite-Group Nexus remains the portfolio command system where those packets
 become visible work, board decisions, and business-level next actions.
@@ -133,7 +133,7 @@ This page links to:
 
 ## Current State
 
-Status: implemented in Synthex sandbox branch.
+Status: implemented in [[synthex]] sandbox branch.
 
 Verification:
 

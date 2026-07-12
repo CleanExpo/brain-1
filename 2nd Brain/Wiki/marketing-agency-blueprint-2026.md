@@ -4,7 +4,7 @@ updated: 2026-05-19
 
 > **Association Cross-Link (2026-05-11):** This blueprint feeds the **member-services Marketing-as-a-Service layer** of the [[industry-association-vision-2026|ANZ Industry Association]] (the uncopyable layer). [[association-launch-plan-2026]] Wave 2 launches marketing-services packages to members. The agency's three sub-tiers (Done-for-You / Done-with-You / Audit-only) become the association member-tier offer.
 
-> **Runtime Cross-Link (2026-05-19):** Implementation now runs through
+> **Runtime Cross-Link (2026-05-19):** Implementation [[now]] runs through
 > [[synthex-marketing-agency-runtime-lifecycle-2026-05-19]]. The agency is a
 > service-layer product surface inside [[synthex]], not a copied repo or
 > Convex-specific runtime. New pages enter the graph through
@@ -12,10 +12,10 @@ updated: 2026-05-19
 
 > **Chorus Cross-Link (2026-05-19):** Chorus is useful as a supervised
 > operator cockpit for engineering, marketing, research, creative, diagramming,
-> and iOS build agents. Treat it as an external workspace, not Synthex runtime
+> and iOS build agents. Treat it as an external workspace, not [[synthex]] runtime
 > policy. Details: [[chorus-agent-platform-2026-05-19]].
 
-> **Research Cross-Link (2026-05-19):** The agency now has a dedicated
+> **Research Cross-Link (2026-05-19):** The agency [[now]] has a dedicated
 > [[social-media-researcher-platform-stack-2026-05-19|Social Media Researcher]]
 > lens. Every platform-dependent recommendation must refresh current developer
 > docs, platform docs, terms, access rules, and primary 2026 research before it

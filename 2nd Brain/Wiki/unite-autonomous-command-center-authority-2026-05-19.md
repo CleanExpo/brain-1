@@ -9,7 +9,7 @@ Phill authorised the Unite-Group CRM / Command Center to become the autonomous o
 
 ## Core mandate
 
-The system should make the founder and Board experience simple:
+The system should make the [[founder]] and Board experience simple:
 
 ```text
 Send input -> Margot clarifies -> Board/team routes -> draft packet generates -> human approves -> local/preview action runs -> outcome learns
@@ -35,11 +35,11 @@ Still approval-gated:
 - destructive migrations
 - external client commitments
 - paid provider jobs above configured caps
-- exposing credentials or sensitive client/founder data
+- exposing credentials or sensitive client/[[founder]] data
 
 ## Product translation
 
-In the Synthex app checkout, the mandate is recorded at:
+In the [[synthex]] app checkout, the mandate is recorded at:
 
 ```text
 /Users/phill-mac/Synthex/docs/unite-group/autonomous-command-center-authority-2026-05-19.md

@@ -3,7 +3,7 @@ type: wiki
 updated: 2026-05-18
 ---
 
-# Synthex SEO/AEO/GEO Master Generator — Runtime Reconciliation + Deployment Lifecycle Architecture
+# [[synthex]] SEO/AEO/GEO Master Generator — Runtime Reconciliation + Deployment Lifecycle Architecture
 
 Purpose: turn search visibility into ARR by running an evidence-gated system across Google Search, Google AI surfaces, Bing Search, and Bing/Copilot grounding surfaces.
 

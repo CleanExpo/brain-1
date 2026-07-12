@@ -1,0 +1,3 @@
+
+# Claude Code ephemeral agent worktrees (not vault content)
+.claude/worktrees/

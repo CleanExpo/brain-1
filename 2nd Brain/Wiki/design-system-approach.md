@@ -5,7 +5,7 @@ updated: 2026-05-08
 
 ## Overview
 
-This section details the industry-standard tools used for wireframing, high-fidelity mockups, and interactive prototyping. While 2D tools remain foundational, the industry is rapidly adopting 3D space, AI integration, standardized markdown specifications, and hosting services to create more immersive and realistic user experiences. Google's open-source `DESIGN.md` specification now provides a shared, human-readable format for design systems to ensure consistency across AI agents.
+This section details the industry-standard tools used for wireframing, high-fidelity mockups, and interactive prototyping. While 2D tools remain foundational, the industry is rapidly adopting 3D space, AI integration, standardized markdown specifications, and hosting services to create more immersive and realistic user experiences. Google's open-source `DESIGN.md` specification [[now]] provides a shared, human-readable format for design systems to ensure consistency across AI agents.
 
 ## 🛠️ Core 2D Design Tools
 
@@ -21,7 +21,7 @@ As interfaces become more complex, designers are moving beyond flat screens to i
 
 ### 🌐 Emerging 3D Prototyping Workflows
 
-The ability to prototype in three dimensions (X, Y, Z axes) is revolutionizing how we design for AR/VR, complex product interfaces, and immersive web experiences. Advanced workflows now integrate AI, dedicated hosting, and standardized markdown specifications to create high-value, animated sites.
+The ability to prototype in three dimensions (X, Y, Z axes) is revolutionizing how we design for AR/VR, complex product interfaces, and immersive web experiences. Advanced workflows [[now]] integrate AI, dedicated hosting, and standardized markdown specifications to create high-value, animated sites.
 
 **Workflow Summary: From 2D Concept to 3D Prototype**
 

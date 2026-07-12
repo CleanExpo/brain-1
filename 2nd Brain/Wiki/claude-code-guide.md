@@ -60,7 +60,7 @@ Source: `Sources/This Anthropic Engineer Uses Claude Code Differently Than Every
 1. **Escape × 2** — single Esc interrupts the agent; double-Esc jumps back in the conversation to reset state without losing the session. Use this instead of `/clear` when you only want to roll one decision back.
 2. **Auto-accept mode** (`Shift+Tab`) — Claude stops asking permission per action; combine with per-command allowlists in settings (e.g. always-allow `npm run test`) for true loop-mode work.
 3. **`@filename` references inside `claude.md`** — pull other files into context on demand instead of bloating the root claude.md.
-4. **Think between tool calls** — Claude 4+ models think between every tool call (not only between turns). Add "think hard" to the prompt explicitly before debug passes; the lighter-grey reasoning trace is now visible.
+4. **Think between tool calls** — Claude 4+ models think between every tool call (not only between turns). Add "think hard" to the prompt explicitly before debug passes; the lighter-grey reasoning trace is [[now]] visible.
 5. **Multi-Claude orchestration via shared markdown** — Anthropic engineers run 2–4 Claudes simultaneously. Pattern: one Claude writes `ticket.md` as if leaving a note for another developer; second Claude reads it. Beats native multi-agent today; aligns with [[agency-blueprint]] handoff pattern.
 6. **Permission management = velocity** — out-of-box, reads are free, writes/bash prompt. Tune the always-allow list per project; it's the single biggest workflow unlock for AFK loops.
 7. **CLI tools beat MCP when both exist** — re-stated by Cal: install `gh`, `docker`, `bq` etc. as CLIs and let Claude run them directly. Matches our CLI > API > MCP doctrine above. Only reach for MCP when no CLI exists.

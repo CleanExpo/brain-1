@@ -3,7 +3,7 @@ type: wiki
 updated: 2026-05-13
 ---
 
-> **Operating constraints (2026-05-13 founder directive — see [[pathway-to-2b-2026-2028]]):**
+> **Operating constraints (2026-05-13 [[founder]] directive — see [[pathway-to-2b-2026-2028]]):**
 > 1. NO AD SPEND — [[synthex|Synthex]] is the marketing engine, all in-house
 > 2. VETTED CLIENTS ONLY — Phill personally vets every onboarding
 > 3. VIDEO-FIRST for Phill (NotebookLM daily + Margot ElevenLabs voice)

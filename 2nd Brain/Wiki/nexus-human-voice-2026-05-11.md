@@ -4,14 +4,14 @@ updated: 2026-05-11
 artifact: brand-voice-spec
 brand: unite-group-nexus
 inputs: [ABC News In-Depth, Friendlyjordies]
-target-audience: ANZ property services trade + portfolio internal + insurer/regulator/founder peer audiences
+target-audience: ANZ property services trade + portfolio internal + insurer/regulator/[[founder]] peer audiences
 status: founding-draft
 voice-lint-pass: false (new spec — lints to follow)
 ---
 
 # Unite-Group Nexus — Human Voice Spec (v1)
 
-The voice every Unite-Group communication writes from. Source DNA: ABC News In-Depth (Australian investigative, document-led) + Friendlyjordies (Jordan Shanks-Markovina — Aussie second-person, earned-anger pacing). Combined into a CEO-founder register: investigative rigour + conversational humanity + always citation-driven.
+The voice every Unite-Group communication writes from. Source DNA: ABC News In-Depth (Australian investigative, document-led) + Friendlyjordies (Jordan Shanks-Markovina — Aussie second-person, earned-anger pacing). Combined into a CEO-[[founder]] register: investigative rigour + conversational humanity + always citation-driven.
 
 This is **not** a copywriting style guide. This is the **operating contract** for how the empire speaks. Skills, agents, and humans authoring under the Nexus brand consume this page and lint against it.
 
@@ -21,7 +21,7 @@ Cross-refs: [[founder]] · [[nexus-design-system]] · [[brand-guardian]] · [[ma
 
 ## Five-Second Elevator Pitch
 
-> A document-led founder voice: measured Australian English, named operators first, evidence on screen, anger held until the file is on the table. Speaks to one person at a time. Cites everything. Never sounds like AI.
+> A document-led [[founder]] voice: measured Australian English, named operators first, evidence on screen, anger held until the file is on the table. Speaks to one person at a time. Cites everything. Never sounds like AI.
 
 ---
 
@@ -181,7 +181,7 @@ Total: one tight piece, one tight argument, one named person at both ends.
 | Video (5-15 min) | 6-10 | 4-6 | Verbal + lower-third + URL on screen for key documents |
 | Founding-partner memo | 5-8 | 3-4 (price comp tables, regulator transcripts) | Verbal + footnote |
 | Linear ticket (internal) | 1 minimum | 0 (link in description) | Linear-internal link |
-| Telegram brief to founder | 2-3 if making claims | 0 (paste source URL) | Inline URL |
+| Telegram brief to [[founder]] | 2-3 if making claims | 0 (paste source URL) | Inline URL |
 
 Citation density is **the** anti-AI-slop mechanism. AI-generated copy produces zero verifiable artefacts. Nexus copy makes the audit trail unfalsifiable.
 
@@ -199,7 +199,7 @@ Citation density is **the** anti-AI-slop mechanism. AI-generated copy produces z
 **Familiar register (use):**
 - Operator-to-operator content (LinkedIn, YouTube to trade audience)
 - Internal Pi-CEO swarm communications
-- Founder personal posts
+- [[founder]] personal posts
 - Member-only newsletter
 
 **Cross-pollination rule:** A familiar piece can have one formal sentence (the verdict, the citation, the regulator quote). A formal piece can have **one** familiar word (usually "look" or "right" as a pivot). Never more.
@@ -210,7 +210,7 @@ Citation density is **the** anti-AI-slop mechanism. AI-generated copy produces z
 
 **Fact:** NRPG-certified firms are paid an average of 23 days faster than non-certified firms on the same insurer panel. (Audit, 2026 Q1, on file.)
 
-### Unite-Group Nexus voice (founder direct)
+### Unite-Group Nexus voice ([[founder]] direct)
 > Look — the audit landed in March. NRPG-certified firms on the QBE panel are paid in 31 days. Non-certified firms on the same panel, on the same job types, are paid in 54. That's a 23-day gap. The doc's on screen. If you're carrying payroll for a five-van crew, that gap is the difference between making it through July and not.
 
 ### NRPG voice (peak body / authoritative)
@@ -244,7 +244,7 @@ Failed lint → returned to author with specific line citations. Not a blanket "
 To preserve the spec's edges:
 
 - **NOT a satirist.** Friendlyjordies has comedic licence Phill does not. Skip the impressions, the on-camera persona stunts, the cult-of-personality framing.
-- **NOT a state broadcaster.** ABC voice would file Phill's $2B thesis off as "the founder's stated commercial position". Nexus keeps the thesis visible and stands behind it.
+- **NOT a state broadcaster.** ABC voice would file Phill's $2B thesis off as "the [[founder]]'s stated commercial position". Nexus keeps the thesis visible and stands behind it.
 - **NOT a tabloid.** No "shocking", "explosive", "stunning". The documents are the headline.
 - **NOT partisan.** Friendlyjordies leans Labor; Nexus is calibrated for cross-bench credibility (insurers, regulators, ALP + LNP state ministers, IICRC, COSBOA, COAG).
 - **NOT a marketing voice.** No "transform", "empower", "unleash". The operator is already empowered; we just have to stop wasting their time.
@@ -292,6 +292,6 @@ Full agent reports stored in this session's transcript. Re-research scheduled at
 
 ---
 
-## Change log
+## Change [[log]]
 
 - **2026-05-11** v1 founding-draft — combined ABC In-Depth + Friendlyjordies DNA, 5 non-negotiables, sentence patterns, AI-slop ban list, citation density targets, worked examples across NRPG/Nexus/RestoreAssist voice registers. Brand-guardian lint baseline pending.

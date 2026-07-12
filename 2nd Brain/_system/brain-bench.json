@@ -1,0 +1,7 @@
+[
+  { "question": "which Vercel account is billed and what drives the bill", "expect_file_contains": "vercel-account-map" },
+  { "question": "how to recover from a failed Prisma migration P3009", "expect_file_contains": "prisma-migration-recovery" },
+  { "question": "canonical Unite-Group checkout folder on the Mac Mini", "expect_file_contains": "unite-group-canonical-folder" },
+  { "question": "ARMS framework second brain build principles", "expect_file_contains": "second-brain-arms-principles" },
+  { "question": "styled faceless brand marketing video pipeline skill", "expect_file_contains": "brand-video" }
+]

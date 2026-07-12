@@ -13,8 +13,8 @@ Stand up an autonomous CEO control layer that drives production readiness, reven
 
 Non-negotiable boundaries:
 - Unite-Group / Unite CRM = portfolio CRM source of truth
-- Synthex = marketing/campaign production engine only
-- RestoreAssist/ATO/DR-NRPG/CCW/CARSI/etc = execution assets
+- [[synthex]] = marketing/campaign production engine only
+- RestoreAssist/ATO/DR-NRPG/[[ccw]]/[[carsi]]/etc = execution assets
 - No green status without verifiable evidence
 - No auto-publish, no paid spend, no secret exposure
 
@@ -26,7 +26,7 @@ Model and budget routing (v0):
 Workstream sequence (7 tasks):
 1) Governance + model-routing baseline
 2) Intake normalization contract (Plaud/chat/docs/repo signal -> structured brief)
-3) CRM-first routing policy (Synthex-only-if-marketing gate)
+3) CRM-first routing policy ([[synthex]]-only-if-marketing gate)
 4) Kanban execution spine (durable tasks, dependencies, handoff rules)
 5) Verification gates (repo/test/deploy evidence requirements)
 6) RYG dashboard + daily Hermes update scout
@@ -47,7 +47,7 @@ Final board card IDs (unite-group-portfolio-ops):
 
 Global safety gates (apply to every task):
 - Gate A: No production mutation in v0 planning phase
-- Gate B: Every claim includes command output/log link/artifact path
+- Gate B: Every claim includes command output/[[log]] link/artifact path
 - Gate C: Any tool outage (Pi-CEO/Margot/Linear/CRM) gets one retry max, then fallback to Kanban + local files
 - Gate D: No completion marked GREEN without explicit pass evidence
 
@@ -400,7 +400,7 @@ Contract version:
 
 - One canonical schema version exists and is documented
 - Three channel examples exist: Plaud recording, chat brief, repo signal
-- Routing explicitly enforces CRM-first and Synthex marketing gate
+- Routing explicitly enforces CRM-first and [[synthex]] marketing gate
 - Evidence + RYG fields embedded so no unverifiable GREEN claims
 - Persisted in local spec file and linked in Hermes Kanban outcome
 

@@ -21,7 +21,7 @@ Seed cards (triage, no execution yet):
 3. `t_7d4959aa` — UG-OPS-03 Portfolio RYG dashboard cadence + verification gates
 4. `t_82f1a895` — UG-OPS-04 Build plan v1 for autonomous CEO control layer (no coding yet)
 
-## Update Scout (run now)
+## Update Scout (run [[now]])
 Commands executed:
 - `hermes update --check`
 - `hermes version`
@@ -33,7 +33,7 @@ Result snapshot:
 - Delta: none (already up to date)
 
 Recommendation:
-- `IGNORE` for now (no update needed)
+- `IGNORE` for [[now]] (no update needed)
 - Trigger `CANARY` only when a release includes critical security fixes or features that directly improve verification, throughput, or cost in portfolio operations
 
 ## Plaud Intake Flow (v1)
@@ -54,8 +54,8 @@ Scope: Plaud NotePin S as mobile voice intake only. Routing authority remains [[
 
 3) Route (non-negotiable order)
 - First write: Unite CRM record (source of truth)
-- If and only if marketing/campaign work: route execution brief to Synthex
-- All other product/repo work: execution assets (RestoreAssist, ATO, DR-NRPG, CCW, CARSI, etc.)
+- If and only if marketing/campaign work: route execution brief to [[synthex]]
+- All other product/repo work: execution assets (RestoreAssist, ATO, DR-NRPG, [[ccw]], [[carsi]], etc.)
 
 4) Persist
 - Create/update Kanban task with CRM reference ID
@@ -77,14 +77,14 @@ New Plaud packets added three durable workstreams:
 
 Routing decision:
 
-- Founder voice notes enter Plaud/Wiki first.
+- [[founder]] voice notes enter Plaud/Wiki first.
 - Margot normalizes into a short brief and assigns business context.
 - Unite-Group CRM becomes the operating record.
-- Synthex receives only marketing, search, campaign, proposal, and presentation tasks.
+- [[synthex]] receives only marketing, search, campaign, proposal, and presentation tasks.
 - Product and engineering tasks go to their owning repo and must close through [[mandatory-close-the-loop-protocol]].
 
 ## Build Plan (no-code phase)
-Phase 0 — Control surface and governance (now)
+Phase 0 — Control surface and governance ([[now]])
 - Board created
 - Intake/route boundaries locked
 - Verification gates defined
@@ -92,7 +92,7 @@ Phase 0 — Control surface and governance (now)
 Phase 1 — Intake and triage wiring
 - Standardise Plaud -> Margot brief schema
 - Auto-create triage cards with CRM references
-- Enforce role classification (CRM vs Synthex vs execution assets)
+- Enforce role classification (CRM vs [[synthex]] vs execution assets)
 
 Phase 2 — Execution and QA lanes
 - Add explicit owner, due date, and acceptance checks per card
@@ -115,3 +115,10 @@ Phase 4 — Automation hardening
 ## RYG (today)
 - Status: GREEN
 - Why: Board created, scout run and verified, intake flow and phased plan documented, no coding started
+
+## Board Directives Log
+
+### 2026-06-30 — Complete the Nexus OS within the Unite-Group CRM
+**Decision:** APPROVE BUILD (phased); reclassify the "persistent host spend" as in-authority execution (Docker-local + Tailscale = $0, under the $1k gate) — agent ships all reversible prep (CRM `crm_*` branch migration, host scaffolding, L4 auth/MFA scaffold); only 3 atoms stay founder-only: bridge secret, apps/web deploy, CRM prod promotion.
+**Directive to:** Agent (PM-Core) — author CRM unification on a Supabase branch + script the Docker-local host; founder clears the 3 gates.
+**Condition for revisit:** if the persistent host turns out to need real (>$1k/yr) managed infra rather than Docker-local.

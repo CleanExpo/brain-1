@@ -26,3 +26,12 @@ Sources/Completed/*.mp3
 
 # Local temp/signup state (per-machine, may contain transient secrets)
 .tmp*
+
+# Agentic runtime state (machine-generated control-plane output, not knowledge content)
+# Keeps the vault's `git status` clean — these regenerate on every agent run.
+.agentic_nexus/
+2nd Brain/.agentic_nexus/
+.nexus-research-ingest-state.json
+
+# Claude Code ephemeral agent worktrees (not vault content)
+.claude/worktrees/

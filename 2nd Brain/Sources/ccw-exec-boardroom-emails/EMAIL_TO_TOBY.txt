@@ -1,0 +1,24 @@
+Subject: Your direct Executive Board Room line is now live — @UniteGroupCCWBot
+
+Hi Toby,
+
+Your private line into the Executive Board Room for CCW is ready.
+
+I've created a dedicated Telegram bot for you (@UniteGroupCCWBot). You can drop any idea, question, pricing thought, inventory need, or feature request at any time. The system will:
+
+- Ask you 2–4 sharp qualifying questions so we extract exactly the outcome you want
+- Automatically share the full context with Rana (with Board summary)
+- Route it through the Pi-CEO Board personas and come back to you with updates and next actions
+
+Click here to start: https://t.me/UniteGroupCCWBot
+
+(or search for @UniteGroupCCWBot if the link doesn't open)
+
+You're in Brisbane (AEST). Rana is in Pakistan (PKT). The bot is always-on, so reply whenever it suits you.
+
+I'm looking forward to hearing what you're working on right now.
+
+Best,
+Phill McGurk
+Founder, Unite-Group
+contact@unite-group.in

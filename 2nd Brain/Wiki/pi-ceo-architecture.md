@@ -80,22 +80,22 @@ Three-layer autonomous engineering system powered by Claude. Pi-CEO converts a G
 
 Pi-CEO → Linear trigger activated with `DRY_RUN=false`, 15-min launchd cron (activated 2026-05-08).
 
-## CCW First-Client Treatment (Wave 5.2, shipped 2026-05-13)
+## [[ccw]] First-Client Treatment (Wave 5.2, shipped 2026-05-13)
 
-CS-tier1 + daily 6-pager now have a real CCW data path:
+CS-tier1 + daily 6-pager [[now]] have a real [[ccw]] data path:
 
 - **Source-of-truth table:** `ccw_support_tickets` on Unite-Group Supabase (`lksfwktwtmyznckodsau`). Columns: source (gmail/manual/linear), gmail_message_id, gmail_thread_id, received_at, first_response_at, resolved_at, state, priority, snippet, customer_org. RLS service-role only, updated_at trigger.
 - **Ingest:** `~/.hermes/scripts/toby-watch.py` polls Composio Gmail (`from:tobyb@ccwarehouse.com.au newer_than:1d`), upserts via `gmail_message_id`. Backfill window 60d on first run via `backfill_done` state flag. Single-shot Telegram alert preserved via `~/.hermes/state/toby_watch.json`. Second pass per cycle matches Phill's outgoing (`to:tobyb@... newer_than:7d`) against `gmail_thread_id` to compute `first_response_at`.
-- **Metrics provider:** `swarm/providers/ccw_supabase.py` (Pi-Dev-Ops `feat/internal-pivot-2026-05-11`) reads open tickets per cycle, emits `RawCsMetrics(business_id="ccw-crm", ...)` with `tickets_total`, `avg_first_response_minutes`, `open_enterprise_churn_threats=escalated_count`. NPS/FCR/GRR null until we survey CCW directly.
+- **Metrics provider:** `swarm/providers/ccw_supabase.py` (Pi-Dev-Ops `feat/internal-pivot-2026-05-11`) reads open tickets per cycle, emits `RawCsMetrics(business_id="ccw-crm", ...)` with `tickets_total`, `avg_first_response_minutes`, `open_enterprise_churn_threats=escalated_count`. NPS/FCR/GRR null until we survey [[ccw]] directly.
 - **6-pager pin:** `swarm/six_pager.py` reads `SIX_PAGER_PRIORITY_BUSINESSES` env (default `ccw-crm`), pins matched rows first in CS section with `⭐` tag.
 
-**Why this matters:** the empire's first paying client now has eyes on every touch from Phill's morning brief onwards. First-response < 30m goal becomes measurable; escalation = automatic critical alert. Operator-priority commitment is no longer manual.
+**Why this matters:** the empire's first paying client [[now]] has eyes on every touch from Phill's morning brief onwards. First-response < 30m goal becomes measurable; escalation = automatic critical alert. Operator-priority commitment is no longer manual.
 
 Cross-ref [[ccw]] · [[operational-priorities-q2-2026]] · [[wave-roadmap]] Wave 5.2.
 
 ## Margot Voice (ElevenLabs, shipped 2026-05-13)
 
-Margot now speaks via `swarm/voice_compose.py:compose_margot_voice_reply()`. Reply text → `margot_reply_friendly_text` transform (emoji strip + currency/percentage normalisation + abbreviation expansion) → POST `eleven_turbo_v2_5` at `ELEVENLABS_VOICE_ID`. 800-char cap (≈60s audio) keeps replies short. Gated by `MARGOT_VOICE_REPLY_ENABLED=1`. Auto-fallback to text-only on ElevenLabs failure or cap-exceeded. Used by `swarm/margot_bot.py` and `swarm/portfolio_pulse_telegram.py`.
+Margot [[now]] speaks via `swarm/voice_compose.py:compose_margot_voice_reply()`. Reply text → `margot_reply_friendly_text` transform (emoji strip + currency/percentage normalisation + abbreviation expansion) → POST `eleven_turbo_v2_5` at `ELEVENLABS_VOICE_ID`. 800-char cap (≈60s audio) keeps replies short. Gated by `MARGOT_VOICE_REPLY_ENABLED=1`. Auto-fallback to text-only on ElevenLabs failure or cap-exceeded. Used by `swarm/margot_bot.py` and `swarm/portfolio_pulse_telegram.py`.
 
 ## Margot Model Selection (current as of 2026-05-13)
 
@@ -107,23 +107,23 @@ Why not Gemma 4 family: `gemma4:latest` (8.9GB) and `gemma4:26b` (16.8GB) both f
 
 Qwen 3 14B passes a 7/7 verbatim-quote test against the pathway page (filename + 5 constraints quoted exactly). 40K context handles the full Margot prompt without trimming. Cold-load ~77s; warm calls ~5s. The compact-pathway-pin + end-of-system placement from commit `a221ec5` is preserved as a defensive measure across model swaps.
 
-**Pulling now (background, ~17GB):** `qwen3:30b-a3b-q4_K_M` — Qwen 3 MoE (30B total, 3B active params). MoE runtime footprint should fit RAM while delivering stronger synthesis than 14B. Promotion candidate once pull completes.
+**Pulling [[now]] (background, ~17GB):** `qwen3:30b-a3b-q4_K_M` — Qwen 3 MoE (30B total, 3B active params). MoE runtime footprint should fit RAM while delivering stronger synthesis than 14B. Promotion candidate once pull completes.
 
 ## Developer Activity Observability (Plan 3, shipped 2026-05-13)
 
-Pi-CEO now sees per-developer engineering cadence end-to-end without leaving the empire dashboard. Architecture:
+Pi-CEO [[now]] sees per-developer engineering cadence end-to-end without leaving the empire dashboard. Architecture:
 
 - **Schema:** `developer_profile` (active devs + git author emails + timezone + hire date) + `developer_branch_map` (PK `(repo, branch)`, FK to Linear by string `linear_issue_id`). RLS-locked to service_role.
-- **Data path:** `src/lib/developers/repository.ts → buildSnapshot(profile)` joins `integration_github_commits` + `integration_github_prs` + `developer_branch_map` + `integration_linear_issues`. Parallelized via `Promise.allSettled` (tier-1: commits + PRs + branch-map; tier-2 depends on branch-map for ticket lookup). `.limit(5000)` cap on commits with warn-log to prevent silent PostgREST truncation.
+- **Data path:** `src/lib/developers/repository.ts → buildSnapshot(profile)` joins `integration_github_commits` + `integration_github_prs` + `developer_branch_map` + `integration_linear_issues`. Parallelized via `Promise.allSettled` (tier-1: commits + PRs + branch-map; tier-2 depends on branch-map for ticket lookup). `.limit(5000)` cap on commits with warn-[[log]] to prevent silent PostgREST truncation.
 - **Surface:** `/en/empire/developers` (list) + `/en/empire/developers/[email]` (drilldown). Server components calling shared `dashboard-state.ts` lib directly — no `fetch` round-trip, no `NEXTAUTH_URL` dependency.
 - **Seeder:** wedged into the existing GitHub cron (`/api/cron/integrations/github`, `maxDuration=300`). Enumerates branches via Octokit, derives `(repo, branch, linear_issue_id?)` from `[A-Z]{2,5}-\d+` regex against branch + commit message, upserts with explicit `onConflict: "repo,branch"`.
-- **First wired developer:** Rana Muzamil. Live snapshot 2026-05-13: 953 commits/30d (CCW-CRM 807 + CARSI 146), 95 today, 0 open PRs. Two branch-map rows seeded (RestoreAssist).
+- **First wired developer:** Rana Muzamil. Live snapshot 2026-05-13: 953 commits/30d ([[ccw]]-CRM 807 + [[carsi]] 146), 95 today, 0 open PRs. Two branch-map rows seeded (RestoreAssist).
 
-**Why this matters:** the empire's first full-loop autonomous engineering signal. Margot + Board can now reason about per-developer cadence (today / 7d / 30d / blocked-on-review / hrs-since-push) without scraping git or asking the contractor. Extends naturally to every future contractor + the autonomous Builder swarm. Cross-ref [[wave-roadmap]] Wave 5.1+.
+**Why this matters:** the empire's first full-loop autonomous engineering signal. Margot + Board can [[now]] reason about per-developer cadence (today / 7d / 30d / blocked-on-review / hrs-since-push) without scraping git or asking the contractor. Extends naturally to every future contractor + the autonomous Builder swarm. Cross-ref [[wave-roadmap]] Wave 5.1+.
 
 ## Linear Ticket-Generation Invariants (PR #203, merged 2026-05-10)
 
-Four dedup rules now enforced — the swarm previously flooded Pi-Dev-Ops backlog (140 open, 8 spurious Urgent) by ignoring these:
+Four dedup rules [[now]] enforced — the swarm previously flooded Pi-Dev-Ops backlog (140 open, 8 spurious Urgent) by ignoring these:
 
 | Generator | Rule | File |
 |---|---|---|
@@ -138,7 +138,7 @@ Effect: backlog 140 → 43, Urgent 8 → 0 in a single session (2026-05-10).
 
 TAO decomposition (Opus → Sonnet → Haiku) is the **sub-agent-as-context-firewall** pattern in our stack. Heavy data tasks (Linear scan, gap audit, repo scan) live in the Specialist or Worker tier so they never pollute the Orchestrator context. The Arize / Alyx case study (`Sources/Hierarchical Memory Context Management in Agents…`) validates this: when one agent's context grows unbounded, sub-agents are the answer.
 
-Practical rules now in effect:
+Practical rules [[now]] in effect:
 
 - **No raw spans in Margot's main loop** — heavy queries (Linear GraphQL, Supabase) run as Python scripts in [[hermes-agent]] and return digests, not raw rows.
 - **Head/tail truncation** with retrievable memory store — design target for [[wave-roadmap]] Wave 6 long-term memory layer (Arize reports their team still working on this; we should not be ahead of them blind).
@@ -150,26 +150,26 @@ Practical rules now in effect:
 
 [[wave-roadmap]] · [[agency-hierarchy]] · [[autonomous-sdlc]] · [[decision-frameworks]] · [[businesses-overview]] · [[agent-memory-patterns]] · [[claude-code-guide]] · [[board-deliberation-browser-use-org-2026-05-15]]
 
-## Board Directives Log
+## Board Directives [[log]]
 
 ### 2026-05-15 — browser-use org adoption Wave 1
 **Decision:** Wave 1 = vibetest-use MCP install + bubus pilot (gated on Pi-CEO infra/portfolio ruling) + bux 2FA-live-view pattern lift into Pilot Phase 2.
 **Directive to:** pm-core (vibetest-use install), superpowers:writing-plans agent (plan authoring), Phill (Pi-CEO classification ruling).
 **Condition for revisit:** Pi-CEO classified as portfolio (not infra) under the prior [[board-deliberation-browser-harness-2026-05-14]] sequencing lock — bubus moves to Wave 2 automatically.
 
-## Board Directives Log
+## Board Directives [[log]]
 
 ### 2026-05-15 — Install enforcement discipline across the swarm
-**Decision:** Ship a four-layer enforcement loop by Tue 2026-05-19 EOD: (L1) Decision-Rights Matrix prefix in every agent prompt, (L2) pre-emit founder-voice self-critique on every controller turn, (L3) `~/.claude/hooks/Stop/` mechanical block on "Want me to" / "Should I" / options-without-default-recommendation, (L4) violation log to `~/Pi-CEO/.harness/swarm/controller-violations.jsonl` aggregated into Margot's Monday weekly brief.
+**Decision:** Ship a four-layer enforcement loop by Tue 2026-05-19 EOD: (L1) Decision-Rights Matrix prefix in every agent prompt, (L2) pre-emit [[founder]]-voice self-critique on every controller turn, (L3) `~/.claude/hooks/Stop/` mechanical block on "Want me to" / "Should I" / options-without-default-recommendation, (L4) violation [[log]] to `~/Pi-CEO/.harness/swarm/controller-violations.jsonl` aggregated into Margot's Monday weekly brief.
 **Directive to:** Technical Architect (controller-agent self) — hooks shipped Mon 2026-05-18 EOD AEST.
-**Condition for revisit:** If after 30 days of operation the violation-log trend is flat or rising rather than declining, the discipline is performative — escalate to model replacement or prompt-scaffolding rewrite at the controller layer.
+**Condition for revisit:** If after 30 days of operation the violation-[[log]] trend is flat or rising rather than declining, the discipline is performative — escalate to model replacement or prompt-scaffolding rewrite at the controller layer.
 
 ### 2026-05-15 — Install autonomous-continue mechanism (stops-after-one-task fix)
 **Decision:** Ship Stop-hook chain extension that auto-continues to the next queued task while in armed autonomous mode, with triple-cap (count default 10, wall-clock 2h, ~200k tokens) and Telegram-driven HALT path. Queue is session-scoped at `~/Pi-CEO/.harness/swarm/autonomous-queue.jsonl`; state at `~/.claude/state/autonomous.json`; HALT sentinel at `~/Pi-CEO/.harness/swarm/HALT`.
 **Directive to:** Technical Architect (controller agent self) — hook shipped same turn 2026-05-15.
-**Condition for revisit:** If first 10 autonomous sessions show value-additive task selection <70% (Phill post-hoc review OR violation-log spike), revert to user-gated turn behaviour.
+**Condition for revisit:** If first 10 autonomous sessions show value-additive task selection <70% (Phill post-hoc review OR violation-[[log]] spike), revert to user-gated turn behaviour.
 
 ### 2026-05-15 — Install three-tier multi-model quality verification gate (Layer 6 of enforcement loop)
-**Decision:** Ship three-tier quality stack over every controller output. Tier 1: Haiku-3 minority-veto panel (QA Lead / Brand Guardian / Contrarian specialisations) per output, ~$0.0003/output. Tier 2: Sonnet arbiter + Board consult on Tier-1 disagreement or high-stakes filter. Tier 3: human (Phill) only on Tier-2 unresolved or irreversible-action gates. Auto-labelled calibration corpus mined from existing session transcripts (zero founder time); weekly Hermes recalibration cron weights reviewers per Spearman correlation with auto-labels. Targets TNR rise from 25% → 60-70% per research findings Q1.5 + Q5.
+**Decision:** Ship three-tier quality stack over every controller output. Tier 1: Haiku-3 minority-veto panel (QA Lead / Brand Guardian / Contrarian specialisations) per output, ~$0.0003/output. Tier 2: Sonnet arbiter + Board consult on Tier-1 disagreement or high-stakes filter. Tier 3: human (Phill) only on Tier-2 unresolved or irreversible-action gates. Auto-labelled calibration corpus mined from existing session transcripts (zero [[founder]] time); weekly Hermes recalibration cron weights reviewers per Spearman correlation with auto-labels. Targets TNR rise from 25% → 60-70% per research findings Q1.5 + Q5.
 **Directive to:** Technical Architect (controller agent self) — Tier 1 hook + corpus miner shipped same session 2026-05-15; Hermes recalibration cron first firing Mon 2026-05-25 06:00 AEST.
 **Condition for revisit:** If measured aggregate TNR after first 100 controller outputs stays <50%, restructure (Sonnet in Tier 1 at higher cost, or hierarchical cascade replacing minority-veto).

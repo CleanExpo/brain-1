@@ -11,21 +11,21 @@ Scan output across the 14-source batch landed in `Sources/Completed/` 2026-05-11
 
 ### 1. Claude HTML Slides skill → adopt across portfolio
 **Source:** `Claude HTML Slides = The NEW Powerpoint Killer (Full Tutorial).md`
-**What:** Install the `zarazhangrui/frontend-slides` skill globally; teach it each business's DESIGN.md so every Margot research output, board memo, investor deck, and CCW client-facing deliverable ships as a branded HTML slide deck (animated, dynamic charts, F11 presenter mode) instead of PDF or PowerPoint.
+**What:** Install the `zarazhangrui/frontend-slides` skill globally; teach it each business's DESIGN.md so every Margot research output, board memo, investor deck, and [[ccw]] client-facing deliverable ships as a branded HTML slide deck (animated, dynamic charts, F11 presenter mode) instead of PDF or PowerPoint.
 **Why:** Replaces Gamma ($/month, generic look) and PowerPoint (no brand voice). Slides become a wave-plan output of the marketing-orchestrator and ceo-board skills. Compounds DESIGN.md investment we already made.
 **Cost:** 1 agent-hour to install the skill + per-brand HTML mock; ongoing zero. Phill action: pick first deck to test (suggest investor-update format from exit-thesis numbers).
 **Path D check:** Yes — pure skill, lives in `~/.claude/skills/` and `~/Pi-CEO/Pi-Dev-Ops/skills/`. Unaffected by Foundry migration.
 
 ### 2. DESIGN.md awesome repo → seed each portfolio repo's `.claude/DESIGN.md`
 **Source:** `Your AI UI Looks Generic… This Fixes It (DESIGN.md).md` + `Google's New DESIGN.md Just Changed Claude Design Forever.md`
-**What:** Pull a starter DESIGN.md from `github.com/VoltAgent/awesome-design-md` for each of the 6 active portfolio brands (ra, dr, nrpg, carsi, ccw, synthex, unite-hub) — drop into each repo's `.claude/DESIGN.md` so Claude Code, Claude Design, Cursor, and v0 all read the same brand spec. Run Google's open-source DESIGN.md CLI lint (catches contrast bugs + orphan tokens) in CI for each repo. The remotion-brand-codify skill already writes `.design.md` files at `Synthex/packages/brand-config/src/brands/{slug}.design.md` — this aligns the wider repo with that spec.
+**What:** Pull a starter DESIGN.md from `github.com/VoltAgent/awesome-design-md` for each of the 6 active portfolio brands (ra, dr, nrpg, [[carsi]], [[ccw]], [[synthex]], unite-hub) — drop into each repo's `.claude/DESIGN.md` so Claude Code, Claude Design, Cursor, and v0 all read the same brand spec. Run Google's open-source DESIGN.md CLI lint (catches contrast bugs + orphan tokens) in CI for each repo. The remotion-brand-codify skill already writes `.design.md` files at `Synthex/packages/brand-config/src/brands/{slug}.design.md` — this aligns the wider repo with that spec.
 **Why:** Today each repo has implicit brand drift between Claude Code and Claude Design output. DESIGN.md is the brand contract enforced by AI agents on every screen. Aligns with [[design-system-approach]] and the existing remotion-brand-codify workflow.
 **Cost:** 1 agent-hour per repo × 8 repos = 1 day to roll out. Tooling: clone awesome-design-md once, adapt, commit. Lint step adds <2s to CI.
 **Path D check:** Yes — DESIGN.md files live in source repos, independent of where the action runtime lives.
 
 ### 3. Cal Rueb (Anthropic Applied AI) internal workflow patterns → graduate into our Pi-CEO playbook
 **Source:** `This Anthropic Engineer Uses Claude Code Differently Than Everyone Else.md`
-**What:** Codify five Anthropic-internal patterns we're not running consistently: (a) escape-twice to roll back a session, (b) auto-accept mode (`shift-tab`) for trusted loops, (c) `@filename` references inside `claude.md` to pull other context, (d) think-between-tool-calls now native — explicitly prompt "think hard" before debugging passes, (e) multi-Claude orchestration via a shared `ticket.md` file. Add these to `claude-code-guide.md` Hidden Cities section.
+**What:** Codify five Anthropic-internal patterns we're not running consistently: (a) escape-twice to roll back a session, (b) auto-accept mode (`shift-tab`) for trusted loops, (c) `@filename` references inside `claude.md` to pull other context, (d) think-between-tool-calls [[now]] native — explicitly prompt "think hard" before debugging passes, (e) multi-Claude orchestration via a shared `ticket.md` file. Add these to `claude-code-guide.md` Hidden Cities section.
 **Why:** Each is a measurable productivity unlock on existing surface — no new infra. Anthropic engineers run 4 Claudes simultaneously via shared markdown handoffs; the agency-blueprint roster already implies this pattern. Closes the gap between our documented workflow and Anthropic's internal one.
 **Cost:** 0.5 agent-hour to update [[claude-code-guide]]. Phill action: nil.
 **Path D check:** Yes — workflow doc, repo-resident, Foundry-neutral.

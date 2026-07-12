@@ -16,10 +16,10 @@ Three features launched that directly affect [[pi-ceo-architecture]]:
 - **Multi-Agent Orchestration** (beta) — native Anthropic orchestration layer for spawning sub-agents. This is Pi-CEO Layer 2 (Board) in native infrastructure — evaluate against current Railway setup.
 
 ### Claude Code Updates
-- `--plugin-url` flag now live — remote skill loading without local install
+- `--plugin-url` flag [[now]] live — remote skill loading without local install
 - `PostToolUse` hooks available — can trigger Hermes cron on every tool call
 - MCP/OAuth stability fixes shipped
-- VS Code extension: multi-file edit now stable
+- VS Code extension: multi-file edit [[now]] stable
 
 ### API Changes
 - Opus 4.7 is GA and default for board-level tasks
@@ -42,8 +42,8 @@ Managed Agents Orchestration could replace the current Railway + cron CCR patter
 ## Google — May 2026
 
 - **Google I/O: May 19** — Gemini 4.0 expected announcement. Watch for multimodal advances affecting [[seo-linkable-assets]] strategy.
-- Gemini File Search now multimodal — can query PDFs, images, audio in corpus
-- AI Overviews appear in 25.8% of US searches; 39% of informational queries now show AI overview
+- Gemini File Search [[now]] multimodal — can query PDFs, images, audio in corpus
+- AI Overviews appear in 25.8% of US searches; 39% of informational queries [[now]] show AI overview
 
 ---
 
@@ -53,14 +53,14 @@ See [[seo-linkable-assets]] for full AEO playbook. Critical rule changes:
 
 **Google Core Update (May):**
 - Composite Core Web Vitals: non-linear penalty if any single signal falls below threshold
-- Experience is now the #1 E-E-A-T signal (not Expertise)
+- Experience is [[now]] the #1 E-E-A-T signal (not Expertise)
 - Brand trust signals measurably feed SERP position
 
 **AI Search (Perplexity, ChatGPT, Claude.ai):**
 - `GPTBot`, `ClaudeBot`, `PerplexityBot` must be allowed in robots.txt
 - Add `llms.txt` to root of all portfolio sites — machine-readable context file
 - 40–60 word answer-first blocks at page top are the citation lever — FAQ/JSON-LD schema remains essential for rich snippets in classic SERPs, but **does not measurably lift AI citation frequency** per the Ahrefs 2026-05 controlled study (some sites declined 4.6%) — see [[research-tangential-2026-05-14]]
-- "restoration software Australia" and "IAQ equipment supplier" — **unclaimed in AI search**. No ANZ brand owns the cited answer. Action: publish authority pages for RestoreAssist + Bulcs Holdings NOW.
+- "restoration software Australia" and "IAQ equipment supplier" — **unclaimed in AI search**. No ANZ brand owns the cited answer. Action: publish authority pages for RestoreAssist + Bulcs Holdings [[now]].
 
 ---
 
@@ -108,7 +108,7 @@ Source: `Sources/The New Agentic AI Workflow Feels Too Powerful.md`. Abacus AI A
 - Design: sketch → app screens, 30+ screen user journeys (web + mobile + happy / pre-qualification / save-resume / error paths), full brand systems with do/don't rules, brand-reinvention with browser-driven competitor scrape.
 - Studio media: Seedance / Kling / Veo 3 video models, Flux 0.2 Pro + GPT Image 2 image models, motion-transfer (live dancer → animated character), subject-consistency across edits and locations, Topaz AI upscale.
 
-**Watching:** Not adopting yet. Worth monitoring as a competitor to in-house [[autonomous-sdlc]] for one-shot creative asset generation — but the agentic-design output lacks the brand-system rigour of [[nexus-design-system]] + Synthex brand-config.
+**Watching:** Not adopting yet. Worth monitoring as a competitor to in-house [[autonomous-sdlc]] for one-shot creative asset generation — but the agentic-design output lacks the brand-system rigour of [[nexus-design-system]] + [[synthex]] brand-config.
 
 ## NotebookLM Inside Gemini (April 2026)
 
@@ -130,7 +130,7 @@ Anthropic published NLAs — translate Claude's internal activations into Englis
 
 ## Systems Programming Shift: Rust (May 2026)
 
-Source: `Sources/Systems Programming in 2026.md`. C++ still dominates installed base, but White House / NSA / CIA now name memory-unsafe languages including C++; ~70% of Microsoft/Google security vulnerabilities trace to memory bugs. Rust adoption confirmed in AWS, Microsoft, Google, Cloudflare, Linux kernel.
+Source: `Sources/Systems Programming in 2026.md`. C++ still dominates installed base, but White House / NSA / CIA [[now]] name memory-unsafe languages including C++; ~70% of Microsoft/Google security vulnerabilities trace to memory bugs. Rust adoption confirmed in AWS, Microsoft, Google, Cloudflare, Linux kernel.
 
 **Empire implication:** Zero current Rust footprint. No immediate action required (TypeScript / Python dominate the stack), but [[nexus-team-composition]] should flag Rust as a hireable skill for any future hot-path service (high-throughput WebSocket gateway for [[restore-assist]] field sync, real-time damage-overlay rendering). Note: `restore-assist` uses Swift/PencilKit, not C++; no migration pressure there.
 
@@ -167,11 +167,11 @@ Source: `Sources/How Much Does it Cost to Scale an App to 100,000 Users?.md`. Fa
 | 10,000 users | ~$50/mo | gunicorn workers (g-thread vs g-event); memory | Redis cache + g-event async |
 | 100,000 users | $200–$300/mo + CDN | connection pool exhaustion | Horizontal scale (5–10 instances), PgBouncer, CDN for assets |
 
-**Empire position:** Reference only. Our stack is Vercel-native (auto-scale, no virtual-machine sizing) + Supabase RLS — different cost curve. Confirms Synthex / Unite-Hub / CCW-CRM at 10k MAU each will stay well under [[budget-constraints]] ceiling. PgBouncer pattern noted for any future heavy-write Supabase workload.
+**Empire position:** Reference only. Our stack is Vercel-native (auto-scale, no virtual-machine sizing) + Supabase RLS — different cost curve. Confirms [[synthex]] / Unite-Hub / [[ccw]]-CRM at 10k MAU each will stay well under [[budget-constraints]] ceiling. PgBouncer pattern noted for any future heavy-write Supabase workload.
 
 ## GitHub Marketplace Model Listings (May 2026)
 
-Source: `Sources/GitHub Marketplace tools to improve your workflow.md`. Marketplace now hosts models (GPT-5, DeepSeek-V3-0324, Llama 4 Scout 17B 16E Instruct) alongside apps. Apps we already use: Linear, Vercel. Apps reviewed and skipped: CodeRabbit (duplicates Anthropic-internal review), Render (duplicates Vercel deploys), LovableBot (no use case). OpenCode app via Copilot login noted; OMX layer captured in earlier ingest. No new system primitive.
+Source: `Sources/GitHub Marketplace tools to improve your workflow.md`. Marketplace [[now]] hosts models (GPT-5, DeepSeek-V3-0324, Llama 4 Scout 17B 16E Instruct) alongside apps. Apps we already use: Linear, Vercel. Apps reviewed and skipped: CodeRabbit (duplicates Anthropic-internal review), Render (duplicates Vercel deploys), LovableBot (no use case). OpenCode app via Copilot login noted; OMX layer captured in earlier ingest. No new system primitive.
 
 ## Cross-links
 - [[pi-ceo-architecture]] — Managed Agents may replace Railway orchestration in Wave 6

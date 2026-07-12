@@ -1,6 +1,8 @@
 ---
 type: wiki
-updated: 2026-05-13
+updated: 2026-06-09
+status: refresh-delta-appended
+refreshed_by: Margot overnight-prep 2026-06-09
 ---
 
 <!--
@@ -15,7 +17,7 @@ updated: 2026-05-13
 
 Next 90 days. [[ccw]] is #1 — everything else is ordered relative to it.
 
-## Founder directive — 2026-05-13 (non-negotiable)
+## [[founder]] directive — 2026-05-13 (non-negotiable)
 
 Source: [[founder|Phill]] (2026-05-13). Carried in [[pathway-to-2b-2026-2028]]:
 
@@ -54,7 +56,7 @@ PR #203 merged — 4 swarm dedup invariants enforced (see [[pi-ceo-architecture]
 - 73 duplicate `[CI FAILURE]` tickets, 25 duplicate `[SCOUT]` tickets resolved as Duplicate state
 - Unite-Group main CI: red 3 days → **green** (TS interface fix)
 
-Of the remaining 43, only ~4 are real product items: RA-2026 (Hermes deploy, in progress), RA-2141 (Task Completion Gate — CASHE eliminated per founder directive for 100% green verified handoff), RA-2142 (hourly status), RA-2162 (daily briefing). Rest are auto-generated stubs the dedup rules will keep from regrowing.
+Of the remaining 43, only ~4 are real product items: RA-2026 (Hermes deploy, in progress), RA-2141 (Task Completion Gate — CASHE eliminated per [[founder]] directive for 100% green verified handoff), RA-2142 (hourly status), RA-2162 (daily briefing). Rest are auto-generated stubs the dedup rules will keep from regrowing.
 
 ## Billing Model (updated 2026-05-10)
 
@@ -78,7 +80,7 @@ Stripe scaffold built; activation deferred to Q3 2026. See [[unite-crm]] for cod
 - Auto-categorization triggers at ≥5 sources, automatically grouping related items and tagging overlapping topics.
 - Users can manually override AI labels, rename categories, and assign emojis.
 - Source limits per notebook are 50 (Free), 300 (Pro), and 600 (True).
-- Bulk sharing now supports pasting a list of emails simultaneously instead of adding users individually.
+- Bulk sharing [[now]] supports pasting a list of emails simultaneously instead of adding users individually.
 
 ## Infrastructure baseline (2026-05-13)
 
@@ -87,17 +89,85 @@ Stripe scaffold built; activation deferred to Q3 2026. See [[unite-crm]] for cod
 - Plan 2 Integration Mesh shipped 2026-05-12 — 9 integration sync crons live (github · vercel · railway · linear · digitalocean · stripe · supabase · composio · onepassword-via-Hermes); `/en/empire/integrations` dashboard live.
 - Plan 3 Developer Activity View shipped 2026-05-13 — first-class Pi-CEO observability of engineering cadence. See [[pi-ceo-architecture]] for architecture and the live Rana snapshot (953 commits/30d).
 - Plan 4 Voice Landing Rewrite shipped 2026-05-13 — public marketing site live at `unite-group.in/en/*`. Karen-opener homepage, Phill-origin About, four named-operator services pages, Phill-on-the-desk Contact. Brand-guardian 0 violations.
-- Wave 5.2 CCW first-client treatment shipped 2026-05-13 — `ccw_support_tickets` ledger + toby-watch persistence + CS-tier1 provider + CCW pinned first in daily 6-pager. Migration on prod. Backfill = 0 (Toby on holidays, expected).
-- Margot now has ElevenLabs voice — `MARGOT_VOICE_REPLY_ENABLED=1` + `ELEVENLABS_VOICE_ID`. 800-char cap, ≈1-minute audio per reply.
+- Wave 5.2 [[ccw]] first-client treatment shipped 2026-05-13 — `ccw_support_tickets` ledger + toby-watch persistence + CS-tier1 provider + [[ccw]] pinned first in daily 6-pager. Migration on prod. Backfill = 0 (Toby on holidays, expected).
+- Margot [[now]] has ElevenLabs voice — `MARGOT_VOICE_REPLY_ENABLED=1` + `ELEVENLABS_VOICE_ID`. 800-char cap, ≈1-minute audio per reply.
 - Vercel git integration re-linked 2026-05-13 from `CleanExpo/Unite-Hub` (the wrong repo, silently failing webhooks) to `CleanExpo/Unite-Group`. Push→deploy chain restored.
 
 ## Cross-refs
 
 [[founder]] · [[ccw]] · [[businesses-overview]] · [[wave-roadmap]] · [[NotebookLM]] · [[sandbox-wizard-2026-05-12]] · [[unite-group-rls-audit-2026-05-12]]
 
-## Board Directives Log
+## Board Directives [[log]]
 
-### 2026-05-15 — Senior Briefing Pattern: eliminate ask-the-founder-for-facts
+### 2026-05-15 — Senior Briefing Pattern: eliminate ask-the-[[founder]]-for-facts
 **Decision:** Effective immediately, AskUserQuestion is banned for any question whose answer is discoverable via available tools in ≤ 3 tool calls. AskUserQuestion reserved for (a) stakeholder preferences between distinct valid options and (b) confirmation gates before irreversible actions. Every dispatched agent returns a 3-component briefing — investigated / decided-with-evidence / shipped-or-blocked-with-reason.
 **Directive to:** Claude (top-of-conversation enforcement) + every dispatched subagent (top-of-brief instruction) + memory system ([[feedback_use_tools_dont_ask_questions]] in MEMORY.md).
 **Condition for revisit:** Investigation-error rate climbs above 1-in-10 actions (agents shipping broken work because over-rotating toward action without evidence). If that happens, soften to "confidence < 70% must surface uncertainty and ask".
+
+---
+
+## Refresh delta — 2026-05-21 → 2026-06-09 (overnight-prep, Margot)
+
+The 7 numbered priorities and 5 [[founder]] directives above remain canonical and unchanged. This delta section captures the artefacts, decisions, and blockers that emerged in the 19-day gap between the last frontmatter bump and the audit-driven refresh on 2026-06-09.
+
+### New artefacts produced (since 2026-05-21)
+
+| Artefact | Path | Status |
+|---|---|---|
+| [[nexus-authority-intelligence-wrapper-4-stage-build-2026-06-09]] | `Wiki/authority-intelligence/` | Stage 1 surface (PR #218) MERGEABLE, awaiting non-author approval |
+| [[nexus-authority-intelligence-wrapper-implementation-2026-06-09]] | `Wiki/authority-intelligence/` | Implementation plan, ties to PR #218 |
+| [[daily-opportunity-radar-pilot-implementation-2026-06-09]] | `Wiki/authority-intelligence/` | Daily pilot — Australian SMB trade owners, ICP defined |
+| [[smb-trades-owner-target-profile-2026-06-09]] | `Wiki/authority-intelligence/` | ICP profile (AU trade SMB, <100 staff or <$10m/yr) |
+| [[industry-world-hub-master-architecture-2026-06-09]] | `Wiki/authority-intelligence/` | Master architecture for the 4-vertical hub |
+| [[authority-alpha-operating-doctrine-2026-06-09]] | `Wiki/authority-intelligence/` | Operating doctrine for the Authority Alpha |
+| [[senior-agent-council-operating-protocol]] | `Wiki/authority-intelligence/` | How 25 senior agents coordinate |
+| [[ccw-sow-v1.2-2026-06-09]] | `Wiki/` | [[ccw]] SOW v1.2 draft — `$280 AUD/hour` rate resolved from v1.1 `<TBD>` |
+| [[ccw-sow-v1.2-client.md]] + [[ccw-sow-v1.2-email-draft-2026-06-09]] | `Wiki/` | Client-facing variants of v1.2 |
+| 32-file vertical template set | `Wiki/authority-intelligence/{carsi,restoreassist,nrpg,disaster-recovery}/` | Per-vertical evidence-ledger + source-registry + implementation templates |
+| [[minimax-research-packet-harness-2026-06-09]] | `Wiki/authority-intelligence/` | LLM research packet harness (low-cost extraction) |
+
+### Wiki health flags (from 2026-06-09 audit)
+
+- **[[carsi]] wiki page is dangerously out of sync** — describes a healthy LMS (Next.js 16 / Prisma 7) while the [[carsi-discovery-audit-2026-05-14]] calls it "currently un-buildable" due to unresolved `package.json:35-45` merge conflict. **Overnight fix is Step 3 of the prep pack.**
+- **DR-NRPG frontmatter lag** — page frontmatter `updated: 2026-05-14` but body was extended 2026-05-20 with the Online-First Search + Onboarding Mandate. Frontmatter bumped as part of the prep pack.
+- **[[ccw]] wiki page lag** — frontmatter `updated: 2026-05-13` but SOW v1.2 work on 2026-06-09 (3 new files) has not been folded back into the page.
+- **[[synthex]] version contradiction unresolved** — `package.json:3` says `2.0.1`, `CHANGELOG.md:9` says `v11.1`, `PROGRESS.md` stuck at 2026-02-16. Tracked in [[synthex-evidence-brief-2026-05-13]].
+- **Activity cliff** — 217 of 275 wiki files (79%) untouched since 2026-05-22. The `authority-intelligence/` scaffolding is the only fresh content.
+
+### Linear state (as of 2026-06-09)
+
+- 110 open issues · 7 active · 2 zombies (UNI-2054, UNI-2053 — both stale 17 days)
+- Phill's personal queue: 18 issues, none blocked
+- **Backlog (65 items) triage output produced in Step 6 of overnight-prep** — see `~/.hermes/profiles/empire/morning-brief-2026-06-10.md`
+
+### PR state (as of 2026-06-09)
+
+- **Unite-Group #218** — Nexus Authority Intelligence wrapper, MERGEABLE, REVIEW_REQUIRED, awaiting non-author approval. Phill cannot self-approve (enforced by GitHub platform + `enforce_admins: true` on main).
+- **Unite-Group #219** — Closed as duplicate of #218 (overnight-prep Step 1). Both pointed to commit `49163b7`.
+- **[[carsi]] #149** — "Fix dependency update frontend and Vercel gates", 22 days old, mergeability UNKNOWN. Rebase attempted in Step 7.
+- **ATO #8** — "chore: add Deepsec weekly security scan cron", 22 days old, CONFLICTING. Rebase attempted in Step 7.
+- **RestoreAssist Dependabot** — #1215, #1218, #1219 (8+ days old, MERGEABLE), #1227 (CONFLICTING, 55-update batch).
+
+### Pi-CEO swarm state (as of 2026-06-09)
+
+- **Suspended since 2026-04-15** (55 days idle). Orchestrator state: `unacked_count: 288, suspended: true`.
+- Railway service `https://pi-ceo.railway.app/health` returns 200 OK in 0.36s — host is healthy, swarm process is not being driven.
+- Builder has 2 ready drafts (RA-869, RA-871 — RestoreAssist Xero work) never executed.
+- Guardian was 1 iteration from auto-suspend when last ran.
+
+**Decision needed from [[founder]]:** resume swarm as a deliberate workstream, or keep suspended and drive all execution through dispatch agents? Not blocking Q2 priorities, but it is the silent gap behind the 110 open Linear tickets.
+
+### Pending Phill calls (carried forward)
+
+These are unchanged from the 2026-05-10 board but are [[now]] 30 days older:
+
+- [[ccw]] operational state (live+paying / in implementation / pending)
+- Each business's current MRR (so 6-pager uses real numbers from cycle 1)
+- Telegram chat routing for Margot (Pi-CEO bot chat vs separate DM thread?)
+- 5 TBD-by-Phill gates in [[master-plan-2b-by-2028-v3]]: RA paid-subscriber go-live, [[ccw]] NPS baseline survey date, Duncan signature no-go cutoff, NRPG/CCPA/NIEPA founding-member fee mechanism, Mac Mini RAM upgrade
+- 13 RestoreAssist App Store open questions in `restore-assist.md:162` (Apple IAP pass-through, AU state content variants, NRPG content tier)
+- [[ccw]] real human POC (SYN-957 originally tracked — Toby Bredhauer wired in 2026-05-10; verify the operational escalation path is actually being used)
+
+### Hard rule reminder (from overnight-prep 2026-06-09)
+
+**Branch protection is restored, locked, and Phill-approved as not-to-be-touched.** Margot/Margot Takeover has no authority to modify any branch protection, approval, signature, status check, restriction, or lock setting on any repo. Merges require explicit Phill command per-PR.

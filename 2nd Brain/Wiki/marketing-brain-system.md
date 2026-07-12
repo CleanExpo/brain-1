@@ -21,7 +21,7 @@ Run-once-per-client output:
 2. **18,000+ unique keyword workbook** (typical — pulled from top 10 competitors' ranking sets, deduped). Columns: keyword, topic cluster, search volume, CPC, competition, KD, intent, SERP features, best competitor + URL.
 3. **Top 100 highest-volume keywords mined for People-Also-Ask** → niche question map.
 4. **Cannibalisation ledger** — keyword → URL map prevents two pages competing.
-5. **Decisions log** — affiliate-link hygiene, booking attribution, citation strategy, consolidated guide vs. cluster, etc.
+5. **Decisions [[log]]** — affiliate-link hygiene, booking attribution, citation strategy, consolidated guide vs. cluster, etc.
 6. **30 / 60 / 90-day action plan** — day 0 setup (GSC, RPM source, affiliate baseline) → day 1–5 → 6–12 → 13–18 → month plan.
 
 ## Six-step pipeline
