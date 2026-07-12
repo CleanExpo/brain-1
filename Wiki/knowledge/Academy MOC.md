@@ -8,7 +8,7 @@ updated: 2026-07-12
 # 🎓 Academy — Map of Content
 
 The human-facing cockpit for the Academy (evergreen knowledge) layer. Open this note in
-Obsidian to navigate all **162 evidence-graded sources across 9 domains** by graph, backlinks,
+Obsidian to navigate all **193 evidence-graded sources across 9 domains** by graph, backlinks,
 tags, and transcluded domain overviews. See [[README]] for doctrine and [[index]] for the raw page map.
 
 > **Two layers of one brain:** the **Signals** layer (`Wiki/sources/`, perishable daily news) and
@@ -38,7 +38,7 @@ backlinks on its member pages. Open a thread to see how the same idea recurs in 
 ## Domains at a glance
 | Domain | Sources | Grounds | Overview |
 |---|---|---|---|
-| Remediation & Restoration | 41 | RestoreAssist · CARSI | [[remediation-restoration/_domain\|open]] |
+| Remediation & Restoration | 72 | RestoreAssist · CARSI | [[remediation-restoration/_domain\|open]] |
 | AI / LLM | 16 | fleet-eng · Synthex · RestoreAssist | [[ai-llm/_domain\|open]] |
 | Indoor Environmental | 15 | RestoreAssist · CARSI | [[indoor-environmental/_domain\|open]] |
 | Cleaning Chemistry | 15 | RestoreAssist · CARSI | [[cleaning-chemistry/_domain\|open]] |
@@ -48,7 +48,7 @@ backlinks on its member pages. Open a thread to see how the same idea recurs in 
 | Marketing | 15 | Synthex · Nexus · CARSI | [[marketing/_domain\|open]] |
 | Branding | 15 | Synthex · Nexus · CARSI | [[branding/_domain\|open]] |
 
-*Phase 0 seeded standards/papers/books (101); Phase 2 added named university lectures + YouTube-lecture distillations (+61).*
+*Phase 0: standards/papers/books (101). Phase 2: +61 university lectures & YouTube distillations. Phase 3: +31 deep remediation sources incl. new hazmat-safety subtopic (asbestos, lead, respiratory protection).*
 
 ---
 

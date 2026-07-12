@@ -6,18 +6,24 @@ One line per page: `- [[knowledge/<domain>/<slug>]] — title · institution (gr
 
 Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info … F6 = unreliable/unverifiable).
 
-**162 sources across 9 domains** · seeded 2026-07-12.
+**193 sources across 9 domains** · seeded 2026-07-12.
 
 ## Remediation & Restoration
 ### water-damage
 - [[knowledge/remediation-restoration/water-damage/astm-d4442-moisture-content-wood]] — ASTM D4442: Standard Test Methods for Direct Moisture Content Measurement of Wood and Wood-Based Materials · ASTM International (A1)
 - [[knowledge/remediation-restoration/water-damage/bsd-012-moisture-control-residential-buildings]] — BSD-012: Moisture Control for New Residential Buildings · Building Science Corporation (B2)
 - [[knowledge/remediation-restoration/water-damage/cibse-anz-dehumidification-drying-psychrometrics]] — Dehumidification and Drying Psychrometrics (CIBSE ANZ CPD Webinar) · CIBSE (Chartered Institution of Building Services Engineers) — Australia & New Zealand Region (B2)
+- [[knowledge/remediation-restoration/water-damage/cibse-module-261-condensing-desiccant-dehumidifiers]] — CPD Module 261: Condensing and Desiccant Dehumidifiers · Chartered Institution of Building Services Engineers (CIBSE) (B2)
 - [[knowledge/remediation-restoration/water-damage/epa-brief-guide-mold-moisture-home]] — A Brief Guide to Mold, Moisture and Your Home · U.S. Environmental Protection Agency (EPA) (A2)
+- [[knowledge/remediation-restoration/water-damage/garrido-2020-irt-gpr-moisture-buildings]] — IRT and GPR Techniques for Moisture Detection and Characterisation in Buildings · Sensors (MDPI); Universidade de Vigo (A2)
 - [[knowledge/remediation-restoration/water-damage/iicrc-s500-standard]] — ANSI/IICRC S500: Standard for Professional Water Damage Restoration · Institute of Inspection, Cleaning and Restoration Certification (IICRC) (A1)
 - [[knowledge/remediation-restoration/water-damage/krause-2006-mold-growth-gypsum-wallboard]] — Controlled Study of Mold Growth and Cleaning Procedure on Treated and Untreated Wet Gypsum Wallboard in an Indoor Environment · Journal of Occupational and Environmental Hygiene (Veritox Inc.) (B2)
 - [[knowledge/remediation-restoration/water-damage/niosh-alert-2013-102-dampness]] — NIOSH Alert: Preventing Occupational Respiratory Disease from Exposures Caused by Dampness in Office Buildings, Schools, and Other Nonindustrial Buildings · National Institute for Occupational Safety and Health (NIOSH/CDC) (A1)
 - [[knowledge/remediation-restoration/water-damage/niosh-dmat-park-cox-ganser-2022]] — NIOSH Dampness and Mold Assessment Tool (DMAT): Documentation and Data Analysis of Dampness and Mold-Related Damage in Buildings and Its Application · NIOSH (U.S. CDC); published in Buildings (MDPI) (A2)
+- [[knowledge/remediation-restoration/water-damage/nps-preservation-brief-21-plaster]] — Preservation Brief 21: Repairing Historic Flat Plaster - Walls and Ceilings · U.S. National Park Service, Technical Preservation Services (B2)
+- [[knowledge/remediation-restoration/water-damage/nrmca-cip28-concrete-slab-moisture]] — CIP 28 - Concrete Slab Moisture · National Ready Mixed Concrete Association (NRMCA) (B2)
+- [[knowledge/remediation-restoration/water-damage/nwfa-moisture-and-wood-a100]] — Moisture and Wood - Technical Publication A100 · National Wood Flooring Association (NWFA) (B2)
+- [[knowledge/remediation-restoration/water-damage/ria-go-with-the-air-flow]] — Go with the (Air) Flow · Restoration Industry Association (RIA) (C3)
 - [[knowledge/remediation-restoration/water-damage/usda-fpl-wood-handbook-moisture-relations]] — Wood Handbook: Wood as an Engineering Material — Chapter 4, Moisture Relations and Physical Properties of Wood · USDA Forest Service, Forest Products Laboratory (FPL) (A1)
 ### fire-smoke
 - [[knowledge/remediation-restoration/fire-smoke/baxter-2014-firefighter-particulate-pah-exposure]] — Exposure of Firefighters to Particulates and Polycyclic Aromatic Hydrocarbons · University of Cincinnati / Journal of Occupational and Environmental Hygiene (A2)
@@ -30,7 +36,11 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 - [[knowledge/remediation-restoration/fire-smoke/nist-soot-deposition-gauge]] — A Soot Deposition Gauge for Fire Measurements · National Institute of Standards and Technology (NIST) (A2)
 - [[knowledge/remediation-restoration/fire-smoke/nist-ul-fire-dynamics-lecture]] — Fire Dynamics — NIST & UL Research on Fire Behavior & Fireground Tactics (Part 3 of 7) · NIST (National Institute of Standards and Technology) / UL Firefighter Safety Research Institute (FSRI) (A2)
 - [[knowledge/remediation-restoration/fire-smoke/nist-ul-modern-fire-environment-lecture]] — The Modern Fire Environment — NIST & UL Research on Fire Behavior & Fireground Tactics (Part 2 of 7) · NIST (National Institute of Standards and Technology) / UL Firefighter Safety Research Institute (FSRI) (A2)
+- [[knowledge/remediation-restoration/fire-smoke/q235-steel-corrosion-fire-scene-smoke-2024]] — Evolution of the Corrosion Layer of Q235 Steel in Simulated Fire-Scene Smoke · Fire and Materials (Wiley) (B2)
+- [[knowledge/remediation-restoration/fire-smoke/smoke-residue-chemistry-cleaning-selection]] — Understanding Four Chemistries of Fire Restoration · Restoration & Remediation Magazine (B3)
+- [[knowledge/remediation-restoration/fire-smoke/wildfire-ash-hexavalent-chromium-health-hazard]] — Metal Toxin Threat in Wildland Fires Determined by Geology and Fire Severity · Nature Communications (A2)
 ### mould
+- [[knowledge/remediation-restoration/mould/aiha-spore-trap-air-sampling-faq]] — FAQs About Spore Trap Air Sampling for Mold for Direct Microscopical Examination · American Industrial Hygiene Association (AIHA) (B2)
 - [[knowledge/remediation-restoration/mould/epa-brief-guide-mold-moisture-your-home]] — A Brief Guide to Mold, Moisture, and Your Home · U.S. Environmental Protection Agency (EPA) (A2)
 - [[knowledge/remediation-restoration/mould/epa-mold-course-remediation-levels-drying]] — Mold Course — Chapter 5: Remediation Levels (EPA Building Air Quality Mold Course) · U.S. Environmental Protection Agency (EPA) (A2)
 - [[knowledge/remediation-restoration/mould/epa-mold-remediation-schools-commercial-buildings-guide]] — Mold Remediation in Schools and Commercial Buildings Guide · U.S. Environmental Protection Agency (EPA) (A2)
@@ -38,23 +48,45 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 - [[knowledge/remediation-restoration/mould/iicrc-s520-standard-professional-mold-remediation]] — ANSI/IICRC S520-2024: Standard for Professional Mold Remediation · Institute of Inspection, Cleaning and Restoration Certification (IICRC) (A1)
 - [[knowledge/remediation-restoration/mould/iom-damp-indoor-spaces-and-health-2004]] — Damp Indoor Spaces and Health · Institute of Medicine (National Academies Press) (A1)
 - [[knowledge/remediation-restoration/mould/issa-media-inside-s520-mold-standard]] — Inside the S520: The Standard That Changed Mold Remediation · ISSA Media (ISSA — the Worldwide Cleaning Industry Association), featuring IICRC leadership (B2)
+- [[knowledge/remediation-restoration/mould/kuhn-ghannoum-stachybotrys-fungal-succession-2003]] — Indoor Mold, Toxigenic Fungi, and Stachybotrys chartarum: Infectious Disease Perspective · American Society for Microbiology (Clinical Microbiology Reviews) (A1)
 - [[knowledge/remediation-restoration/mould/mendell-respiratory-allergic-health-effects-dampness-mold-2011]] — Respiratory and Allergic Health Effects of Dampness, Mold, and Dampness-Related Agents: A Review of the Epidemiologic Evidence · Environmental Health Perspectives (NIEHS) (A2)
+- [[knowledge/remediation-restoration/mould/murtoniemi-plasterboard-biocide-cytotoxicity-2003]] — Effect of Plasterboard Composition on Stachybotrys chartarum Growth and Biological Activity of Spores · National Public Health Institute, Finland (Applied and Environmental Microbiology) (A1)
 - [[knowledge/remediation-restoration/mould/nyc-dohmh-fungi-indoor-environments-guidelines]] — Guidelines on Assessment and Remediation of Fungi in Indoor Environments · New York City Department of Health and Mental Hygiene (NYC DOHMH) (A2)
+- [[knowledge/remediation-restoration/mould/osha-1926-1101-appendix-f-negative-pressure-enclosure]] — 29 CFR 1926.1101 Appendix F — Work Practices and Engineering Controls for Class I Asbestos Operations (Negative-Pressure Enclosure Criteria) · US Occupational Safety and Health Administration (OSHA) (A2)
+- [[knowledge/remediation-restoration/mould/rao-burge-chang-quantitative-fungi-standards-1996]] — Review of Quantitative Standards and Guidelines for Fungi in Indoor Air · Harvard School of Public Health (Journal of the Air & Waste Management Association) (A2)
+- [[knowledge/remediation-restoration/mould/vesper-ermi-qpcr-us-homes-2020]] — The Environmental Relative Moldiness Index Reveals Changes in Mold Contamination in United States Homes Over Time · US EPA / Journal of Occupational and Environmental Hygiene (A2)
 - [[knowledge/remediation-restoration/mould/who-guidelines-indoor-air-quality-dampness-mould]] — WHO Guidelines for Indoor Air Quality: Dampness and Mould · World Health Organization (WHO Regional Office for Europe) (A1)
 ### biohazard
 - [[knowledge/remediation-restoration/biohazard/cdc-c-diff-infection-prevention-guidance]] — CDC — Clinical Guidance for C. diff Infection Prevention in Acute Care Facilities · Centers for Disease Control and Prevention (CDC) (A1)
+- [[knowledge/remediation-restoration/biohazard/cdc-hantavirus-prevention-rodent-cleanup]] — Hantavirus Prevention · Centers for Disease Control and Prevention (CDC) (A2)
 - [[knowledge/remediation-restoration/biohazard/cdc-hicpac-disinfection-sterilization-guideline]] — CDC/HICPAC Guideline for Disinfection and Sterilization in Healthcare Facilities · Centers for Disease Control and Prevention (CDC) / Healthcare Infection Control Practices Advisory Committee (HICPAC) (A1)
 - [[knowledge/remediation-restoration/biohazard/cdc-standard-precautions-all-patient-care]] — CDC — Standard Precautions for All Patient Care · Centers for Disease Control and Prevention (CDC) (A1)
+- [[knowledge/remediation-restoration/biohazard/cdc-vhf-donning-doffing-ppe-guidance]] — Guidance for Donning and Doffing Personal Protective Equipment (PPE) During Management of Patients with Selected Viral Hemorrhagic Fevers in U.S. Hospitals · Centers for Disease Control and Prevention (CDC) (A2)
 - [[knowledge/remediation-restoration/biohazard/epa-list-s-bloodborne-pathogen-disinfectants]] — EPA List S — Registered Antimicrobial Products Effective Against Bloodborne Pathogens (HIV, HBV, HCV) · U.S. Environmental Protection Agency (EPA), Office of Pesticide Programs (A1)
+- [[knowledge/remediation-restoration/biohazard/hoarding-homes-health-safety-risk-assessment]] — Assessment of Critical Health and Safety Risks in Homes where Hoarding is Prevalent · Journal of Community Health (Springer) (B2)
 - [[knowledge/remediation-restoration/biohazard/human-focus-biohazard-cleaning-training-demo]] — Biohazard Cleaning Training — Course Demonstration · Human Focus International (CPD Certification Service-accredited provider) (C3)
+- [[knowledge/remediation-restoration/biohazard/niosh-ppe-flood-cleanup-workers]] — NIOSH Guidance on Personal Protective Equipment and Clothing for Flood Cleanup Workers · National Institute for Occupational Safety and Health (NIOSH), CDC (A2)
+- [[knowledge/remediation-restoration/biohazard/nsw-health-clinical-related-waste-management]] — Clinical and Related Waste Management for Health Services (PD2020_049) · NSW Ministry of Health (NSW Health) (A1)
 - [[knowledge/remediation-restoration/biohazard/osha-bloodborne-pathogens-1910-1030]] — OSHA Bloodborne Pathogens Standard (29 CFR 1910.1030) · U.S. Department of Labor — Occupational Safety and Health Administration (OSHA) (A1)
 ### crime-scene-trauma
+- [[knowledge/remediation-restoration/crime-scene-trauma/danna-2023-chain-of-custody-modern-forensics]] — The Chain of Custody in the Era of Modern Forensics: From the Classic Procedures for Gathering Evidence to the New Challenges Related to Digital Data · Healthcare (MDPI), journal of the Basel-published open-access series (B2)
+- [[knowledge/remediation-restoration/crime-scene-trauma/epa-victoria-clinical-related-waste-operational-guidance]] — Clinical and Related Waste – Operational Guidance (IWRG612.1) · Environment Protection Authority (EPA) Victoria (A1)
 - [[knowledge/remediation-restoration/crime-scene-trauma/iicrc-s500-water-damage-category-3-black-water]] — ANSI/IICRC S500 — Standard for Professional Water Damage Restoration (Category 3 / Black Water) · Institute of Inspection, Cleaning and Restoration Certification (IICRC) (A1)
 - [[knowledge/remediation-restoration/crime-scene-trauma/iicrc-s540-trauma-crime-scene-cleanup-standard]] — ANSI/IICRC S540 — Standard for Trauma and Crime Scene Cleanup · Institute of Inspection, Cleaning and Restoration Certification (IICRC) (A1)
 - [[knowledge/remediation-restoration/crime-scene-trauma/iicrc-trauma-crime-scene-disaster-response]] — Trauma & Crime Scene Disaster Response (IICRC) · IICRC (Institute of Inspection, Cleaning and Restoration Certification) (B2)
 - [[knowledge/remediation-restoration/crime-scene-trauma/nsw-health-blood-body-substances-occupational-exposure]] — NSW Health — Blood and Body Substances Occupational Exposure Prevention (GL2024_002) · NSW Ministry of Health (Australia) (A2)
+- [[knowledge/remediation-restoration/crime-scene-trauma/osha-1910-1030-bloodborne-pathogens-standard]] — Bloodborne Pathogens Standard, 29 CFR 1910.1030 · U.S. Occupational Safety and Health Administration (OSHA) (A1)
 - [[knowledge/remediation-restoration/crime-scene-trauma/osha-protecting-yourself-contaminated-sharps]] — OSHA — Protecting Yourself When Handling Contaminated Sharps · U.S. Department of Labor — Occupational Safety and Health Administration (OSHA) (A1)
+- [[knowledge/remediation-restoration/crime-scene-trauma/statheropoulos-2005-decomposition-vocs]] — A Study of Volatile Organic Compounds Evolved from the Decaying Human Body · Forensic Science International (Elsevier) (B2)
 - [[knowledge/remediation-restoration/crime-scene-trauma/vass-2008-odor-analysis-decomposing-human-remains]] — Odor Analysis of Decomposing Buried Human Remains (Vass et al., 2008) · Oak Ridge National Laboratory / University of Tennessee Anthropological Research Facility (B2)
+- [[knowledge/remediation-restoration/crime-scene-trauma/weisensee-atwell-2025-decomposition-pmi]] — Human Decomposition and Time Since Death: Persistent Challenges and Future Directions of Postmortem Interval Estimation in Forensic Anthropology · American Journal of Biological Anthropology (Wiley, on behalf of the American Association of Biological Anthropologists) (A2)
+### hazmat-safety
+- [[knowledge/remediation-restoration/hazmat-safety/epa-rrp-rule-lead-based-paint]] — Lead Renovation, Repair and Painting (RRP) Program — Requirements for Contractors · U.S. Environmental Protection Agency (EPA) (A1)
+- [[knowledge/remediation-restoration/hazmat-safety/osha-1910-134-respiratory-protection]] — 29 CFR 1910.134 — Respiratory Protection (OSHA General Industry Standard) · Occupational Safety and Health Administration (OSHA), U.S. Department of Labor (A1)
+- [[knowledge/remediation-restoration/hazmat-safety/osha-1926-1101-asbestos-construction]] — 29 CFR 1926.1101 — Asbestos (OSHA Construction Industry Standard) · Occupational Safety and Health Administration (OSHA), U.S. Department of Labor (A1)
+- [[knowledge/remediation-restoration/hazmat-safety/osha-1926-1153-respirable-crystalline-silica]] — 29 CFR 1926.1153 — Respirable Crystalline Silica (OSHA Construction Standard) · Occupational Safety and Health Administration (OSHA), U.S. Department of Labor (A1)
+- [[knowledge/remediation-restoration/hazmat-safety/swa-cop-manage-control-asbestos-workplace]] — Model Code of Practice: How to Manage and Control Asbestos in the Workplace · Safe Work Australia (A1)
+- [[knowledge/remediation-restoration/hazmat-safety/swa-cop-respirable-crystalline-silica]] — Model Code of Practice: Managing Risks of Respirable Crystalline Silica in the Workplace · Safe Work Australia (A1)
 
 ## Indoor Environmental
 - [[knowledge/indoor-environmental/ashrae-55-thermal-comfort]] — ASHRAE Standard 55 — Thermal Environmental Conditions for Human Occupancy · ASHRAE (A1)
