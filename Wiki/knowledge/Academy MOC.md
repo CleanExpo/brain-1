@@ -8,7 +8,7 @@ updated: 2026-07-12
 # 🎓 Academy — Map of Content
 
 The human-facing cockpit for the Academy (evergreen knowledge) layer. Open this note in
-Obsidian to navigate all **356 evidence-graded sources across 11 domains** by graph, backlinks,
+Obsidian to navigate all **383 evidence-graded sources across 12 domains** by graph, backlinks,
 tags, and transcluded domain overviews. See [[README]] for doctrine and [[index]] for the raw page map.
 
 > **Two layers of one brain:** the **Signals** layer (`Wiki/sources/`, perishable daily news) and
@@ -51,6 +51,7 @@ backlinks on its member pages. Open a thread to see how the same idea recurs in 
 | Branding | 28 | Synthex · Nexus · CARSI | [[branding/_domain\|open]] |
 | Video Editing & AI Production | 16 | Synthex · Nexus | [[video-editing/_domain\|open]] |
 | Copywriting | 15 | Synthex · Nexus · CARSI | [[copywriting/_domain\|open]] |
+| Agent Engineering & Automation | 27 | fleet-eng · Synthex | [[agent-engineering/_domain\|open]] |
 
 *Phases 0-8: 101 standards/papers → +61 university lectures/videos → +31 deep remediation (hazmat-safety) → +29 deep AI/LLM → +103 deep marketing/branding/business/selling/property-durability/cleaning-chemistry/indoor-environmental. Then +30: two new domains — video-editing (AI video: I2V, LoRA, VFX, sound, copyright) + copywriting (direct-response → conversion → UX). 11 domains, 356 sources.*
 
@@ -88,6 +89,9 @@ backlinks on its member pages. Open a thread to see how the same idea recurs in 
 
 ## Copywriting
 ![[copywriting/_domain]]
+
+## Agent Engineering & Automation
+![[agent-engineering/_domain]]
 
 ---
 

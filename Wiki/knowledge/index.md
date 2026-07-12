@@ -6,7 +6,7 @@ One line per page: `- [[knowledge/<domain>/<slug>]] — title · institution (gr
 
 Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info … F6 = unreliable/unverifiable).
 
-**356 sources across 11 domains** · seeded 2026-07-12.
+**383 sources across 12 domains** · seeded 2026-07-12.
 
 ## Remediation & Restoration
 ### water-damage
@@ -391,3 +391,32 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 - [[knowledge/copywriting/scientific-advertising-hopkins]] — Scientific Advertising · Internet Archive (Snowball Publishing reprint ed.; originally Lord & Thomas, 1923) (B2)
 - [[knowledge/copywriting/tested-advertising-methods-caples]] — Tested Advertising Methods · Prentice-Hall (B2)
 - [[knowledge/copywriting/youtube-ann-handley-marketing-writing]] — Author Ann Handley on the Secrets of Great Marketing Writing · Think with Google (C3)
+
+## Agent Engineering & Automation
+- [[knowledge/agent-engineering/ai-safety-via-debate-irving]] — AI Safety via Debate · OpenAI (A2)
+- [[knowledge/agent-engineering/anthropic-introducing-mcp]] — Introducing the Model Context Protocol · Anthropic (A1)
+- [[knowledge/agent-engineering/autogen-multi-agent-conversation-arxiv-2308-08155]] — AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation · Microsoft Research (A2)
+- [[knowledge/agent-engineering/barry-zhang-how-we-build-effective-agents-ai-engineer-2025]] — How We Build Effective Agents — Barry Zhang, Anthropic (AI Engineer Summit 2025) · Anthropic / AI Engineer Summit (C3)
+- [[knowledge/agent-engineering/claude-agent-sdk-hooks-lifecycle-docs]] — Intercept and Control Agent Behavior with Hooks — Claude Agent SDK · Anthropic (B2)
+- [[knowledge/agent-engineering/deep-learning-book-goodfellow]] — Deep Learning (Goodfellow, Bengio & Courville) · MIT Press (A1)
+- [[knowledge/agent-engineering/dev-container-specification]] — Development Container Specification (containers.dev) · Dev Container spec maintainers (Microsoft / devcontainers.github.io) (A1)
+- [[knowledge/agent-engineering/docker-tutorial-beginners-techworld-nana]] — Docker Tutorial for Beginners [FULL COURSE in 3 Hours] · TechWorld with Nana (YouTube) (B2)
+- [[knowledge/agent-engineering/dorfmeister-dead-code-knip-jsnation-2026]] — Dead Code Shouldn't Exist! How We Removed 28k Lines of Code, One Knip at a Time · JSNation / GitNation (B2)
+- [[knowledge/agent-engineering/fowler-technical-debt-bliki]] — bliki: Technical Debt · martinfowler.com (Martin Fowler, ThoughtWorks Chief Scientist) (B1)
+- [[knowledge/agent-engineering/frugalgpt-llm-cascade-routing]] — FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance · Stanford University (A2)
+- [[knowledge/agent-engineering/github-actions-running-jobs-in-container]] — Running Jobs in a Container — GitHub Actions Documentation · GitHub, Inc. (A1)
+- [[knowledge/agent-engineering/gvisor-sandboxed-container-runtime]] — What is gVisor? (Sandboxed Container Runtime) · Google (gVisor project) (A1)
+- [[knowledge/agent-engineering/karpathy-gpt-tokenizer-video]] — Let's Build the GPT Tokenizer · Independent (Andrej Karpathy, ex-OpenAI/Tesla) (B2)
+- [[knowledge/agent-engineering/knip-unused-dependencies-dead-code]] — Knip — Find Unused Files, Dependencies and Exports in JavaScript/TypeScript Projects · Knip (open-source project, maintained by Lars Kappert) (A1)
+- [[knowledge/agent-engineering/llm-evaluators-self-preference-bias]] — LLM Evaluators Recognize and Favor Their Own Generations · NYU / George Washington University (NeurIPS 2024) (A2)
+- [[knowledge/agent-engineering/mcp-official-specification]] — Model Context Protocol — Official Specification · Model Context Protocol (Anthropic-stewarded open standard) (A1)
+- [[knowledge/agent-engineering/mcp-workshop-mahesh-murag-ai-engineer]] — Building Agents with Model Context Protocol — Full Workshop · AI Engineer (conference) / Anthropic (B2)
+- [[knowledge/agent-engineering/moa-mixture-of-agents-arxiv-2406-04692]] — Mixture-of-Agents Enhances Large Language Model Capabilities · Together AI / Duke University / University of Chicago / Stanford University (A2)
+- [[knowledge/agent-engineering/nist-ir-7966-ssh-access-management]] — NIST IR 7966: Security of Interactive and Automated Access Management Using Secure Shell (SSH) · National Institute of Standards and Technology (NIST) (A1)
+- [[knowledge/agent-engineering/nist-sp-800-218-ssdf]] — NIST SP 800-218: Secure Software Development Framework (SSDF) v1.1 · National Institute of Standards and Technology (NIST) (A1)
+- [[knowledge/agent-engineering/openai-agents-sdk-orchestration-docs]] — OpenAI Agents SDK — Multi-Agent Orchestration & Handoffs · OpenAI (B2)
+- [[knowledge/agent-engineering/owasp-secrets-management-cheat-sheet]] — OWASP Secrets Management Cheat Sheet · OWASP (Open Worldwide Application Security Project) (A2)
+- [[knowledge/agent-engineering/renovate-automated-dependency-updates]] — Renovate Docs — Automated Dependency Updates · Mend.io (Renovate OSS project) (A1)
+- [[knowledge/agent-engineering/rfc6749-oauth2-client-credentials]] — RFC 6749: The OAuth 2.0 Authorization Framework — Client Credentials Grant · IETF (Internet Engineering Task Force) (A1)
+- [[knowledge/agent-engineering/testcontainers-official-docs]] — Testcontainers — Official Documentation · Docker, Inc. / Testcontainers (A1)
+- [[knowledge/agent-engineering/webpack-tree-shaking-guide]] — Tree Shaking — webpack Guides · webpack (OpenJS Foundation project) (A1)
