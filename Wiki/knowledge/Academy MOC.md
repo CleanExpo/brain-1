@@ -86,5 +86,5 @@ backlinks on its member pages. Open a thread to see how the same idea recurs in 
 - [x] Named **university lectures** per domain (Stanford, Harvard, Oxford, Adelaide, Monash, MIT, etc.) — Phase 2 done
 - [x] **YouTube-lecture distillations** (principles, not verbatim) per domain — Phase 2 done
 - [x] Deepen thinner domains **8 → 15** sources — Phase 2 done (all domains now 15+)
-- [ ] **Corpus push** on the Margot host → live RAG grounding (`scripts/push_academy_to_corpus.py --upload`)
+- [x] **Corpus push** DONE 2026-07-12 → all 325 pages live in the Gemini File Search corpus (RAG grounding active for wiki-query/Margot)
 - [x] Cross-domain `[[ ]]` links — 11 thread notes in threads/ (105+ memberships incl. worker-protection/PPE across hazards)
