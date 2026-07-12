@@ -68,9 +68,10 @@ def resolve_store_key():
     return store, key
 
 
-def verify(pages):
+def verify(pages, user_query=None):
     """Verify the corpus: count docs in the store, match against our pages, and
-    attempt one live File Search retrieval query (best-effort)."""
+    attempt one live File Search retrieval query (best-effort). Pass user_query
+    to test a specific question (e.g. a new domain)."""
     store, key = resolve_store_key()
     from google import genai
     client = genai.Client(api_key=key)
@@ -98,7 +99,7 @@ def verify(pages):
 
     # Best-effort live retrieval query (API shape varies by google-genai version)
     print("\n--- live retrieval test ---")
-    q = "According to IICRC S500, what are the three categories of water in water damage restoration?"
+    q = user_query or "According to IICRC S500, what are the three categories of water in water damage restoration?"
     model = os.environ.get("MARGOT_TEXT_MODEL", "gemini-2.5-flash")
     try:
         from google.genai import types
@@ -109,13 +110,22 @@ def verify(pages):
         txt = (resp.text or "").strip()
         print(f"Q: {q}")
         print("A:", (txt[:600] + "…") if len(txt) > 600 else txt)
-        cited = "grounded/cited: unknown"
+        # list which corpus docs were retrieved (proves grounding source)
+        retrieved = []
         try:
             gm = resp.candidates[0].grounding_metadata
-            if gm: cited = "grounded/cited: YES (grounding metadata present)"
+            for ch in (getattr(gm, "grounding_chunks", None) or []):
+                rc = getattr(ch, "retrieved_context", None)
+                nm = getattr(rc, "title", None) or getattr(rc, "uri", None) if rc else None
+                if nm:
+                    retrieved.append(nm)
         except Exception:  # noqa: BLE001
             pass
-        print(cited)
+        if retrieved:
+            print("Retrieved from:", ", ".join(dict.fromkeys(retrieved))[:400])
+            print("grounded/cited: YES")
+        else:
+            print("grounded/cited: (no grounding chunks surfaced — answer may still be grounded)")
         print("VERIFY RESULT: corpus queryable=True")
     except Exception as exc:  # noqa: BLE001
         print(f"(live query skipped — File Search query API mismatch on this genai version: {exc})")
@@ -126,17 +136,18 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--upload", action="store_true", help="perform the upload (default: dry-run)")
     ap.add_argument("--verify", action="store_true", help="verify the corpus (count docs + retrieval query)")
+    ap.add_argument("--query", default=None, help="custom retrieval-test question for --verify")
     ap.add_argument("--domain", default=None, help="restrict to one domain folder")
     args = ap.parse_args()
 
     if not WIKI_KNOWLEDGE.exists():
         sys.exit(f"ERROR: {WIKI_KNOWLEDGE} not found. Pull latest brain-1 first.")
 
-    pages = collect_pages(args.domain)
-    print(f"Academy pages found: {len(pages)}" + (f" (domain={args.domain})" if args.domain else ""))
+    pages = collect_pages(None if args.verify else args.domain)  # verify always matches full set
+    print(f"Academy pages found: {len(pages)}" + (f" (domain={args.domain})" if args.domain and not args.verify else ""))
 
     if args.verify:
-        verify(pages)
+        verify(pages, args.query)
         return
 
     if not args.upload:
