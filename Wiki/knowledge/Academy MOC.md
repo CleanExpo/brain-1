@@ -8,7 +8,7 @@ updated: 2026-07-12
 # 🎓 Academy — Map of Content
 
 The human-facing cockpit for the Academy (evergreen knowledge) layer. Open this note in
-Obsidian to navigate all **101 evidence-graded sources across 9 domains** by graph, backlinks,
+Obsidian to navigate all **162 evidence-graded sources across 9 domains** by graph, backlinks,
 tags, and transcluded domain overviews. See [[README]] for doctrine and [[index]] for the raw page map.
 
 > **Two layers of one brain:** the **Signals** layer (`Wiki/sources/`, perishable daily news) and
@@ -24,15 +24,17 @@ tags, and transcluded domain overviews. See [[README]] for doctrine and [[index]
 ## Domains at a glance
 | Domain | Sources | Grounds | Overview |
 |---|---|---|---|
-| Remediation & Restoration | 35 | RestoreAssist · CARSI | [[remediation-restoration/_domain\|open]] |
-| AI / LLM | 10 | fleet-eng · Synthex · RestoreAssist | [[ai-llm/_domain\|open]] |
-| Indoor Environmental | 8 | RestoreAssist · CARSI | [[indoor-environmental/_domain\|open]] |
-| Cleaning Chemistry | 8 | RestoreAssist · CARSI | [[cleaning-chemistry/_domain\|open]] |
-| Property Durability | 8 | RestoreAssist · CARSI | [[property-durability/_domain\|open]] |
-| Business | 8 | Synthex · Nexus | [[business/_domain\|open]] |
-| Selling | 8 | Synthex · Nexus | [[selling/_domain\|open]] |
-| Marketing | 8 | Synthex · Nexus · CARSI | [[marketing/_domain\|open]] |
-| Branding | 8 | Synthex · Nexus · CARSI | [[branding/_domain\|open]] |
+| Remediation & Restoration | 41 | RestoreAssist · CARSI | [[remediation-restoration/_domain\|open]] |
+| AI / LLM | 16 | fleet-eng · Synthex · RestoreAssist | [[ai-llm/_domain\|open]] |
+| Indoor Environmental | 15 | RestoreAssist · CARSI | [[indoor-environmental/_domain\|open]] |
+| Cleaning Chemistry | 15 | RestoreAssist · CARSI | [[cleaning-chemistry/_domain\|open]] |
+| Property Durability | 15 | RestoreAssist · CARSI | [[property-durability/_domain\|open]] |
+| Business | 15 | Synthex · Nexus | [[business/_domain\|open]] |
+| Selling | 15 | Synthex · Nexus | [[selling/_domain\|open]] |
+| Marketing | 15 | Synthex · Nexus · CARSI | [[marketing/_domain\|open]] |
+| Branding | 15 | Synthex · Nexus · CARSI | [[branding/_domain\|open]] |
+
+*Phase 0 seeded standards/papers/books (101); Phase 2 added named university lectures + YouTube-lecture distillations (+61).*
 
 ---
 
@@ -66,8 +68,8 @@ tags, and transcluded domain overviews. See [[README]] for doctrine and [[index]
 ---
 
 ## Phase 2 — expansion backlog (drive from here)
-- [ ] Named **university lectures** per domain: Stanford, Harvard, Oxford, Adelaide, Monash (with real course/lecture URLs)
-- [ ] **YouTube-lecture distillations** (transcript → principles, not verbatim) per domain
-- [ ] Deepen thinner domains **8 → ~15** sources (business, selling, marketing, branding, IES, cleaning-chem, property-durability)
+- [x] Named **university lectures** per domain (Stanford, Harvard, Oxford, Adelaide, Monash, MIT, etc.) — Phase 2 done
+- [x] **YouTube-lecture distillations** (principles, not verbatim) per domain — Phase 2 done
+- [x] Deepen thinner domains **8 → 15** sources — Phase 2 done (all domains now 15+)
 - [ ] **Corpus push** on the Margot host → live RAG grounding (`scripts/push_academy_to_corpus.py --upload`)
 - [ ] Cross-domain `[[ ]]` links where sources overlap (e.g. Ehrenberg-Bass in [[marketing/_domain]] ↔ [[branding/_domain]])
