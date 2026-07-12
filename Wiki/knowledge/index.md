@@ -338,6 +338,7 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 - [[knowledge/ai-llm/mamba-selective-state-spaces]] — Mamba: Linear-Time Sequence Modeling with Selective State Spaces · Carnegie Mellon University / Princeton University (A2)
 - [[knowledge/ai-llm/mit-6s191-rnn-transformers-attention]] — MIT 6.S191: Recurrent Neural Networks, Transformers, and Attention · Massachusetts Institute of Technology (6.S191, 2026 edition) (A2)
 - [[knowledge/ai-llm/mixtral-of-experts-moe]] — Mixtral of Experts · Mistral AI (A2)
+- [[knowledge/ai-llm/openai-gpt-5-6-launch]] — GPT-5.6 Launch: Sol/Terra/Luna Family, Programmatic Tool Calling & Multi-Agent Orchestration · OpenAI (A2)
 - [[knowledge/ai-llm/qlora-efficient-finetuning-quantized-llms]] — QLoRA: Efficient Finetuning of Quantized LLMs · University of Washington (A1)
 - [[knowledge/ai-llm/rag-survey-gao-2023]] — Retrieval-Augmented Generation for Large Language Models: A Survey · arXiv (Fudan University / Shanghai Research Institute for Intelligent Autonomous Systems) (A2)
 - [[knowledge/ai-llm/ragas-rag-evaluation-framework]] — Ragas: Automated Evaluation of Retrieval Augmented Generation · Cardiff University / Explosion AI (arXiv) (A2)
