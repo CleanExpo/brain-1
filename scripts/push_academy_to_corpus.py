@@ -32,7 +32,11 @@ def collect_pages(domain=None):
     out = []
     for f in sorted(base.rglob("*.md")):
         n = f.name
-        if n.startswith("_") or n in ("README.md", "index.md"):
+        # exclude scaffolding (_TEMPLATE/_domain), README/index, Academy MOC+Dashboard,
+        # and threads/ — only evidence-graded source pages are grounding content.
+        if n.startswith("_") or n in ("README.md", "index.md") or n.startswith("Academy"):
+            continue
+        if "threads" in f.relative_to(WIKI_KNOWLEDGE).parts:
             continue
         out.append(f)
     return out
