@@ -4,6 +4,15 @@ Page map for the Brain-1 wiki. `wiki_query` reads this to pick relevant pages;
 `wiki_ingest` appends new entries here under the matching section. One line per
 page: `- [[slug]] — description`.
 
+Two layers: the **Signals** layer below (perishable daily news, `sources/`) and the
+evergreen **Academy** knowledge layer (`knowledge/`) — see its own map.
+
+## Academy (evergreen knowledge)
+The curriculum-grade, evidence-graded knowledge base for self-learning + LLM grounding.
+Full page map in [[knowledge/index]]. Seeded 2026-07-12: **101 canonical sources across 9 domains**.
+- [[knowledge/index]] — Academy index (all domains) · [[knowledge/README]] — doctrine, schema, rules
+- Domains: [[knowledge/remediation-restoration/_domain]] (35) · [[knowledge/indoor-environmental/_domain]] (8) · [[knowledge/cleaning-chemistry/_domain]] (8) · [[knowledge/property-durability/_domain]] (8) · [[knowledge/business/_domain]] (8) · [[knowledge/selling/_domain]] (8) · [[knowledge/marketing/_domain]] (8) · [[knowledge/branding/_domain]] (8) · [[knowledge/ai-llm/_domain]] (10)
+
 ## Analyst
 - [[analyst/2026-06-23-what-does-the-evidence-say-about-ccw-churn-risk]] — CCW churn-risk evidence review (23 Jun)
 - [[analyst/2026-06-17-what-does-the-evidence-say-about-ccw-churn-risk]] — CCW churn-risk evidence review (17 Jun)

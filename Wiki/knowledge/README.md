@@ -1,0 +1,47 @@
+# Academy — Brain-1 evergreen knowledge layer
+
+The **Academy** is Brain-1's evergreen, curriculum-grade knowledge base — distinct from
+the perishable daily **Signals** layer (`../sources/`). It exists to let us *self-learn*
+and to *ground/train our LLMs* (RestoreAssist, CARSI, Synthex, Nexus) on evidence-graded
+knowledge distilled from the best available sources: university lectures (Stanford,
+Harvard, Oxford, Adelaide, Monash…), papers, studies, standards, whitepapers, and talks.
+
+## Two layers of one brain
+| Layer | Path | Content | Cadence |
+|---|---|---|---|
+| Signals | `Wiki/sources/` | Daily news classified by brand | Perishable |
+| **Academy** | `Wiki/knowledge/` | Canonical, evidence-graded teaching | **Evergreen** |
+
+## Domains
+- `ai-llm/` — foundation models, RAG, agents, evals, prompting, fine-tuning
+- `business/` — strategy, ops, finance, org design
+- `selling/` — sales methodology, negotiation, objection handling
+- `marketing/` — demand gen, positioning, content, SEO/GEO/AEO
+- `branding/` — brand strategy, identity, narrative
+- `property-durability/` — building science, materials, failure modes
+- `cleaning-chemistry/` — surfactants, pH, solvents, oxidation, TACT
+- `indoor-environmental/` — IEQ, mould science, air quality, IICRC S520 science
+- `remediation-restoration/` — `water-damage/` `fire-smoke/` `mould/` `biohazard/` `crime-scene-trauma/`
+
+## The unit: one page per source
+Every ingested source becomes one markdown page following [`_TEMPLATE.md`](_TEMPLATE.md):
+frontmatter (source meta + **evidence grade** + which LLMs it `grounds`) → **key claims**
+(citation-anchored) → **durable principles** → short fair-use quotes → applicability.
+
+## Rules
+1. **Cite-or-cut.** Every claim resolves to the named source. No unsourced assertions.
+2. **No wholesale copyright dumps.** Distil to claims + principles + short fair-use quotes + link.
+3. **Evidence-graded.** Admiralty/NATO grade on every page (letter = source reliability,
+   number = information credibility). Standards/peer-reviewed rank highest.
+4. **AU-localised** where relevant (metric, AS/NZS, 230V/10A). **No COACH8** in any branding.
+5. **CARSI content is Australian-produced** framing — never claims IICRC designation without
+   founder-confirmed approval.
+
+## Pipeline (reuses existing skills)
+`deep-research`/`storm` (grounded briefings) → `analyst` (evidence grade) →
+`wiki-ingest` (write page + update index + push chunks to the Gemini grounding corpus) →
+`wiki-query` (retrieval-first before external calls).
+
+## Index
+See [`index.md`](index.md) for the live page map. Each domain folder has a `_domain.md`
+overview that states scope, canonical-source shortlist, and open gaps.
