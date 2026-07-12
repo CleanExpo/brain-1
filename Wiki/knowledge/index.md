@@ -6,7 +6,7 @@ One line per page: `- [[knowledge/<domain>/<slug>]] — title · institution (gr
 
 Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info … F6 = unreliable/unverifiable).
 
-**193 sources across 9 domains** · seeded 2026-07-12.
+**222 sources across 9 domains** · seeded 2026-07-12.
 
 ## Remediation & Restoration
 ### water-damage
@@ -209,18 +209,47 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 
 ## AI / LLM
 - [[knowledge/ai-llm/3blue1brown-but-what-is-a-gpt]] — But What Is a GPT? Visual Intro to Transformers (Deep Learning, Chapter 5) · 3Blue1Brown (Grant Sanderson) (B2)
+- [[knowledge/ai-llm/anthropic-building-effective-agents]] — Building Effective AI Agents · Anthropic (B2)
+- [[knowledge/ai-llm/anthropic-claude-tool-use-documentation]] — Tool Use with Claude (Function Calling / Structured Tool Use) · Anthropic (B2)
+- [[knowledge/ai-llm/anthropic-model-context-protocol-announcement]] — Introducing the Model Context Protocol · Anthropic (B2)
+- [[knowledge/ai-llm/anthropic-prompt-engineering-overview]] — Prompt Engineering Overview (Claude Platform Documentation) · Anthropic (A1)
 - [[knowledge/ai-llm/attention-is-all-you-need]] — Attention Is All You Need · Google Brain / Google Research / University of Toronto (A1)
 - [[knowledge/ai-llm/bert-pretraining-deep-bidirectional-transformers]] — BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding · Google AI Language (A1)
 - [[knowledge/ai-llm/chain-of-thought-prompting]] — Chain-of-Thought Prompting Elicits Reasoning in Large Language Models · Google Research, Brain Team (A1)
+- [[knowledge/ai-llm/clip-radford-2021]] — Learning Transferable Visual Models From Natural Language Supervision (CLIP) · OpenAI (A1)
+- [[knowledge/ai-llm/direct-preference-optimization-dpo]] — Direct Preference Optimization: Your Language Model is Secretly a Reward Model · Stanford University (A1)
+- [[knowledge/ai-llm/flan-instruction-tuning-zero-shot]] — Finetuned Language Models Are Zero-Shot Learners (FLAN / Instruction Tuning) · Google Research (A1)
+- [[knowledge/ai-llm/flashattention-io-aware-exact-attention]] — FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness · Stanford University / University at Buffalo (A1)
 - [[knowledge/ai-llm/gpt-3-language-models-are-few-shot-learners]] — Language Models are Few-Shot Learners (GPT-3) · OpenAI (A1)
+- [[knowledge/ai-llm/gptq-post-training-quantization]] — GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers · IST Austria / ETH Zurich (A1)
+- [[knowledge/ai-llm/graphrag-microsoft-local-to-global]] — From Local to Global: A Graph RAG Approach to Query-Focused Summarization (GraphRAG) · Microsoft Research (arXiv) (A2)
+- [[knowledge/ai-llm/hyde-hypothetical-document-embeddings]] — Precise Zero-Shot Dense Retrieval without Relevance Labels (HyDE) · Carnegie Mellon University / University of Waterloo (arXiv) (A2)
 - [[knowledge/ai-llm/instructgpt-rlhf-and-constitutional-ai]] — Aligning LLMs with Feedback: InstructGPT (RLHF) and Constitutional AI (RLAIF) · OpenAI / Anthropic (A1)
 - [[knowledge/ai-llm/karpathy-1hr-intro-to-llms]] — [1hr Talk] Intro to Large Language Models · Andrej Karpathy (independent, ex-OpenAI/Tesla) (A2)
 - [[knowledge/ai-llm/karpathy-lets-build-gpt]] — Let's Build GPT: From Scratch, in Code, Spelled Out · Andrej Karpathy (independent, ex-OpenAI/Tesla) (A2)
+- [[knowledge/ai-llm/knowledge-distillation-llm-survey]] — A Survey on Knowledge Distillation of Large Language Models · University of Hong Kong / George Mason University / University of Technology Sydney (multi-institution) (B2)
+- [[knowledge/ai-llm/lets-verify-step-by-step-lightman-2023]] — Let's Verify Step by Step · OpenAI (A2)
+- [[knowledge/ai-llm/llm-as-a-judge-mt-bench-chatbot-arena]] — Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena · UC Berkeley / LMSYS Org (A1)
 - [[knowledge/ai-llm/llm-evaluation-mmlu-and-helm]] — LLM Evaluation: MMLU and HELM · UC Berkeley et al. (MMLU) · Stanford CRFM (HELM) (A1)
+- [[knowledge/ai-llm/lora-low-rank-adaptation]] — LoRA: Low-Rank Adaptation of Large Language Models · Microsoft Corporation (A1)
+- [[knowledge/ai-llm/mamba-selective-state-spaces]] — Mamba: Linear-Time Sequence Modeling with Selective State Spaces · Carnegie Mellon University / Princeton University (A2)
 - [[knowledge/ai-llm/mit-6s191-rnn-transformers-attention]] — MIT 6.S191: Recurrent Neural Networks, Transformers, and Attention · Massachusetts Institute of Technology (6.S191, 2026 edition) (A2)
+- [[knowledge/ai-llm/mixtral-of-experts-moe]] — Mixtral of Experts · Mistral AI (A2)
+- [[knowledge/ai-llm/qlora-efficient-finetuning-quantized-llms]] — QLoRA: Efficient Finetuning of Quantized LLMs · University of Washington (A1)
+- [[knowledge/ai-llm/rag-survey-gao-2023]] — Retrieval-Augmented Generation for Large Language Models: A Survey · arXiv (Fudan University / Shanghai Research Institute for Intelligent Autonomous Systems) (A2)
+- [[knowledge/ai-llm/ragas-rag-evaluation-framework]] — Ragas: Automated Evaluation of Retrieval Augmented Generation · Cardiff University / Explosion AI (arXiv) (A2)
+- [[knowledge/ai-llm/raptor-recursive-tree-retrieval]] — RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval · Stanford University (arXiv) (A2)
 - [[knowledge/ai-llm/react-reasoning-acting-and-toolformer]] — ReAct: Synergizing Reasoning and Acting in Language Models & Toolformer · Princeton University / Google Research (ReAct) · Meta AI (Toolformer) (A1)
+- [[knowledge/ai-llm/reflexion-verbal-reinforcement-learning-agents]] — Reflexion: Language Agents with Verbal Reinforcement Learning · Northeastern University / Princeton University / MIT (Reflexion project) (A1)
 - [[knowledge/ai-llm/retrieval-augmented-generation-lewis-2020]] — Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks · Facebook AI Research / UCL / NYU (A1)
 - [[knowledge/ai-llm/scaling-laws-and-chinchilla-compute-optimal]] — Scaling Laws for Neural Language Models & Training Compute-Optimal LLMs (Chinchilla) · OpenAI (Kaplan et al.) / DeepMind (Hoffmann et al.) (A1)
+- [[knowledge/ai-llm/self-consistency-cot-wang-2022]] — Self-Consistency Improves Chain of Thought Reasoning in Language Models · Google Research (A1)
 - [[knowledge/ai-llm/stanford-cs224n-nlp-deep-learning]] — Stanford CS224N: Natural Language Processing with Deep Learning · Stanford University (A2)
 - [[knowledge/ai-llm/stanford-cs25-transformers-united-v1]] — Stanford CS25: V1 I Transformers United — DL Models That Have Revolutionized NLP, CV, RL · Stanford University (CS25, instructed under Chris Manning) (A2)
 - [[knowledge/ai-llm/stanford-cs336-lecture1-overview-tokenization]] — Stanford CS336: Language Modeling from Scratch — Lecture 1: Overview, Tokenization · Stanford University (CS336, Spring 2026) (A2)
+- [[knowledge/ai-llm/survey-of-hallucination-in-nlg]] — Survey of Hallucination in Natural Language Generation · Hong Kong University of Science and Technology (A1)
+- [[knowledge/ai-llm/toy-models-of-superposition]] — Toy Models of Superposition · Anthropic (B2)
+- [[knowledge/ai-llm/tree-of-thoughts-deliberate-problem-solving]] — Tree of Thoughts: Deliberate Problem Solving with Large Language Models · Princeton University / Google DeepMind (A1)
+- [[knowledge/ai-llm/universal-transferable-adversarial-attacks-llms]] — Universal and Transferable Adversarial Attacks on Aligned Language Models · Carnegie Mellon University / Center for AI Safety (A2)
+- [[knowledge/ai-llm/vision-transformer-vit-dosovitskiy-2020]] — An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale (Vision Transformer / ViT) · Google Research (Brain Team) (A1)
+- [[knowledge/ai-llm/vllm-pagedattention-llm-serving]] — Efficient Memory Management for Large Language Model Serving with PagedAttention · UC Berkeley (Sky Computing Lab) / Stanford / UCSD / Independent (A1)

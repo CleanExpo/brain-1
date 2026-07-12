@@ -14,7 +14,14 @@ The meta-thread: this whole Academy exists to *ground* the fleet's models. RAG i
 
 ## AI / LLM
 - [[retrieval-augmented-generation-lewis-2020]]
+- [[rag-survey-gao-2023]]
+- [[hyde-hypothetical-document-embeddings]]
+- [[raptor-recursive-tree-retrieval]]
+- [[graphrag-microsoft-local-to-global]]
+- [[ragas-rag-evaluation-framework]]
 - [[llm-evaluation-mmlu-and-helm]]
+- [[llm-as-a-judge-mt-bench-chatbot-arena]]
+- [[survey-of-hallucination-in-nlg]]
 - [[chain-of-thought-prompting]]
 - [[instructgpt-rlhf-and-constitutional-ai]]
 - [[scaling-laws-and-chinchilla-compute-optimal]]
