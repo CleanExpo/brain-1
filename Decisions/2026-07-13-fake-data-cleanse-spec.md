@@ -42,5 +42,29 @@ Agent queue: nexus run reads N_live items, 0 missing-evidence, 0 stale-sediment;
 ## 7. Goal command (Phase 0, when authorised)
 `/goal Cleanse the brain nexus decision queue safely and reversibly: back up Decisions/continuous-work-queue.jsonl (git tag + dated copy), classify each item by the deterministic marker (evidence_paths-missing OR dead-status-and-stale = quarantine; new/ready/candidate with existing evidence = keep), move quarantined items to Decisions/_archive/continuous-work-queue-quarantined-2026-07-13.jsonl, rewrite the live queue with only real items, verify counts + that the nexus reads the clean queue, commit. Do NOT delete the archive; do NOT touch app DBs.`
 
+## 7b. Phase-1 IDENTIFY results (read-only, executed 2026-07-13)
+
+**Phase 0 (agent queue) DONE:** 13,338 → 4,673 live; 8,665 quarantined to `Decisions/_archive/` (reversible: FULL backup + git tag `pre-queue-cleanse-2026-07-13`). Driver = 1,457 hallucinated-evidence + dead-status sediment.
+
+**RestoreAssist** (`udooysjajglluvuxkijp`) — HEAVILY POLLUTED; real data drowning:
+| Table | Total | Fake | Note |
+|---|---|---|---|
+| User | 106 | **96 (90%)** | only 5 clearly-real (gmail/unite/carsi) |
+| Organization | 90 | **57 (63%)** | test/demo/acme/default names |
+| UserInvite | 51 | **51 (100%)** | all seed |
+| Report | 17 | 1 | ✅ core deliverable is REAL |
+| products/customers/orders/quotes (lowercase) | 15/8/5/3 | suspect | leaked CRM-template schema (not restoration domain) |
+
+**Synthex** (`znyjoyjsvjotlzjppzal`) — MOSTLY CLEAN:
+| Table | Total | Fake | Note |
+|---|---|---|---|
+| users | 23 | **16 (70%)** | test/demo/+ emails; ~7 real |
+| subscriptions | 11 | **11 (100%)** | phantom billing on a NO-billing internal product |
+| organizations | 7 | 0 | ✅ real |
+| campaigns | 51 | 0 | ✅ not name-marked fake |
+| posts | 230 | ~real | sources: hermes / synthex-live-* (real automation); 25 already soft-deleted |
+
+**Quarantine mechanism per app:** Synthex has `deleted_at` soft-delete on users/posts/campaigns → quarantine = `SET deleted_at=now()` (fully reversible). RA needs a quarantine flag/filter decision (Prisma models; verify soft-delete support before Phase 2).
+
 ## 8. Final recommendation
 Start with **Phase 0 (agent-queue cleanse)** — reachable, reversible, and it directly removes the measured hallucination driver, so the fleet stops "tracking in a direction that doesn't satisfy the end goal." Then per-app IDENTIFY (read-only) to size the DB/content fake data before any write. Hold the line: **per-app, quarantine-before-delete, backup-first** — that is what makes this safe rather than catastrophic.
