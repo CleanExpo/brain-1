@@ -1,7 +1,7 @@
 ---
 type: index
 name: Outcomes
-description: OKF index — 40 concepts, 6 subfolders
+description: OKF index — 41 concepts, 6 subfolders
 okf_version: "0.1"
 updated: 2026-07-14
 ---
@@ -58,6 +58,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-07-10-nrpg-livekit-phase0]] — Outcome — NRPG Owners Forum LiveKit Phase 0
 - [[2026-07-12-carsi-ai-website]] — CARSI AI Website — v1 prototype shipped (live Artifact)
 - [[2026-07-13-dr-ai-website-pilot]] — DR AI-Website pilot — first slice (2026-07-13)
+- [[2026-07-14-skills-adoption-backlog-pocock-indydevdan]] — Outcome — 2026-07-14 video-library ingest + skills-adoption backlog
 - [[daily_ops_template]] — Daily ops — YYYY-MM-DD
 - [[weekly_scorecard]] — Weekly scorecard — Week YYYY-WW
 

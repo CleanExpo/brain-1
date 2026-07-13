@@ -1,0 +1,33 @@
+---
+type: outcome
+component: skills-library-adoption
+status: in-progress
+created: 2026-07-14
+---
+
+# Outcome — 2026-07-14 video-library ingest + skills-adoption backlog
+
+## What was done (evidence)
+
+- brain-1 `378feb6`: IndyDevDan catalog (205 videos) + Matt Pocock catalog (139 videos), 16 distilled video pages (8 per creator), [[wayfinder-x-agentic-engineering-2026-07-14]] synthesis; `brain.js check` clean; Supabase corpus sync 553/574 with all 26 of today's pages confirmed.
+- Pi-Dev-Ops `ea7d7ba0` (pushed to main): **slice 1 shipped** — `skills/grill-me/SKILL.md` +13 lines: routing rule (existing codebase → grill-with-docs), fidelity gate, ~120k dumb-zone budget + never-clear-before-transcript, prototype boomerang. Sources: [[pocock-grill-skills-9-mistakes-2026-07-14-ingest]], [[pocock-beyond-grill-me-for-coding-2026-07-14-ingest]]. grill-with-docs already carried the converse routing — untouched.
+
+## Remaining adoption slices (Linear filing was classifier-denied this session — this note is the trail)
+
+Each slice: read the wiki page → patch/forge per skill-authoring-standard → ship via Pi-Dev-Ops (the `~/.claude/skills/*` symlink target per [[estate-repo-sync-map]]).
+
+1. **Forge `wayfinder` skill (Linear-native)** — decision-ticket maps (`wayfinder:map` + named child tickets, HITL/AFK types, one-decision-per-session), upstream of spm/technical-plan. From [[pocock-skills-v11-wayfinder-pipeline-2026-07-14-ingest]] + the synthesis page. Use /forge, eval-first.
+2. **Ralph Wiggum guardrails → afk-agent + agentic-loop** — iteration cap, append-only progress file, green-CI gate, completion sentinel. From [[pocock-ralph-wiggum-overnight-loops-2026-07-14-ingest]].
+3. **/triage producer gate → pi-dev-linear-contract** — bug/enhancement + 5 exclusive state labels, ready-for-agent gate with agent-brief template, .out-of-scope rejection ADRs. From [[pocock-triage-skill-backlog-2026-07-14-ingest]].
+4. **Bash-security ladder → autonomy-ladder + curator-security** — 5 levels mapped to autonomy tiers, whitelist-exploit examples, prod-reachability rule. From [[delete-bash-tool-agentic-security-indydevdan-2026-07-14-ingest]].
+5. **Plan F3 closed-loop phases → spm/technical-plan** — phased validation (idle/WIP/complete/failed), HTML-first plan artifacts where useful. From [[plan-skill-rebuild-mythos-indydevdan-2026-07-14-ingest]].
+6. **/handoff fork-slice mode → session-handoff** — lightweight context-slice fork alongside the full DoD gate. From [[pocock-handoff-skill-2026-07-14-ingest]].
+
+## Still missing / blocked
+
+- CCW SharePoint SDS ingest: blocked on interactive Microsoft sign-in (no credential in 1Password; sign-in tab open in automation Chrome). Margot MCP `corpus_status` shows `api_key_source: missing` — fix when routing the CCW data.
+- Anthropic 4-hour course: full ingest still pending (today's source was a chapter map only).
+
+## Next action
+
+Slice 2 of the adoption backlog (forge wayfinder) on fresh instruction; CCW ingest resumes the moment the SharePoint session exists.
