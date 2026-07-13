@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sketches
-description: OKF index — 5 concepts, 0 subfolders
+description: OKF index — 7 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-07
+updated: 2026-07-13
 ---
 
 <!-- okf:generated -->
@@ -17,6 +17,6 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[05-master-plan-v4-delta]] — Sketch — Master Plan v4 delta (absorbing the industry-takeover directive)
 - [[06-floorcare-field-tool]] — Sketch — Floor-Care field tool (Carpet Cleaning vertical)
 - [[07-margot-ccw]] — Margot for CCW — Omni-channel AI Brand Voice: R&D Report (draft)
+- [[08-prove-it-gate]] — Sketch 08 — Prove-It Gate (Cap 5, RA-7014)
+- [[09-mission-control-live-fleet]] — Sketch 09 — Mission Control Live Fleet (Cap 3, RA-7012)
 
-- [[08-prove-it-gate]] — Prove-It Gate (Cap 5 / RA-7014): eval-driven + self-healing ship gate; fat-marker sketch ready for grill
-- [[09-mission-control-live-fleet]] — Sketch — Mission Control Live Fleet (Cap 3 / RA-7012): T2 write tier onto the existing T1 observer + validator + audit + mesh; grounded delta, ready for grill

@@ -1,11 +1,22 @@
 ---
 type: wiki
-updated: 2026-07-02
+updated: 2026-07-13
 ---
 
 # Now — What's Firing Right Now
 
-Last refreshed: **2026-05-13** (morning+midday+afternoon — Margot model switch from Gemma 4 → qwen3:14b after Llama 70B OOM + RestoreAssist sandbox DB recovery; see [[pathway-to-2b-2026-2028]] for the $2B operating filter all agents now read). This page is updated frequently. For 90-day horizon see [[operational-priorities-q2-2026]]; for multi-quarter horizon see [[wave-roadmap]].
+Last refreshed: **2026-07-13**. This page is updated frequently. For 90-day horizon see [[operational-priorities-q2-2026]]; for multi-quarter horizon see [[wave-roadmap]].
+
+## State of play 2026-07-13 (weekend sweep 07-12 → 07-13)
+
+- **Estate PR-merge standard decided and rollout ordered** — required-review removed estate-wide (CleanExpo is a User account; single-account org + required review = nothing can ever merge), `strict=false` + auto-merge/update-branch/delete-on-merge across 9 repos, Dependabot auto-merge on green. Full memo: [[estate-pr-merge-standard-2026-07-13]].
+- **Estate security audit filed as UNI-2365 (Urgent):** ~20 live leaked credentials (RestoreAssist Supabase service_role JWT valid to 2035 + DB password, Google/Stripe/Linear/SendGrid/Anthropic keys), Synthex main red with an SSRF in `artifact-store.ts:21`, CCW-CRM staging deploy dead on missing `STAGING_SSH_*` secrets, protobufjs RCE in Disaster-Recovery. Rotation is founder-console-gated; Rana handoff doc at `~/estate-cleanup-for-rana-2026-07-13.md` (6 lanes).
+- **Linear groomed portfolio-wide (23 projects):** 5 tickets canceled with evidence, 7 moved to Done, ~20 project descriptions rewritten; [[dr-nrpg]] found healthier than its board implied (Go-Live E2E gate green on main).
+- **TypeScript 7 migration landed on Unite-Group** (PR #795, follow-ups UNI-2366) after branch protection (12 required checks + gitleaks) went live; workflow gotcha captured: `secrets.*` inside `if:` = startup failure.
+- **CARSI catalogue complete on main** — 37/37 thumbnails, duration pricing live, GP-498 tooling merged; ~30 course drafts staged for founder review. See [[carsi]].
+- **Founder directive: all UI builds now draw design reference from the Mobbin library** — see [[mobbin-ui-library]].
+- **AI-Websites product line:** Phase-3 generator live (SYN-1091), Phase-4 skills shipped (skills-library #6); **Phase-2 engine UNI-2354 is the blocker**; Disaster Recovery is the natural first-business pilot. CARSI has its own dark flag-gated AI-website feature branch.
+- **skills-library merges live in ~/.claude/skills:** #6 ai-website-generate, #7 image-reference-research + apify-research-connector, #8 deep-loop.
 
 ## Evidence-audit layer live — boards are now honest (2026-07-02)
 

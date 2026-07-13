@@ -1,11 +1,13 @@
 ---
 type: wiki
-updated: 2026-06-09
-last_review_by: Margot overnight-prep 2026-06-09
-last_delta: No body change. Frontmatter bumped to reflect 2026-05-20 "Online-First Search + Onboarding Mandate" body extension that had not been reflected in `updated:`.
+updated: 2026-07-13
 ---
 
 # DR-NRPG — Disaster Recovery / National Restoration Practitioners Group
+
+## Migration baseline green — Go-Live E2E gate passing (2026-07-13)
+
+The nightly-red `Go-Live E2E Proof` gate is **GREEN on main**: PR #223 squashed the broken 26-of-142-table migration chain to a single `00000000000000_init_baseline` (old migrations archived, prod marks baseline applied via `migrate resolve`) and PR #224 reinstated RLS; Complete Test Suite succeeded on the 2026-07-12 and 2026-07-13 runs. DR-868 had been a false-complete ("Done" with no landed code) — the durable lesson is to verify Done tickets against repo/CI state before trusting them. The 2026-07-13 Linear grooming found the board painting DR-NRPG sicker than it is; remaining known reds are the founder-gated Stripe health vars (DR-937) and 11 open CodeQL errors flagged in the estate security audit (UNI-2365).
 
 ## Online-First Search + Onboarding Mandate (2026-05-20)
 

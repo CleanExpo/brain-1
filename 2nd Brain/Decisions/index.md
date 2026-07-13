@@ -3,7 +3,7 @@ type: index
 name: Decisions
 description: OKF index — 4 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-07
+updated: 2026-07-13
 ---
 
 <!-- okf:generated -->
