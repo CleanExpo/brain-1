@@ -1,9 +1,9 @@
 ---
 type: index
 name: Outcomes
-description: OKF index — 30 concepts, 5 subfolders
+description: OKF index — 35 concepts, 5 subfolders
 okf_version: "0.1"
-updated: 2026-07-07
+updated: 2026-07-13
 ---
 
 <!-- okf:generated -->
@@ -47,10 +47,11 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-07-06-second-brain-adopt-first-run]] — Outcome — second-brain-adopt first live run (RestoreAssist Margot brain)
 - [[2026-07-06-second-brain-deterministic-retrieval]] — Outcome — Second-Brain upgrade from the ARMS source (2026-07-06)
 - [[2026-07-06-second-brain-standard-rollout]] — Outcome — Second-Brain Standard rolled out estate-wide (2026-07-06)
-- [[2026-07-07-nightly-runner-proof]] — Morning CI report (2026-07-07): RestoreAssist 1 suite-load error (missing @ai-sdk/openai), Unite-Group fully green
+- [[2026-07-07-nightly-runner-proof]] — 2026-07-07-nightly-runner-proof
 - [[2026-07-07-nightshift-write-runner-armed]] — Nightshift write runner ARMED — deterministic 0-HITL pipeline live
-- [[2026-07-08-fable-free-orchestration]] — Fable Free: estate off a Fable-only substrate (default flipped to Opus 4.8, nexus-controlled; provider-outage failover Board-gated)
+- [[2026-07-08-cap3-t2-write-tier]] — Outcome — Cap 3 T2 write tier shipped (2026-07-08)
+- [[2026-07-08-fable-free-orchestration]] — Outcome — Fable Free: estate off a Fable-only substrate (2026-07-08)
+- [[2026-07-12-carsi-ai-website]] — CARSI AI Website — v1 prototype shipped (live Artifact)
 - [[daily_ops_template]] — Daily ops — YYYY-MM-DD
 - [[weekly_scorecard]] — Weekly scorecard — Week YYYY-WW
 
-- [[2026-07-08-cap3-t2-write-tier]] — Cap 3 T2 write tier shipped: send/open/close verbs on tmux_writer (RA-7012, PRs #529/530/531)

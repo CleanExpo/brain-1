@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-07-11
+updated: 2026-07-13
 ---
 
 
@@ -46,12 +46,13 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[_archive-may-2026/synthex-close-loop-phase1-stabilisation-2026-05-21]] — Synthex UNI-2046 Phase 1 implementation note: semantic_search callable registration, secured internal route, weekly Close the Loop health cron, and PR #282 evidence
 - [[_archive-may-2026/synthex-health-loop-command-centre-2026-05-21]] — Synthex UNI-2046 Health Loop note: Command Center card for Close Loop runtime health, evidence freshness, and per-pipeline state in PR #283
 - [[_archive-may-2026/synthex-governed-signal-ledger-m12-2026-05-21]] — Synthex M12 service-layer signal ledger: governed source/signal/opportunity contracts, deterministic ranking, risk gates, and SYN-968 evidence
-- [[dr-nrpg]] — Disaster Recovery / National Restoration Practitioners Group
-- [[carsi]] — Compliance delivery product
+- [[dr-nrpg]] — Disaster Recovery / National Restoration Practitioners Group; migration baseline green, Go-Live E2E gate passing (2026-07-13)
+- [[carsi]] — Compliance delivery product; July-2026 catalogue complete (37/37 thumbnails, duration pricing $29/$49/$99 live, GP-498 tooling merged, dark AI-website branch)
 - [[unite-crm]] — Unite-Group CRM; ccw-crm is first external deployment
 - [[unite-autonomous-command-center-authority-2026-05-19]] — Authority and implementation mandate for Unite-Group CRM to become the autonomous Command Center: Telegram/Plaud/future WhatsApp intake, Margot queue, `@team` routing, HITL gates, presentation QA, and Linear replay packets
 - [[linear-project-cleanup-2026-05-20]] — Canonical Linear project-name cleanup across Unite-Group workspace; active teams mapped, stale project containers completed, MCP Linear key fallback patched on disk
 - [[linear-evidence-audit-2026-07-02]] — The honest-board system: 928 unevidenced "Done" claims labelled across 10 projects w/ 8 burn-down ledgers; daily two-rule gate (no Done without merge evidence, no 14-day zombie In-Progress); 761 branches deleted across 6 repos; calibration traps (unverified ≠ false, pre-April commits carry no ids); classifier keystroke boundary + staged-script pattern
+- [[estate-pr-merge-standard-2026-07-13]] — Approved estate PR-merge standard: required-review removed estate-wide (CleanExpo = User account, single-account org can never satisfy it), strict=false + auto-merge/update-branch/delete-on-merge across 9 repos, Dependabot auto-merge on green, scoped gh-pr-merge agent rule (never --admin); classifier facts (live named directive per change, --auto silent no-op, verify content not state)
 - [[ccw]] — Carpet Cleaners Warehouse; first paying client; SLA critical
 - [[4plan-designer]] — Conceptual home interior design / renovation app; not yet a portfolio business
 
@@ -268,6 +269,7 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[brand-guardian]] — Brand Guardian skill: editorial standards enforcer for all non-code output; per-business brand voice, $2B filter, one-hallucination auto-reject for client-facing content
 
 ## Design & Tooling
+- [[mobbin-ui-library]] — FOUNDER DIRECTIVE 2026-07-13: all UI builds draw design reference from the Mobbin library (mobbin.com); reference-only guardrail; curated iOS picks (Cleo AI, Genie, Zip, Etsy, Depop, Instacart, Hulu, Tubi, Apple Watch) with durable gallery links
 - [[design-system-approach]] — DESIGN.md standard, impeccable skill (22 design commands + absolute bans), open-design 72 brand systems
 - [[mcp-ecosystem]] — GitHub MCP Registry: 97 official servers; tier-1 integrations for Pi-CEO swarm
 - [[artlist-mastery]] — Artlist AI Starter substrate playbook (post 2026-05-14 80% credit reduction): per-model credit table · selection decision tree · per-format budget with 1.5× re-roll target · upgrade math (Starter→Pro+Max $129.99/mo by 2026-05-29) · 15 prompt patterns · Artboard discipline · 7-point AI-slop checklist · browser-harness batch pattern (no public Studio API)

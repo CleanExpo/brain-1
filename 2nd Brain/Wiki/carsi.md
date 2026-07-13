@@ -1,27 +1,17 @@
 ---
 type: wiki
-updated: 2026-06-09
-status: build-blocked-as-of-2026-05-14
-refreshed_by: Margot overnight-prep 2026-06-09
+updated: 2026-07-13
 ---
 
-> ⚠️ **BUILD STATE — 2026-05-14 AUDIT, refreshed 2026-06-09**
->
-> This page presents CARSI in healthy product-terms (Next.js 16 / Prisma 7 / Stripe), and that is the design intent. However, the **actual repo is currently unbuildable** per [[carsi-discovery-audit-2026-05-14]] and the CEO-ranked action register in [[carsi-board-synthesis-2026-05-14]].
->
-> **Concrete blockers as of 2026-05-14 (still open on 2026-06-09, no commit to `carsi/.` in the intervening 26 days):**
-> - Unresolved git merge conflict in `carsi/package.json:35-45` and `carsi/package-lock.json` blocks every `npm` command (`EJSONPARSE`).
-> - `npx tsc --noEmit` fails with **78 TypeScript errors** — root cause: stale Prisma client at `src/generated/prisma/` (60+ of 78 errors), plus 2 cosmetic (`loading`/`level` rename) and 2 readonly-cast issues.
-> - Working tree is **12 local commits ahead, 131 behind `origin/main`, 110 modified files** (per the same audit). 28 days of zero commits to CARSI repo on 2026-05-14; 26 days on the 2026-06-09 check.
-> - Leaked WooCommerce REST credentials in `carsi/.env.example:1-3` — `[ROTATE TODAY]` per P0-1.
-> - QuizPlayer (`src/components/lms/QuizPlayer.tsx`) is orphaned — the **IICRC CEC moat is non-functional** without it.
-> - WordPress legacy "Already Purchased This Course?" HTML leaks into every course hero (150 records).
->
-> **CEO verdict from the board synthesis:** "Architecturally sound and operationally stalled." 1 sprint to first ship if the P0-1 → P0-6 register is executed. **Recommended path is to abandon the 131-behind branch and cherry-pick the 4 unique seed-script commits onto fresh `origin/main`**, not a mechanical rebase.
->
-> **Overnight-prep 2026-06-09:** No P0 actions were executed — these all touch the build, the WooCommerce credentials, and require a named tech-lead and a merge to `main`. Each is a [[founder]] decision and a deployment-grade action. Surfaced for the morning board.
->
-> **Do not treat the marketing copy below as evidence the repo builds or runs.** Treat the audit documents as ground truth until the build state is restored.
+> ✅ **BUILD STATE SUPERSEDED (2026-07-13):** the May-2026 "unbuildable" banner no longer holds — CleanExpo/CARSI main took a continuous stream of CI-green merges through July 2026 (PRs #560–#571 among them). The 2026-05-14 audit pages stay as history: [[carsi-discovery-audit-2026-05-14]], [[carsi-board-synthesis-2026-05-14]].
+
+## Catalogue + content state (July 2026)
+
+- **Catalogue shipped on main:** all **37/37 course thumbnails** generated (PR #565); **duration-based pricing live** — $29 (≤1h) ×14, $49 (>1–2h) ×8, $99 (>2h) ×15, no free courses (PR #570). Senior/Level-3 tier is $149 by level, not duration; no current catalogue course qualifies. Stripe needs zero per-course Price objects (inline `price_data`); subscription unlocks the full library.
+- **CI media generation decoupled from Vercel** (PR #568): `generate-course-media.yml` now reads GitHub Actions repo secrets (Cloudinary `dmaulkthb`, OpenAI, ElevenLabs) — the old `vercel env pull` path died when carsi-web's env was emptied (CARSI is DigitalOcean-hosted). Founder arms it by adding the repo secrets.
+- **GP-498 (unapproved live CEC claims) engineering complete:** remediation tool `clear-unapproved-cec-hours.ts` (PR #562) + recurrence guard workflow (PR #571). The prod run and guard arming (`CARSI_PROD_DATABASE_URL`, `LIVE_CEC_CHECK=true`) remain founder/Rana-gated.
+- **~30 non-CEC course-update drafts** staged on branch `content/non-cec-course-updates` (Tier-1 sourced, data-currency stamped, staging-only — live DB is source of truth; seeders never run on deploy). Awaiting founder review. Content correction captured: Australia's first wild-bird H5 avian-influenza detections (June 2026) invalidate any "Australia is H5-free" framing.
+- **CARSI AI Website exists as a dark, flag-gated feature** on branch `feat/carsi-ai-website`: deterministic AI Course Advisor grounded on the catalogue, CRM via existing Prisma, zero new dependencies; `AI_WEBSITE_ENABLED` defaults off (routes 404). Go-live runbook: `docs/ai-website/RUNBOOK.md`. Distinct from the estate GBP ai-website pipeline.
 
 # CARSI — Online Training LMS
 
