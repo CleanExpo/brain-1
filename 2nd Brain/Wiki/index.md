@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-07-13
+updated: 2026-07-14
 ---
 
 
@@ -372,3 +372,10 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[skills-architecture-audit-2026-07-03]] — Skills Architecture Audit (2026-07-03)
 - [[synthex-productivity-intelligence-upgrade-2026-06-24]] — Synthex Productivity Intelligence Upgrade — 2026-06-24
 - [[unite-group-nexus-console-2026-07-05]] — Unite-Group Nexus — 2026-07-05 swarm day
+- [[anthropic-prompting-course-notes-2026-07-14-ingest]] — Pointer + chapter map for Anthropic's free 3h46m AI engineering course (prompting doctrine, code-context anti-patterns, internal usage, loop engineering); flags full course ingest as follow-up
+- [[hermes-agent-100-hours-lessons-2026-07-14-ingest]] — Alex Finn's 9 Hermes Agent lessons: Opus-first model tiering (~$40/day), multi-profile mutual failover, Desktop/Telegram/iMessage routing, cron pruning, Tailscale fleet SSH, morning reverse-prompt interview, kanban pipeline
+- [[claude-code-creator-dominant-business-2026-07-14-ingest]] — Boris Cherny's five business archetypes (prototyper/builder/sweeper/grower/maintainer) + silicon-agent "loops" (one managing Claude per goal spawning sub-agents) and Claude Tag/Everywhere as the orchestrator layer
+- [[fable5-one-prompt-business-2026-07-14-ingest]] — Herk's /goal file-prompt pattern that had Fable 5 build a full company (Counter Brief SaaS, site, videos, plan) in 3-4h via Opus/Sonnet subagents — 9 phases, guardrails, ~500K tokens, red-team verdict
+- [[agentic-engineering-over-loop-engineering-2026-07-14-ingest]] — IndyDevDan's case against "loop engineering": build AI developer workflows (code+agents+engineers) scaled into a software factory — sandboxes over worktrees, router agents, separate code from skills
+- [[one-person-business-10k-claude-2026-07-14-ingest]] — Shane Hummus playbook: Claude-powered one-person business to $10k/mo via YouTube-hub personal brand — niche intersection method, 5 stacked income streams, 7-11-4 trust rule, volume-then-offer phases
+- [[how-ai-actually-works-jspace-2026-07-14-ingest]] — Anthropic's "global workspace" (J-space) paper distilled — emergent, causally editable internal thought layer in Claude; ablation kills multi-step reasoning; eval-awareness drove good behavior; alignment implications

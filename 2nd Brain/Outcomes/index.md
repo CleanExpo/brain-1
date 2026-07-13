@@ -1,7 +1,7 @@
 ---
 type: index
 name: Outcomes
-description: OKF index — 40 concepts, 5 subfolders
+description: OKF index — 40 concepts, 6 subfolders
 okf_version: "0.1"
 updated: 2026-07-14
 ---
@@ -12,6 +12,7 @@ updated: 2026-07-14
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 
 ## Subfolders
+- [[dr-ai-website-preview-2026-07-13/index]]
 - [[research-ingest/index]]
 - [[reviews/index]]
 - [[shipit-control/index]]
