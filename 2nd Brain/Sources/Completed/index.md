@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sources/Completed
-description: OKF index — 37 concepts, 1 subfolders
+description: OKF index — 38 concepts, 1 subfolders
 okf_version: "0.1"
-updated: 2026-07-13
+updated: 2026-07-14
 ---
 
 <!-- okf:generated -->
@@ -18,6 +18,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[$100M AI Companies Are Officially Cooked (Fable 5)]] — $100M AI Companies Are Officially Cooked (Fable 5): Hyperagent is giving away $500 in credits to the first 500 people to sign up. Claim yours now: https://www.hyperagent.com/nickMore courses & support:https://www.skool.com/theaiaccelerator/aboutTran
 - [[2026-07-06-founder-directive-industry-takeover]] — Founder directive — industry takeover thesis (2026-07-06, verbatim)
 - [[2026-07-06-second-brain-arms-principles]] — Second Brain — ARMS framework + 5 build principles
+- [[AI Websites Are The Current Online Gold Rush (Not AI Agents)]] — AI Websites Are The Current Online Gold Rush (Not AI Agents): 🔥The FREE AI Masterclass On Demand Training - https://nickponte.ai/ai-cashflow-masterclass-eg (Where the prompts from this video are given)🎯 Claim your FREE 30 Day Trial of High Level + Our Bonus
 - [[Agents Building Agents - Alfonso Graziano, Nearform]] — Agents Building Agents - Alfonso Graziano, Nearform: Building an AI agent for a real team is not a prompt problem, it is a systems problem. In this session we walk through a practical, production-minded workflow for building an agent using a coding agen
 - [[Can Claude Rank My Site 1 With SEO For FREE?]] — Can Claude Rank My Site 1 With SEO For FREE?: Claude SEO Audit Test: Can AI Replace Your SEO Agency? (Real Audit of seojesus.com)FREE Skool Community: https://www.skool.com/church-of-seo-jesusFREE Strategy Call: https://seojesus.com/seo-strate
 - [[Claude Design FULL Tutorial Beginner to Pro]] — Claude Design FULL Tutorial: Beginner to Pro: AI Foundations: https://aifoundations.ioFree Resources: https://aifoundations.io/resourcesThe ultimate Claude Design tutorial for 2026, end to end for a single fictional roofing company. You'll bui

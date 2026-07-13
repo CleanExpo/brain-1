@@ -1,9 +1,9 @@
 ---
 type: index
 name: Wiki/analyst
-description: OKF index — 127 concepts, 0 subfolders
+description: OKF index — 149 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-13
+updated: 2026-07-14
 ---
 
 <!-- okf:generated -->
@@ -127,6 +127,25 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-07-05-what-does-the-evidence-say-about-ccw-churn-risk]] — 2026-07-05-what-does-the-evidence-say-about-ccw-churn-risk
 - [[2026-07-05-what-is-competitor-x-s-current-funding-status-an]] — 2026-07-05-what-is-competitor-x-s-current-funding-status-an
 - [[2026-07-05-what-is-the-definitive-empirical-proof-that-a-bi]] — 2026-07-05-what-is-the-definitive-empirical-proof-that-a-bi
+- [[2026-07-08-what-does-the-evidence-say-about-q]] — 2026-07-08-what-does-the-evidence-say-about-q
+- [[2026-07-09-what-does-the-evidence-say-about-ccw-churn-risk]] — 2026-07-09-what-does-the-evidence-say-about-ccw-churn-risk
+- [[2026-07-09-what-does-the-evidence-say-about-q]] — 2026-07-09-what-does-the-evidence-say-about-q
+- [[2026-07-09-what-does-the-evidence-say-about-research-topic]] — 2026-07-09-what-does-the-evidence-say-about-research-topic
+- [[2026-07-09-what-does-the-evidence-say-about-what-s-competit]] — 2026-07-09-what-does-the-evidence-say-about-what-s-competit
+- [[2026-07-11-what-does-the-evidence-say-about-ccw-churn-risk]] — 2026-07-11-what-does-the-evidence-say-about-ccw-churn-risk
+- [[2026-07-11-what-does-the-evidence-say-about-q]] — 2026-07-11-what-does-the-evidence-say-about-q
+- [[2026-07-11-what-does-the-evidence-say-about-research-topic]] — 2026-07-11-what-does-the-evidence-say-about-research-topic
+- [[2026-07-11-what-does-the-evidence-say-about-what-s-competit]] — 2026-07-11-what-does-the-evidence-say-about-what-s-competit
+- [[2026-07-13-determining-the-operational-status-of-query-q-ba]] — 2026-07-13-determining-the-operational-status-of-query-q-ba
+- [[2026-07-13-evaluating-the-validity-and-operational-implicat]] — 2026-07-13-evaluating-the-validity-and-operational-implicat
+- [[2026-07-13-evaluation-of-payload-x-to-resolve-operational-q]] — 2026-07-13-evaluation-of-payload-x-to-resolve-operational-q
+- [[2026-07-13-has-the-live-demonstration-of-the-brain-host-sys]] — 2026-07-13-has-the-live-demonstration-of-the-brain-host-sys
+- [[2026-07-13-is-there-verifiable-live-proof-of-a-biological-b]] — 2026-07-13-is-there-verifiable-live-proof-of-a-biological-b
+- [[2026-07-13-is-there-verifiable-real-time-physiological-and]] — 2026-07-13-is-there-verifiable-real-time-physiological-and
+- [[2026-07-13-is-there-verifiable-real-time-telemetry-proving]] — 2026-07-13-is-there-verifiable-real-time-telemetry-proving
+- [[2026-07-13-what-does-the-evidence-say-about-ccw-churn-risk]] — 2026-07-13-what-does-the-evidence-say-about-ccw-churn-risk
+- [[2026-07-13-what-is-competitor-x-s-current-funding-and-strat]] — 2026-07-13-what-is-competitor-x-s-current-funding-and-strat
+- [[2026-07-13-what-is-competitor-x-s-current-funding-status-an]] — 2026-07-13-what-is-competitor-x-s-current-funding-status-an
 - [[breach-review-2026-06-10]] — breach-review-2026-06-10
 - [[breach-review-2026-06-11]] — breach-review-2026-06-11
 - [[breach-review-2026-06-13]] — breach-review-2026-06-13
@@ -137,6 +156,9 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[breach-review-2026-07-01]] — breach-review-2026-07-01
 - [[breach-review-2026-07-02]] — breach-review-2026-07-02
 - [[breach-review-2026-07-05]] — breach-review-2026-07-05
+- [[breach-review-2026-07-09]] — breach-review-2026-07-09
+- [[breach-review-2026-07-11]] — breach-review-2026-07-11
+- [[breach-review-2026-07-13]] — breach-review-2026-07-13
 - [[launchd-relay-proof-20260610085710]] — Launchd relay proof
 - [[relay-proof-20260610084420]] — Relay proof
 

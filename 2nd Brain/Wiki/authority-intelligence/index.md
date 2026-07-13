@@ -1,9 +1,9 @@
 ---
 type: index
 name: Wiki/authority-intelligence
-description: OKF index — 17 concepts, 7 subfolders
+description: OKF index — 18 concepts, 7 subfolders
 okf_version: "0.1"
-updated: 2026-07-13
+updated: 2026-07-14
 ---
 
 <!-- okf:generated -->
@@ -30,6 +30,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[ecosystem-operating-plan-2026-06-09]] — Ecosystem Operating Plan — Unite-Group CRM → Synthex → Authority Engines
 - [[industry-world-hub-master-architecture-2026-06-09]] — Industry World Hub Master Architecture — Trade World + Learning Intelligence OS + Sector Replication
 - [[institutional-authority-benchmark-map-2026-06-09]] — Institutional Authority Benchmark Map — Media, Wikipedia, Churches, Awards and Professional Bodies
+- [[margot-industry-knowledge-desk-standard]] — Margot Industry Knowledge Desk Standard
 - [[minimax-max-plan-agent-routing-2026-06-09]] — MiniMax Max Plan Agent Routing Architecture — Reduce High-Model Token Waste
 - [[minimax-research-packet-harness-2026-06-09]] — MiniMax Research Packet Harness — Implementation Note
 - [[model-stack-doctrine-indydevdan-2026-06-30]] — Model-Stack Doctrine — IndyDevDan (distilled + cross-checked)

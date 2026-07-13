@@ -1,9 +1,9 @@
 ---
 type: index
 name: Grills
-description: OKF index — 4 concepts, 0 subfolders
+description: OKF index — 6 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-13
+updated: 2026-07-14
 ---
 
 <!-- okf:generated -->
@@ -15,5 +15,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[05-master-plan-v4-delta]] — Grill transcript — master-plan v4 delta
 - [[07-margot-ccw]] — Grill transcript — Margot for CCW (omni-channel AI brand voice)
 - [[08-prove-it-gate]] — Grill transcript — Prove-It Gate (Cap 5, RA-7014)
+- [[08b-prove-it-gate-online-eval]] — Grill transcript — Prove-It gate, online-eval section (Cap 5 slice 4)
 - [[09-mission-control-live-fleet]] — Grill transcript — Mission Control Live Fleet (Cap 3, RA-7012)
+- [[12-control-panel-shell]] — Grill transcript — Control Panel shell (UNI-2339)
 

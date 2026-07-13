@@ -3,7 +3,7 @@ type: index
 name: _system/wiki-growth
 description: OKF index — 7 concepts, 1 subfolders
 okf_version: "0.1"
-updated: 2026-07-13
+updated: 2026-07-14
 ---
 
 <!-- okf:generated -->

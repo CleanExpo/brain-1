@@ -72,3 +72,12 @@ later appetite (L) — do NOT bundle.
 
 Grill this sketch (one question at a time, founder answers the rabbit holes) → Pitch with firm
 appetite → RA-7014 build slice 1. No code before the grill (Hard Rule 1).
+
+## Grill resolution 2026-07-08 — online-eval section (Cap 5 slice 4)
+
+Grilled and resolved in [[../Grills/08b-prove-it-gate-online-eval.md]]: 3-day appetite,
+smallest safe version (flag-off redacted capture → human-gated synthetic-paraphrase
+promotion CLI); NO-GO on client-derived text in git; judge-suggests/human-decides
+labeling; feedback_loop only with a quantified widening trigger; existing blocking CI
+gate is the drift response. The online-eval trace-store rabbit hole above is closed
+(ADR-006 Board closure: in-repo, no platform). Next: /spm → build.

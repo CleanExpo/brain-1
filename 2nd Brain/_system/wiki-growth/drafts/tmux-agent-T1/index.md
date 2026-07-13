@@ -3,7 +3,7 @@ type: index
 name: _system/wiki-growth/drafts/tmux-agent-T1
 description: OKF index — 2 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-13
+updated: 2026-07-14
 ---
 
 <!-- okf:generated -->

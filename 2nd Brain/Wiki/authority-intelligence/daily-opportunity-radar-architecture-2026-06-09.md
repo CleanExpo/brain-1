@@ -1,6 +1,6 @@
 ---
 type: architecture
-updated: 2026-06-09
+updated: 2026-07-10
 status: proposed-for-implementation
 owner: Margot / Senior Project Manager / Senior Researchers
 applies_to:
@@ -139,6 +139,11 @@ Initial external source check completed 2026-06-09. These sources resolved succe
 | ACCC News | `https://www.accc.gov.au/media` | consumer law, scams, competition, product safety | daily/weekly scrape |
 | Cyber.gov.au Alerts and advisories | `https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories` | cyber risk, scams, business security alerts | daily scrape; high urgency |
 | Standards Australia News | `https://www.standards.org.au/news` | standards updates, committee activity | weekly scrape; daily during known consultations |
+| IICRC News / Standards / Events | `https://iicrc.org/` | restoration standards, certification, education and events | first-party weekly watcher; event-expiry validation |
+| RIA News / Events | `https://www.restorationindustry.org/` | restoration education, advocacy, research and events | first-party weekly watcher |
+| Bureau of Meteorology | `https://www.bom.gov.au/` | severe-weather, wet-season, cyclone, flood, fire-weather and climate outlook signals | authoritative forecast/alert watcher; localise before action |
+| Queensland Government disaster alerts | `https://www.qld.gov.au/emergency/dealing-disasters/disaster-alerts` | QLD preparedness and emergency information | seasonal and incident watcher |
+| ATO Key dates | `https://www.ato.gov.au/tax-and-super-professionals/for-tax-professionals/prepare-and-lodge/key-dates` | tax/BAS/super/EOFY deadlines | deadline calendar with 90/60/30/7-day windows |
 | ABS Statistics | `https://www.abs.gov.au/statistics` | economic indicators, business conditions, housing, labour | release-calendar watcher |
 | RBA Media Releases / Statistics | `https://www.rba.gov.au/media-releases/`, `https://www.rba.gov.au/statistics/` | interest rates, finance, macro narrative | release-day watcher |
 | Eventbrite Australia business events | `https://www.eventbrite.com.au/d/australia--sydney/business--events/` | public business events, workshops, networking | city/sector searches |

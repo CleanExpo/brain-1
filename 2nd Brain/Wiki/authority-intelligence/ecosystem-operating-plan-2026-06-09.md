@@ -1,6 +1,6 @@
 ---
 type: operating-plan
-updated: 2026-06-09
+updated: 2026-07-10
 status: active
 ---
 
@@ -9,7 +9,9 @@ status: active
 ## Verdict
 Build this as a **professional-organisation operating system**, not a marketing calendar. Unite-Group is the source-of-truth CRM and operating cockpit. Synthex is the business marketing agency. NRPG, RestoreAssist, CARSI and Disaster Recovery are the first four Authority Intelligence Engines.
 
-The first week is not about blasting every social page. It is about wiring evidence, account inventory, claims, source registers, community maps and command packets so the output can reach Google-DeepMind/white-paper quality rather than generic AI content.
+The first week is not about blasting every social page. It is about wiring evidence, account inventory, claims, source registers, community maps and command packets so the output can reach evidence-grade editorial quality rather than generic AI content.
+
+The [[authority-intelligence/nrpg/_index|NRPG Industry Knowledge Desk]] is the cross-engine editorial front door for technical education, good/bad/ugly findings, current news, practical small-business AI, industry/social events and seasonal readiness. The four authority engines retain their specialist evidence; the Desk curates and routes it without duplicating source-of-truth records.
 
 ## System architecture
 ```text

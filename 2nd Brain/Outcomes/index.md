@@ -1,9 +1,9 @@
 ---
 type: index
 name: Outcomes
-description: OKF index — 35 concepts, 5 subfolders
+description: OKF index — 40 concepts, 5 subfolders
 okf_version: "0.1"
-updated: 2026-07-13
+updated: 2026-07-14
 ---
 
 <!-- okf:generated -->
@@ -51,7 +51,12 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-07-07-nightshift-write-runner-armed]] — Nightshift write runner ARMED — deterministic 0-HITL pipeline live
 - [[2026-07-08-cap3-t2-write-tier]] — Outcome — Cap 3 T2 write tier shipped (2026-07-08)
 - [[2026-07-08-fable-free-orchestration]] — Outcome — Fable Free: estate off a Fable-only substrate (2026-07-08)
+- [[2026-07-08-mission-control-accounting]] — Outcome — Mission Control 100%-deliverable accounting (/nexus run 2026-07-08)
+- [[2026-07-09-uni2238-evidence-ledger]] — UNI-2238 Evidence Ledger — Regenerated 2026-07-09
+- [[2026-07-10-nrpg-industry-knowledge-desk]] — Outcome — NRPG Industry Knowledge Desk scope added
+- [[2026-07-10-nrpg-livekit-phase0]] — Outcome — NRPG Owners Forum LiveKit Phase 0
 - [[2026-07-12-carsi-ai-website]] — CARSI AI Website — v1 prototype shipped (live Artifact)
+- [[2026-07-13-dr-ai-website-pilot]] — DR AI-Website pilot — first slice (2026-07-13)
 - [[daily_ops_template]] — Daily ops — YYYY-MM-DD
 - [[weekly_scorecard]] — Weekly scorecard — Week YYYY-WW
 

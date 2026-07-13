@@ -3,7 +3,7 @@ type: index
 name: _system/wiki-growth/drafts/pitches-03-nexus-onboarding-growth-os
 description: OKF index — 1 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-13
+updated: 2026-07-14
 ---
 
 <!-- okf:generated -->

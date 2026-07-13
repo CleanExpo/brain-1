@@ -1,0 +1,34 @@
+{
+  "ok": true,
+  "slug": "water-damage",
+  "canonicalUrl": "https://disasterrecovery.com.au/water-damage/",
+  "starterApplied": null,
+  "copy": {
+    "headline": "Water & flood restoration in Brisbane",
+    "intro": "Disaster Recovery provides water & flood restoration across Brisbane, QLD. Talk to the team, get a clear scope, and book a time that suits.",
+    "bodyParagraphs": [
+      "Every water & flood restoration job starts with an on-site assessment so the quote reflects the actual work — no surprises once the job is under way.",
+      "Disaster Recovery also handles fire & smoke remediation, mould & air quality remediation, storm damage restoration, sewage sanitisation and biohazard & forensic cleanup for customers across Brisbane, QLD.",
+      "To get started, send an enquiry or call the team — a real person answers and walks you through the next step."
+    ],
+    "faqs": [
+      {
+        "question": "How soon should restoration work start?",
+        "answer": "The sooner the better — early drying limits secondary damage. Contact the team and a technician attends as quickly as possible."
+      },
+      {
+        "question": "Do you work with insurance?",
+        "answer": "Yes. The damage and the work are fully documented so you can lodge and manage your insurance claim."
+      },
+      {
+        "question": "How does quoting work?",
+        "answer": "Send an enquiry through this page or call the team. The work is assessed up front and you get a written quote before anything starts."
+      },
+      {
+        "question": "What areas do you cover?",
+        "answer": "The team works across the local area. Send through your suburb and coverage is confirmed before any work is booked."
+      }
+    ]
+  },
+  "validations": []
+}

@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://disasterrecovery.com.au#organization",
+      "name": "Disaster Recovery",
+      "legalName": "National Restoration Professionals Group Pty Ltd",
+      "url": "https://disasterrecovery.com.au",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Brisbane",
+        "addressCountry": "AU",
+        "addressRegion": "QLD"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://disasterrecovery.com.au/water-damage#service",
+      "name": "Water & flood restoration in Brisbane",
+      "serviceType": "water & flood restoration",
+      "provider": {
+        "@id": "https://disasterrecovery.com.au#organization"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Brisbane",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Brisbane",
+          "addressCountry": "AU"
+        }
+      },
+      "url": "https://disasterrecovery.com.au/water-damage/"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://disasterrecovery.com.au/water-damage#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How soon should restoration work start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The sooner the better — early drying limits secondary damage. Contact the team and a technician attends as quickly as possible."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work with insurance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The damage and the work are fully documented so you can lodge and manage your insurance claim."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does quoting work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Send an enquiry through this page or call the team. The work is assessed up front and you get a written quote before anything starts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What areas do you cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The team works across the local area. Send through your suburb and coverage is confirmed before any work is booked."
+          }
+        }
+      ]
+    }
+  ]
+}

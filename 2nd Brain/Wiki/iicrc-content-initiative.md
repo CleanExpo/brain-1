@@ -1,11 +1,21 @@
 ---
 type: wiki
-updated: 2026-05-11
+updated: 2026-07-10
 ---
 
 # IICRC Content Initiative
 
-Programme to achieve E.E.A.T. 100% in the AU restoration vertical via derivative content built on IICRC standards. Binds [[carsi]] (LMS), [[dr-nrpg]] (authority site), [[restore-assist]] (field tool), and the [[industry-association-vision-2026]] (media + training pillar) into one editorial workstream.
+Programme to build the strongest evidence-led IICRC-aligned educational footprint in the Australian restoration vertical through lawful derivative content. Binds [[carsi]] (complementary learning delivery), [[dr-nrpg]] (authority and industry-intelligence desk), [[restore-assist]] (practical field/recovery tool) and [[disaster-recovery]] (public restoration guidance) into one editorial workstream.
+
+## Authority position — 10/07/2026
+
+IICRC is promoted as the leading external authority for restoration standards, certification and recognised technical education. Unite-Group brands interpret, teach, operationalise and link to IICRC material; they do not impersonate IICRC, republish protected standards, or claim endorsement/accreditation without current written evidence.
+
+- **IICRC:** standards, certifications and recognised technical education.
+- **CARSI:** complementary, localised course delivery and continuing education; current product readiness must be verified before promotion.
+- **NRPG:** owner intelligence, events, peer questions and curated pathways.
+- **Disaster Recovery:** public preparedness and service guidance.
+- **RestoreAssist:** practical recovery workflow and evidence/reporting assistance.
 
 **Sibling programme:** [[iaq-building-science-initiative]] — same derivative-content pipeline, IAQ + Building Science topical axis, anchored on [[founder|Phill]]'s IAQ Magazine Australia editorial committee seat. IICRC standards = "how to remediate"; IAQ science = "why it matters for occupant health". Run both pillars concurrently.
 
@@ -48,13 +58,13 @@ Job IDs are tracked against this page when each lands. See [[now]] for current f
 | SEO pages | Pillar + cluster on disasterrecovery.com.au | [[dr-nrpg]] | One pillar per standard + 5–10 cluster pages each |
 | Marketing collateral | Compliance walkthroughs, contractor checklists | [[restore-assist]] | Per certification level |
 
-## Why This Is The Moat
+## Why This Can Become A Moat
 
-- ANZ restoration brands are absent from AI Overviews (AI Overviews appear in ~55% of restoration searches per [[restore-assist]] SEO note)
-- IICRC standards are the technical vocabulary of the industry — owning derivative content owns the topical authority graph
-- [[carsi]] is already mandatory in the [[dr-nrpg|NRPG]] 100-point cert system → demand is captive once we publish
-- Feeds [[seo-linkable-assets]] (calculators, checklists, micro-apps) for organic backlinks
-- Compounds with the [[industry-association-vision-2026]] media pillar — the association is the trusted publisher
+- Current ANZ search visibility and AI-citation coverage should be measured rather than asserted from stale snapshots.
+- IICRC standards provide the industry’s recognised technical vocabulary; useful, lawful interpretation can build topical authority without claiming ownership of the standards.
+- CARSI may create a complementary course-delivery pathway once its product readiness and any IICRC alignment claims are independently verified.
+- Approved derivative assets can feed [[seo-linkable-assets]] such as calculators, checklists and micro-apps for organic discovery.
+- NRPG and Disaster Recovery can earn publisher trust through citation quality, corrections and practical utility; trust is an outcome to prove, not a status to claim.
 
 ## Production Pipeline Candidates (May 2026 substrate updates)
 
