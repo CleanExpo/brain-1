@@ -32,6 +32,7 @@ Sources/Completed/*.mp3
 .agentic_nexus/
 2nd Brain/.agentic_nexus/
 .nexus-research-ingest-state.json
+Decisions/*-queue.jsonl
 
 # Claude Code ephemeral agent worktrees (not vault content)
 .claude/worktrees/
