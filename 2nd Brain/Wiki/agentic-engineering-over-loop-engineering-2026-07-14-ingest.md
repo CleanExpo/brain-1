@@ -54,6 +54,7 @@ IndyDevDan (2026-07-13) argues "loop engineering" (Boris Cherny/Anthropic, Peter
 
 ## Related
 
+- [[wayfinder-x-agentic-engineering-2026-07-14]] — how this doctrine pairs with Matt Pocock's /wayfinder planning layer (founder thesis 2026-07-14)
 - [[prompt-loop-engineering-2026-06]] — the loop-engineering framing this video pushes back on
 - [[agentic-engineering-harness-2026-05-21]] — harness-level mechanics for the same layer
 - [[fable-5-loops-ship-75-prs-rasmic-2026-07-11-ingest]] — a loop-heavy shipping practice this reframes as one ADW slice
