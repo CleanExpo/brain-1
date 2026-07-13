@@ -27,5 +27,19 @@ Read-only audit of active CleanExpo product repos, triggered by the RestoreAssis
 4. **Flood repos:** add the Dependabot `ignore semver-major` rule (RA #1931 pattern) + close stale major PRs.
 5. Verify read-back. NB `allow_force_pushes:false` may not apply via the API (GitHub quirk on RA) → UI toggle.
 
+## ✅ GATES ENABLED 2026-07-13 (founder-authorized)
+All 6 public revenue repos now gated (verified read-back; `reviews=0`, `enforce_admins=true`, `conversation_resolution=true`):
+| Repo | Required checks |
+|---|---|
+| CARSI | `Build Check`, `Frontend Tests` |
+| Synthex | `Build`, `Lint` |
+| Disaster-Recovery | `ci / build`, `ci / test` |
+| DR-NRPG | `Build Check`, `E2E Tests (chromium)` |
+| CCW-CRM | `CI Summary`, `Frontend Tests` |
+| ATO | `Typecheck & Lint` (minimal — its E2E/tests are RED, need repair before a stronger gate) |
+
+**NEXUS: NOT gated** — it's PRIVATE on a free plan (branch protection = Pro-only); founder declined make-public 2026-07-13. Its 8 breaking-major Dependabot PRs were CLOSED (founder-authorized) to protect an ungateable repo. Gate NEXUS later only if it goes Pro or public.
+**Follow-ups:** ATO E2E/tests are broken (repair before strengthening its gate); several repos' `gitleaks` check FAILS on PRs (config/license — fix so it can become a required check); Unite-Group `reviews=1→0` still recommended.
+
 ## Priority
 🔴 **NEXUS** (flood + zero protection) → revenue repos (CARSI, Synthex, DR, CCW-CRM, ATO, DR-NRPG) → fix Unite-Group `reviews=1→0`. See [[restoreassist-ci-merge-gates]] for the full RA reference.
