@@ -39,3 +39,5 @@ Sources/Completed/*.mp3
 # Python bytecode cache (regenerates on every run)
 __pycache__/
 *.pyc
+.gemini-key
+*.key-transfer
