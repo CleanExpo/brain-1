@@ -2,7 +2,19 @@
 
 **Status: PREP ONLY — not executed.** History rewrites are irreversible in practice, force-push every SHA, and break every open PR/branch/clone. Run only in a coordinated maintenance window, per-repo, following the shared procedure below. Highest blast-radius item in the fleet-hygiene audit.
 
-## Target repos (fresh `.git` sizes 2026-07-12)
+## ⚠️ EVIDENCE CORRECTION 2026-07-13 (isolated-mirror pilot — estimates below were WRONG)
+
+A safe isolated-mirror pilot (fetched standalone git-filter-repo v2.47.0, no system install; mirror-cloned from origin; filtered + measured; **never force-pushed**) proved the reclaim estimates in the table below are not evidence-based. The real driver is **served-vs-legacy**, not "media":
+
+- **Disaster-Recovery**: piloted end-to-end. Stripping `places/3D`+`/3d` reclaimed only **~12M** (325M→still ~325M). Its 250M of `public/images/*` (places 90M, optimized 41M, generated 35M…) is **SERVED by the live site (present in HEAD)** — filter-repo deletes a path from HEAD too, so stripping breaks the site. **DR purge = not worth the force-push blast radius.**
+- **Synthex** (.git 184M after gc): history is `.next/cache` 147M + `board-cron/video-assets` 111M + `tsconfig.tsbuildinfo` 54M + historical lockfiles — **all gone-from-HEAD legacy build-garbage, none served** → **~150M+ safely reclaimable. The one genuinely worthwhile target.** Caveats: 2026-07-11 force-push scar ([[synthex-main-forcepush-incident-2026-07-11]]), 5 worktrees, 0 open PRs.
+- **RestoreAssist** (.git 598M): `remotion/output` 190M is legacy-strippable ✅, but the big prize `public/videos` 302M is **SERVED (in HEAD)** → needs CDN/bucket migration first. Also BLOCKED: 9 open PRs (rewrite orphans them) + 1219 dirty files.
+
+**Rule learned:** before purging, split each heavy dir into SERVED (`git cat-file -e HEAD:<path>` succeeds → cannot strip, needs CDN migration first) vs LEGACY (gone from HEAD → safe to strip). Only strip LEGACY. Pilot in an isolated mirror and measure BEFORE force-pushing — the force-push is the only irreversible step and several "big" targets yield little.
+
+**Open-PR gate (fetched 2026-07-13):** RA 9, DR-NRPG 1, CARSI 1 open PRs → those repos fail the "no open PRs at purge time" precondition right now. Only Synthex (0) + Disaster-Recovery (0) are eligible.
+
+## Target repos (fresh `.git` sizes 2026-07-12) — SUPERSEDED by the correction above
 
 | Repo | `.git` | What dominates history | Est. reclaim | Go-forward policy needed |
 |---|---|---|---|---|
