@@ -31,6 +31,7 @@ updated: 2026-07-13
 | Tubi | Free streaming — sports, news, TV | [gallery](https://mobbin.com/apps/tubi-ios-af0e1a58-b0a3-421a-bbe8-7dfea95aa70d/c26db334-8ba2-45aa-bc6a-5e7241d15ac3/screens) |
 | Apple Watch | Wearable companion UI | [gallery](https://mobbin.com/apps/apple-watch-ios-d5affeb9-ed0e-4c36-8e80-cd08a6bed4ba/effde119-f664-48b0-a60e-979713a7855b/screens) |
 | Zip | Buy now, pay later (fintech checkout) | [gallery](https://mobbin.com/apps/zip-ios-9c5e6faf-b117-4e52-97ca-8ab194e9d489/732a21c0-ee06-4f81-83c8-35f81d4a5903/screens) |
+| Affirm | Buy now, pay later — daylight fintech trust (paper ground, ink text, single indigo accent) | [app page](https://mobbin.com/apps/affirm-ios-133a5e7f-7284-4989-8cf9-4f18999afdc2) — founder pick 2026-07-14, drove the command-deck Daylight theme |
 
 Estate relevance: Cleo/Genie for Margot-style AI-assistant surfaces, Zip/Cleo for RestoreAssist billing and fintech-grade trust UI, Etsy/Depop for CCW commerce, Instacart for job/booking flows, Hulu/Tubi for content-library surfaces (CARSI course catalogue).
 
