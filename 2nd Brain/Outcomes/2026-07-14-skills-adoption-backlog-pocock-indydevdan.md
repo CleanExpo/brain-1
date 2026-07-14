@@ -12,7 +12,11 @@ created: 2026-07-14
 - brain-1 `378feb6`: IndyDevDan catalog (205 videos) + Matt Pocock catalog (139 videos), 16 distilled video pages (8 per creator), [[wayfinder-x-agentic-engineering-2026-07-14]] synthesis; `brain.js check` clean; Supabase corpus sync 553/574 with all 26 of today's pages confirmed.
 - Pi-Dev-Ops `ea7d7ba0` (pushed to main): **slice 1 shipped** — `skills/grill-me/SKILL.md` +13 lines: routing rule (existing codebase → grill-with-docs), fidelity gate, ~120k dumb-zone budget + never-clear-before-transcript, prototype boomerang. Sources: [[pocock-grill-skills-9-mistakes-2026-07-14-ingest]], [[pocock-beyond-grill-me-for-coding-2026-07-14-ingest]]. grill-with-docs already carried the converse routing — untouched.
 
-## Remaining adoption slices (Linear filing was classifier-denied this session — this note is the trail)
+## Adoption slices — ALL SHIPPED 2026-07-14 (Pi-Dev-Ops `0574048d`, skills-library `4479ec1`; catalog gate: 236 skills clean)
+
+All six slices below landed: wayfinder forged + registered (router row, README, 66 lines); afk-agent/agentic-loop, pi-dev-linear-contract (stale April blocks compressed to honour the 200-line cap), autonomy-ladder, curator-security, spm/technical-plan, session-handoff patched with provenance wikilinks. Full Anthropic course also ingested (brain-1 `6f9ffe4`, 4 chapter pages, corpus-synced 558/579).
+
+## Original slice specs (kept for reference)
 
 Each slice: read the wiki page → patch/forge per skill-authoring-standard → ship via Pi-Dev-Ops (the `~/.claude/skills/*` symlink target per [[estate-repo-sync-map]]).
 
