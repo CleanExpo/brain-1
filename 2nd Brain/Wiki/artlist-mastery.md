@@ -30,6 +30,10 @@ Synthesised from Pi-CEO Board 2026-05-15 deliberation (3 parallel agents — CFO
 - **API surface (verified):** No public Studio / AI Toolkit / image-gen / video-gen API. Only Enterprise Music API ([developer.artlist.io](https://developer.artlist.io/use-cases)) exists — gated by account manager. **Swarm autonomy requires browser-harness against the Studio UI.**
 - **2026-05-14 credit reduction:** Artlist cut credit costs **up to 80% across 46 model variants** ([announcement](https://artlist.io/blog/artlist-credits-reduction/)). All numbers below reflect post-reduction tier. Verify each model's price-pill in Studio before sustained use.
 
+## MCP smoke test — verified 2026-07-14
+
+Claude Code reaches Artlist through the **claude.ai custom connector** ("claude.ai Artlist", Google SSO phill.mcgurk@gmail.com) — a CLI `claude mcp add` entry holds a SEPARATE OAuth store and stays "Needs authentication" even after the connector is authorized; keep only the connector (duplicate CLI entry removed 2026-07-14). 12 tools incl. generate_image/generate_video/list_models/get_balance. Verified account: **AI Suite 16500, renews monthly on the 6th**. Live price point: **Nano Banana 2 T2I at 512px = 60 credits** (vs 150 at full res) — use 512px for storyboard composition-locks. Test gen ID 019f5ef2-8a98-7657-a483-5a4bb2c94fa3.
+
 ## Plan tiers + upgrade math
 
 | Plan | Annual rate | Credits / cycle | $/credit | When |
