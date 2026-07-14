@@ -32,3 +32,7 @@ Anthropic released a free video course (3:46:20) covering official prompting tec
 ## Follow-up
 
 - The actionable next step is a proper ingest of the course itself (watch or transcript-pull the four chapters), then reconcile against [[research-anthropic-engineers-prompting-2026-07-05]] — this page only captures the map, not the territory.
+
+## Full course ingested (follow-up closed 2026-07-14)
+
+The four chapters are now distilled: [[anthropic-course-ch1-prompting-2026-07-14-ingest]], [[anthropic-course-ch2-code-context-2026-07-14-ingest]], [[anthropic-course-ch3-internal-usage-2026-07-14-ingest]], [[anthropic-course-ch4-loop-fix-2026-07-14-ingest]].
