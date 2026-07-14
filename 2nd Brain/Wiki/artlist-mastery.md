@@ -340,6 +340,10 @@ No public Studio API. **Browser-harness against the Studio UI is mandatory.**
 - Generating video before locking the still. Always Nano Banana → Kling/Veo img-to-video for hero shots.
 - Re-rolls without changing the prompt. Each re-roll must mutate one variable; otherwise paying for entropy.
 
+## Founder style picks (2026-07-14)
+
+Phill-supplied template references defining the preferred estate look — bold 3D kinetic typography, chrome/metallic, tech screen mockups, data-made-physical: [3D Kinetic Punk](https://artlist.io/video-templates/3d-kinetic-punk/1000234) · [Retro Futuristic 3D Desktop](https://artlist.io/video-templates/retro-futuristic-3d-desktop/1001450) · [Gothic Chrome Letters](https://artlist.io/video-templates/gothic-chrome-animated-letters/1001922) · [All The Right Keys](https://artlist.io/video-templates/all-the-right-keys/1001260) · [Anti Gravity Typography](https://artlist.io/video-templates/anti-gravity-typography/1001218) · [3D City Billboard](https://artlist.io/video-templates/3d-city-digital-billboard/1000296) · [Essential Messaging Kit](https://artlist.io/video-templates/essential-messaging-kit/1001138) · [Infographic Poster](https://artlist.io/video-templates/infographic-poster/1001107). Apply through each brand's .design.md tokens, not the preview palettes. Full mapping: `Synthex/marketing-studio/outputs/ra-shorts-202607/STYLE-REFERENCES.md`. **Account rule: Artlist sign-in is Google SSO phill.mcgurk@gmail.com — never contact@unite-group.in.**
+
 ## Cross-refs
 
 - [[project-artlist-subscription]] — account state + license details
