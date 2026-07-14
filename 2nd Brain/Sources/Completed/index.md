@@ -61,3 +61,5 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[github-synthex-docs-README]] — synthex — docs/README.md
 - [[github-synthex-tech-stack]] — synthex Tech Stack
 
+- [[How to Make Viral Videos with Artlist AI Apps (Full Tutorial)]] — AI Guy 2026-07-09 YouTube transcript; Artlist AI Apps one-click preset effects (20 Locations, Product Lifestyle, Bonkers UGC Ad, Day-to-Night) — distilled into Wiki/artlist-mastery §AI Apps
+- [[The ultimate step-by-step guide to Artlist Studio]] — official Artlist 2026-04-17 walkthrough; Studio workspace, saved characters/locations, camera+lens menus, continuous motion — distilled into Wiki/artlist-mastery §Studio workspace

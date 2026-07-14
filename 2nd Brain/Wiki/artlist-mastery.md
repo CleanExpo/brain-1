@@ -1,6 +1,6 @@
 ---
 type: wiki
-updated: 2026-05-15
+updated: 2026-07-14
 ---
 
 # Artlist Mastery — Credit-Efficient Production Across 8 Portfolio Brands
@@ -188,6 +188,29 @@ Linear ticket (label: video-brief)
 
 **Auto-Prompt** for exploratory first-pass and any prompt >80 words. **Hand-written** when brief specifies exact brand language or technical camera moves.
 
+## AI Apps — one-click preset effects (ingested 2026-07-14)
+
+Source: AI Guy tutorial, published 2026-07-09 (Sources/Completed/How to Make Viral Videos with Artlist AI Apps (Full Tutorial)). Artlist "AI Apps" are ready-made effects inside the AI Toolkit ("Apps" button, top right): upload a photo/clip, pick a preset, zero prompting. **Why it matters here: presets eliminate the trial-and-error re-roll burn** — they sit BELOW hand-prompting on the effort ladder for social/UGC formats and should be checked before writing a custom prompt.
+
+- **Image effects** transform a picture → picture; **video effects** take an image → video; a few (Pop Art Collage) require a video input. Filter via the top-right dropdown.
+- **Categories:** viral effects · editing tools (dust storm, smoke, day-to-night) · camera-movement presets · product/UGC ads · quick tools (skin enhance, SFX, headshot generator, voice changer) · social (20 Locations in 10 Seconds) · typography · collabs · trending (Gemini Omni Flash).
+- **Tested effects worth routing to:** *20 Locations in 10 Seconds* (single plain photo → multi-location social video); *Product Lifestyle* + *Packaging Mockup* (one product still → lifestyle/packshot set — directly useful for RestoreAssist app-store/feature shots); *Bonkers UGC Ad* (product upload → absurdist viral-style ad, script optional); *Day to Night* (relight a flat daytime frame).
+- **Explore page** = other users' generations; legitimate source for effect scouting before spending credits.
+- **Plan note:** "unlimited generations" applies to AI Creator and AI Professional plans (promo cycles vary — verify in-account before assuming unlimited).
+- **Estate rule unchanged:** AI Apps output still goes through brand-guardian frame audit; no text/logos in Artlist output — composite in Hyperframes/Remotion.
+
+## Studio workspace — project-based directing (ingested 2026-07-14)
+
+Source: official Artlist walkthrough, published 2026-04-17 (Sources/Completed/The ultimate step-by-step guide to Artlist Studio). Studio is a project-per-campaign workspace laid out like an NLE: **Framing** (top-left — images, characters, locations) · **Directing** (right — video) · viewer · start/end frame slots · timeline. It is NOT an editor — export clips to the real edit.
+
+- **Characters:** create from prompt/reference ("match exactly" or "inspiration"), Studio generates a full angle set + assignable voice, saved account-wide. Inject into any prompt with `@character`. This formalises re-roll-reduction investment #4 (reference-image consistency) — **build one saved character per recurring persona** (e.g. RestoreAssist technician) instead of re-uploading hero stills.
+- **Locations:** same flow (`@location`); Artlist ships pre-built ones.
+- **Cinematic controls replace prompt vocabulary:** camera body (Red V-Raptor, ARRI Alexa 35, iPhone 17 Pro Max, VHS camcorder) · lens (ARRI Signature Primes, Sigma Cine, Cooke, Helios 44-2, Lomo Anamorphic — distinctive streak flare) · camera angle · shot type · lighting preset. Pick from menus instead of prompting camera language — cuts the per-model prompt-template dependency (investment #3) for Studio work.
+- **Prompting modes:** Freeform (classic + `@` injection) vs **Structured** (subject/location/action/composition/style/mood fields). Structured is the brief-shaped mode — maps 1:1 onto our JSON video briefs.
+- **Directing tab:** duration + camera-movement presets (hover previews) + character voice or auto-voice, then generate.
+- **Continuous motion:** scrub to a clip's end frame → "new shot from this frame" → chains shots with matched frames. This is the Studio-native way to build 15-30s multi-shot sequences without manual start-frame plumbing.
+- **Reverse extraction:** on any generated scene, the `@` analyse button lifts the character and location OUT of the frame into reusable saved assets — lock a look from a lucky generation.
+
 ## Prompt patterns library
 
 All examples below show **[[ccw]] Clean Trust** brand tokens (`#D62828` red primary, `#003049` deep blue secondary, `#F77F00` orange accent — verified BrandConfig 2026-05-15). For other businesses, substitute the per-brand canonical hex from the table at the top of this page. **Brand-token enforcement rule across all prompts:** declare the hex ONCE, reinforce *where the colour lives* (surface, fabric, light source, signage). Never ask the model to "use a brand palette of X and Y" — triggers swatch-demo failure mode. Reserve the accent colour for a SINGLE accent object per frame.
@@ -348,3 +371,5 @@ No public Studio API. **Browser-harness against the Studio UI is mandatory.**
 - [LinkedIn Video in 2026 (Visla)](https://www.visla.us/blog/guides/linkedin-video-in-2026-whats-working-and-how-to-make-it/)
 - [LinkedIn Video Specifications](https://www.linkedin.com/help/linkedin/answer/a1311816)
 - [ElevenLabs Voice Library](https://elevenlabs.io/docs/eleven-creative/voices/voice-library)
+- [AI Guy — How to Make Viral Videos with Artlist AI Apps (2026-07-09)](https://www.youtube.com/watch?v=wjMQLj3XBho) — ingested 2026-07-14, raw transcript in Sources/Completed/
+- [Artlist — The ultimate step-by-step guide to Artlist Studio (2026-04-17)](https://www.youtube.com/watch?v=WcMHkf7k25Q) — ingested 2026-07-14, raw transcript in Sources/Completed/
