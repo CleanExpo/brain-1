@@ -67,7 +67,7 @@ Per [[decision-video-substrate-openai-offload-2026-05-15]]:
 
 | Model | Credits / gen | Output | Workhorse role |
 |---|---|---|---|
-| **Kling 2.6 Pro** | ~200 | 5s video + audio | **Workhorse** — every B-roll, every non-hero shot |
+| **Kling 2.6 Pro** | **400 (MCP-verified 2026-07-14, No-Audio I2V)** | 5s video | **Workhorse** — every B-roll, every non-hero shot. MCP live pricing is 2× the old ~200 estimate; Kling 2.5 Turbo Pro = 750 (NOT cheaper), Kling v3 Standard = 400 flat at 720p/1080p, Seedance 2.0 Mini 10s = 1,650. Verify get_model_config at queue time, every run |
 | Kling 2.5 Turbo Pro | ~150 | 5s video | Cheapest cinematic option |
 | Kling 3.0 Motion Control | 150-300 | 5s video | Reference-motion / character animation |
 | Wan 2.6 | ~140 | 5s video + audio | Cheapest production-grade |
