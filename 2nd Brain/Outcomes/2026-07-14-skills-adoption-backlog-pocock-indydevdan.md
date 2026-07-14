@@ -25,7 +25,8 @@ Each slice: read the wiki page → patch/forge per skill-authoring-standard → 
 
 ## Still missing / blocked
 
-- CCW SharePoint SDS ingest: blocked on interactive Microsoft sign-in (no credential in 1Password; sign-in tab open in automation Chrome). Margot MCP `corpus_status` shows `api_key_source: missing` — fix when routing the CCW data.
+- ~~CCW SharePoint SDS ingest~~ DONE 2026-07-14 via OneDrive zip export: [[ccw-sds-catalog-2026-07-14]] (315 current SDS, 15 brands, hazard data machine-extracted; brain-1 `9eead49`), synced + verified in Supabase `wiki_pages` (662 rows, CCW row newest). Residual: Margot confirmation ping undeliverable this session — Telegram plugin disconnected, `PI_CEO_API_BASE` unset in MCP env, Margot MCP `api_key_source: missing` (all trace to RA-2989 rotation debt). Data plane is live regardless.
+- Skills catalog drift repair (11 missing README entries) committed to `~/.claude` — NOTE: landed on checked-out branch `aiw-phase4-ai-website-skills` (`a0528af`), not main; carry it when that branch merges.
 - Anthropic 4-hour course: full ingest still pending (today's source was a chapter map only).
 
 ## Next action

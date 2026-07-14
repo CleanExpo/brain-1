@@ -4,3 +4,4 @@
 2026-07-14 | ingest | indydevdan-video-catalog-2026-07-14.md, mattpocock-video-catalog-2026-07-14.md, wayfinder-x-agentic-engineering-2026-07-14.md + 16 video-transcript ingest pages | pulled IndyDevDan (205) + Matt Pocock (139) channel catalogs, distilled 16 videos (8 each), wrote wayfinder×agentic-engineering synthesis
 2026-07-14 | outcome | Outcomes/2026-07-14-skills-adoption-backlog-pocock-indydevdan.md | slice 1 (grill-me) shipped Pi-Dev-Ops ea7d7ba0; 6 adoption slices queued
 2026-07-14 | ingest | ccw-sds-catalog-2026-07-14.md | CCW SharePoint SDS library (425 PDFs, 315 current) extracted and cataloged; feeds Margot CCW bot via corpus sync
+2026-07-14 | outcome | Outcomes/2026-07-14-skills-adoption-backlog-pocock-indydevdan.md | CCW SDS ingest done via zip; Margot ping blocked (RA-2989 env debt)
