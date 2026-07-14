@@ -1,7 +1,7 @@
 ---
 type: outcome
 component: skills-library-adoption
-status: in-progress
+status: shipped
 created: 2026-07-14
 ---
 
@@ -31,8 +31,9 @@ Each slice: read the wiki page → patch/forge per skill-authoring-standard → 
 
 - ~~CCW SharePoint SDS ingest~~ DONE 2026-07-14 via OneDrive zip export: [[ccw-sds-catalog-2026-07-14]] (315 current SDS, 15 brands, hazard data machine-extracted; brain-1 `9eead49`), synced + verified in Supabase `wiki_pages` (662 rows, CCW row newest). Residual: Margot confirmation ping undeliverable this session — Telegram plugin disconnected, `PI_CEO_API_BASE` unset in MCP env, Margot MCP `api_key_source: missing` (all trace to RA-2989 rotation debt). Data plane is live regardless.
 - Skills catalog drift repair (11 missing README entries) committed to `~/.claude` — NOTE: landed on checked-out branch `aiw-phase4-ai-website-skills` (`a0528af`), not main; carry it when that branch merges.
-- Anthropic 4-hour course: full ingest still pending (today's source was a chapter map only).
+- ~~Anthropic 4-hour course: full ingest still pending~~ DONE 2026-07-14 (brain-1 `6f9ffe4`, 4 chapter pages, corpus-synced — see ALL SHIPPED section).
+- ~~Adoption-backlog Linear ticket~~ FILED 2026-07-14 (resume session) as **RA-7039** via the Linear connector (Pi-CEO route still 401 on RA-2989); it tracks the residual carry-overs (skills-library branch carry-over, Deacon Buffer Powder SDS re-export, RA-2989 blocker link).
 
 ## Next action
 
-Slice 2 of the adoption backlog (forge wayfinder) on fresh instruction; CCW ingest resumes the moment the SharePoint session exists.
+None open here — all slices + ingests shipped, trail filed as RA-7039. Residuals live on that ticket; RA-2989 rotation remains founder-gated.
