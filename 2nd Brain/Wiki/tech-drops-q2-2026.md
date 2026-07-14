@@ -10,6 +10,8 @@ Critical platform and tooling changes relevant to the empire build. Updated via 
 ## Anthropic / Claude — May 2026
 
 ### Managed Agents (GA May 7)
+> **Correction 2026-07-15:** official platform docs list Managed Agents as **beta** (all endpoints need the `managed-agents-2026-04-01` header), not GA; dreaming + MCP tunnels are a limited research preview. Canonical reference: [[claude-managed-agents-overview-2026-07-15-ingest]].
+
 Three features launched that directly affect [[pi-ceo-architecture]]:
 - **Dreaming** (research preview) — agents can run extended background research jobs, persisting state between invocations. Wave 5.5 Senior Agents should be re-architected to use Dreaming for overnight research cycles.
 - **Outcomes** (beta) — goal-based agent evaluation; agents self-assess task completion against a defined success criterion. Wire into [[autonomous-sdlc]] sandbox gate.
