@@ -50,14 +50,23 @@ disinfection, safe in occupied rooms" are trading on a chemistry they cannot leg
 
 ## Standards and regulators (the claim-safety spine)
 
-- **ANSI/IICRC S520 (3rd ed. 2015) §4.4:** "**Physically removing mold contamination is the primary means of
-  remediation** … Attempts to kill, encapsulate or inhibit mold instead of proper source removal generally are
-  not adequate." §5.8.1.1: antimicrobials "should not be used as an alternative to cleaning procedures and
-  physical removal." §12.1.7: "Remediators **should not mist or fog** disinfectants or sanitizers in an attempt
-  to kill mold in lieu of source removal."
-- **S520-2015 contains ZERO occurrences of "ozone" or "hydroxyl."** Any "S520-compliant hydroxyl treatment"
-  claim is unsupported by the standard's text. (S520-2024 4th ed. reportedly adds §9.1.7 saying such devices
-  "should not be relied upon as primary remediation tools" — paywalled, NOT verified; buy it before quoting.)
+> **CORRECTION 2026-07-15.** An earlier version of this note claimed "S520 contains ZERO occurrences of
+> 'ozone' or 'hydroxyl'." That was **FALSE** — it came from an unreliable web scrape and was nearly published
+> as a CARSI post hook. **The current standard addresses these devices directly.** Verify all standards claims
+> against the estate's LICENSED source of truth (owner's Google Drive / RA-7000 RAG corpus; structured index
+> at RestoreAssist `lib/standards/s520-sections.ts`, "transcribed from the owner's LICENSED S520:2024"), NEVER
+> a web scrape. Never reproduce standard prose here — section numbers/titles + paraphrase only (IICRC IP).
+
+- **The current standard is ANSI/IICRC S520:2024 (4th edition).** Its §9 is "Structural Remediation"
+  (licensed section index, verified 2026-07-11). Within it, **§9.1.7 "Ozone Gas and Other Antimicrobial
+  Devices"** addresses ozone AND hydroxyl generators by name. Its position (paraphrase, not quoted): such
+  devices are **supplementary, applied judiciously only after comprehensive source removal and cleaning — not
+  primary remediation tools.** So the standard does NOT ignore these devices; it explicitly subordinates them
+  to physical source removal. (Section title + gist confirmed by the owner and by C&R Magazine's S520-2024
+  guide; verbatim prose lives only in the owner's private store.)
+- **S520 makes physical source removal the primary means of mould remediation** and treats killing,
+  encapsulating or inhibiting mould in place as no substitute for removing it; it also cautions against fogging
+  disinfectants in place of source removal (nominative reference — do not quote section text in published copy).
 - **EPA (2018):** "Intentional ozone generators should not be used in occupied spaces. **No federal agency has
   approved** the use in occupied spaces of air cleaners that intentionally emit ozone." PCO devices "are known
   to generate harmful byproducts such as formaldehyde, acetaldehyde, nitrogen dioxide, and carbon monoxide";
