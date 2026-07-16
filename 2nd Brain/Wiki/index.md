@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-07-14
+updated: 2026-07-16
 ---
 
 
@@ -59,6 +59,7 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 ## System
 - [[fable-llamacpp-local-ai-loop]] — Codacus experiment (2026-07-06): Fable 5 freehand on llama.cpp → +64.5% prefill (1143→1880 tok/s) on a 12GB 3060 MoE-offload rig via memory pinning + PCIe upload/compute overlap; two honest failures; spec-draft cap 2-3 tip; gains are GPU+PCIe-specific (not CPU-VPS / Apple Silicon); patches at thecodacus/llama.cpp
 - [[claude-fable-5-launch-2026-06-10]] — Claude Fable 5 GA (Mythos tier above Opus 4.8): API surface (adaptive-thinking-only, effort lever), refusal/fallback wiring (`stop_reason: refusal` + `fallbacks` beta), prompting levers for long autonomous runs, and the 2026-06-10 skills prune-pass verdict
+- [[verified-data-plane-2026-07-16]] — Cold-audit protocol + compliant cross-model verification: 5x cache-purged battery, two-pass fleet (67% blind reproduction, coverage prose unverified), CLIProxyAPI rejected on primary evidence, codex-exec P1 cross-check proven, 8 Nexus P1s fixed + sweep-confirmed cleared
 - [[nexus-operating-model]] — Canonical operating-model spec (2026-07-02): Margot-fronted single interface → gate chain (/judge /spm /ceo-board /storm /nexus) → 15–20-move planner → autonomous fleet w/ quota-value-optimizer (3 Claude Max + Codex + Minimax + OpenRouter) → Board+Wiki dataset; marketing = sell-without-selling/spokesperson/FOMO. Judge 84/100 APPROVE BUILD (phased). Verified capability inventory §12
 - [[nexus-prompt]] — The single master Nexus Prompt (v1.0): wraps any task to lift Opus/Sonnet/Haiku toward Fable-5-grade behaviour (act-on-enough-info, scope discipline, closed verify loop, grounded claims, per-tier calibration); ≤120-line cap; recalibrated monthly (1st, 09:00) from fresh Anthropic guidance; local symlink `~/.claude/NEXUS_PROMPT.md`
 - [[prompting-claude-fable-5]] — Canonical Anthropic prompting/scaffolding guidance for Fable 5 / Mythos 5: behaviour deltas vs Opus 4.8 and the ready-to-paste instructions (longer turns, effort levels, brevity, grounded progress claims, boundaries, subagents, memory, early-stopping, context-budget, send-to-user tool, `reasoning_extraction` migration trap). Upstream source of truth for `~/.claude/FABLE_PLAYBOOK.md`
