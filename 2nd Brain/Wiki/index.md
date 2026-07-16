@@ -214,6 +214,7 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[nexus-human-voice-2026-05-11]] — Unite-Group Nexus Human Voice spec v1: ABC News In-Depth × Friendlyjordies hybrid. Document-led founder voice, 5 non-negotiables, sentence patterns, AI-slop ban list, citation density targets, worked examples. Brand-guardian linting source-of-truth.
 - [[voice-klark-brown]] — Klark Brown voice construct: direct, contractor-first, anti-managed-repair; applies to RestoreAssist + NRPG
 - [[restoration-industry-context]] — ANZ managed repair ecosystem; the problem RestoreAssist + NRPG solve
+- [[hydroxyl-generators-evidence]] — Hydroxyl generators are TiO2 PCO under UVA (isotope-confirmed •OH + H2O2 from H2O AND O2); evidence base for RestoreAssist claim-safety (no over-claiming), researched 2026-07-15
 - [[john-coutis-content-kickoff]] — John Coutis OAM brand onboarding: first 5 YouTube episodes + 3 podcast revival episodes; charcoal/gold visual system; humorous+vulnerable voice; cross-refs full BrandConfig at Synthex/packages/brand-config/src/brands/john-coutis.ts and dossier at Pi-Dev-Ops/remotion-studio/src/brands/john-coutis-research.md
 
 ## Marketing Agency
