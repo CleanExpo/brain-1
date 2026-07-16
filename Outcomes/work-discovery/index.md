@@ -1,0 +1,626 @@
+---
+type: index
+name: Outcomes/work-discovery
+description: OKF index — 611 concepts, 0 subfolders
+okf_version: "0.1"
+updated: 2026-07-15
+---
+
+<!-- okf:generated -->
+# Outcomes/work-discovery — index
+
+_Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
+
+## Concepts
+- [[2026-06-09-1539]] — Nexus Continuous Work Discovery — 2026-06-09 1539
+- [[2026-06-09-1752]] — Nexus Continuous Work Discovery — 2026-06-09 1752
+- [[2026-06-09-2006]] — Nexus Continuous Work Discovery — 2026-06-09 2006
+- [[2026-06-09-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-06-09 2100
+- [[2026-06-09-2220]] — Nexus Continuous Work Discovery — 2026-06-09 2220
+- [[2026-06-10-0027]] — Nexus Continuous Work Discovery — 2026-06-10 0027
+- [[2026-06-10-0236]] — Nexus Continuous Work Discovery — 2026-06-10 0236
+- [[2026-06-10-0444]] — Nexus Continuous Work Discovery — 2026-06-10 0444
+- [[2026-06-10-0600]] — Nexus Continuous Work Discovery — Daily Execution Plan — 2026-06-10 0600
+- [[2026-06-10-0653]] — Nexus Continuous Work Discovery — 2026-06-10 0653
+- [[2026-06-10-0900]] — Nexus Continuous Work Discovery — 2026-06-10 0900
+- [[2026-06-10-1109]] — Nexus Continuous Work Discovery — 2026-06-10 1109
+- [[2026-06-10-1320]] — Nexus Continuous Work Discovery — 2026-06-10 1320
+- [[2026-06-10-1530]] — Nexus Continuous Work Discovery — 2026-06-10 1530
+- [[2026-06-11-1514]] — Nexus Continuous Work Discovery — 2026-06-11 1514
+- [[2026-06-11-1722]] — Nexus Continuous Work Discovery — 2026-06-11 1722
+- [[2026-06-11-1929]] — Nexus Continuous Work Discovery — 2026-06-11 1929
+- [[2026-06-11-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-06-11 2100
+- [[2026-06-11-2135]] — Nexus Continuous Work Discovery — 2026-06-11 2135
+- [[2026-06-11-2339]] — Nexus Continuous Work Discovery — 2026-06-11 2339
+- [[2026-06-12-0143]] — Nexus Continuous Work Discovery — 2026-06-12 0143
+- [[2026-06-12-0347]] — Nexus Continuous Work Discovery — 2026-06-12 0347
+- [[2026-06-12-0552]] — Nexus Continuous Work Discovery — 2026-06-12 0552
+- [[2026-06-12-0600]] — Nexus Continuous Work Discovery — Daily Execution Plan — 2026-06-12 0600
+- [[2026-06-12-0805]] — Nexus Continuous Work Discovery — 2026-06-12 0805
+- [[2026-06-12-1011]] — Nexus Continuous Work Discovery — 2026-06-12 1011
+- [[2026-06-12-1215]] — Nexus Continuous Work Discovery — 2026-06-12 1215
+- [[2026-06-12-1422]] — Nexus Continuous Work Discovery — 2026-06-12 1422
+- [[2026-06-12-1628]] — Nexus Continuous Work Discovery — 2026-06-12 1628
+- [[2026-06-12-1834]] — Nexus Continuous Work Discovery — 2026-06-12 1834
+- [[2026-06-13-0947]] — Nexus Continuous Work Discovery — 2026-06-13 0947
+- [[2026-06-13-1923]] — Nexus Continuous Work Discovery — 2026-06-13 1923
+- [[2026-06-13-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-06-13 2100
+- [[2026-06-13-2131]] — Nexus Continuous Work Discovery — 2026-06-13 2131
+- [[2026-06-13-2316]] — Nexus Continuous Work Discovery — 2026-06-13 2316
+- [[2026-06-13-2343]] — Nexus Continuous Work Discovery — 2026-06-13 2343
+- [[2026-06-14-0125]] — Nexus Continuous Work Discovery — 2026-06-14 0125
+- [[2026-06-14-0155]] — Nexus Continuous Work Discovery — 2026-06-14 0155
+- [[2026-06-14-0334]] — Nexus Continuous Work Discovery — 2026-06-14 0334
+- [[2026-06-14-0404]] — Nexus Continuous Work Discovery — 2026-06-14 0404
+- [[2026-06-14-0542]] — Nexus Continuous Work Discovery — 2026-06-14 0542
+- [[2026-06-14-0614]] — Nexus Continuous Work Discovery — 2026-06-14 0614
+- [[2026-06-14-0752]] — Nexus Continuous Work Discovery — 2026-06-14 0752
+- [[2026-06-14-0825]] — Nexus Continuous Work Discovery — 2026-06-14 0825
+- [[2026-06-14-1004]] — Nexus Continuous Work Discovery — 2026-06-14 1004
+- [[2026-06-14-1034]] — Nexus Continuous Work Discovery — 2026-06-14 1034
+- [[2026-06-14-1217]] — Nexus Continuous Work Discovery — 2026-06-14 1217
+- [[2026-06-14-1242]] — Nexus Continuous Work Discovery — 2026-06-14 1242
+- [[2026-06-14-1426]] — Nexus Continuous Work Discovery — 2026-06-14 1426
+- [[2026-06-14-1454]] — Nexus Continuous Work Discovery — 2026-06-14 1454
+- [[2026-06-14-1637]] — Nexus Continuous Work Discovery — 2026-06-14 1637
+- [[2026-06-14-1706]] — Nexus Continuous Work Discovery — 2026-06-14 1706
+- [[2026-06-14-1848]] — Nexus Continuous Work Discovery — 2026-06-14 1848
+- [[2026-06-14-1915]] — Nexus Continuous Work Discovery — 2026-06-14 1915
+- [[2026-06-14-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-06-14 2100
+- [[2026-06-14-2101]] — Nexus Continuous Work Discovery — 2026-06-14 2101
+- [[2026-06-14-2125]] — Nexus Continuous Work Discovery — 2026-06-14 2125
+- [[2026-06-14-2313]] — Nexus Continuous Work Discovery — 2026-06-14 2313
+- [[2026-06-14-2336]] — Nexus Continuous Work Discovery — 2026-06-14 2336
+- [[2026-06-15-0125]] — Nexus Continuous Work Discovery — 2026-06-15 0125
+- [[2026-06-15-0147]] — Nexus Continuous Work Discovery — 2026-06-15 0147
+- [[2026-06-15-0340]] — Nexus Continuous Work Discovery — 2026-06-15 0340
+- [[2026-06-15-0357]] — Nexus Continuous Work Discovery — 2026-06-15 0357
+- [[2026-06-15-0548]] — Nexus Continuous Work Discovery — 2026-06-15 0548
+- [[2026-06-15-0600]] — Nexus Continuous Work Discovery — Daily Execution Plan — 2026-06-15 0600
+- [[2026-06-15-0606]] — Nexus Continuous Work Discovery — 2026-06-15 0606
+- [[2026-06-15-1023]] — Nexus Continuous Work Discovery — 2026-06-15 1023
+- [[2026-06-15-1235]] — Nexus Continuous Work Discovery — 2026-06-15 1235
+- [[2026-06-15-1246]] — Nexus Continuous Work Discovery — 2026-06-15 1246
+- [[2026-06-15-1452]] — Nexus Continuous Work Discovery — 2026-06-15 1452
+- [[2026-06-15-1507]] — Nexus Continuous Work Discovery — 2026-06-15 1507
+- [[2026-06-15-1657]] — Nexus Continuous Work Discovery — 2026-06-15 1657
+- [[2026-06-15-1721]] — Nexus Continuous Work Discovery — 2026-06-15 1721
+- [[2026-06-15-1904]] — Nexus Continuous Work Discovery — 2026-06-15 1904
+- [[2026-06-15-1932]] — Nexus Continuous Work Discovery — 2026-06-15 1932
+- [[2026-06-15-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-06-15 2100
+- [[2026-06-15-2110]] — Nexus Continuous Work Discovery — 2026-06-15 2110
+- [[2026-06-15-2142]] — Nexus Continuous Work Discovery — 2026-06-15 2142
+- [[2026-06-15-2315]] — Nexus Continuous Work Discovery — 2026-06-15 2315
+- [[2026-06-15-2350]] — Nexus Continuous Work Discovery — 2026-06-15 2350
+- [[2026-06-16-0120]] — Nexus Continuous Work Discovery — 2026-06-16 0120
+- [[2026-06-16-0158]] — Nexus Continuous Work Discovery — 2026-06-16 0158
+- [[2026-06-16-1009]] — Nexus Continuous Work Discovery — 2026-06-16 1009
+- [[2026-06-16-1130]] — Nexus Continuous Work Discovery — 2026-06-16 1130
+- [[2026-06-16-1536]] — Nexus Continuous Work Discovery — 2026-06-16 1536
+- [[2026-06-22-1247]] — Nexus Continuous Work Discovery — 2026-06-22 1247
+- [[2026-06-22-1558]] — Nexus Continuous Work Discovery — 2026-06-22 1558
+- [[2026-06-22-1842]] — Nexus Continuous Work Discovery — 2026-06-22 1842
+- [[2026-06-22-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-06-22 2100
+- [[2026-06-22-2143]] — Nexus Continuous Work Discovery — 2026-06-22 2143
+- [[2026-06-22-2152]] — Nexus Continuous Work Discovery — 2026-06-22 2152
+- [[2026-06-22-2350]] — Nexus Continuous Work Discovery — 2026-06-22 2350
+- [[2026-06-23-0013]] — Nexus Continuous Work Discovery — 2026-06-23 0013
+- [[2026-06-23-0156]] — Nexus Continuous Work Discovery — 2026-06-23 0156
+- [[2026-06-23-0227]] — Nexus Continuous Work Discovery — 2026-06-23 0227
+- [[2026-06-23-0401]] — Nexus Continuous Work Discovery — 2026-06-23 0401
+- [[2026-06-23-0437]] — Nexus Continuous Work Discovery — 2026-06-23 0437
+- [[2026-06-23-0600]] — Nexus Continuous Work Discovery — Daily Execution Plan — 2026-06-23 0600
+- [[2026-06-23-0614]] — Nexus Continuous Work Discovery — 2026-06-23 0614
+- [[2026-06-23-0646]] — Nexus Continuous Work Discovery — 2026-06-23 0646
+- [[2026-06-23-0819]] — Nexus Continuous Work Discovery — 2026-06-23 0819
+- [[2026-06-23-0854]] — Nexus Continuous Work Discovery — 2026-06-23 0854
+- [[2026-06-23-1025]] — Nexus Continuous Work Discovery — 2026-06-23 1025
+- [[2026-06-23-1102]] — Nexus Continuous Work Discovery — 2026-06-23 1102
+- [[2026-06-23-1230]] — Nexus Continuous Work Discovery — 2026-06-23 1230
+- [[2026-06-23-1309]] — Nexus Continuous Work Discovery — 2026-06-23 1309
+- [[2026-06-23-1436]] — Nexus Continuous Work Discovery — 2026-06-23 1436
+- [[2026-06-23-1522]] — Nexus Continuous Work Discovery — 2026-06-23 1522
+- [[2026-06-23-1642]] — Nexus Continuous Work Discovery — 2026-06-23 1642
+- [[2026-06-23-1732]] — Nexus Continuous Work Discovery — 2026-06-23 1732
+- [[2026-06-23-1943]] — Nexus Continuous Work Discovery — 2026-06-23 1943
+- [[2026-06-23-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-06-23 2100
+- [[2026-06-24-0600]] — Nexus Continuous Work Discovery — Daily Execution Plan — 2026-06-24 0600
+- [[2026-06-24-0816]] — Nexus Continuous Work Discovery — 2026-06-24 0816
+- [[2026-06-24-1021]] — Nexus Continuous Work Discovery — 2026-06-24 1021
+- [[2026-06-24-1029]] — Nexus Continuous Work Discovery — 2026-06-24 1029
+- [[2026-06-24-1231]] — Nexus Continuous Work Discovery — 2026-06-24 1231
+- [[2026-06-24-1239]] — Nexus Continuous Work Discovery — 2026-06-24 1239
+- [[2026-06-24-1432]] — Nexus Continuous Work Discovery — 2026-06-24 1432
+- [[2026-06-24-1449]] — Nexus Continuous Work Discovery — 2026-06-24 1449
+- [[2026-06-24-1640]] — Nexus Continuous Work Discovery — 2026-06-24 1640
+- [[2026-06-24-1703]] — Nexus Continuous Work Discovery — 2026-06-24 1703
+- [[2026-06-24-1843]] — Nexus Continuous Work Discovery — 2026-06-24 1843
+- [[2026-06-24-1912]] — Nexus Continuous Work Discovery — 2026-06-24 1912
+- [[2026-06-24-2049]] — Nexus Continuous Work Discovery — 2026-06-24 2049
+- [[2026-06-24-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-06-24 2100
+- [[2026-06-24-2119]] — Nexus Continuous Work Discovery — 2026-06-24 2119
+- [[2026-06-24-2256]] — Nexus Continuous Work Discovery — 2026-06-24 2256
+- [[2026-06-24-2328]] — Nexus Continuous Work Discovery — 2026-06-24 2328
+- [[2026-06-25-0058]] — Nexus Continuous Work Discovery — 2026-06-25 0058
+- [[2026-06-25-0137]] — Nexus Continuous Work Discovery — 2026-06-25 0137
+- [[2026-06-25-0303]] — Nexus Continuous Work Discovery — 2026-06-25 0303
+- [[2026-06-25-0344]] — Nexus Continuous Work Discovery — 2026-06-25 0344
+- [[2026-06-25-0509]] — Nexus Continuous Work Discovery — 2026-06-25 0509
+- [[2026-06-25-0550]] — Nexus Continuous Work Discovery — 2026-06-25 0550
+- [[2026-06-25-0600]] — Nexus Continuous Work Discovery — 2026-06-25 0600
+- [[2026-06-25-0606]] — Nexus Continuous Work Discovery — Daily Execution Plan — 2026-06-25 0600
+- [[2026-06-25-0715]] — Nexus Continuous Work Discovery — 2026-06-25 0715
+- [[2026-06-25-0758]] — Nexus Continuous Work Discovery — 2026-06-25 0758
+- [[2026-06-25-0920]] — Nexus Continuous Work Discovery — 2026-06-25 0920
+- [[2026-06-25-1007]] — Nexus Continuous Work Discovery — 2026-06-25 1007
+- [[2026-06-25-1124]] — Nexus Continuous Work Discovery — 2026-06-25 1124
+- [[2026-06-25-1217]] — Nexus Continuous Work Discovery — 2026-06-25 1217
+- [[2026-06-25-1330]] — Nexus Continuous Work Discovery — 2026-06-25 1330
+- [[2026-06-25-1430]] — Nexus Continuous Work Discovery — 2026-06-25 1430
+- [[2026-06-25-1535]] — Nexus Continuous Work Discovery — 2026-06-25 1535
+- [[2026-06-25-1636]] — Nexus Continuous Work Discovery — 2026-06-25 1636
+- [[2026-06-25-1740]] — Nexus Continuous Work Discovery — 2026-06-25 1740
+- [[2026-06-25-1844]] — Nexus Continuous Work Discovery — 2026-06-25 1844
+- [[2026-06-26-0600]] — Nexus Continuous Work Discovery — Daily Execution Plan
+- [[2026-06-26-0602]] — Nexus Continuous Work Discovery — Daily Execution Plan
+- [[2026-06-26-1904]] — Nexus Continuous Work Discovery — 2026-06-26 1904
+- [[2026-06-26-1950]] — Nexus Continuous Work Discovery — 2026-06-26 1950
+- [[2026-06-26-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-06-26 2100
+- [[2026-06-26-2118]] — Nexus Continuous Work Discovery — 2026-06-26 2118
+- [[2026-06-26-2156]] — Nexus Continuous Work Discovery — 2026-06-26 2156
+- [[2026-06-26-2335]] — Nexus Continuous Work Discovery — 2026-06-26 2335
+- [[2026-06-27-0004]] — Nexus Continuous Work Discovery — 2026-06-27 0004
+- [[2026-06-27-0145]] — Nexus Continuous Work Discovery — 2026-06-27 0145
+- [[2026-06-27-0210]] — Nexus Continuous Work Discovery — 2026-06-27 0210
+- [[2026-06-27-0355]] — Nexus Continuous Work Discovery — 2026-06-27 0355
+- [[2026-06-27-0416]] — Nexus Continuous Work Discovery — 2026-06-27 0416
+- [[2026-06-27-0600]] — Nexus Continuous Work Discovery — Daily Execution Plan
+- [[2026-06-27-0611]] — Nexus Continuous Work Discovery — Daily Execution Plan
+- [[2026-06-27-0617]] — Nexus Continuous Work Discovery — 2026-06-27 0617
+- [[2026-06-27-0624]] — Nexus Continuous Work Discovery — 2026-06-27 0624
+- [[2026-06-27-0827]] — Nexus Continuous Work Discovery — 2026-06-27 0827
+- [[2026-06-27-0832]] — Nexus Continuous Work Discovery — 2026-06-27 0832
+- [[2026-06-27-1039]] — Nexus Continuous Work Discovery — 2026-06-27 1039
+- [[2026-06-27-1042]] — Nexus Continuous Work Discovery — 2026-06-27 1042
+- [[2026-06-27-1247]] — Nexus Continuous Work Discovery — 2026-06-27 1247
+- [[2026-06-27-1252]] — Nexus Continuous Work Discovery — 2026-06-27 1252
+- [[2026-06-27-1454]] — Nexus Continuous Work Discovery — 2026-06-27 1454
+- [[2026-06-27-1510]] — Nexus Continuous Work Discovery — 2026-06-27 1510
+- [[2026-06-27-1701]] — Nexus Continuous Work Discovery — 2026-06-27 1701
+- [[2026-06-27-1726]] — Nexus Continuous Work Discovery — 2026-06-27 1726
+- [[2026-06-27-1908]] — Nexus Continuous Work Discovery — 2026-06-27 1908
+- [[2026-06-27-1949]] — Nexus Continuous Work Discovery — 2026-06-27 1949
+- [[2026-06-27-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-06-27 2100
+- [[2026-06-27-2115]] — Nexus Continuous Work Discovery — 2026-06-27 2115
+- [[2026-06-27-2204]] — Nexus Continuous Work Discovery — 2026-06-27 2204
+- [[2026-06-27-2321]] — Nexus Continuous Work Discovery — 2026-06-27 2321
+- [[2026-06-28-0029]] — Nexus Continuous Work Discovery — 2026-06-28 0029
+- [[2026-06-28-0127]] — Nexus Continuous Work Discovery — 2026-06-28 0127
+- [[2026-06-28-0240]] — Nexus Continuous Work Discovery — 2026-06-28 0240
+- [[2026-06-28-0335]] — Nexus Continuous Work Discovery — 2026-06-28 0335
+- [[2026-06-28-0500]] — Nexus Continuous Work Discovery — 2026-06-28 0500
+- [[2026-06-28-0541]] — Nexus Continuous Work Discovery — 2026-06-28 0541
+- [[2026-06-28-0600]] — Nexus Continuous Work Discovery — Daily Execution Plan
+- [[2026-06-28-0710]] — Nexus Continuous Work Discovery — 2026-06-28 0710
+- [[2026-06-28-0747]] — Nexus Continuous Work Discovery — 2026-06-28 0747
+- [[2026-06-28-0945]] — Nexus Continuous Work Discovery — 2026-06-28 0945
+- [[2026-06-28-0952]] — Nexus Continuous Work Discovery — 2026-06-28 0952
+- [[2026-06-28-1200]] — Nexus Continuous Work Discovery — 2026-06-28 1200
+- [[2026-06-28-1406]] — Nexus Continuous Work Discovery — 2026-06-28 1406
+- [[2026-06-28-1410]] — Nexus Continuous Work Discovery — 2026-06-28 1410
+- [[2026-06-28-1612]] — Nexus Continuous Work Discovery — 2026-06-28 1612
+- [[2026-06-28-1615]] — Nexus Continuous Work Discovery — 2026-06-28 1615
+- [[2026-06-28-1817]] — Nexus Continuous Work Discovery — 2026-06-28 1817
+- [[2026-06-28-1956]] — Nexus Continuous Work Discovery — 2026-06-28 1956
+- [[2026-06-28-2023]] — Nexus Continuous Work Discovery — 2026-06-28 2023
+- [[2026-06-28-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-06-28 2100
+- [[2026-06-28-2203]] — Nexus Continuous Work Discovery — 2026-06-28 2203
+- [[2026-06-28-2231]] — Nexus Continuous Work Discovery — 2026-06-28 2231
+- [[2026-06-29-0020]] — Nexus Continuous Work Discovery — 2026-06-29 0020
+- [[2026-06-29-0036]] — Nexus Continuous Work Discovery — 2026-06-29 0036
+- [[2026-06-29-0229]] — Nexus Continuous Work Discovery — 2026-06-29 0229
+- [[2026-06-29-0241]] — Nexus Continuous Work Discovery — 2026-06-29 0241
+- [[2026-06-29-0440]] — Nexus Continuous Work Discovery — 2026-06-29 0440
+- [[2026-06-29-0448]] — Nexus Continuous Work Discovery — 2026-06-29 0448
+- [[2026-06-29-0601]] — Nexus Continuous Work Discovery
+- [[2026-06-29-0615]] — Nexus Autonomous Tick — 06:15 AEST
+- [[2026-06-29-0647]] — Nexus Continuous Work Discovery
+- [[2026-06-29-0649]] — Nexus Continuous Work Discovery — 2026-06-29 0649
+- [[2026-06-29-0854]] — Nexus Continuous Work Discovery — 2026-06-29 0854
+- [[2026-06-29-0857]] — Nexus Continuous Work Discovery — 2026-06-29 0857
+- [[2026-06-29-1058]] — Nexus Continuous Work Discovery — 2026-06-29 1058
+- [[2026-06-29-1122]] — Nexus Continuous Work Discovery — 2026-06-29 1122
+- [[2026-06-29-1302]] — Nexus Continuous Work Discovery — 2026-06-29 1302
+- [[2026-06-29-1333]] — Nexus Continuous Work Discovery — 2026-06-29 1333
+- [[2026-06-29-1507]] — Nexus Continuous Work Discovery — 2026-06-29 1507
+- [[2026-06-29-1544]] — Nexus Continuous Work Discovery — 2026-06-29 1544
+- [[2026-06-29-1713]] — Nexus Continuous Work Discovery — 2026-06-29 1713
+- [[2026-06-29-1749]] — Nexus Continuous Work Discovery — 2026-06-29 1749
+- [[2026-06-29-1918]] — Nexus Continuous Work Discovery — 2026-06-29 1918
+- [[2026-06-29-2000]] — Nexus Continuous Work Discovery — 2026-06-29 2000
+- [[2026-06-29-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-06-29 2100
+- [[2026-06-29-2123]] — Nexus Continuous Work Discovery — 2026-06-29 2123
+- [[2026-06-29-2207]] — Nexus Continuous Work Discovery — 2026-06-29 2207
+- [[2026-06-29-2328]] — Nexus Continuous Work Discovery — 2026-06-29 2328
+- [[2026-06-30-0024]] — Nexus Continuous Work Discovery — 2026-06-30 0024
+- [[2026-06-30-0134]] — Nexus Continuous Work Discovery — 2026-06-30 0134
+- [[2026-06-30-0236]] — Nexus Continuous Work Discovery — 2026-06-30 0236
+- [[2026-06-30-0339]] — Nexus Continuous Work Discovery — 2026-06-30 0339
+- [[2026-06-30-0445]] — Nexus Continuous Work Discovery — 2026-06-30 0445
+- [[2026-06-30-0544]] — Nexus Continuous Work Discovery — 2026-06-30 0544
+- [[2026-06-30-0602]] — Nexus Continuous Work Discovery — Daily Execution Plan — 2026-06-30 0600
+- [[2026-06-30-0630]] — Nexus Work Discovery — 2026-06-30 06:30
+- [[2026-06-30-0655]] — Nexus Continuous Work Discovery — 2026-06-30 0655
+- [[2026-06-30-0752]] — Nexus Continuous Work Discovery — 2026-06-30 0752
+- [[2026-06-30-0904]] — Nexus Continuous Work Discovery — 2026-06-30 0904
+- [[2026-06-30-0955]] — Nexus Continuous Work Discovery — 2026-06-30 0955
+- [[2026-06-30-1117]] — Nexus Continuous Work Discovery — 2026-06-30 1117
+- [[2026-06-30-1201]] — Nexus Continuous Work Discovery — 2026-06-30 1201
+- [[2026-06-30-1330]] — Nexus Continuous Work Discovery — 2026-06-30 1330
+- [[2026-06-30-1406]] — Nexus Continuous Work Discovery — 2026-06-30 1406
+- [[2026-06-30-1545]] — Nexus Continuous Work Discovery — 2026-06-30 1545
+- [[2026-06-30-1611]] — Nexus Continuous Work Discovery — 2026-06-30 1611
+- [[2026-06-30-1802]] — Nexus Continuous Work Discovery — 2026-06-30 1802
+- [[2026-06-30-1816]] — Nexus Continuous Work Discovery — 2026-06-30 1816
+- [[2026-06-30-2013]] — Nexus Continuous Work Discovery — 2026-06-30 2013
+- [[2026-06-30-2020]] — Nexus Continuous Work Discovery — 2026-06-30 2020
+- [[2026-06-30-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-06-30 2100
+- [[2026-06-30-2222]] — Nexus Continuous Work Discovery — 2026-06-30 2222
+- [[2026-06-30-2226]] — Nexus Continuous Work Discovery — 2026-06-30 2226
+- [[2026-07-01-0032]] — Nexus Continuous Work Discovery — 2026-07-01 0032
+- [[2026-07-01-0237]] — Nexus Continuous Work Discovery — 2026-07-01 0237
+- [[2026-07-01-0445]] — Nexus Continuous Work Discovery — 2026-07-01 0445
+- [[2026-07-01-0459]] — Nexus Continuous Work Discovery — 2026-07-01 0459
+- [[2026-07-01-0601]] — Nexus Continuous Work Discovery — Daily Execution Plan
+- [[2026-07-01-0650]] — Nexus Continuous Work Discovery — 2026-07-01 0650
+- [[2026-07-01-0706]] — Nexus Continuous Work Discovery — 2026-07-01 0706
+- [[2026-07-01-0856]] — Nexus Continuous Work Discovery — 2026-07-01 0856
+- [[2026-07-01-0923]] — Nexus Continuous Work Discovery — 2026-07-01 0923
+- [[2026-07-01-1101]] — Nexus Continuous Work Discovery — 2026-07-01 1101
+- [[2026-07-01-1133]] — Nexus Continuous Work Discovery — 2026-07-01 1133
+- [[2026-07-01-1305]] — Nexus Continuous Work Discovery — 2026-07-01 1305
+- [[2026-07-01-1343]] — Nexus Continuous Work Discovery — 2026-07-01 1343
+- [[2026-07-01-1510]] — Nexus Continuous Work Discovery — 2026-07-01 1510
+- [[2026-07-01-1556]] — Nexus Continuous Work Discovery — 2026-07-01 1556
+- [[2026-07-01-1716]] — Nexus Continuous Work Discovery — 2026-07-01 1716
+- [[2026-07-01-1811]] — Nexus Continuous Work Discovery — 2026-07-01 1811
+- [[2026-07-01-1921]] — Nexus Continuous Work Discovery — 2026-07-01 1921
+- [[2026-07-01-2024]] — Nexus Continuous Work Discovery — 2026-07-01 2024
+- [[2026-07-01-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-07-01 2100
+- [[2026-07-01-2127]] — Nexus Continuous Work Discovery — 2026-07-01 2127
+- [[2026-07-01-2241]] — Nexus Continuous Work Discovery — 2026-07-01 2241
+- [[2026-07-01-2332]] — Nexus Continuous Work Discovery — 2026-07-01 2332
+- [[2026-07-02-0052]] — Nexus Continuous Work Discovery — 2026-07-02 0052
+- [[2026-07-02-0138]] — Nexus Continuous Work Discovery — 2026-07-02 0138
+- [[2026-07-02-0306]] — Nexus Continuous Work Discovery — 2026-07-02 0306
+- [[2026-07-02-0343]] — Nexus Continuous Work Discovery — 2026-07-02 0343
+- [[2026-07-02-0532]] — Nexus Continuous Work Discovery — 2026-07-02 0532
+- [[2026-07-02-0547]] — Nexus Continuous Work Discovery — 2026-07-02 0547
+- [[2026-07-02-0603]] — Nexus Continuous Work Discovery — Daily Execution Plan
+- [[2026-07-02-0742]] — Nexus Continuous Work Discovery — 2026-07-02 0742
+- [[2026-07-02-0753]] — Nexus Continuous Work Discovery — 2026-07-02 0753
+- [[2026-07-02-0957]] — Nexus Continuous Work Discovery — 2026-07-02 0957
+- [[2026-07-02-0958]] — Nexus Continuous Work Discovery — 2026-07-02 0958
+- [[2026-07-02-1209]] — Nexus Continuous Work Discovery — 2026-07-02 1209
+- [[2026-07-02-1429]] — Nexus Continuous Work Discovery — 2026-07-02 1429
+- [[2026-07-02-1638]] — Nexus Continuous Work Discovery — 2026-07-02 1638
+- [[2026-07-02-1804]] — Nexus Continuous Work Discovery — 2026-07-02 1804
+- [[2026-07-02-1850]] — Nexus Continuous Work Discovery — 2026-07-02 1850
+- [[2026-07-02-2009]] — Nexus Continuous Work Discovery — 2026-07-02 2009
+- [[2026-07-02-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-07-02 2100
+- [[2026-07-02-2101]] — Nexus Continuous Work Discovery — 2026-07-02 2101
+- [[2026-07-02-2213]] — Nexus Continuous Work Discovery — 2026-07-02 2213
+- [[2026-07-02-2307]] — Nexus Continuous Work Discovery — 2026-07-02 2307
+- [[2026-07-03-0019]] — Nexus Continuous Work Discovery — 2026-07-03 0019
+- [[2026-07-03-0129]] — Nexus Continuous Work Discovery — 2026-07-03 0129
+- [[2026-07-03-0225]] — Nexus Continuous Work Discovery — 2026-07-03 0225
+- [[2026-07-03-0340]] — Nexus Continuous Work Discovery — 2026-07-03 0340
+- [[2026-07-03-0431]] — Nexus Continuous Work Discovery — 2026-07-03 0431
+- [[2026-07-03-0553]] — Nexus Continuous Work Discovery — 2026-07-03 0553
+- [[2026-07-03-0600]] — Nexus Continuous Work Discovery — Daily Execution Plan
+- [[2026-07-03-0635]] — Nexus Continuous Work Discovery — 2026-07-03 0635
+- [[2026-07-03-0805]] — Nexus Continuous Work Discovery — 2026-07-03 0805
+- [[2026-07-03-0840]] — Nexus Continuous Work Discovery — 2026-07-03 0840
+- [[2026-07-03-1017]] — Nexus Continuous Work Discovery — 2026-07-03 1017
+- [[2026-07-03-1045]] — Nexus Continuous Work Discovery — 2026-07-03 1045
+- [[2026-07-03-1230]] — Nexus Continuous Work Discovery — 2026-07-03 1230
+- [[2026-07-03-1252]] — Nexus Continuous Work Discovery — 2026-07-03 1252
+- [[2026-07-03-1438]] — Nexus Continuous Work Discovery — 2026-07-03 1438
+- [[2026-07-03-1456]] — Nexus Continuous Work Discovery — 2026-07-03 1456
+- [[2026-07-03-1651]] — Nexus Continuous Work Discovery — 2026-07-03 1651
+- [[2026-07-03-1702]] — Nexus Continuous Work Discovery — 2026-07-03 1702
+- [[2026-07-03-1858]] — Nexus Continuous Work Discovery — 2026-07-03 1858
+- [[2026-07-03-1906]] — Nexus Continuous Work Discovery — 2026-07-03 1906
+- [[2026-07-03-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-07-03 2100
+- [[2026-07-03-2111]] — Nexus Continuous Work Discovery — 2026-07-03 2111
+- [[2026-07-03-2116]] — Nexus Continuous Work Discovery — 2026-07-03 2116
+- [[2026-07-03-2316]] — Nexus Continuous Work Discovery — 2026-07-03 2316
+- [[2026-07-03-2326]] — Nexus Continuous Work Discovery — 2026-07-03 2326
+- [[2026-07-04-0121]] — Nexus Continuous Work Discovery — 2026-07-04 0121
+- [[2026-07-04-0137]] — Nexus Continuous Work Discovery — 2026-07-04 0137
+- [[2026-07-04-0327]] — Nexus Continuous Work Discovery — 2026-07-04 0327
+- [[2026-07-04-0343]] — Nexus Continuous Work Discovery — 2026-07-04 0343
+- [[2026-07-04-0532]] — Nexus Continuous Work Discovery — 2026-07-04 0532
+- [[2026-07-04-0548]] — Nexus Continuous Work Discovery — 2026-07-04 0548
+- [[2026-07-04-0600]] — Nexus Continuous Work Discovery — Daily Execution Plan
+- [[2026-07-04-0736]] — Nexus Continuous Work Discovery — 2026-07-04 0736
+- [[2026-07-04-0801]] — Nexus Continuous Work Discovery — 2026-07-04 0801
+- [[2026-07-04-0941]] — Nexus Continuous Work Discovery — 2026-07-04 0941
+- [[2026-07-04-1008]] — Nexus Continuous Work Discovery — 2026-07-04 1008
+- [[2026-07-04-1147]] — Nexus Continuous Work Discovery — 2026-07-04 1147
+- [[2026-07-04-1222]] — Nexus Continuous Work Discovery — 2026-07-04 1222
+- [[2026-07-04-1357]] — Nexus Continuous Work Discovery — 2026-07-04 1357
+- [[2026-07-04-1434]] — Nexus Continuous Work Discovery — 2026-07-04 1434
+- [[2026-07-04-1604]] — Nexus Continuous Work Discovery — 2026-07-04 1604
+- [[2026-07-04-1701]] — Nexus Continuous Work Discovery — 2026-07-04 1701
+- [[2026-07-04-1808]] — Nexus Continuous Work Discovery — 2026-07-04 1808
+- [[2026-07-04-1917]] — Nexus Continuous Work Discovery — 2026-07-04 1917
+- [[2026-07-04-2013]] — Nexus Continuous Work Discovery — 2026-07-04 2013
+- [[2026-07-04-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-07-04 2100
+- [[2026-07-04-2131]] — Nexus Continuous Work Discovery — 2026-07-04 2131
+- [[2026-07-04-2218]] — Nexus Continuous Work Discovery — 2026-07-04 2218
+- [[2026-07-04-2342]] — Nexus Continuous Work Discovery — 2026-07-04 2342
+- [[2026-07-05-0023]] — Nexus Continuous Work Discovery — 2026-07-05 0023
+- [[2026-07-05-0156]] — Nexus Continuous Work Discovery — 2026-07-05 0156
+- [[2026-07-05-0228]] — Nexus Continuous Work Discovery — 2026-07-05 0228
+- [[2026-07-05-0406]] — Nexus Continuous Work Discovery — 2026-07-05 0406
+- [[2026-07-05-0434]] — Nexus Continuous Work Discovery — 2026-07-05 0434
+- [[2026-07-05-0602]] — Nexus Continuous Work Discovery — Daily Execution Plan — 2026-07-05 0600
+- [[2026-07-05-0619]] — Nexus Continuous Work Discovery — 2026-07-05 0619
+- [[2026-07-05-0639]] — Nexus Continuous Work Discovery — 2026-07-05 0639
+- [[2026-07-05-0828]] — Nexus Continuous Work Discovery — 2026-07-05 0828
+- [[2026-07-05-0847]] — Nexus Continuous Work Discovery — 2026-07-05 0847
+- [[2026-07-05-1041]] — Nexus Continuous Work Discovery — 2026-07-05 1041
+- [[2026-07-05-1051]] — Nexus Continuous Work Discovery — 2026-07-05 1051
+- [[2026-07-05-1250]] — Nexus Continuous Work Discovery — 2026-07-05 1250
+- [[2026-07-05-1256]] — Nexus Continuous Work Discovery — 2026-07-05 1256
+- [[2026-07-05-1501]] — Nexus Continuous Work Discovery — 2026-07-05 1501
+- [[2026-07-05-1502]] — Nexus Continuous Work Discovery — 2026-07-05 1502
+- [[2026-07-05-1706]] — Nexus Continuous Work Discovery — 2026-07-05 1706
+- [[2026-07-05-1710]] — Nexus Continuous Work Discovery — 2026-07-05 1710
+- [[2026-07-05-1912]] — Nexus Continuous Work Discovery — 2026-07-05 1912
+- [[2026-07-05-1926]] — Nexus Continuous Work Discovery — 2026-07-05 1926
+- [[2026-07-05-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-07-05 2100
+- [[2026-07-05-2118]] — Nexus Continuous Work Discovery — 2026-07-05 2118
+- [[2026-07-05-2141]] — Nexus Continuous Work Discovery — 2026-07-05 2141
+- [[2026-07-05-2322]] — Nexus Continuous Work Discovery — 2026-07-05 2322
+- [[2026-07-05-2356]] — Nexus Continuous Work Discovery — 2026-07-05 2356
+- [[2026-07-06-0127]] — Nexus Continuous Work Discovery — 2026-07-06 0127
+- [[2026-07-06-0210]] — Nexus Continuous Work Discovery — 2026-07-06 0210
+- [[2026-07-06-0332]] — Nexus Continuous Work Discovery — 2026-07-06 0332
+- [[2026-07-06-0417]] — Nexus Continuous Work Discovery — 2026-07-06 0417
+- [[2026-07-06-0538]] — Nexus Continuous Work Discovery — 2026-07-06 0538
+- [[2026-07-06-0600]] — Nexus Continuous Work Discovery — Daily Execution Plan — 2026-07-06 0600
+- [[2026-07-06-0630]] — Nexus Continuous Work Discovery — 2026-07-06 0630
+- [[2026-07-06-0744]] — Nexus Continuous Work Discovery — 2026-07-06 0744
+- [[2026-07-06-0842]] — Nexus Continuous Work Discovery — 2026-07-06 0842
+- [[2026-07-06-0950]] — Nexus Continuous Work Discovery — 2026-07-06 0950
+- [[2026-07-06-1100]] — Nexus Continuous Work Discovery — 2026-07-06 1100
+- [[2026-07-06-1155]] — Nexus Continuous Work Discovery — 2026-07-06 1155
+- [[2026-07-06-1316]] — Nexus Continuous Work Discovery — 2026-07-06 1316
+- [[2026-07-06-1402]] — Nexus Continuous Work Discovery — 2026-07-06 1402
+- [[2026-07-06-1529]] — Nexus Continuous Work Discovery — 2026-07-06 1529
+- [[2026-07-06-1608]] — Nexus Continuous Work Discovery — 2026-07-06 1608
+- [[2026-07-06-1740]] — Nexus Continuous Work Discovery — 2026-07-06 1740
+- [[2026-07-06-1814]] — Nexus Continuous Work Discovery — 2026-07-06 1814
+- [[2026-07-06-1953]] — Nexus Continuous Work Discovery — 2026-07-06 1953
+- [[2026-07-06-2020]] — Nexus Continuous Work Discovery — 2026-07-06 2020
+- [[2026-07-06-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-07-06 2100
+- [[2026-07-06-2207]] — Nexus Continuous Work Discovery — 2026-07-06 2207
+- [[2026-07-06-2227]] — Nexus Continuous Work Discovery — 2026-07-06 2227
+- [[2026-07-07-0017]] — Nexus Continuous Work Discovery — 2026-07-07 0017
+- [[2026-07-07-0033]] — Nexus Continuous Work Discovery — 2026-07-07 0033
+- [[2026-07-07-0228]] — Nexus Continuous Work Discovery — 2026-07-07 0228
+- [[2026-07-07-0239]] — Nexus Continuous Work Discovery — 2026-07-07 0239
+- [[2026-07-07-0444]] — Nexus Continuous Work Discovery — 2026-07-07 0444
+- [[2026-07-07-0600-daily-plan]] — Nexus Continuous Work Discovery — Daily Execution Plan — 2026-07-07 0600
+- [[2026-07-07-0600]] — Nexus Continuous Work Discovery — Daily Execution Plan
+- [[2026-07-07-0651]] — Nexus Continuous Work Discovery — 2026-07-07 0651
+- [[2026-07-07-0658]] — Nexus Continuous Work Discovery — 2026-07-07 0658
+- [[2026-07-07-0856]] — Nexus Continuous Work Discovery — 2026-07-07 0856
+- [[2026-07-07-0905]] — Nexus Continuous Work Discovery — 2026-07-07 0905
+- [[2026-07-07-1102]] — Nexus Continuous Work Discovery — 2026-07-07 1102
+- [[2026-07-07-1119]] — Nexus Continuous Work Discovery — 2026-07-07 1119
+- [[2026-07-07-1309]] — Nexus Continuous Work Discovery — 2026-07-07 1309
+- [[2026-07-07-1328]] — Nexus Continuous Work Discovery — 2026-07-07 1328
+- [[2026-07-07-1515]] — Nexus Continuous Work Discovery — 2026-07-07 1515
+- [[2026-07-07-1536]] — Nexus Continuous Work Discovery — 2026-07-07 1536
+- [[2026-07-07-1722]] — Nexus Continuous Work Discovery — 2026-07-07 1722
+- [[2026-07-07-1748]] — Nexus Continuous Work Discovery — 2026-07-07 1748
+- [[2026-07-07-1928]] — Nexus Continuous Work Discovery — 2026-07-07 1928
+- [[2026-07-07-2009]] — Nexus Continuous Work Discovery — 2026-07-07 2009
+- [[2026-07-07-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-07-07 2100
+- [[2026-07-07-2134]] — Nexus Continuous Work Discovery — 2026-07-07 2134
+- [[2026-07-07-2218]] — Nexus Continuous Work Discovery — 2026-07-07 2218
+- [[2026-07-07-2339]] — Nexus Continuous Work Discovery — 2026-07-07 2339
+- [[2026-07-08-0032]] — Nexus Continuous Work Discovery — 2026-07-08 0032
+- [[2026-07-08-0146]] — Nexus Continuous Work Discovery — 2026-07-08 0146
+- [[2026-07-08-0240]] — Nexus Continuous Work Discovery — 2026-07-08 0240
+- [[2026-07-08-0351]] — Nexus Continuous Work Discovery — 2026-07-08 0351
+- [[2026-07-08-0448]] — Nexus Continuous Work Discovery — 2026-07-08 0448
+- [[2026-07-08-0554]] — Nexus Continuous Work Discovery — 2026-07-08 0554
+- [[2026-07-08-0602]] — Nexus Continuous Work Discovery — Daily Execution Plan
+- [[2026-07-08-0605]] — Nexus Continuous Work Discovery — Daily Execution Plan
+- [[2026-07-08-0659]] — Nexus Continuous Work Discovery — 2026-07-08 0659
+- [[2026-07-08-0758]] — Nexus Continuous Work Discovery — 2026-07-08 0758
+- [[2026-07-08-0909]] — Nexus Continuous Work Discovery — 2026-07-08 0909
+- [[2026-07-08-1003]] — Nexus Continuous Work Discovery — 2026-07-08 1003
+- [[2026-07-08-1122]] — Nexus Continuous Work Discovery — 2026-07-08 1122
+- [[2026-07-08-1210]] — Nexus Continuous Work Discovery — 2026-07-08 1210
+- [[2026-07-08-1330]] — Nexus Continuous Work Discovery — 2026-07-08 1330
+- [[2026-07-08-1415]] — Nexus Continuous Work Discovery — 2026-07-08 1415
+- [[2026-07-08-1540]] — Nexus Continuous Work Discovery — 2026-07-08 1540
+- [[2026-07-08-1621]] — Nexus Continuous Work Discovery — 2026-07-08 1621
+- [[2026-07-08-1751]] — Nexus Continuous Work Discovery — 2026-07-08 1751
+- [[2026-07-08-1827]] — Nexus Continuous Work Discovery — 2026-07-08 1827
+- [[2026-07-08-2006]] — Nexus Continuous Work Discovery — 2026-07-08 2006
+- [[2026-07-08-2033]] — Nexus Continuous Work Discovery — 2026-07-08 2033
+- [[2026-07-08-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-07-08 2100
+- [[2026-07-08-2220]] — Nexus Continuous Work Discovery — 2026-07-08 2220
+- [[2026-07-08-2240]] — Nexus Continuous Work Discovery — 2026-07-08 2240
+- [[2026-07-09-0038]] — Nexus Continuous Work Discovery — 2026-07-09 0038
+- [[2026-07-09-0047]] — Nexus Continuous Work Discovery — 2026-07-09 0047
+- [[2026-07-09-0249]] — Nexus Continuous Work Discovery — 2026-07-09 0249
+- [[2026-07-09-0253]] — Nexus Continuous Work Discovery — 2026-07-09 0253
+- [[2026-07-09-0457]] — Nexus Continuous Work Discovery — 2026-07-09 0457
+- [[2026-07-09-0602]] — Nexus Continuous Work Discovery — Daily Execution Plan — 2026-07-09 0600
+- [[2026-07-09-0706]] — Nexus Continuous Work Discovery — 2026-07-09 0706
+- [[2026-07-09-0911]] — Nexus Continuous Work Discovery — 2026-07-09 0911
+- [[2026-07-09-1117]] — Nexus Continuous Work Discovery — 2026-07-09 1117
+- [[2026-07-09-1321]] — Nexus Continuous Work Discovery — 2026-07-09 1321
+- [[2026-07-09-1341]] — Nexus Continuous Work Discovery — 2026-07-09 1341
+- [[2026-07-09-1529]] — Nexus Continuous Work Discovery — 2026-07-09 1529
+- [[2026-07-09-1600]] — Nexus Continuous Work Discovery — 2026-07-09 1600
+- [[2026-07-09-1737]] — Nexus Continuous Work Discovery — 2026-07-09 1737
+- [[2026-07-09-1822]] — Nexus Continuous Work Discovery — 2026-07-09 1822
+- [[2026-07-09-1942]] — Nexus Continuous Work Discovery — 2026-07-09 1942
+- [[2026-07-09-2031]] — Nexus Continuous Work Discovery — 2026-07-09 2031
+- [[2026-07-09-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-07-09 2100
+- [[2026-07-09-2149]] — Nexus Continuous Work Discovery — 2026-07-09 2149
+- [[2026-07-09-2250]] — Nexus Continuous Work Discovery — 2026-07-09 2250
+- [[2026-07-09-2356]] — Nexus Continuous Work Discovery — 2026-07-09 2356
+- [[2026-07-10-0059]] — Nexus Continuous Work Discovery — 2026-07-10 0059
+- [[2026-07-10-0201]] — Nexus Continuous Work Discovery — 2026-07-10 0201
+- [[2026-07-10-0312]] — Nexus Continuous Work Discovery — 2026-07-10 0312
+- [[2026-07-10-0405]] — Nexus Continuous Work Discovery — 2026-07-10 0405
+- [[2026-07-10-0524]] — Nexus Continuous Work Discovery — 2026-07-10 0524
+- [[2026-07-10-0600]] — Nexus Continuous Work Discovery — Daily Execution Plan — 2026-07-10 0600
+- [[2026-07-10-0610]] — Nexus Continuous Work Discovery — 2026-07-10 0610
+- [[2026-07-10-0741]] — Nexus Continuous Work Discovery — 2026-07-10 0741
+- [[2026-07-10-0814]] — Nexus Continuous Work Discovery — 2026-07-10 0814
+- [[2026-07-10-0950]] — Nexus Continuous Work Discovery — 2026-07-10 0950
+- [[2026-07-10-1022]] — Nexus Continuous Work Discovery — 2026-07-10 1022
+- [[2026-07-10-1204]] — Nexus Continuous Work Discovery — 2026-07-10 1204
+- [[2026-07-10-1226]] — Nexus Continuous Work Discovery — 2026-07-10 1226
+- [[2026-07-10-1413]] — Nexus Continuous Work Discovery — 2026-07-10 1413
+- [[2026-07-10-1433]] — Nexus Continuous Work Discovery — 2026-07-10 1433
+- [[2026-07-10-1637]] — Nexus Continuous Work Discovery — 2026-07-10 1637
+- [[2026-07-10-1638]] — Nexus Continuous Work Discovery — 2026-07-10 1638
+- [[2026-07-10-1843]] — Nexus Continuous Work Discovery — 2026-07-10 1843
+- [[2026-07-10-1902]] — Nexus Continuous Work Discovery — 2026-07-10 1902
+- [[2026-07-10-2049]] — Nexus Continuous Work Discovery — 2026-07-10 2049
+- [[2026-07-10-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-07-10 2100
+- [[2026-07-10-2124]] — Nexus Continuous Work Discovery — 2026-07-10 2124
+- [[2026-07-10-2256]] — Nexus Continuous Work Discovery — 2026-07-10 2256
+- [[2026-07-10-2339]] — Nexus Continuous Work Discovery — 2026-07-10 2339
+- [[2026-07-11-0058]] — Nexus Continuous Work Discovery — 2026-07-11 0058
+- [[2026-07-11-0149]] — Nexus Continuous Work Discovery — 2026-07-11 0149
+- [[2026-07-11-0305]] — Nexus Continuous Work Discovery — 2026-07-11 0305
+- [[2026-07-11-0401]] — Nexus Continuous Work Discovery — 2026-07-11 0401
+- [[2026-07-11-0511]] — Nexus Continuous Work Discovery — 2026-07-11 0511
+- [[2026-07-11-0600]] — Nexus Continuous Work Discovery — 2026-07-11 0600
+- [[2026-07-11-0602]] — Nexus Continuous Work Discovery — Daily Execution Plan
+- [[2026-07-11-0612]] — Nexus Continuous Work Discovery — 2026-07-11 0612
+- [[2026-07-11-0715]] — Nexus Continuous Work Discovery — 2026-07-11 0715
+- [[2026-07-11-0829]] — Nexus Continuous Work Discovery — 2026-07-11 0829
+- [[2026-07-11-0920]] — Nexus Continuous Work Discovery — 2026-07-11 0920
+- [[2026-07-11-1041]] — Nexus Continuous Work Discovery — 2026-07-11 1041
+- [[2026-07-11-1125]] — Nexus Continuous Work Discovery — 2026-07-11 1125
+- [[2026-07-11-1253]] — Nexus Continuous Work Discovery — 2026-07-11 1253
+- [[2026-07-11-1331]] — Nexus Continuous Work Discovery — 2026-07-11 1331
+- [[2026-07-11-1502]] — Nexus Continuous Work Discovery — 2026-07-11 1502
+- [[2026-07-11-1538]] — Nexus Continuous Work Discovery — 2026-07-11 1538
+- [[2026-07-11-1726]] — Nexus Continuous Work Discovery — 2026-07-11 1726
+- [[2026-07-11-1746]] — Nexus Continuous Work Discovery — 2026-07-11 1746
+- [[2026-07-11-1938]] — Nexus Continuous Work Discovery — 2026-07-11 1938
+- [[2026-07-11-1949]] — Nexus Continuous Work Discovery — 2026-07-11 1949
+- [[2026-07-11-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-07-11 2100
+- [[2026-07-11-2145]] — Nexus Continuous Work Discovery — 2026-07-11 2145
+- [[2026-07-11-2154]] — Nexus Continuous Work Discovery — 2026-07-11 2154
+- [[2026-07-11-2357]] — Nexus Continuous Work Discovery — 2026-07-11 2357
+- [[2026-07-12-0000]] — Nexus Continuous Work Discovery — 2026-07-12 0000
+- [[2026-07-12-0205]] — Nexus Continuous Work Discovery — 2026-07-12 0205
+- [[2026-07-12-0206]] — Nexus Continuous Work Discovery — 2026-07-12 0206
+- [[2026-07-12-0412]] — Nexus Continuous Work Discovery — 2026-07-12 0412
+- [[2026-07-12-0429]] — Nexus Continuous Work Discovery — 2026-07-12 0429
+- [[2026-07-12-0600]] — Nexus Continuous Work Discovery — Daily Execution Plan
+- [[2026-07-12-0618]] — Nexus Continuous Work Discovery — 2026-07-12 0618
+- [[2026-07-12-0644]] — Nexus Continuous Work Discovery — 2026-07-12 0644
+- [[2026-07-12-0822]] — Nexus Continuous Work Discovery — 2026-07-12 0822
+- [[2026-07-12-0853]] — Nexus Continuous Work Discovery — 2026-07-12 0853
+- [[2026-07-12-1028]] — Nexus Continuous Work Discovery — 2026-07-12 1028
+- [[2026-07-12-1100]] — Nexus Continuous Work Discovery — 2026-07-12 1100
+- [[2026-07-12-1233]] — Nexus Continuous Work Discovery — 2026-07-12 1233
+- [[2026-07-12-1312]] — Nexus Continuous Work Discovery — 2026-07-12 1312
+- [[2026-07-12-1443]] — Nexus Continuous Work Discovery — 2026-07-12 1443
+- [[2026-07-12-1524]] — Nexus Continuous Work Discovery — 2026-07-12 1524
+- [[2026-07-12-1646]] — Nexus Continuous Work Discovery — 2026-07-12 1646
+- [[2026-07-12-1739]] — Nexus Continuous Work Discovery — 2026-07-12 1739
+- [[2026-07-12-1853]] — Nexus Continuous Work Discovery — 2026-07-12 1853
+- [[2026-07-12-1951]] — Nexus Continuous Work Discovery — 2026-07-12 1951
+- [[2026-07-12-2059]] — Nexus Continuous Work Discovery — 2026-07-12 2059
+- [[2026-07-12-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-07-12 2100
+- [[2026-07-12-2205]] — Nexus Continuous Work Discovery — 2026-07-12 2205
+- [[2026-07-12-2305]] — Nexus Continuous Work Discovery — 2026-07-12 2305
+- [[2026-07-13-0015]] — Nexus Continuous Work Discovery — 2026-07-13 0015
+- [[2026-07-13-0111]] — Nexus Continuous Work Discovery — 2026-07-13 0111
+- [[2026-07-13-0229]] — Nexus Continuous Work Discovery — 2026-07-13 0229
+- [[2026-07-13-0318]] — Nexus Continuous Work Discovery — 2026-07-13 0318
+- [[2026-07-13-0437]] — Nexus Continuous Work Discovery — 2026-07-13 0437
+- [[2026-07-13-0523]] — Nexus Continuous Work Discovery — 2026-07-13 0523
+- [[2026-07-13-0600]] — Nexus Continuous Work Discovery — Daily Execution Plan — 2026-07-13 0600
+- [[2026-07-13-0602]] — Nexus Continuous Work Discovery — Daily Execution Plan
+- [[2026-07-13-0653]] — Nexus Continuous Work Discovery — 2026-07-13 0653
+- [[2026-07-13-0729]] — Nexus Continuous Work Discovery — 2026-07-13 0729
+- [[2026-07-13-0906]] — Nexus Continuous Work Discovery — 2026-07-13 0906
+- [[2026-07-13-0934]] — Nexus Continuous Work Discovery — 2026-07-13 0934
+- [[2026-07-13-1117]] — Nexus Continuous Work Discovery — 2026-07-13 1117
+- [[2026-07-13-1141]] — Nexus Continuous Work Discovery — 2026-07-13 1141
+- [[2026-07-13-1328]] — Nexus Continuous Work Discovery — 2026-07-13 1328
+- [[2026-07-13-1347]] — Nexus Continuous Work Discovery — 2026-07-13 1347
+- [[2026-07-13-1544]] — Nexus Continuous Work Discovery — 2026-07-13 1544
+- [[2026-07-13-1552]] — Nexus Continuous Work Discovery — 2026-07-13 1552
+- [[2026-07-13-1759]] — Nexus Continuous Work Discovery — 2026-07-13 1759
+- [[2026-07-13-1812]] — Nexus Continuous Work Discovery — 2026-07-13 1812
+- [[2026-07-13-2006]] — Nexus Continuous Work Discovery — 2026-07-13 2006
+- [[2026-07-13-2032]] — Nexus Continuous Work Discovery — 2026-07-13 2032
+- [[2026-07-13-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-07-13 2100
+- [[2026-07-13-2219]] — Nexus Continuous Work Discovery — 2026-07-13 2219
+- [[2026-07-13-2250]] — Nexus Continuous Work Discovery — 2026-07-13 2250
+- [[2026-07-14-0023]] — Nexus Continuous Work Discovery — 2026-07-14 0023
+- [[2026-07-14-0058]] — Nexus Continuous Work Discovery — 2026-07-14 0058
+- [[2026-07-14-0151]] — Nexus Continuous Work Discovery — 2026-07-14 0151
+- [[2026-07-14-0229]] — Nexus Continuous Work Discovery — 2026-07-14 0229
+- [[2026-07-14-0307]] — Nexus Continuous Work Discovery — 2026-07-14 0307
+- [[2026-07-14-0435]] — Nexus Continuous Work Discovery — 2026-07-14 0435
+- [[2026-07-14-0521]] — Nexus Continuous Work Discovery — 2026-07-14 0521
+- [[2026-07-14-0600]] — Nexus Continuous Work Discovery — Daily Execution Plan — 2026-07-14 0600
+- [[2026-07-14-0639]] — Nexus Continuous Work Discovery — 2026-07-14 0639
+- [[2026-07-14-0730]] — Nexus Continuous Work Discovery — 2026-07-14 0730
+- [[2026-07-14-0844]] — Nexus Continuous Work Discovery — 2026-07-14 0844
+- [[2026-07-14-0959]] — Nexus Continuous Work Discovery — 2026-07-14 0959
+- [[2026-07-14-1210]] — Nexus Continuous Work Discovery — 2026-07-14 1210
+- [[2026-07-14-1254]] — Nexus Continuous Work Discovery — 2026-07-14 1254
+- [[2026-07-14-1503]] — Nexus Continuous Work Discovery — 2026-07-14 1503
+- [[2026-07-14-1505]] — Nexus Continuous Work Discovery — 2026-07-14 1505
+- [[2026-07-14-1738]] — Nexus Continuous Work Discovery — 2026-07-14 1738
+- [[2026-07-14-1756]] — Nexus Continuous Work Discovery — 2026-07-14 1756
+- [[2026-07-14-2004]] — Nexus Continuous Work Discovery — 2026-07-14 2004
+- [[2026-07-14-2019]] — Nexus Continuous Work Discovery — 2026-07-14 2019
+- [[2026-07-14-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-07-14 2100
+- [[2026-07-14-2215]] — Nexus Continuous Work Discovery — 2026-07-14 2215
+- [[2026-07-14-2229]] — Nexus Continuous Work Discovery — 2026-07-14 2229
+- [[2026-07-15-0029]] — Nexus Continuous Work Discovery — 2026-07-15 0029
+- [[2026-07-15-0032]] — Nexus Continuous Work Discovery — 2026-07-15 0032
+- [[2026-07-15-0239]] — Nexus Continuous Work Discovery — 2026-07-15 0239
+- [[2026-07-15-0244]] — Nexus Continuous Work Discovery — 2026-07-15 0244
+- [[2026-07-15-0449]] — Nexus Continuous Work Discovery — 2026-07-15 0449
+- [[2026-07-15-0451]] — Nexus Continuous Work Discovery — 2026-07-15 0451
+- [[2026-07-15-0600]] — Nexus Continuous Work Discovery — Daily Execution Plan — 2026-07-15 0600
+- [[2026-07-15-0603]] — Nexus Continuous Work Discovery — Daily Execution Plan
+- [[2026-07-15-0657]] — Nexus Continuous Work Discovery — 2026-07-15 0657
+- [[2026-07-15-0700]] — Nexus Continuous Work Discovery — 2026-07-15 0700
+- [[2026-07-15-0902]] — Nexus Continuous Work Discovery — 2026-07-15 0902
+- [[2026-07-15-0919]] — Nexus Continuous Work Discovery — 2026-07-15 0919
+- [[2026-07-15-1106]] — Nexus Continuous Work Discovery — 2026-07-15 1106
+- [[2026-07-15-1127]] — Nexus Continuous Work Discovery — 2026-07-15 1127
+- [[2026-07-15-1314]] — Nexus Continuous Work Discovery — 2026-07-15 1314
+- [[2026-07-15-1315]] — Nexus Continuous Work Discovery — 2026-07-15 1315
+- [[2026-07-15-1336]] — Nexus Continuous Work Discovery — 2026-07-15 1336
+- [[2026-07-15-1520]] — Nexus Continuous Work Discovery — 2026-07-15 1520
+- [[2026-07-15-1546]] — Nexus Continuous Work Discovery — 2026-07-15 1546
+- [[2026-07-15-1726]] — Nexus Continuous Work Discovery — 2026-07-15 1726
+- [[2026-07-15-1800]] — Nexus Continuous Work Discovery — 2026-07-15 1800
+- [[2026-07-15-2100]] — Nexus Continuous Work Discovery — Closure Report — 2026-07-15 2100
+- [[2026-07-15-2134]] — Nexus Continuous Work Discovery — 2026-07-15 2134
+

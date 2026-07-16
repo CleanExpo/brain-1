@@ -1,6 +1,6 @@
 ---
 type: wiki
-updated: 2026-05-08
+updated: 2026-07-16
 ---
 
 # Decision Frameworks
@@ -38,6 +38,15 @@ Advancing an issue to `ready for agent` mandates completing a standardized agent
 ## HITL gate mechanism
 
 Every outbound message goes through `telegram-draft-for-review`. [[founder]] approves via Telegram 👍 or rejects with ❌. 24h timeout → expired, nothing sent, logged.
+
+**Destructive-action gate is NON-FUNCTIONAL (as of 2026-07-16).** `hooks/phone/pretooluse_gate.py`
+(RA-1457) gates `Bash(rm -rf*)|Write(**/.env*)` behind a Telegram approval card, Mac Mini only. It
+has been unable to auth to its Railway backend since **2026-04-20** — no `TAO_PASSWORD` — logging
+93,524 errors (1,367/day, still growing). It fails **closed**, so it hard-blocks rather than
+prompting; approval is impossible. 23 blocks ever, rare because the matcher is narrow. This
+machine has **no** `rm -rf` gate at all. Restoring the credential is a [[founder]] action.
+Do not install it elsewhere without the credential — it would brick destructive ops with no
+approval path. See [[enforcement-wiring]].
 
 ## Reaction-approval loop (Scribe role)
 

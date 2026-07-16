@@ -1,0 +1,62 @@
+---
+type: index
+name: Wiki/knowledge/ai-llm
+description: OKF index — 47 concepts, 0 subfolders
+okf_version: "0.1"
+updated: 2026-07-15
+---
+
+<!-- okf:generated -->
+# Wiki/knowledge/ai-llm — index
+
+_Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
+
+## Concepts
+- [[3blue1brown-but-what-is-a-gpt]] — But What Is a GPT? Visual Intro to Transformers (Deep Learning, Chapter 5)
+- [[_domain]] — AI / LLM — domain overview
+- [[anthropic-building-effective-agents]] — Building Effective AI Agents
+- [[anthropic-claude-tool-use-documentation]] — Tool Use with Claude (Function Calling / Structured Tool Use)
+- [[anthropic-model-context-protocol-announcement]] — Introducing the Model Context Protocol
+- [[anthropic-prompt-engineering-overview]] — Prompt Engineering Overview (Claude Platform Documentation)
+- [[attention-is-all-you-need]] — Attention Is All You Need
+- [[bert-pretraining-deep-bidirectional-transformers]] — BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding
+- [[chain-of-thought-prompting]] — Chain-of-Thought Prompting Elicits Reasoning in Large Language Models
+- [[clip-radford-2021]] — Learning Transferable Visual Models From Natural Language Supervision (CLIP)
+- [[direct-preference-optimization-dpo]] — Direct Preference Optimization: Your Language Model is Secretly a Reward Model
+- [[flan-instruction-tuning-zero-shot]] — Finetuned Language Models Are Zero-Shot Learners (FLAN / Instruction Tuning)
+- [[flashattention-io-aware-exact-attention]] — FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness
+- [[gpt-3-language-models-are-few-shot-learners]] — Language Models are Few-Shot Learners (GPT-3)
+- [[gptq-post-training-quantization]] — GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers
+- [[graphrag-microsoft-local-to-global]] — From Local to Global: A Graph RAG Approach to Query-Focused Summarization (GraphRAG)
+- [[hyde-hypothetical-document-embeddings]] — Precise Zero-Shot Dense Retrieval without Relevance Labels (HyDE)
+- [[instructgpt-rlhf-and-constitutional-ai]] — Aligning LLMs with Feedback: InstructGPT (RLHF) and Constitutional AI (RLAIF)
+- [[karpathy-1hr-intro-to-llms]] — [1hr Talk] Intro to Large Language Models
+- [[karpathy-lets-build-gpt]] — Let's Build GPT: From Scratch, in Code, Spelled Out
+- [[knowledge-distillation-llm-survey]] — A Survey on Knowledge Distillation of Large Language Models
+- [[lets-verify-step-by-step-lightman-2023]] — Let's Verify Step by Step
+- [[llm-as-a-judge-mt-bench-chatbot-arena]] — Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena
+- [[llm-evaluation-mmlu-and-helm]] — LLM Evaluation: MMLU and HELM
+- [[lora-low-rank-adaptation]] — LoRA: Low-Rank Adaptation of Large Language Models
+- [[mamba-selective-state-spaces]] — Mamba: Linear-Time Sequence Modeling with Selective State Spaces
+- [[mit-6s191-rnn-transformers-attention]] — MIT 6.S191: Recurrent Neural Networks, Transformers, and Attention
+- [[mixtral-of-experts-moe]] — Mixtral of Experts
+- [[openai-gpt-5-6-launch]] — GPT-5.6 Launch: Sol/Terra/Luna Family, Programmatic Tool Calling & Multi-Agent Orchestration
+- [[qlora-efficient-finetuning-quantized-llms]] — QLoRA: Efficient Finetuning of Quantized LLMs
+- [[rag-survey-gao-2023]] — Retrieval-Augmented Generation for Large Language Models: A Survey
+- [[ragas-rag-evaluation-framework]] — Ragas: Automated Evaluation of Retrieval Augmented Generation
+- [[raptor-recursive-tree-retrieval]] — RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval
+- [[react-reasoning-acting-and-toolformer]] — ReAct: Synergizing Reasoning and Acting in Language Models & Toolformer
+- [[reflexion-verbal-reinforcement-learning-agents]] — Reflexion: Language Agents with Verbal Reinforcement Learning
+- [[retrieval-augmented-generation-lewis-2020]] — Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
+- [[scaling-laws-and-chinchilla-compute-optimal]] — Scaling Laws for Neural Language Models & Training Compute-Optimal LLMs (Chinchilla)
+- [[self-consistency-cot-wang-2022]] — Self-Consistency Improves Chain of Thought Reasoning in Language Models
+- [[stanford-cs224n-nlp-deep-learning]] — Stanford CS224N: Natural Language Processing with Deep Learning
+- [[stanford-cs25-transformers-united-v1]] — Stanford CS25: V1 I Transformers United — DL Models That Have Revolutionized NLP, CV, RL
+- [[stanford-cs336-lecture1-overview-tokenization]] — Stanford CS336: Language Modeling from Scratch — Lecture 1: Overview, Tokenization
+- [[survey-of-hallucination-in-nlg]] — Survey of Hallucination in Natural Language Generation
+- [[toy-models-of-superposition]] — Toy Models of Superposition
+- [[tree-of-thoughts-deliberate-problem-solving]] — Tree of Thoughts: Deliberate Problem Solving with Large Language Models
+- [[universal-transferable-adversarial-attacks-llms]] — Universal and Transferable Adversarial Attacks on Aligned Language Models
+- [[vision-transformer-vit-dosovitskiy-2020]] — An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale (Vision Transformer / ViT)
+- [[vllm-pagedattention-llm-serving]] — Efficient Memory Management for Large Language Model Serving with PagedAttention
+
