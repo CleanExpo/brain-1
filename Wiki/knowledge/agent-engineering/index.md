@@ -1,0 +1,43 @@
+---
+type: index
+name: Wiki/knowledge/agent-engineering
+description: OKF index — 28 concepts, 0 subfolders
+okf_version: "0.1"
+updated: 2026-07-15
+---
+
+<!-- okf:generated -->
+# Wiki/knowledge/agent-engineering — index
+
+_Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
+
+## Concepts
+- [[_domain]] — Agent Engineering & Automation — domain overview
+- [[ai-safety-via-debate-irving]] — AI Safety via Debate
+- [[anthropic-introducing-mcp]] — Introducing the Model Context Protocol
+- [[autogen-multi-agent-conversation-arxiv-2308-08155]] — AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation
+- [[barry-zhang-how-we-build-effective-agents-ai-engineer-2025]] — How We Build Effective Agents — Barry Zhang, Anthropic (AI Engineer Summit 2025)
+- [[claude-agent-sdk-hooks-lifecycle-docs]] — Intercept and Control Agent Behavior with Hooks — Claude Agent SDK
+- [[deep-learning-book-goodfellow]] — Deep Learning (Goodfellow, Bengio & Courville)
+- [[dev-container-specification]] — Development Container Specification (containers.dev)
+- [[docker-tutorial-beginners-techworld-nana]] — Docker Tutorial for Beginners [FULL COURSE in 3 Hours]
+- [[dorfmeister-dead-code-knip-jsnation-2026]] — Dead Code Shouldn't Exist! How We Removed 28k Lines of Code, One Knip at a Time
+- [[fowler-technical-debt-bliki]] — bliki: Technical Debt
+- [[frugalgpt-llm-cascade-routing]] — FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance
+- [[github-actions-running-jobs-in-container]] — Running Jobs in a Container — GitHub Actions Documentation
+- [[gvisor-sandboxed-container-runtime]] — What is gVisor? (Sandboxed Container Runtime)
+- [[karpathy-gpt-tokenizer-video]] — Let's Build the GPT Tokenizer
+- [[knip-unused-dependencies-dead-code]] — Knip — Find Unused Files, Dependencies and Exports in JavaScript/TypeScript Projects
+- [[llm-evaluators-self-preference-bias]] — LLM Evaluators Recognize and Favor Their Own Generations
+- [[mcp-official-specification]] — Model Context Protocol — Official Specification
+- [[mcp-workshop-mahesh-murag-ai-engineer]] — Building Agents with Model Context Protocol — Full Workshop
+- [[moa-mixture-of-agents-arxiv-2406-04692]] — Mixture-of-Agents Enhances Large Language Model Capabilities
+- [[nist-ir-7966-ssh-access-management]] — NIST IR 7966: Security of Interactive and Automated Access Management Using Secure Shell (SSH)
+- [[nist-sp-800-218-ssdf]] — NIST SP 800-218: Secure Software Development Framework (SSDF) v1.1
+- [[openai-agents-sdk-orchestration-docs]] — OpenAI Agents SDK — Multi-Agent Orchestration & Handoffs
+- [[owasp-secrets-management-cheat-sheet]] — OWASP Secrets Management Cheat Sheet
+- [[renovate-automated-dependency-updates]] — Renovate Docs — Automated Dependency Updates
+- [[rfc6749-oauth2-client-credentials]] — RFC 6749: The OAuth 2.0 Authorization Framework — Client Credentials Grant
+- [[testcontainers-official-docs]] — Testcontainers — Official Documentation
+- [[webpack-tree-shaking-guide]] — Tree Shaking — webpack Guides
+

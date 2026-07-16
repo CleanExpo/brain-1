@@ -220,6 +220,35 @@ change to the judge/spm build band (PR pending). Next: step 1 — enable + wire 
 `tao_planner` lookahead. Fleet-optimizer stays shadow-only until it clears its own 100/100 gate +
 dry-run.
 
+## 15. Runner v1 shipped — the executor half exists (2026-07-16)
+
+Direction locked via grill (Grills/13, 7 leaves DECIDED) + wayfinder map (Linear UNI-2379):
+**cockpit-first** (multi-tenant deferred), runner on the Mac Mini, Anthropic-only on Max OAuth
+(FabSol routing Board-escalated, UNI-2386 brief drafted), **L2 ceiling = draft PR only**.
+
+Shipped dark (PRs #853 runner plane + #854 wall feed, both CI-green drafts 16/07):
+- `cc_tasks` claim columns (inert migration `20260716010000`) + atomic conditional-update claim
+  with race fall-through; release guarded by `claimed_by`; audit rows on `cc_task_events`.
+- Dark routes `POST /api/agents/runner/{claim,release}` — one bearer (`AGENT_EVENTS_SECRET`)
+  arms the whole plane; runner holds no DB credentials.
+- Event taxonomy: `status` + verb in `tool_name` (`claimed|started|draft_pr_opened|aborted|requeued`),
+  short codes in `target` — convention over migration until it proves insufficient.
+- `scripts/nexus-runner/` tmux-resident loop — **claude CLI is not TCC-silent under launchd**
+  (nightshift precedent; see memory claude-cli-launchd-tcc) — with HARD_STOP + git/rm shims.
+- B2 wall feed on the operations page with honest states (table-missing → "Wall dark"; empty →
+  "runner not armed"; never fake-live).
+
+Remaining to first demo (founder sitting, UNI-2385): F1 flip → `supabase db push` (both dark
+migrations) → `vercel env add AGENT_EVENTS_SECRET` → `~/.claude/nexus-runner.env` → tmux start.
+Demo bar: approve one task, watch queued → running → draft PR on the wall, zero terminal touches.
+
+**16/07 PM update — runner plane MERGED and hardened.** #853/#854 merged; the break-sweep's 8 P1s
+(UNI-2390–2397) fixed and merged same day (#861 board-cron parse guard, #862 five founder-trust
+fixes, #863 release status-check + requeue cap via `cc_task_events` count — zero DDL, #864 ⌘K
+scope regression + audit-outcome fixes), each clearance verified by the confirmation sweep on
+`70733585` and cross-checked by `codex exec`. Pre-arming runner blockers are CLEARED — UNI-2385
+is safe to run after F1–F7. Audit method + evidence: [[verified-data-plane-2026-07-16]].
+
 ## Board Directives Log
 
 ### 2026-07-05 — Flip estate judgment gates to Claude Fable 5 (Wave 3)

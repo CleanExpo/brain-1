@@ -1,11 +1,13 @@
 ---
 type: wiki
-updated: 2026-06-09
+updated: 2026-07-16
 last_review_by: Margot overnight-prep 2026-06-09
-last_delta: No body change. Version contradiction still unresolved (package.json=2.0.1 vs CHANGELOG=v11.1 vs PROGRESS.md stuck 2026-02-16). 4 RLS leaks OPEN-TRUE. Awaiting [[founder]] call.
+last_delta: 2026-07-16 — Unite-Hub → Unite-Group Nexus connector rename fully shipped to prod via PR #786 (merge ae1727bd), zero stale Unite-Hub strings live. Version contradiction still unresolved (package.json=2.0.1 vs CHANGELOG=v11.1 vs PROGRESS.md stuck 2026-02-16). 4 RLS leaks OPEN-TRUE. Awaiting [[founder]] call.
 ---
 
 # Synthex
+
+> **Naming (2026-07-16):** Synthex is a *product under* the [[unite-group-nexus-architecture|Unite-Group Nexus]] umbrella — not the umbrella itself. The Unite-Hub→Unite-Group Nexus rename residuals (connector code, `unitehub` service keys, `UniteHubWidget`) were cleared in Synthex PR #786 and deployed to prod 2026-07-16.
 
 Marketing-automation SaaS and AI-powered social media management platform (MIT licensed). Unite-Group product — used internally across the portfolio, sold to external clients (including white-label agency portals), and hosted at synthex.social with over 1,000 active users.
 

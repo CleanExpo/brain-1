@@ -1,0 +1,225 @@
+---
+type: index
+name: Sources
+description: OKF index — 210 concepts, 0 subfolders
+okf_version: "0.1"
+updated: 2026-07-15
+---
+
+<!-- okf:generated -->
+# Sources — index
+
+_Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
+
+## Concepts
+- [[2026-07-09-amwins-and-dragoneer-consortium-reaffirm-5-3b-bid-for-australia-s-steadf]] — Amwins and Dragoneer Consortium Reaffirm $5.3B Bid for Australia\u2019s Steadfast
+- [[2026-07-09-ccc-vp-calls-for-rebrand-of-auto-repair-jobs-in-automotive-news-commenta]] — CCC VP calls for rebrand of auto repair jobs in Automotive News commentary
+- [[2026-07-09-co-lmlm-continuous-query-limited-memory-language-models]] — Co-LMLM: Continuous-Query Limited Memory Language Models
+- [[2026-07-09-coffee-trader-seeks-to-shield-more-vietnam-growers-with-its-specialty-we]] — Coffee Trader Seeks to Shield More Vietnam Growers With its Specialty Weather Cover
+- [[2026-07-09-command-investigations-acquires-coventbridge-insurance-division]] — Command Investigations Acquires CoventBridge Insurance Division
+- [[2026-07-09-dot-earmarks-1-73b-in-build-grants]] — DOT earmarks $1.73B in BUILD grants
+- [[2026-07-09-fall-protection-equipment-updates-and-how-they-might-affect-your-constru]] — Fall Protection Equipment Updates and How They Might Affect Your Construction Company
+- [[2026-07-09-honda-s-insurance-agency-operations-stall-services-paused]] — Honda\u2019s Insurance Agency Operations Stall, Services \u2018Paused\u2019
+- [[2026-07-09-hormuz-ship-traffic-grinds-to-near-halt-after-us-iran-strikes]] — Hormuz Ship Traffic Grinds to Near Halt After US, Iran Strikes
+- [[2026-07-09-i-car-publishes-industry-best-practice-for-equipment-readiness]] — I-CAR publishes industry \u2018Best Practice\u2019 for equipment readiness
+- [[2026-07-09-insurancedekho-said-to-pick-banks-for-400-million-india-ipo]] — InsuranceDekho Said to Pick Banks for $400 Million India IPO
+- [[2026-07-09-new-fabric-reference-material-could-help-strengthen-domestic-supply-chai]] — New Fabric Reference Material Could Help Strengthen Domestic Supply Chain for Textiles and Clothing
+- [[2026-07-09-normi-publishes-normi-medically-sound-level-4-protocol-trademark]] — NORMI Publishes NORMI Medically-Sound Level 4 Protocol\u2122 Trademark
+- [[2026-07-09-nyc-orders-pause-of-construction-on-damaged-midtown-office-tower]] — NYC Orders Pause of Construction on Damaged Midtown Office Tower
+- [[2026-07-09-skanska-tops-out-292m-virginia-tech-facility]] — Skanska tops out $292M Virginia Tech facility
+- [[2026-07-09-the-key-to-going-linear-analysis-driven-transformer-linearization]] — The Key to Going Linear: Analysis-Driven Transformer Linearization
+- [[2026-07-09-the-subversive-role-of-excessive-external-shear-in-concealing-lensing-an]] — The Subversive Role of Excessive External Shear in Concealing Lensing Anomalies
+- [[2026-07-09-tracing-the-evolution-of-the-balmer-break-from-cosmic-dawn-to-cosmic-noo]] — Tracing the Evolution of the Balmer Break from Cosmic Dawn to Cosmic Noon with JWST
+- [[2026-07-09-uk-institute-of-the-motor-industry-warns-that-proposed-apprenticeship-re]] — UK Institute of the Motor Industry warns that proposed apprenticeship reform could harm public safety
+- [[2026-07-09-usdot-opens-notice-of-funding-for-vehicle-technologies-education-program]] — USDOT opens notice of funding for vehicle technologies education program
+- [[2026-07-09-viewpoint-insurance-cyber-security-are-twin-pillars-of-resilience-for-ig]] — Viewpoint: Insurance, Cyber Security Are Twin Pillars of Resilience for iGaming Industry
+- [[2026-07-10-am-best-revises-outlook-to-positive-for-illinois-national-group]] — AM Best Revises Outlook to Positive for Illinois\u2019 National Group
+- [[2026-07-10-am-best-state-farm-continues-to-lead-p-c-insurers-progressive-moves-to-n]] — AM Best: State Farm continues to lead P&C insurers; Progressive moves to No. 2
+- [[2026-07-10-ase-education-foundation-awarded-25-million-labor-department-grant-for-t]] — ASE Education Foundation Awarded $25 Million Labor Department Grant for Technician Apprenticeships
+- [[2026-07-10-boston-joins-suits-against-social-media-giants-alleging-harm-to-students]] — Boston Joins Suits Against Social Media Giants Alleging Harm to Students
+- [[2026-07-10-brown-riding-launches-national-private-client-practice]] — Brown & Riding Launches National Private Client Practice
+- [[2026-07-10-california-bill-to-let-insurers-to-use-driver-telematics-mulled-by-legis]] — California Bill to Let Insurers to Use Driver Telematics Mulled by Legislature
+- [[2026-07-10-conspiracies-lies-and-us-influencers-drive-uk-street-violence]] — Conspiracies, Lies and US Influencers Drive UK Street Violence
+- [[2026-07-10-construction-companies-can-t-chase-every-proposal-with-a-weak-rfp-approv]] — Construction Companies Can\u2019t Chase Every Proposal With a Weak RFP Approval Process
+- [[2026-07-10-cooling-data-center-surge-caused-slip-in-june-construction-planning]] — Cooling data center surge caused slip in June construction planning
+- [[2026-07-10-cref-and-atlanta-i-car-committee-grow-a-georgia-high-school-collision-re]] — CREF and Atlanta I-CAR Committee Grow a Georgia High School Collision Repair Program From 28 to 120 Students
+- [[2026-07-10-damaged-manhattan-tower-owner-to-reconstruct-15-floors-after-evacuation]] — Damaged Manhattan Tower Owner to Reconstruct 15 Floors After Evacuation
+- [[2026-07-10-enhancing-in-context-panoramic-generation-via-geometric-aware-pretrainin]] — Enhancing In-context Panoramic Generation via Geometric-aware Pretraining
+- [[2026-07-10-fla-supreme-court-reverses-lower-court-on-compensability-of-a-workplace-]] — Fla. Supreme Court Reverses Lower Court on Compensability of a Workplace Shooting
+- [[2026-07-10-geometry-and-gradient-based-partitioning-for-panoramic-outdoor-reconstru]] — Geometry and Gradient-based Partitioning for Panoramic Outdoor Reconstruction
+- [[2026-07-10-georgia-senator-uncovers-dangerous-conditions-in-privatized-military-hou]] — Georgia Senator Uncovers Dangerous Conditions in Privatized Military Housing
+- [[2026-07-10-hormuz-ship-insurance-demand-drops-as-owners-get-nervous]] — Hormuz Ship Insurance Demand Drops as Owners Get Nervous
+- [[2026-07-10-hyundai-introduces-new-feature-for-2024-2026-select-models]] — Hyundai introduces new feature for 2024-2026 select models
+- [[2026-07-10-iicrc-names-new-new-director-of-government-relations-advocacy]] — IICRC Names New New Director of Government Relations & Advocacy
+- [[2026-07-10-illinois-governor-signs-ai-regulation-bill-that-aims-to-mitigate-risks]] — Illinois Governor Signs AI Regulation Bill That Aims to Mitigate Risks
+- [[2026-07-10-longe2v-long-horizon-event-based-video-reconstruction-prediction-and-fra]] — LongE2V: Long-Horizon Event-based Video Reconstruction, Prediction, and Frame Interpolation with Video Diffusion Models
+- [[2026-07-10-manheim-used-vehicle-value-index-ends-first-half-above-year-ago-levels-a]] — Manheim Used Vehicle Value Index Ends First Half Above Year-Ago Levels as Market Normalizes
+- [[2026-07-10-missouri-puroclean-franchise-owner-recognized-for-rallying-community-sup]] — Missouri PuroClean Franchise Owner Recognized for Rallying Community Support for Terminally Ill Veteran
+- [[2026-07-10-new-lucid-midsize-model-patents-revealed]] — New Lucid midsize model patents revealed
+- [[2026-07-10-opencof-learning-to-reason-through-video-generation]] — OpenCoF: Learning to Reason Through Video Generation
+- [[2026-07-10-openplc-v3]] — OpenPLC v3
+- [[2026-07-10-opsd-v-on-policy-self-distillation-for-post-training-few-step-autoregres]] — OPSD-V: On-Policy Self-Distillation for Post-Training Few-Step Autoregressive Video Generators
+- [[2026-07-10-people-moves-hdi-global-us-names-chief-underwriting-officers]] — People Moves: HDI Global US Names Chief Underwriting Officers
+- [[2026-07-10-plaquette-a-hardware-aware-design-platform-for-fault-tolerant-quantum-co]] — Plaquette: A hardware-aware design platform for fault-tolerant quantum computers
+- [[2026-07-10-rhode-island-bills-raising-total-loss-threshold-to-85-become-law-without]] — Rhode Island Bills Raising Total Loss Threshold to 85% Become Law Without Governor\u2019s Signature
+- [[2026-07-10-schneider-electric-easergy-micom-px40-series]] — Schneider Electric Easergy MiCOM Px40 Series
+- [[2026-07-10-schneider-electric-powerchute-serial-shutdown]] — Schneider Electric PowerChute Serial Shutdown
+- [[2026-07-10-sensorfm-towards-a-general-intelligence-and-interface-for-wearable-healt]] — SensorFM: Towards a general intelligence and interface for wearable health data
+- [[2026-07-10-texas-lawmakers-continue-push-to-ban-tch-products]] — Texas Lawmakers Continue Push to Ban TCH Products
+- [[2026-07-10-two-florida-industry-veterans-launch-growth-platform-for-agencies]] — Two Florida Industry Veterans Launch Growth Platform for Agencies
+- [[2026-07-10-us-labor-market-continues-to-be-low-hire-low-fire]] — US labor market continues to be \u2018low hire, low fire\u2019
+- [[2026-07-10-us-to-explore-allowing-driverless-cars-without-steering-wheels]] — US to Explore Allowing Driverless Cars Without Steering Wheels
+- [[2026-07-10-viewpoint-second-hand-risk-the-growing-threat-of-used-equipment-in-data-]] — Viewpoint: Second-Hand Risk \u2013 The Growing Threat of Used Equipment in Data Centers
+- [[2026-07-10-wat3r-underwater-3d-geometry-learning-without-annotations]] — Wat3R: Underwater 3D Geometry Learning without Annotations
+- [[2026-07-10-wcirb-2025-california-workers-losses-and-expenses-102-of-earned-premium]] — WCIRB: 2025 California Workers\u2019 Losses and Expenses 102% of Earned Premium
+- [[2026-07-10-western-europe-records-hottest-june-on-record-eu-scientists-say]] — Western Europe Records Hottest June on Record, EU Scientists Say
+- [[2026-07-10-zipdepth-bringing-lightweight-zero-shot-monocular-depth-anywhere-on-any-]] — ZipDepth: Bringing Lightweight Zero-Shot Monocular Depth Anywhere, on Any Device
+- [[2026-07-11-a-widow-maker-structural-failure-in-nyc-likely-to-trigger-legal-battles]] — A \u2018widow-maker\u2019: Structural failure in NYC likely to trigger legal battles
+- [[2026-07-11-acciona-to-acquire-georgia-infrastructure-firm]] — Acciona to acquire Georgia infrastructure firm
+- [[2026-07-11-arthur-j-gallagher-co-acquires-kansas-based-med-james]] — Arthur J. Gallagher & Co. Acquires Kansas-Based Med James
+- [[2026-07-11-business-moves-mga-fusion-specialty-acquired-by-uk-asset-manager-arrow-g]] — Business Moves: MGA Fusion Specialty Acquired by UK Asset Manager Arrow Global; Arthur J. Gallagher Acquires Canada\u2019s Wilson M. Beck Insurance Services
+- [[2026-07-11-california-real-estate-agent-sentenced-in-la-wildfire-gouging-case]] — California Real Estate Agent Sentenced in LA Wildfire Gouging Case
+- [[2026-07-11-ccc-intelligent-solutions-reportedly-exploring-sale]] — CCC Intelligent Solutions Reportedly Exploring Sale
+- [[2026-07-11-cisa-adds-two-known-exploited-vulnerabilities-to-catalog]] — CISA Adds Two Known Exploited Vulnerabilities to Catalog
+- [[2026-07-11-company-ordered-to-remove-thousands-of-wind-turbine-blades-in-texas]] — Company Ordered to Remove Thousands of Wind Turbine Blades in Texas
+- [[2026-07-11-copart-promotes-jane-pocock-to-president]] — Copart Promotes Jane Pocock to President
+- [[2026-07-11-dedicated-volunteers-in-nashville-relay-calm-straight-talk-info-during-d]] — Dedicated Volunteers in Nashville Relay Calm, Straight-Talk Info During Dtorms
+- [[2026-07-11-dol-proposes-3-5m-in-fines-for-safety-violations-at-texas-chemical-facil]] — DOL Proposes $3.5M in Fines for Safety Violations at Texas Chemical Facility
+- [[2026-07-11-mccarthy-completes-74m-kansas-wastewater-project]] — McCarthy completes $74M Kansas wastewater project
+- [[2026-07-11-mccarthy-family-named-uaf-lifetime-trustee-establishes-memorial-scholars]] — McCarthy Family Named UAF Lifetime Trustee, Establishes Memorial Scholarship
+- [[2026-07-11-mile-auto-acquires-the-insurance-house-expanding-southeast-mga-operation]] — Mile Auto Acquires The Insurance House, Expanding Southeast MGA Operations
+- [[2026-07-11-milwaukee-mass-timber-tower-billed-as-nation-s-tallest-reportedly-advanc]] — Milwaukee mass timber tower, billed as nation\u2019s tallest, reportedly advancing to foreclosure: MJS
+- [[2026-07-11-new-light-vehicle-sales-post-second-straight-year-over-year-gain-in-june]] — New Light-Vehicle Sales Post Second Straight Year-Over-Year Gain in June
+- [[2026-07-11-nhtsa-warns-463-000-kia-owners-to-park-outside-over-fire-risks]] — NHTSA Warns 463,000 Kia Owners to Park Outside Over Fire Risks
+- [[2026-07-11-people-love-texas-anirban-basu-shares-new-data-in-2026-mid-year-economic]] — \u2018People Love Texas\u2019: Anirban Basu Shares New Data in 2026 Mid-Year Economic Forecast
+- [[2026-07-11-people-moves-decotis-welcomes-production-underwriter-for-personal-lines]] — People Moves: DeCotis Welcomes Production Underwriter for Personal Lines
+- [[2026-07-11-planned-texas-data-centers-could-emit-more-greenhouse-gases-than-many-co]] — Planned Texas Data Centers Could Emit More Greenhouse Gases Than Many Countries
+- [[2026-07-11-punch-list-san-francisco-bridge-gets-107-5m-makeover-jacobs-lands-milita]] — Punch List: San Francisco bridge gets $107.5M makeover, Jacobs lands military contract
+- [[2026-07-11-specialty-farmers-adapt-harvests-to-extreme-heat]] — Specialty Farmers Adapt Harvests to Extreme Heat
+- [[2026-07-11-tutor-perini-on-the-hook-for-42-4m-more-in-philadelphia-hotel-dispute]] — Tutor Perini on the hook for $42.4M more in Philadelphia hotel dispute
+- [[2026-07-11-us-files-proposed-deal-with-keystone-pipeline-owner-over-2022-kansas-rup]] — US Files Proposed Deal With Keystone Pipeline Owner Over 2022 Kansas Rupture
+- [[2026-07-11-usda-introduces-more-crop-insurance-options-for-forage-producers]] — USDA Introduces More Crop Insurance Options for Forage Producers
+- [[2026-07-13-aaa-explores-risky-driving-behavior-in-new-report]] — AAA explores risky driving behavior in new report
+- [[2026-07-13-approximately-97-of-contractors-lack-real-time-asset-visibility-most-don]] — Approximately 97% of contractors lack real-time asset visibility (most don\u2019t know it\u2019s costing them)
+- [[2026-07-13-are-you-building-a-sales-team-or-renting-one]] — Are You Building a Sales Team or Renting One?
+- [[2026-07-13-beyond-the-cube-overlapping-grid-methods-for-debris-collision-risk-asses]] — Beyond the Cube: Overlapping Grid Methods for Debris Collision Risk Assessment
+- [[2026-07-13-california-driver-sentenced-for-insurance-fraud-after-crash-caught-on-da]] — California Driver Sentenced for Insurance Fraud After Crash Caught on Dashcam
+- [[2026-07-13-california-insurance-commissioner-oks-upping-workers-comp-pure-premium-1]] — California Insurance Commissioner OKs Upping Workers\u2019 Comp Pure Premium 10.4%
+- [[2026-07-13-conceptsmile-auditing-the-trustworthiness-of-concept-based-explainable-a]] — ConceptSMILE: Auditing the Trustworthiness of Concept-Based Explainable AI
+- [[2026-07-13-evolution-of-accuracy-and-visual-cognitive-errors-in-a-decade-of-vision-]] — Evolution of Accuracy and Visual-Cognitive Errors in a Decade of Vision-Language AI Models
+- [[2026-07-13-how-bim-is-becoming-construction-s-most-effective-margin-protection-stra]] — How BIM is becoming construction\u2019s most effective margin protection strategy
+- [[2026-07-13-impact-of-benign-connectivity-variations-on-intrusion-detection-for-encr]] — Impact of Benign Connectivity Variations on Intrusion Detection for Encrypted OPC UA Traffic in Industrial Private 5G Networks
+- [[2026-07-13-indirect-and-direct-ai-scaffolding-for-computational-problem-posing-a-pi]] — Indirect and Direct AI Scaffolding for Computational Problem Posing: A Pilot Experience Report
+- [[2026-07-13-low-water-hampers-rhine-river-shipping-in-germany-transport-costs-rise]] — Low Water Hampers Rhine River Shipping in Germany, Transport Costs Rise
+- [[2026-07-13-new-jersey-s-autonomous-vehicle-pilot-program-s-tech-requirements-would-]] — New Jersey\u2019s autonomous vehicle pilot program\u2019s tech requirements would exclude Tesla
+- [[2026-07-13-nonlinear-particle-detectors-across-the-rindler-firewall]] — Nonlinear particle detectors across the Rindler firewall
+- [[2026-07-13-openlongtail-generative-scaling-of-long-tail-driving-data]] — OpenLongTail: Generative Scaling of Long-Tail Driving Data
+- [[2026-07-13-panoworld-real-world-panoramic-generation]] — PanoWorld: Real-World Panoramic Generation
+- [[2026-07-13-people-moves-trucordia-names-roberts-evp-health-benefits-financial-servi]] — People Moves: Trucordia Names Roberts EVP, Health Benefits & Financial Services; Arrowhead Programs Adds Kaufman as SVP and Chief Actuary
+- [[2026-07-13-phase-switchable-nonreciprocal-entanglement-via-magnon-squeezing-in-ring]] — Phase-switchable nonreciprocal entanglement via magnon squeezing in ring-cavity optomagnomechanics
+- [[2026-07-13-phinn-eeg-topological-time-series-analysis-of-dream-state-eeg-dynamic-be]] — PHINN-EEG: Topological Time-Series Analysis of Dream-State EEG -- Dynamic Betti Curves for Dream Content Classification and Topology-Conditioned Neural Signal Synthesis
+- [[2026-07-13-ranking-who-are-the-insurance-industry-s-ai-talent-maturity-leaders]] — Ranking: Who Are the Insurance Industry\u2019s AI Talent, Maturity Leaders?
+- [[2026-07-13-remember-the-fall-of-patriot-national-trial-in-suit-vs-mariano-s-lawyers]] — Remember the Fall of Patriot National? Trial in Suit vs. Mariano\u2019s Lawyers Starts This Week
+- [[2026-07-13-ryanair-passenger-partly-sucked-from-jet-after-window-breaks]] — Ryanair Passenger Partly Sucked From Jet After Window Breaks
+- [[2026-07-13-scalable-visual-pretraining-for-language-intelligence]] — Scalable Visual Pretraining for Language Intelligence
+- [[2026-07-13-ships-transit-hormuz-in-secret-as-us-and-iran-trade-strikes]] — Ships Transit Hormuz in Secret as US and Iran Trade Strikes
+- [[2026-07-13-the-new-era-of-polyester-and-triexta]] — The New Era of Polyester and Triexta
+- [[2026-07-13-vexaiot-autonomous-iot-vulnerability-exploitation-using-ai-agents]] — VEXAIoT: Autonomous IoT Vulnerability EXploitation using AI Agents
+- [[2026-07-14-advancedmathbench-a-benchmark-suite-for-advanced-mathematical-proof-gene]] — AdvancedMathBench: A Benchmark Suite for Advanced Mathematical Proof Generation and Verification
+- [[2026-07-14-akzonobel-rebuffs-nippon-paint-offers-for-decorative-paints-business-ahe]] — AkzoNobel Rebuffs Nippon Paint Offers for Decorative Paints Business Ahead of Axalta Merger Votes
+- [[2026-07-14-an-efficient-algorithm-for-approximate-shadow-hamiltonian-simulation]] — An efficient algorithm for approximate shadow Hamiltonian simulation
+- [[2026-07-14-appeals-court-revives-private-lawsuits-linking-tylenol-to-autism]] — Appeals Court Revives Private Lawsuits Linking Tylenol to Autism
+- [[2026-07-14-as-chinese-brands-cut-into-vw-group-s-sales-the-automaker-plans-up-to-10]] — As Chinese brands cut into VW Group\u2019s sales, the automaker plans up to 100,000 global layoffs
+- [[2026-07-14-bmw-group-advances-physical-ai-use-in-production-with-figure-03-humanoid]] — BMW Group advances Physical AI use in production with Figure 03 humanoid robots
+- [[2026-07-14-california-bar-proposes-regulation-to-restore-airbags-to-original-operat]] — California BAR proposes regulation to restore airbags to original operating condition
+- [[2026-07-14-california-judge-rules-23andme-successor-unable-to-seek-damages-for-2023]] — California Judge Rules 23andMe Successor Unable to Seek Damages for 2023 Data Breach
+- [[2026-07-14-california-proposes-airbag-safety-rule]] — California Proposes Airbag Safety Rule
+- [[2026-07-14-cisa-adds-one-known-exploited-vulnerability-to-catalog]] — CISA Adds One Known Exploited Vulnerability to Catalog
+- [[2026-07-14-collision-partners-acquires-k-m-collision]] — Collision Partners Acquires K&M Collision
+- [[2026-07-14-construction-scheduling-vs-planning-the-industry-s-most-costly-confusion]] — Construction Scheduling vs. Planning: The Industry\u2019s Most Costly Confusion
+- [[2026-07-14-deere-settles-right-to-repair-dispute-with-ftc]] — Deere settles right to repair dispute with FTC
+- [[2026-07-14-direct-writing-of-individual-quantum-dots]] — Direct writing of individual quantum dots
+- [[2026-07-14-empowering-india-s-next-generation-of-innovators-with-atl-saathi]] — Empowering India\u2019s next generation of innovators with ATL Saathi
+- [[2026-07-14-fda-urges-infant-formula-makers-to-tighten-supplier-oversight-after-prod]] — FDA Urges Infant-Formula Makers to Tighten Supplier Oversight After Product Recalls
+- [[2026-07-14-florida-property-tax-cut-plan-relies-on-population-boom-that-has-slowed-]] — Florida Property Tax Cut Plan Relies on Population Boom That Has Slowed Dramatically
+- [[2026-07-14-how-contractors-are-shifting-headcount-budgets-to-agent-budgets]] — How Contractors Are Shifting Headcount Budgets to Agent Budgets
+- [[2026-07-14-improve-router-hygiene-to-protect-against-russian-state-sponsored-target]] — Improve Router Hygiene to Protect Against Russian State-Sponsored Targeting
+- [[2026-07-14-incoming-copart-ceo-talks-future-plans-for-the-company]] — Incoming Copart CEO talks future plans for the company
+- [[2026-07-14-inside-the-unfair-judge-a-mechanistic-interpretability-account-of-llm-as]] — Inside the Unfair Judge: A Mechanistic Interpretability Account of LLM-as-Judge Bias
+- [[2026-07-14-iran-and-us-launch-new-missile-attacks-battle-over-control-of-strait-of-]] — Iran and US launch New Missile Attacks, Battle Over Control of Strait of Hormuz
+- [[2026-07-14-kkr-joins-us-consortium-to-buy-australian-broker-steadfast-in-5-3-billio]] — KKR Joins US Consortium to Buy Australian Broker Steadfast in $5.3 Billion Deal
+- [[2026-07-14-latent-identity-tuning-in-text-to-image-personalization-models]] — Latent-Identity Tuning in Text-to-Image Personalization Models
+- [[2026-07-14-markets-coverages-marsh-launches-us-lead-umbrella-casualty-facility]] — Markets/Coverages: Marsh Launches US Lead Umbrella Casualty Facility
+- [[2026-07-14-meta-expands-louisiana-data-center-to-5-gigawatts-investment-crosses-50b]] — Meta Expands Louisiana Data Center to 5 Gigawatts, Investment Crosses $50B
+- [[2026-07-14-micron-pours-first-concrete-at-100b-new-york-chip-fab]] — Micron pours first concrete at $100B New York chip fab
+- [[2026-07-14-mile-auto-acquires-georgia-s-insurance-house]] — Mile Auto Acquires Georgia\u2019s Insurance House
+- [[2026-07-14-missouri-flooding-leaves-one-dead-forces-evacuation-of-summer-camp]] — Missouri Flooding Leaves One Dead, Forces Evacuation of Summer Camp
+- [[2026-07-14-mixture-of-frames-policy-multi-frame-action-denoising-for-bimanual-mobil]] — Mixture of Frames Policy: Multi-Frame Action Denoising for Bimanual Mobile Manipulation
+- [[2026-07-14-new-fabric-test-material-could-help-strengthen-domestic-supply-chain-for]] — New Fabric Test Material Could Help Strengthen Domestic Supply Chain for Textiles and Clothing
+- [[2026-07-14-new-york-construction-scare-shows-challenges-of-converting-offices-to-ho]] — New York Construction Scare Shows Challenges of Converting Offices to Housing
+- [[2026-07-14-new-york-northeast-will-see-temperatures-soar-this-week]] — New York, Northeast Will See Temperatures Soar This Week
+- [[2026-07-14-ntsb-both-engines-flamed-out-before-business-jet-crashed-in-texas]] — NTSB: Both Engines Flamed Out Before Business Jet Crashed in Texas
+- [[2026-07-14-oklahoma-opens-next-round-of-grants-for-fortified-roof-program]] — Oklahoma Opens Next Round of Grants for Fortified Roof Program
+- [[2026-07-14-people-moves-clifford-takes-on-expanded-role-for-nfp-s-construction-unit]] — People Moves: Clifford Takes On Expanded Role for NFP\u2019s Construction Unit
+- [[2026-07-14-people-moves-the-baldwin-group-hires-pierce-as-west-regional-president-f]] — People Moves: The Baldwin Group Hires Pierce as West Regional President for Insurance Advisory Solutions
+- [[2026-07-14-police-officer-sentenced-for-role-in-insurance-fraud-conspiracy-with-oth]] — Police Officer Sentenced for Role in Insurance Fraud Conspiracy With Other Officers
+- [[2026-07-14-read-it-back-pretrained-mllms-are-zero-shot-reward-models-for-text-to-im]] — Read It Back: Pretrained MLLMs Are Zero-Shot Reward Models for Text-to-Image Generation
+- [[2026-07-14-requential-coding-pushing-the-limits-of-model-compression-with-self-gene]] — Requential Coding: Pushing the Limits of Model Compression with Self-Generated Training Data
+- [[2026-07-14-ryan-specialty-underwriting-managers-names-smith-ryan-specialty-renewabl]] — Ryan Specialty Underwriting Managers Names Smith Ryan Specialty Renewables CEO
+- [[2026-07-14-signatures-of-10-10-4-rm-m-odot-dark-matter-halos-in-lisa-via-stochastic]] — Signatures of $10-10^4\\,{\\rm M}_{\\odot}$ Dark Matter halos in LISA via Stochastic Diffraction
+- [[2026-07-14-survey-49-of-trade-workers-say-mistakes-caught-by-ai]] — Survey: 49% of trade workers say mistakes caught by AI
+- [[2026-07-14-trump-says-us-reinstates-blockade-of-strait-of-hormuz-after-new-clashes-]] — Trump Says US Reinstates Blockade of Strait of Hormuz After New Clashes With Iran
+- [[2026-07-14-turner-turns-dirt-on-final-world-trade-center-office-tower]] — Turner turns dirt on final World Trade Center office tower
+- [[2026-07-14-u-s-property-casualty-industry-posts-84-billion-in-underwriting-gains-ac]] — U.S. Property/Casualty Industry Posts $84 Billion in Underwriting Gains Across Two Years
+- [[2026-07-14-uae-oil-tankers-attacked-while-sailing-dark-through-hormuz]] — UAE Oil Tankers Attacked While Sailing Dark Through Hormuz
+- [[2026-07-15-abb-ability-edgenius]] — ABB Ability Edgenius
+- [[2026-07-15-abb-advant-master-online-builder]] — ABB Advant Master Online Builder
+- [[2026-07-15-abb-t-mac-plus]] — ABB T-MAC Plus
+- [[2026-07-15-abc-s-construction-backlog-indicator-slips-contractors-remain-confident-]] — ABC\u2019s Construction Backlog Indicator Slips, Contractors Remain Confident in June
+- [[2026-07-15-after-biden-denied-alabama-coal-waste-bid-trump-reverses-course]] — After Biden Denied Alabama Coal Waste Bid, Trump Reverses Course
+- [[2026-07-15-am-best-assigns-credit-ratings-to-arkansas-woodstar-reciprocal-exchange]] — AM Best Assigns Credit Ratings to Arkansas\u2019 WoodStar Reciprocal Exchange
+- [[2026-07-15-antares-ceo-michael-van-der-straaten-dies-at-58]] — Antares\u2019 CEO Michael van der Straaten Dies at 58
+- [[2026-07-15-backlog-ticked-down-in-june-but-builders-remain-positive]] — Backlog ticked down in June, but builders remain positive
+- [[2026-07-15-canada-suspends-animal-exports-from-texas-due-to-new-world-screwworm-con]] — Canada Suspends Animal Exports From Texas Due to New World Screwworm Concerns
+- [[2026-07-15-cisa-adds-four-known-exploited-vulnerabilities-to-catalog]] — CISA Adds Four Known Exploited Vulnerabilities to Catalog
+- [[2026-07-15-cisa-urges-sharepoint-hardening-after-new-exploitations]] — CISA Urges SharePoint Hardening After New Exploitations
+- [[2026-07-15-collision-repair-industry-production-up-in-may]] — Collision Repair Industry Production Up in May
+- [[2026-07-15-computing-cox-rings-via-the-cone-conjecture]] — Computing Cox rings via the cone conjecture
+- [[2026-07-15-densereward-dense-reward-learning-via-failure-synthesis-for-robotic-mani]] — DenseReward: Dense Reward Learning via Failure Synthesis for Robotic Manipulation
+- [[2026-07-15-do-ai-agents-know-when-a-task-is-simple-toward-complexity-aware-reasonin]] — Do AI Agents Know When a Task Is Simple? Toward Complexity-Aware Reasoning and Execution
+- [[2026-07-15-electrek-talks-ev-sales-increases-dips-in-north-america]] — Electrek talks EV sales increases, dips in North America
+- [[2026-07-15-gdc-greenlights-88m-change-order-ahead-of-2028-hudson-tunnel-boring]] — GDC greenlights $88M change order ahead of 2028 Hudson Tunnel boring
+- [[2026-07-15-gm-patent-describes-system-that-would-collect-driver-insurance-vehicle-i]] — GM patent describes system that would collect driver insurance, vehicle information post-collision
+- [[2026-07-15-gordie-howe-bridge-set-to-open-july-27-after-weekslong-delay]] — Gordie Howe bridge set to open July 27 after weekslong delay
+- [[2026-07-15-honda-newsletter-gives-tips-on-where-to-find-ultra-high-strength-steel-r]] — Honda newsletter gives tips on where to find ultra-high-strength steel repair information
+- [[2026-07-15-indiana-woman-pleads-guilty-to-defrauding-elderly-victim-of-more-than-50]] — Indiana Woman Pleads Guilty to Defrauding Elderly Victim of More Than $500K
+- [[2026-07-15-iran-threatens-to-block-more-vital-seaways-as-trump-orders-renewed-iran-]] — Iran Threatens to Block More Vital Seaways as Trump Orders Renewed Iran Blockade
+- [[2026-07-15-kennedy-center-repairs-were-rushed-shoddy-whistleblowers-allege]] — Kennedy Center repairs were rushed, shoddy, whistleblowers allege
+- [[2026-07-15-markets-coverages-lemonade-enters-maine-and-vermont-renters-insurance-ma]] — Markets/Coverages: Lemonade Enters Maine and Vermont Renters Insurance Markets
+- [[2026-07-15-meta-used-ai-to-target-workers-with-medical-conditions-for-layoffs-lawsu]] — Meta Used AI to Target Workers With Medical Conditions for Layoffs, Lawsuit Claims
+- [[2026-07-15-michigan-sues-water-services-company-for-allegedly-submitting-false-safe]] — Michigan Sues Water Services Company for Allegedly Submitting False Safe Reports
+- [[2026-07-15-nebraska-shop-owner-named-2026-auto-value-and-bumper-to-bumper-technicia]] — Nebraska Shop Owner Named 2026 Auto Value and Bumper to Bumper Technician of the Year
+- [[2026-07-15-new-york-contractors-decry-state-s-data-center-moratorium-the-nation-s-f]] — New York contractors decry state\u2019s data center moratorium, the nation\u2019s first
+- [[2026-07-15-nist-receives-new-patent-for-microbe-killing-water-heater]] — NIST Receives New Patent for Microbe-Killing Water Heater
+- [[2026-07-15-non-intrusive-mems-microphone-sensing-of-acoustic-field-state-in-resonan]] — Non-intrusive MEMS microphone sensing of acoustic field state in resonant acoustic levitators
+- [[2026-07-15-on-the-detectability-of-volcanic-exo-ios-that-may-fuel-auroras-on-super-]] — On the Detectability of Volcanic Exo-Ios That May Fuel Auroras on Super-Jupiters
+- [[2026-07-15-one-weather-firm-warns-that-new-england-could-see-big-hurricane-this-sea]] — One Weather Firm Warns That New England Could See Big Hurricane This Season
+- [[2026-07-15-people-moves-everest-appoints-hanrahan-as-global-distribution-chief-comm]] — People Moves: Everest Appoints Hanrahan as Global Distribution & Chief Commercial Officer
+- [[2026-07-15-plymouth-rock-names-new-claims-and-data-chiefs]] — Plymouth Rock Names New Claims and Data Chiefs
+- [[2026-07-15-private-passenger-auto-drives-louisiana-s-first-broad-rate-relief-triple]] — Private Passenger Auto Drives Louisiana\u2019s First Broad Rate Relief, Triple-I Says
+- [[2026-07-15-robotaxi-riders-are-falling-asleep-sparking-frantic-911-calls]] — Robotaxi Riders Are Falling Asleep, Sparking Frantic 911 Calls
+- [[2026-07-15-rockwell-automation-1715-aentr-ethernet-ip-adapter]] — Rockwell Automation 1715-AENTR EtherNet/IP Adapter
+- [[2026-07-15-russia-accuses-ukraine-of-terrorism-in-sea-of-azov-as-kyiv-opens-new-fro]] — Russia Accuses Ukraine of Terrorism in Sea of Azov as Kyiv Opens New Front in War
+- [[2026-07-15-software-supply-chains-are-dead-use-case-oriented-regeneration]] — Software Supply Chains are Dead: Use-Case-Oriented Regeneration
+- [[2026-07-15-states-sue-to-block-paramount-s-110-billion-warner-bros-discovery-deal]] — States Sue to Block Paramount\u2019s $110 Billion Warner Bros Discovery Deal
+- [[2026-07-15-terrazero-procedural-driving-simulation-for-zero-demonstration-self-play]] — TerraZero: Procedural Driving Simulation for Zero-Demonstration Self-Play at Scale
+- [[2026-07-15-texas-braces-for-heavy-storms-one-year-after-deadly-floods]] — Texas Braces for Heavy Storms One Year After Deadly Floods
+- [[2026-07-15-texas-contractor-cited-after-worker-dies-in-elementary-school-crawl-spac]] — Texas Contractor Cited After Worker Dies in Elementary School Crawl Space
+- [[2026-07-15-the-1-2t-iija-expires-sept-30-that-s-making-construction-execs-nervous]] — The $1.2T IIJA expires Sept. 30. That\u2019s making construction execs nervous.
+- [[2026-07-15-the-seriality-gap-in-video-diffusion-models]] — The Seriality Gap in Video Diffusion Models
+- [[2026-07-15-topological-characterization-of-multifold-band-degeneracies-in-altland-z]] — Topological characterization of multifold band degeneracies in Altland-Zirnbauer symmetry classes
+- [[2026-07-15-uk-sets-out-rules-to-create-captive-insurance-regime]] — UK Sets Out Rules to Create Captive Insurance Regime
+- [[2026-07-15-understanding-total-cost-of-ownership-in-construction-fleets]] — Understanding Total Cost of Ownership in Construction Fleets
+- [[2026-07-15-us-p-c-industry-books-best-result-in-a-decade-but-not-all-lines-enjoy-su]] — US P/C Industry Books Best Result in a Decade but Not All Lines Enjoy Success
+- [[README]] — Sources — inbox
+

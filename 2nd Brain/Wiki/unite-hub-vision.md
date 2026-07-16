@@ -1,9 +1,11 @@
 ---
 type: wiki
-updated: 2026-05-08
+updated: 2026-07-16
 ---
 
 # Unite-Hub — Empire Command Center
+
+> **DECOMMISSIONED / RENAMED (2026-06-20 → complete 2026-07-16).** The "Unite-Hub" brand and standalone product are retired. The umbrella is now **Unite-Group Nexus** ([[unite-group-nexus-architecture]]); [[synthex]] is a product *under* it, not the same thing. The final code residuals of the rename (connector `lib/unite-group-connector.ts` / `pushUniteGroupEvent` / `/api/unite-group` / `UNITE_GROUP_*` envs, plus stale `unitehub`/`UniteHubWidget` references) shipped via **Synthex PR #786**, merged to `main` (`ae1727bd`) and deployed to Synthex prod on 2026-07-16 — smoke-verified with **zero `Unite-Hub` strings live**. The vision below is historical context only; do not treat it as active build state.
 
 **Repo:** CleanExpo/unite-group  
 **Stack:** Next.js 14 · Supabase · Vercel  
