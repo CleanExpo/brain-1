@@ -1,9 +1,17 @@
 ---
 type: wiki
-updated: 2026-07-13
+updated: 2026-07-17
 ---
 
 # DR-NRPG — Disaster Recovery / National Restoration Practitioners Group
+
+## Overnight autonomous run COMPLETE (2026-07-17)
+
+Drove the agent-actionable remaining DR-NRPG Linear backlog to merged, cross-model-verified PRs via a Workflow (fan-out subagents → implement → **ollama `gpt-oss:120b` cross-verify, never self-approve** → repo gates → DRAFT PR → judge). CLIProxyAPI is NOT wired locally; gpt-oss is the working cross-model verifier (see [[verified-data-plane-2026-07-16]]). The cross-model gate caught **4 false-completes** (agents claimed work with zero commits on the branch) — always reconcile a PR against its real Linear ticket, not the run summary (the scope stage mislabeled DR-782 as a "footer aria-label" when it is a P1 APP-3 homepage collection-notice item in the Disaster-Recovery repo).
+
+Outcome: merged #234/#236/#238/#239/#240/#241/#237 (+ a CI-baseline fix); closed #235 (misscoped epic slice); DR-908 rollback fully proven on main (flag-off + migration down-path + PITR drill: RTO 4min / RPO 8min / smoke PASS). Merge mechanics were the hard part — see [[estate-pr-merge-standard-2026-07-13]] §2026-07-17.
+
+**DR-NRPG CI gotchas (reusable):** GitHub ubuntu runners have **no `dirmngr`/`/root/.gnupg`**, so apt signing keys must be fetched keyserver-free (`curl -fsSL https://dl.k6.io/key.gpg | gpg --dearmor`), not `gpg --recv-keys` — that's what fixed the flaky `grafana/setup-k6-action@v1` K6 check. Required PR checks on `main` = **`Build Check` + `E2E Tests (chromium)`** (deploy/smoke/load jobs skip on docs-only PRs). `gh run view --log` returned empty this session — diagnose CI via `gh api repos/.../actions/jobs/<id>` step conclusions.
 
 ## Migration baseline green — Go-Live E2E gate passing (2026-07-13)
 

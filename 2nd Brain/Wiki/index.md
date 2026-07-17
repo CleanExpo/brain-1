@@ -46,7 +46,7 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[_archive-may-2026/synthex-close-loop-phase1-stabilisation-2026-05-21]] — Synthex UNI-2046 Phase 1 implementation note: semantic_search callable registration, secured internal route, weekly Close the Loop health cron, and PR #282 evidence
 - [[_archive-may-2026/synthex-health-loop-command-centre-2026-05-21]] — Synthex UNI-2046 Health Loop note: Command Center card for Close Loop runtime health, evidence freshness, and per-pipeline state in PR #283
 - [[_archive-may-2026/synthex-governed-signal-ledger-m12-2026-05-21]] — Synthex M12 service-layer signal ledger: governed source/signal/opportunity contracts, deterministic ranking, risk gates, and SYN-968 evidence
-- [[dr-nrpg]] — Disaster Recovery / National Restoration Practitioners Group; migration baseline green, Go-Live E2E gate passing (2026-07-13)
+- [[dr-nrpg]] — Disaster Recovery / National Restoration Practitioners Group; 2026-07-17 overnight autonomous run COMPLETE (agent-actionable backlog merged, DR-908 rollback fully proven on main); migration baseline green + Go-Live E2E gate passing (2026-07-13); DR-NRPG needs `--admin` merges (see [[estate-pr-merge-standard-2026-07-13]])
 - [[carsi]] — Compliance delivery product; July-2026 catalogue complete (37/37 thumbnails, duration pricing $29/$49/$99 live, GP-498 tooling merged, dark AI-website branch)
 - [[unite-crm]] — Unite-Group CRM; ccw-crm is first external deployment
 - [[unite-autonomous-command-center-authority-2026-05-19]] — Authority and implementation mandate for Unite-Group CRM to become the autonomous Command Center: Telegram/Plaud/future WhatsApp intake, Margot queue, `@team` routing, HITL gates, presentation QA, and Linear replay packets

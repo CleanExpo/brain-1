@@ -1,6 +1,6 @@
 ---
 type: wiki
-updated: 2026-07-13
+updated: 2026-07-17
 ---
 
 # Estate PR-Merge Standard (approved 2026-07-13)
@@ -26,4 +26,15 @@ Founder-approved standard for how PRs merge across every CleanExpo repo. Spec: `
 - `gh pr merge --auto` can **silently no-op** (exit 0, auto-merge never armed) — verify with `gh pr view --json autoMergeRequest`.
 - After ANY merge, verify **content not state**: a human merge can race a late push and silently drop it (Unite-Group #722 lesson).
 
-Related: [[dr-nrpg]] (false-complete lesson), [[now]]. Memory: feedback_merge_classifier_self_approval, feedback_merge_race_verify_content.
+## DR-NRPG addendum (2026-07-17) — `--admin` IS required on this repo
+
+The "never `--admin`" rule above has a proven exception on **DR-NRPG `main`**, discovered landing a trivial docs PR (#243):
+
+- **Repo-level auto-merge is DISABLED** (`enablePullRequestAutoMerge` off) → `gh pr merge --auto` errors `Auto merge is not allowed for this repository`, and a plain `gh pr merge` returns `base branch policy prohibits the merge`. GitHub itself says the only path is `--admin`.
+- `main` also enforces **"all review conversations must be resolved"** — even `--admin` fails with `All comments must be resolved` until every inline CodeRabbit thread is resolved. A fully-green PR shows "red"/BLOCKED in the UI purely from unresolved bot threads, NOT a failing test.
+- **Resolving a reviewer thread is classifier-gated (a founder call).** The agent MAY fix the finding + reply `@coderabbitai resolve`; the founder (or CodeRabbit) does the actual resolve. Merging then needs a live PR-specific "merge #NNN" directive AND `--admin`.
+- Branch naming does not trigger auto-merge — an `agent/*` follow-up sat blocked identically to a `docs/*` one; #237/#241 were merged by the overnight workflow's own logic, not a standing bot.
+
+Practical order to land a DR-NRPG PR: green the required checks (`Build Check` + `E2E Tests (chromium)`) → founder resolves the CodeRabbit threads (or agent addresses findings + `@coderabbitai resolve`) → `gh pr merge <n> --squash --delete-branch --admin` under a named directive.
+
+Related: [[dr-nrpg]] (false-complete lesson + 2026-07-17 run), [[now]]. Memory: feedback_merge_classifier_self_approval, feedback_merge_race_verify_content, dr-nrpg-overnight-run-2026-07-17.
