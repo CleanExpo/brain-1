@@ -1,9 +1,9 @@
 ---
 type: index
 name: Wiki/analyst
-description: OKF index — 149 concepts, 0 subfolders
+description: OKF index — 150 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-14
+updated: 2026-07-19
 ---
 
 <!-- okf:generated -->
