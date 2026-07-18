@@ -249,6 +249,25 @@ scope regression + audit-outcome fixes), each clearance verified by the confirma
 `70733585` and cross-checked by `codex exec`. Pre-arming runner blockers are CLEARED — UNI-2385
 is safe to run after F1–F7. Audit method + evidence: [[verified-data-plane-2026-07-16]].
 
+## 16. Mission Control Phase 1 locked — three-machine control proof (2026-07-17)
+
+The next gate is not another dashboard and not empire-wide revenue automation. The existing mesh,
+lane-orchestrator, provider cockpit and real `/founder/command-centre` are the substrate. UNI-2246
+now owns the missing control proof: for seven continuous days, one founder command centre must safely
+operate Claude Code, Codex and Hermes across the MacBook, Mac mini and Windows desktop using
+subscription plans by default, with live tool/output visibility, acknowledged controls, durable
+recovery, complete evidence, deterministic plan routing and zero unauthorised L3 action.
+
+Live presence checked 2026-07-17: MacBook last seen 2026-07-16; Mac mini stale since 2026-07-02;
+Windows absent. The review-gated backlog is UNI-2403–UNI-2415, dependency-ordered in UNI-2246.
+UNI-2365 is resolved: Phill completed the estate credential cull on 2026-07-16 and confirmed on
+2026-07-17 that no leaked live credentials remain. Active prerequisites are UNI-2208 (Max-plan
+pool), UNI-2247 (3/3 machine enrolment), UNI-2228 (durable heartbeat) and founder-only connection
+work UNI-2299/UNI-2344. Security regression controls remain in UNI-2406/UNI-2409, but credential
+rotation is not a blocker. Phase 2 CCW/CRM lead-conversion automation stays closed until UNI-2415
+is green.
+Outcome and evidence: [[../Outcomes/2026-07-17-mission-control-phase1-linear-plan]].
+
 ## Board Directives Log
 
 ### 2026-07-05 — Flip estate judgment gates to Claude Fable 5 (Wave 3)
