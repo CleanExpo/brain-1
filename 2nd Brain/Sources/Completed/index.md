@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sources/Completed
-description: OKF index — 52 concepts, 1 subfolders
+description: OKF index — 54 concepts, 1 subfolders
 okf_version: "0.1"
-updated: 2026-07-15
+updated: 2026-07-19
 ---
 
 <!-- okf:generated -->
@@ -41,6 +41,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[Fable 5 Disappears In 5 Days — Do These 3 Things First]] — Fable 5 Disappears In 5 Days — Do These 3 Things First: ⚡Build an app, ship it, & get your first customer with hands-on helphttps://www.skool.com/tech-snack-proIn this video I show 3 concrete use cases for Fable 5.⌚Timestamps:00:00 Intro00:25 Improv
 - [[Fable 5 Is Back. Use It To Print With These $10K Websites]] — Fable 5 Is Back. Use It To Print With These $10K Websites: 🔥 Join Maker School & get customer #1 guaranteed: https://skool.com/makerschool/about💎 Get all assets/resources for free here: https://www.skool.com/maker-zero➡️ If this is your first video: I'm N
 - [[Fable 5 Just Built Me a Business With One Prompt]] — Fable 5 Just Built Me a Business With One Prompt: My playbook for growing a $1M AI agency: https://app.aiautomationsociety.ai/opaa-ads-optinMy FREE resources: https://www.skool.com/ai-automation-society/about?el=fable--business&hcategory=youtube-vid
+- [[Greg Isenberg]] — Greg Isenberg: Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 - [[How Anthropic Engineers ACTUALLY Prompt Claude Code]] — How Anthropic Engineers ACTUALLY Prompt Claude Code: 🚀 30% OFF for 4th of July ✨ https://www.agentengineer.pro/?utm_source=youtube&utm_campaign=hMgB1bjkI7oStay ahead with my newsletter 👉 https://www.agentengineer.pro/newsletter?utm_source=youtube&ut
 - [[How I Make Opus Think Like Fable (5 easy steps)]] — How I Make Opus Think Like Fable (5 easy steps): My playbook for growing a $1M AI agency: https://app.aiautomationsociety.ai/opaa-ads-optinMy FREE resources: https://www.skool.com/ai-automation-society/about?el=fable-llm-wiki&hcategory=youtube-vide
 - [[How I Turned Claude Into My Personal Assistant (Complete System)]] — How I Turned Claude Into My Personal Assistant (Complete System): ⚡Master Claude Code, Build Your Agency, Land Your First Client⚡https://www.skool.com/chase-ai🔥FREE community🔥 https://www.skool.com/chase-ai-community💻 Need custom work? Book a consult 💻htt
@@ -56,6 +57,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[Master Claude for Marketing in 72 Minutes (FULL COURSE)]] — Master Claude for Marketing in 72 Minutes (FULL COURSE): 📚 Join my Skool Community for all of my resources: https://bit.ly/4t2yNgG🔥 Free Skill Pack from the Video: https://brockster6202.gumroad.com/l/xbcfrfTools I Used in the Video: 🌄 Generate Image
 - [[Most AI Builders NEVER Get Clients (here's why)]] — Most AI Builders NEVER Get Clients (here's why): Learn Claude Code. Only $9.👉 https://www.skool.com/claudecodeclubWhat You'll Learn:✓ The real reason most AI builders never get clients✓ Why building for yourself is killing your sales✓ How to
 - [[Obsidian Customization Is Getting Out of Hand]] — Obsidian Customization Is Getting Out of Hand: 🤖 FREE RESOURCES: https://easymachineai.com/links📚 Get the Full Setup Here: https://www.skool.com/easymachineai📧 Business Inquiries: eric@easymachineai.comHostinger VPS Setup: https://hostinger.
+- [[Stop Burning Tokens Why self-improvement needs domain expertise first - Annabell Schäfer, Langfuse]] — Stop Burning Tokens: Why self-improvement needs domain expertise first - Annabell Schäfer, Langfuse: We ran auto-improvement loops on a paper classification task against a ground-truth dataset. A real problem, narrow enough to measure precisely, and in fact one of the few clear cut target functions o
 - [[The Agentic AI Engineer - Benedikt Sanftl, Mutagent]] — The Agentic AI Engineer - Benedikt Sanftl, Mutagent: In this video we introduce the concept of the agentic ai engineer. similar to coding agent loops for agents we build a system that build AI Agents in an Eval-Driven Developement Loop. The Agentic AI E
 - [[The BEST AI Video Strategy No One Is Using]] — The BEST AI Video Strategy No One Is Using: 🔥 Join Maker School & get customer #1 guaranteed: https://skool.com/makerschool/about➡️ Link to Omni: https://higgsfield.ai/s/general-nicksaraev-UcBzPq💎 Get all assets/resources for free here: htt
 - [[The Future Is Domain-Specific Agents - Justin Schroeder, StandardAgents]] — The Future Is Domain-Specific Agents - Justin Schroeder, StandardAgents: “Composition over inheritance” has always been a good engineering rule. It may also be the unlock for useful AI. A Gmail agent is fundamentally more powerful than a Gmail skill — and when composed wit
