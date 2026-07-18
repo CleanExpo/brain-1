@@ -1,7 +1,9 @@
 # Agent-SaaS Playbook — "Building Agents is the New SaaS"
 
 Distilled from Greg Isenberg, *Startup Ideas* podcast (2026-07-02,
-[YouTube](https://www.youtube.com/watch?v=83fWzQSWB10)). Evergreen playbook for building
+[YouTube](https://www.youtube.com/watch?v=83fWzQSWB10)). Ongoing source channel:
+[Greg Isenberg on YouTube](https://www.youtube.com/@GregIsenberg/videos) (clipped to vault
+2026-07-18 — raw at [[Greg Isenberg]]). Evergreen playbook for building
 agent-first businesses. Related: [[building-great-agent-skills]], [[agent-memory-patterns]],
 [[agentic-engineering-harness-2026-05-21]], [[autonomous-sdlc]].
 
