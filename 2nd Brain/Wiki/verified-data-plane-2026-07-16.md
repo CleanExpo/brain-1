@@ -1,6 +1,6 @@
 ---
 type: wiki
-updated: 2026-07-16
+updated: 2026-07-18
 ---
 
 # Verified-Data Plane — cold-audit protocol + compliant cross-model verification (16/07/2026)
@@ -40,6 +40,16 @@ autonomous-loop). Proven same day: 8 P1s cross-checked → 4 confirmed, 3 narrow
 REFUTED correctly (a parse guard existed; its recovery path was the actual defect) — the
 correction landed before anyone built against the overstated claim. Broader routing stays
 Board-gated on UNI-2379/UNI-2386.
+
+**Addendum (18/07/2026) — headless codex is dead; `gpt-oss:120b-cloud` is the working local
+cross-vendor reviewer.** `codex exec` returns 0 bytes / hangs headless on BOTH Macs
+(positive-controlled repeatedly) — a 0-byte review is never PASS, never a fallback to green. For
+the [[nexus-task-bootstrap]] pr-release-gate the proven cross-vendor reviewer is
+`ollama run gpt-oss:120b-cloud` (OpenAI open-weights ≠ the Claude author; the estate's designated
+validator). It emits the reviewer-report JSON itself; strip ollama's terminal redraw codes before
+parsing. **Trap:** do not feed the reviewer a false premise from a stale review-request doc — a
+Claude second-read caught a false "no macOS tests" claim that gpt-oss missed *because it was
+asserted in the prompt*. Verify test-harness claims yourself first.
 
 ## Outcome on the Nexus
 

@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-07-16
+updated: 2026-07-18
 ---
 
 
@@ -69,6 +69,7 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 
 - [[pi-ceo-architecture]] — Three-layer system (Margot → Board → Senior Agents)
 - [[enforcement-wiring]] — Why the estate's own guardrails silently stop existing, and what now prevents it: the 4-instance "infrastructure that cannot sync does not exist" pattern (FABLE_PLAYBOOK/~.hermes, gitignored hooks+settings, .github never allowlisted, absolute symlinks) + the inverse 5th (phone gate wired+firing+failing since 2026-04-20, 93.5k errors); fix = vendored installer under skills/*/install/ + bootstrap + copy-if-absent; positive-control doctrine (a suite that cannot fail is a green light wired to nothing); symlinks relative-or-clone-the-dep; estate-sync never auto-pushes .github
+- [[nexus-task-bootstrap]] — Control-plane research programme (`CleanExpo/nexus-task-bootstrap`): the single mandatory task-start dependency for every future CLI/agent; research-and-architecture ONLY per its charter. Current main: constitution CLOSED, foundation contracts v1 UNVERIFIED+drifting vs `docs/phase24/`, coherence PR #25 (`6d5ba9c`) landed; concurrent multi-machine writers move main every few minutes; governed by pr-release-gate + [[estate-pr-merge-standard-2026-07-13]]; deferred status-integrity + N-3 reconciliation backlog
 - [[service-layer-architecture-2026-05-18]] — David Ondrej framing codified as portfolio skill; actions own orchestration, service modules own runtime mechanics + return `ServiceResult<T, E>`; cross-stack (Convex / Next.js / FastAPI / NestJS); 14 service modules live in RA at PR #1117
 - [[restoreassist-engineering-patterns-2026-06-15]] — Reusable RA engineering patterns: multi-domain Stop-verifier router (#1322-1324); Claude Code tool_result-boundary transcript bug; Supabase RLS shapes incl. 2-hop child-via-grandparent (#1326); pg_temp cross-migration function-collision gotcha (Prisma runs all migrations in one session); ephemeral-Docker RLS isolation harness; shared-Supabase foreign-vs-owned scoping; agent-can't-self-grant-write security boundary
 - [[margot-conversation-os]] — Margot as conversational operating layer across Telegram, Plaud, Obsidian Sources/Wiki, research, task routing, and founder-voice production rewrites
