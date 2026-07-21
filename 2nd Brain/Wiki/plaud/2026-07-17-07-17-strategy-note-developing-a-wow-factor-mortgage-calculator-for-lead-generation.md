@@ -15,6 +15,8 @@ tags: [diy-home-loan, mortgage-calculator, lead-generation, itr-button, branding
 **Duration:** 17m22s
 **Recorded:** 2026-07-17 08:49
 
+> **Product renamed — founder decision 2026-07-21:** "DIY Home Loan" → **The Super Home Loan**. The summary and transcript below retain the original name as it was spoken/recorded; the product name going forward is **The Super Home Loan**. See Linear UNI-2441.
+
 ## Core Synopsis
 
 The team is converging on a central product strategy: a "wow factor" calculator that drives lead generation for mortgage brokers, who then subscribe to the platform. Initial market feedback confirmed that a simplified, high-impact tool demonstrating massive financial gains (e.g., turning a 30-year loan into a 14-year loan with associated tax and investment benefits) is the correct hook — not a complex, feature-heavy platform. The business model relies on partner brokers (like "Jack") paying a subscription fee to place a button on their site that funnels their clients to the calculator; the calculator captures the lead and directs the client back to the originating broker to write the loan through a specific lender ("Mortgage House"). The project is bottlenecked by a branding/positioning crisis — the name "DIY Home Loan" is actively disliked and fails to capture the product's value — while the broader market of financial professionals remains unaware and un-invested in this fragmented-service-unifying approach.
