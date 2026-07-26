@@ -6,7 +6,7 @@ One line per page: `- [[knowledge/<domain>/<slug>]] — title · institution (gr
 
 Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info … F6 = unreliable/unverifiable).
 
-**383 sources across 12 domains** · seeded 2026-07-12.
+**385 sources across 12 domains** · seeded 2026-07-12.
 
 ## Remediation & Restoration
 ### water-damage
@@ -313,6 +313,7 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 ## AI / LLM
 - [[knowledge/ai-llm/3blue1brown-but-what-is-a-gpt]] — But What Is a GPT? Visual Intro to Transformers (Deep Learning, Chapter 5) · 3Blue1Brown (Grant Sanderson) (B2)
 - [[knowledge/ai-llm/anthropic-building-effective-agents]] — Building Effective AI Agents · Anthropic (B2)
+- [[knowledge/ai-llm/anthropic-claude-opus-5-launch]] — Claude Opus 5 Launch: 1M-Context Default, Thinking-On-By-Default, Effort Ladder to `max` · Anthropic (A2)
 - [[knowledge/ai-llm/anthropic-claude-tool-use-documentation]] — Tool Use with Claude (Function Calling / Structured Tool Use) · Anthropic (B2)
 - [[knowledge/ai-llm/anthropic-model-context-protocol-announcement]] — Introducing the Model Context Protocol · Anthropic (B2)
 - [[knowledge/ai-llm/anthropic-prompt-engineering-overview]] — Prompt Engineering Overview (Claude Platform Documentation) · Anthropic (A1)
@@ -323,6 +324,7 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 - [[knowledge/ai-llm/direct-preference-optimization-dpo]] — Direct Preference Optimization: Your Language Model is Secretly a Reward Model · Stanford University (A1)
 - [[knowledge/ai-llm/flan-instruction-tuning-zero-shot]] — Finetuned Language Models Are Zero-Shot Learners (FLAN / Instruction Tuning) · Google Research (A1)
 - [[knowledge/ai-llm/flashattention-io-aware-exact-attention]] — FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness · Stanford University / University at Buffalo (A1)
+- [[knowledge/ai-llm/google-gemini-3-6-flash-family-launch]] — Gemini 3.6 Flash, 3.5 Flash-Lite & 3.5 Flash Cyber: Token-Efficient Flash Tier for Agentic Workloads · Google DeepMind (A2)
 - [[knowledge/ai-llm/gpt-3-language-models-are-few-shot-learners]] — Language Models are Few-Shot Learners (GPT-3) · OpenAI (A1)
 - [[knowledge/ai-llm/gptq-post-training-quantization]] — GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers · IST Austria / ETH Zurich (A1)
 - [[knowledge/ai-llm/graphrag-microsoft-local-to-global]] — From Local to Global: A Graph RAG Approach to Query-Focused Summarization (GraphRAG) · Microsoft Research (arXiv) (A2)
