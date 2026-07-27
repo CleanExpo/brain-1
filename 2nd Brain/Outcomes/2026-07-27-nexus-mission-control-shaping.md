@@ -51,6 +51,30 @@ Three findings from read-only inspection of `CleanExpo/Unite-Group` `apps/web`, 
    `personas`/`at` — no `executed_at`, no status. It cannot represent "decided-but-not-done".
    Bound to M8, M9 and gate ⑦.
 
+## Build phase (same day, after founder authorisation)
+
+M1, M3 and M4 are built and green; M2 is partially built and blocked. Branch
+`feat/uni-mission-control-m1-source-resolver` off `origin/main` `d08eba889`, isolated worktree,
+**nothing pushed**. Commits `8063459ad` (M1) · `98c5b9ba0` + `c58465de0` (M2) · `d7c14d8b5` (M3) ·
+`7c49b9637` (M4) · `34bf873aa` (bug fix).
+
+Gates: `tsc --noEmit` 0 · `eslint src/` 0 · `vitest run` **3737/3737**.
+
+**Blocker:** M2's migration has never executed. No `brew`, no Postgres server binaries, Docker
+client without a daemon, `psql` client with no reachable server — a local database cannot be
+started. The four CHECK constraints are [UNCONFIRMED] until a Supabase database branch runs, which
+is billable, founder-gated infrastructure.
+
+**Bug found and fixed en route:** `listInProgressPRs` used `deps.token ?? process.env.GITHUB_TOKEN`,
+so an explicit `token: undefined` fell through to the ambient environment. Its no-token test was
+green in CI and red on any machine with the variable set — a test that could not fail where it
+mattered. Fixed with `'token' in deps`; the suite went from 3736/3737 to fully green with
+`GITHUB_TOKEN` still set, proving the fix rather than the environment.
+
+**Method note worth keeping:** every move's core guarantee was mutation-tested — break the
+protection, watch the right tests fail, restore. M1 → 2 failures, M2 → 1, M3 → 4, M4 → 4. Tests
+written alongside their own implementation prove nothing until shown they can fail.
+
 ## What is still missing
 
 - **The Linear epic is not opened.** Deliberate — a standing no-go across sketch, pitch and spec.

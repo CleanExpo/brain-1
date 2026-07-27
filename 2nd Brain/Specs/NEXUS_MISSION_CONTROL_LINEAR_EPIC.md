@@ -17,6 +17,65 @@ deliberately unopened (sketch NO-GOS, pitch `## Linear`) until Phill opens it. P
 Hard rule 6 it maps 1:1 to `../Pitches/13-nexus-mission-control.md`, which is authoritative —
 **no move below is reworded**; where this spec and the pitch differ, the pitch controls.
 
+## Build status — updated 27/07/2026
+
+Branch `feat/uni-mission-control-m1-source-resolver`, cut from a freshly fetched
+`origin/main` (`d08eba889`) in an isolated worktree. **Nothing pushed; epic still unopened.**
+
+| Issue | State | Evidence |
+|---|---|---|
+| M1 classifier consolidation | **DONE** | `8063459ad` — 14 tests; 5 copies retired; false-live fixed |
+| M2 snapshot table | **PARTIAL — blocked** | `98c5b9ba0` + `c58465de0` — writer + guards done; **SQL never executed** |
+| M3 adapter fan-out | **DONE (contract)** | `d7c14d8b5` — 10 tests; concrete adapter instances still to bind |
+| M4 admission allowlist | **DONE** | `7c49b9637` — 16 tests incl. exhaustive 16-combination matrix |
+| M5–M18 | not started | — |
+
+Gates at the last run: `tsc --noEmit` exit 0 · `eslint src/` exit 0 ·
+`vitest run` **3737/3737 passing**.
+
+### The one real blocker
+
+**M2's migration has never run.** `supabase/migrations/20260727020000_mission_control_snapshot.sql`
+exists and its shape is guarded by tests, but its four CHECK constraints are **[UNCONFIRMED]** —
+reasoned, not executed. Verified on this machine: no `brew`, no `postgres`/`pg_ctl`/`initdb`
+binaries, Docker client present but **no daemon**, `psql` 17.4 is a standalone client with no
+server reachable. A local Postgres cannot be started at all.
+
+Validating it needs a **Supabase database branch** — billable infrastructure, founder-gated per
+the constitution. Until that runs, M2 stays open and M3's concrete adapters stay unbound, since
+they would persist into a table that does not exist.
+
+### Deviations from the plan, and why
+
+- **M1 grew** to absorb the classifier consolidation (founder-ratified). Five copies retired, not
+  six — `CoachBriefs:77` carved out as a different problem class.
+- **M3 shipped the contract, not the instances.** `runAdapter`/`fanOut` are complete and tested;
+  binding `linearAdapter`/`githubAdapter`/`crmAdapter` to live credentials waits on M2.
+- **A pre-existing bug was fixed en route** (`34bf873aa`): `listInProgressPRs` used
+  `deps.token ?? process.env.GITHUB_TOKEN`, conflating "caller said nothing" with "caller
+  explicitly passed no token". Its no-token test passed in CI and failed on any machine with the
+  variable set. Not part of any move; fixed because it masked the suite's true state.
+- **Correction to earlier recon:** `crm_opportunities`/`crm_leads` were reported absent from
+  migrations. That came from a stale 21/07 checkout. Against fresh `origin/main` both exist
+  (`20260612020000_crm_leads.sql`, `20260612021000_crm_contacts_opportunities.sql`).
+
+### Verification discipline applied to every move
+
+Each move's core guarantee was **mutation-tested** — the protection was deliberately broken to
+prove the tests catch it, then restored:
+
+| Move | Mutation injected | Tests that failed |
+|---|---|---|
+| M1 | reinstate the false-live (`!hasValue → fresh`) | 2 |
+| M2 | add `DEFAULT now()` to `verified_at` | 1 |
+| M3 | fall back to a seed on adapter failure | 4 |
+| M4 | allowlist → default-allow (`v.length > 0`) | 4 |
+
+A passing suite that was written alongside the code is not evidence until it has been shown it
+can fail.
+
+---
+
 ## Epic
 
 **Title:** Nexus Mission Control — the founder-decision queue with receipts
