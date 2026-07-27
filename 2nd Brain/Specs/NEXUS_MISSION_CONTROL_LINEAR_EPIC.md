@@ -45,15 +45,35 @@ renders a row or wires an action may be closed without this binding.
 
 ## Slice 1 — issues M1–M14
 
-### M1 · Widen the honesty primitive
+### M1 · Consolidate the source classifier + widen the honesty primitive
 **Implements:** Q4 · **Depends on:** — · **Labels:** `slice-1` `substrate` `honesty`
+
+> **Scope amended 27/07/2026 (founder-ratified).** The pitch describes M1 as a union widening.
+> Read-only inspection found the mode *decision* reimplemented six times with no shared export and
+> inconsistent argument order, and the copies disagree. M1 absorbs the consolidation — no
+> M1a/M1b split, because an intermediate state with two coexisting classifiers is worse than
+> either endpoint. Full analysis: [[NEXUS_MISSION_CONTROL_M1_M3_SUBSTRATE]].
 
 `SourceBadge` `SourceMode` gains `stale` and `unavailable`; every state renders `checkedAt`,
 while nullable `verifiedAt` renders its true age or **never verified**; `unavailable` renders no
-current value.
+current value. One shared resolver replaces the six copies at `WorkPacketLane.tsx:79`,
+`ProviderUsageCockpit.tsx:55`, `MeshFleetTile.tsx:46`, `LiveAgentOperationsMap.tsx:31`,
+`PortfolioHealthTile.tsx:62` and `CoachBriefs.tsx:77`.
 
-*Acceptance:* unit tests cover fresh/stale/unavailable, never-verified and hard-expiry reasons;
-all 24 existing call sites still compile.
+*Acceptance:*
+1. Unit tests cover fresh/stale/unavailable, never-verified and hard-expiry reasons; all 24
+   existing call sites still compile.
+2. Exactly one exported resolver exists — `grep -rn "function sourceMode"` returns one definition,
+   in the shared module.
+3. All six copies are deleted, and each former call site resolves identically to the shared
+   implementation under a common fixture matrix.
+4. **The `WorkPacketLane.tsx:79` false-live is fixed inside M1** (founder-ratified, not a separate
+   bug): `loaded && !data && !error` currently returns `'live'` over absent data. A regression test
+   asserts `unavailable`.
+5. Refetch-over-existing-value renders the retained value at its true age, not `loading` — this
+   pins the behaviour change at `MeshFleetTile.tsx:46`, which today discards a good value on any
+   refresh while `PortfolioHealthTile.tsx:62` retains it.
+6. A fixture with `verified_at = NULL` renders **never verified** and cannot produce a timestamp.
 
 ### M2 · Snapshot store
 **Implements:** Q4 · **Depends on:** — · **Labels:** `slice-1` `substrate` `migration`

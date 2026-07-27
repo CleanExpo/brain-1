@@ -179,11 +179,11 @@ Three reachable sources (CRM, Linear, GitHub), each independently timeboxed, eac
 
 ---
 
-## Revised M1 acceptance criteria (supersedes the pitch's if founder approves)
+## M1 acceptance criteria (RATIFIED 27/07/2026 — supersedes the pitch's)
 
 The pitch's M1 acceptance is *"unit tests cover fresh/stale/unavailable, never-verified and
 hard-expiry reasons; all 24 existing call sites still compile."* That is necessary but does not
-capture the consolidation. Proposed addition:
+capture the consolidation. Ratified additions:
 
 1. Exactly **one** exported resolver exists; `grep -rn "function sourceMode"` returns one
    definition, in the shared module.
@@ -207,11 +207,16 @@ The B2 sizing flag stands unchanged.
 
 ---
 
-## Open for founder decision
+## Founder decisions — both DECIDED 27/07/2026
 
-1. **Does M1 absorb the consolidation, or does it split into M1a (resolver + migration) and M1b
-   (union widening)?** Recommendation: absorb it. Splitting creates an intermediate state where
-   two classifiers coexist, which is strictly worse than either endpoint.
-2. **Is the `WorkPacketLane` false-live fixed inside M1, or opened as its own bug?**
-   Recommendation: fix inside M1. It is one line, it is in the code M1 already rewrites, and
-   leaving a known false-live in place while shipping an honesty contract is incoherent.
+1. **M1 absorbs the consolidation.** No M1a/M1b split. Splitting would create an intermediate
+   state with two classifiers coexisting, which is strictly worse than either endpoint. M1 lands
+   the shared resolver, the union widening, and all six call-site migrations as one change.
+2. **The `WorkPacketLane:79` false-live is fixed inside M1.** It sits in code M1 already rewrites,
+   and shipping an honesty contract around a known false-live is incoherent. It does not become a
+   separate bug ticket.
+
+**Consequence for the epic spec:** M1's scope and acceptance criteria in
+[[NEXUS_MISSION_CONTROL_LINEAR_EPIC]] are amended to match — the revised criteria in the section
+above are now M1's criteria, not a proposal. The pitch's one-line M1 description
+(*"Widen the honesty primitive"*) is superseded on scope; every other pitch move is untouched.
