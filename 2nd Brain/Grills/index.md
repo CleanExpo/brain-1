@@ -3,7 +3,7 @@ type: index
 name: Grills
 description: OKF index — 6 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-14
+updated: 2026-07-18
 ---
 
 <!-- okf:generated -->
@@ -18,4 +18,5 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[08b-prove-it-gate-online-eval]] — Grill transcript — Prove-It gate, online-eval section (Cap 5 slice 4)
 - [[09-mission-control-live-fleet]] — Grill transcript — Mission Control Live Fleet (Cap 3, RA-7012)
 - [[12-control-panel-shell]] — Grill transcript — Control Panel shell (UNI-2339)
+- [[13-nexus-mission-control]] — Grill transcript — Nexus Mission Control: Q1–Q12 resolved (cache/freshness contract, governed scout charter)
 
