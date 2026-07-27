@@ -15,7 +15,8 @@ because the epic spec raised a sizing flag against B2: slice 1 carries fourteen 
 are the substrate most likely to overrun. This converts that prose into a reviewable contract.
 
 **It changes M1's shape.** The pitch describes M1 as widening a union type. Read-only inspection
-of `apps/web` shows the real work is consolidating six divergent classifiers. Recorded here as a
+of `apps/web` shows the real work is consolidating five duplicated client-state classifiers (a
+sixth is carved out). Recorded here as a
 scope finding for founder review — the pitch remains authoritative until amended.
 
 ---
@@ -37,17 +38,55 @@ reimplemented independently at six sites, with inconsistent signatures:
 Note the argument **order** differs between otherwise-identical variants. There is no shared
 export; `grep "export function sourceMode"` returns nothing.
 
-### The copies produce different answers
+### Correction to an earlier claim in this document
+
+An earlier revision said "six divergent classifiers" after reading only three of the six. All six
+have since been read. The accurate position is narrower: **six implementations, of which two are
+effectively identical duplicates and three carry meaningful behavioural divergence; the sixth
+solves a different problem.** The corrected breakdown is below. Duplication and divergence are
+separate problems and are treated separately.
+
+### What each of the six actually does (all read 27/07/2026)
 
 ```
-PortfolioHealthTile:62   if (loading && !data) return 'loading'      ← keeps value on refetch
-MeshFleetTile:46         if (loading)          return 'loading'      ← DROPS value on refetch
-WorkPacketLane:79        if (loading && !loaded) return 'loading'
-                         if (error) return 'degraded'
-                         return 'live'                               ← no data-missing check
+ProviderUsageCockpit:55   if (loading) 'loading'; if (error || !payload) 'degraded'; else 'live'
+LiveAgentOperationsMap:31 if (loading) 'loading'; if (error || !payload) 'degraded'; else 'live'
+                          ^^ identical to the above except the payload type — pure duplication
+
+PortfolioHealthTile:62    if (loading && !data) 'loading'   ← keeps value on refetch
+MeshFleetTile:46          if (loading)          'loading'   ← DROPS value on refetch
+                          ^^ otherwise the same shape: !configured → degraded, error sentinel → degraded
+
+WorkPacketLane:79         if (loading && !loaded) 'loading'; if (error) 'degraded'; else 'live'
+                          ^^ no data-missing check at all
+
+CoachBriefs:77            reads report.raw_data.source and maps live→live, mock→seed, error→degraded
+                          ^^ returns SourceMode | null — a DIFFERENT KIND of function
 ```
 
-Three consequences, each independently disqualifying under the Q4 contract:
+### Is the divergence intentional? — interrogated, not assumed
+
+Tested rather than presumed, because a per-tile tradeoff would be a legitimate reason to leave
+these alone:
+
+- **`ProviderUsageCockpit` vs `LiveAgentOperationsMap`** — identical logic. No tradeoff exists to
+  defend; this is copy-paste.
+- **`MeshFleetTile` vs `PortfolioHealthTile`** — a defensible intent is imaginable: mesh liveness
+  is time-critical, so dropping to a spinner rather than showing an ageing fleet value could be
+  deliberate. Evidence against: `grep` finds **no test** in either `__tests__` directory pinning
+  the loading behaviour, and **no comment** at either function. The bodies are otherwise
+  structurally identical, including argument order and the `configured` check — consistent with one
+  being copied and a guard dropped. *Honest limit: undefended is not the same as unintentional.
+  This is evidence of drift, not proof of it.* Either way the behaviour fails the ratified Q4
+  contract, because a spinner is less honest than a timestamped value, not more.
+- **`WorkPacketLane:79`** — its signature takes `loaded: boolean`, not the data, so it is
+  structurally incapable of checking for missing data. A limitation of the reduced signature
+  rather than a considered choice.
+- **`CoachBriefs:77`** — genuinely different in kind. It maps a **server-declared** `source` field
+  instead of inferring state from client fetch status. That is arguably the more correct pattern,
+  and it is a different problem from the other five. **Carve-out below.**
+
+### Consequences under the Q4 contract
 
 1. **Refetch inconsistency.** `MeshFleetTile` discards a perfectly good value the moment a refresh
    starts; `PortfolioHealthTile` retains it. Same user action, different honesty.
@@ -59,7 +98,16 @@ Three consequences, each independently disqualifying under the Q4 contract:
    attempted, fetch failed; rendering a fallback seed"*, so all three render an invented number.
 
 **None of the six can express `stale`** — a real value with an honest age. There is nowhere for it
-to sit today.
+to sit today. This is the one finding that holds uniformly across all six, and it alone justifies
+M1 regardless of how the duplication question is resolved.
+
+### Carve-out — `CoachBriefs:77` is not consolidated by M1
+
+It reads a server-declared source field rather than inferring from client fetch state, returns
+`SourceMode | null`, and has no `checkedAt`/`verifiedAt` dimension to migrate. Folding it into a
+client-state resolver would force a square peg and would discard the better pattern. M1 leaves it
+in place; it is migrated only when its server contract grows the timestamp fields, which is not in
+this epic. **M1 therefore retires five copies, not six** — the acceptance criteria below say five.
 
 ### What this means for M1
 
@@ -187,8 +235,10 @@ capture the consolidation. Ratified additions:
 
 1. Exactly **one** exported resolver exists; `grep -rn "function sourceMode"` returns one
    definition, in the shared module.
-2. All six existing copies are deleted, and each of their call sites resolves identically to the
-   shared implementation under a shared fixture matrix.
+2. **Five** client-state copies are deleted — `WorkPacketLane:79`, `ProviderUsageCockpit:55`,
+   `MeshFleetTile:46`, `LiveAgentOperationsMap:31`, `PortfolioHealthTile:62` — and each call site
+   resolves identically to the shared implementation under a shared fixture matrix.
+   `CoachBriefs:77` is explicitly out of scope per the carve-out above.
 3. The `WorkPacketLane:79` false-live path (`loaded && !data && !error → 'live'`) is covered by a
    regression test asserting `unavailable`.
 4. Refetch-over-existing-value renders the retained value at its true age, not `loading` — pinning

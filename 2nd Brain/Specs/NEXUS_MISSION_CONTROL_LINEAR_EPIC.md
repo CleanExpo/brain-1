@@ -50,23 +50,29 @@ renders a row or wires an action may be closed without this binding.
 
 > **Scope amended 27/07/2026 (founder-ratified).** The pitch describes M1 as a union widening.
 > Read-only inspection found the mode *decision* reimplemented six times with no shared export and
-> inconsistent argument order, and the copies disagree. M1 absorbs the consolidation — no
-> M1a/M1b split, because an intermediate state with two coexisting classifiers is worse than
-> either endpoint. Full analysis: [[NEXUS_MISSION_CONTROL_M1_M3_SUBSTRATE]].
+> inconsistent argument order. Of those six: two are effectively identical duplicates, three carry
+> real behavioural divergence, and one (`CoachBriefs:77`) solves a different problem and is
+> **carved out**. All six share the disqualifying gap — none can express `stale`. M1 absorbs the
+> consolidation of the five client-state copies — no M1a/M1b split, because an intermediate state
+> with two coexisting classifiers is worse than either endpoint.
+> Full analysis, including whether the divergence is intentional:
+> [[NEXUS_MISSION_CONTROL_M1_M3_SUBSTRATE]].
 
 `SourceBadge` `SourceMode` gains `stale` and `unavailable`; every state renders `checkedAt`,
 while nullable `verifiedAt` renders its true age or **never verified**; `unavailable` renders no
-current value. One shared resolver replaces the six copies at `WorkPacketLane.tsx:79`,
-`ProviderUsageCockpit.tsx:55`, `MeshFleetTile.tsx:46`, `LiveAgentOperationsMap.tsx:31`,
-`PortfolioHealthTile.tsx:62` and `CoachBriefs.tsx:77`.
+current value. One shared resolver replaces the five client-state copies at `WorkPacketLane.tsx:79`,
+`ProviderUsageCockpit.tsx:55`, `MeshFleetTile.tsx:46`, `LiveAgentOperationsMap.tsx:31` and
+`PortfolioHealthTile.tsx:62`. `CoachBriefs.tsx:77` maps a server-declared source field, has no
+timestamp dimension to migrate, and stays as-is.
 
 *Acceptance:*
 1. Unit tests cover fresh/stale/unavailable, never-verified and hard-expiry reasons; all 24
    existing call sites still compile.
 2. Exactly one exported resolver exists — `grep -rn "function sourceMode"` returns one definition,
    in the shared module.
-3. All six copies are deleted, and each former call site resolves identically to the shared
-   implementation under a common fixture matrix.
+3. The five client-state copies are deleted, and each former call site resolves identically to the
+   shared implementation under a common fixture matrix. `CoachBriefs.tsx:77` is untouched and a
+   test asserts it still compiles against the widened union.
 4. **The `WorkPacketLane.tsx:79` false-live is fixed inside M1** (founder-ratified, not a separate
    bug): `loaded && !data && !error` currently returns `'live'` over absent data. A regression test
    asserts `unavailable`.
