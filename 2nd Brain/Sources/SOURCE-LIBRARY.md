@@ -2,6 +2,20 @@
 
 _Credibility-tiered index of ingested sources. One line per source. Started 2026-06-30._
 
+## Ingested 2026-08-01 — source note NEVER REACHED THIS MACHINE
+
+- "This 1 Claude Skill fully replaces your Higgsfield Subscription" — tier-3 — media-gen / cost-control — requested 2026-08-01 → [[claude-skill-replaces-higgsfield-subscription-2026-08-01-ingest]]. **The founder's Obsidian clipping is not in this vault** (no `*Higgsfield*` file locally or on `origin/main`; mini-ts unreachable at ingest time). The Wiki page is reconstructed from the public sources the title points at, not from the clipping — re-ingest and reconcile if the original surfaces with a specific creator's skill repo. Nothing was deleted.
+
+## Migrated to Wiki and removed from the vault — 2026-07-28
+
+Full verbatim transcripts now live in the Wiki; the vault copies were deleted after the
+Wiki pages were written and their bodies verified byte-identical to the originals.
+
+- 7 Mind-Blowing Hermes Agent Use Cases for Entrepreneurs (Alex Finn) — tier-3 — hermes-agent / mobile-operation — ingested 2026-07-24, migrated 2026-07-28 → `Wiki/sources/hermes-use-cases-alex-finn-2026-07-24.md` — `sha256 9f3d60ef8f2bd115fe02ad07af63a3cde99b353c01c79641f750bd34a08debb6`
+- Hermes Powerful Agent Use Cases: wake_agent, no_agent, company 2nd brain, Gmail, competitor analysis, social (AI Abs) — tier-3 — hermes-agent — ingested 2026-07-24, migrated 2026-07-28 → `Wiki/sources/hermes-use-cases-ai-abs-2026-07-24.md` — `sha256 54d206c28aa61c95d26caeb9e6175cb127135e789b780e94e1198ebf0541d727`
+
+Governance read-back for both: `Wiki/knowledge/agent-engineering/hermes-source-intake-operating-opportunities-for-unite-group-24-07-2026.md`.
+
 
 ## Ingested 2026-07-03 (study batch → Wiki)
 - [Fable 5 Disappears In 5 Days — Do These 3 Things First (Sean Kochel)](Completed/Fable 5 Disappears In 5 Days — Do These 3 Things First.md) — tier-3 — fable-5-usage — ingested 2026-07-03 → [[fable-5-three-use-cases-kochel-2026-07-03]]
