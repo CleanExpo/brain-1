@@ -1,6 +1,10 @@
 {
   "tabSize": 4,
   "userIgnoreFilters": [
-    "Sources/Completed/"
+    "Sources/Completed/",
+    "process/sessions/",
+    "Outcomes/",
+    "Wiki/analyst/",
+    "Wiki/_archive-may-2026/"
   ]
 }
