@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-07-18
+updated: 2026-08-08
 ---
 
 
@@ -222,6 +222,14 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 
 ## Marketing Agency
 
+- [[aeo-course-ahrefs-2026-08-03-ingest]] — Ahrefs AEO course: brand mentions across AI answers (not blue-link ranks); ~23× conversion on tiny AI traffic; query fan-out + platform citation divergence
+- [[seo-worth-it-patel-2026-08-03-ingest]] — Neil Patel scoreboard flip: SEO trained its replacement; citation/mention share > traffic; freshness 91% vs legacy authority 17%
+- [[aiso-gridrank-river-blue-2026-08-03-ingest]] — Local AISO + geo-grid rank scans + llms.txt; GridRank from a solo window-cleaner's climb
+- [[local-seo-one-person-claude-nico-2026-08-03-ingest]] — 30-day one-person local SEO retainer via Claude Code + GSC/GA/DataForSEO/Zernio
+- [[local-seo-rank-fast-ulku-2026-08-03-ingest]] — Map-pack Core 30 entity alignment (GBP categories ↔ site pages)
+- [[local-seo-microsites-cunningham-2026-08-03-ingest]] — 30-suburb microsite rank-and-rent playbook (intel + caution; not a PBN mandate)
+- [[facebook-ads-ai-agent-schneider-2026-08-03-ingest]] — Post-Andromeda FB ads: creative-as-targeting; warehouse reads + Marketing API writes
+- [[brandprint-claude-skill-prince-2026-08-04-ingest]] — Brandprint Claude skill: audit → asset-backed skill so every output is on-brand
 - [[marketing-agency-blueprint-2026]] — Full agency blueprint: VaynerMedia model, 5 service lines, AEO/GEO, pricing tiers, 90-day launch plan
 - [[synthex-marketing-agency-runtime-lifecycle-2026-05-19]] — Synthex Marketing Agency runtime reconciliation + ADLC deployment lifecycle; maps Convex-style prompts to Synthex Next.js/Prisma/Supabase/Vercel service-layer boundaries
 - [[synthex-marketing-agency-wikilinks-2026-05-19]] — Captured wiki link graph for Synthex Marketing Agency pages, source backlinks, portfolio surfaces, quality gates, and industry-association channel

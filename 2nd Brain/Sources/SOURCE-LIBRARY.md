@@ -3,6 +3,17 @@
 _Credibility-tiered index of ingested sources. One line per source. Started 2026-06-30._
 
 
+## Ingested 2026-08-08 (Obsidian Web Clipper batch → Wiki)
+
+- [AI SEO Course for Beginners: Complete AEO Tutorial (Ahrefs / Sam Oh)](Completed/AI SEO Course for Beginners Complete AEO Tutorial.md) — tier-3 — aeo — ingested 2026-08-08 → [[aeo-course-ahrefs-2026-08-03-ingest]]
+- [Is SEO Worth It Anymore? (Neil Patel)](Completed/Is SEO Worth It Anymore?.md) — tier-3 — aeo/digital-pr — ingested 2026-08-08 → [[seo-worth-it-patel-2026-08-03-ingest]]
+- [SEO Has Changed Forever / GridRank (River Blue Services)](Completed/SEO Has Changed Forever. Here’s the Tool I Built Because of It.md) — tier-3 — aiso/local — ingested 2026-08-08 → [[aiso-gridrank-river-blue-2026-08-03-ingest]]
+- [How I’d Start a 1-Person Local SEO Business With Claude AI in 30 Days (Nico)](Completed/How I’d Start a 1-Person Local SEO Business With Claude AI in 30 Days.md) — tier-3 — local-seo — ingested 2026-08-08 → [[local-seo-one-person-claude-nico-2026-08-03-ingest]]
+- [How To Rank Fast In Your City (Caleb Ulku)](Completed/How To Rank Fast In Your City.md) — tier-3 — local-seo/gbp — ingested 2026-08-08 → [[local-seo-rank-fast-ulku-2026-08-03-ingest]]
+- [How I Built 30 Microsites to Take Over a City (Jesse Cunningham)](Completed/How I Built 30 Microsites to Take Over a City.md) — tier-3 — local-seo/rank-rent — ingested 2026-08-08 → [[local-seo-microsites-cunningham-2026-08-03-ingest]]
+- [LIVE CLASS: Build a Facebook Ads AI Agent (Cody Schneider)](Completed/LIVE CLASS Build a Facebook Ads AI Agent.md) — tier-3 — paid-media/agents — ingested 2026-08-08 → [[facebook-ads-ai-agent-schneider-2026-08-03-ingest]]
+- [The 1 Claude Skill I Can't Live Without — Brandprint (Eliot Prince)](Completed/The 1 Claude Skill I Can't Live Without.md) — tier-3 — claude-skills/brand — ingested 2026-08-08 → [[brandprint-claude-skill-prince-2026-08-04-ingest]]
+
 ## Ingested 2026-07-03 (study batch → Wiki)
 - [Fable 5 Disappears In 5 Days — Do These 3 Things First (Sean Kochel)](Completed/Fable 5 Disappears In 5 Days — Do These 3 Things First.md) — tier-3 — fable-5-usage — ingested 2026-07-03 → [[fable-5-three-use-cases-kochel-2026-07-03]]
 - [Most AI Builders NEVER Get Clients (here's why) (Duncan Rogoff)](Completed/Most AI Builders NEVER Get Clients (here's why).md) — tier-3 — client-acquisition — ingested 2026-07-03 → [[ai-builders-getting-clients-rogoff-2026-07-02]]
