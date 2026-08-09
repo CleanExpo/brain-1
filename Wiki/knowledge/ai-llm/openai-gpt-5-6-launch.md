@@ -8,7 +8,7 @@ institution: "OpenAI"
 authors: ["OpenAI"]
 url: "https://openai.com/index/gpt-5-6/"
 published: 2026-07-09
-retrieved: 2026-08-02
+retrieved: 2026-08-09
 evidence_grade: A2
 grounds: [fleet-eng, synthex]
 tags: [gpt-5.6, openai, model-release, context-window, pricing, tokenization, programmatic-tool-calling, multi-agent, prompt-caching, reasoning-effort, fast-mode]
@@ -17,7 +17,7 @@ status: verified
 
 # GPT-5.6 Launch: Sol/Terra/Luna Family, Programmatic Tool Calling & Multi-Agent Orchestration
 
-> **Source:** OpenAI · official product announcement + API docs · [GPT-5.6 announcement](https://openai.com/index/gpt-5-6/) · [Jul 30 price-drop announcement](https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6/) · [API changelog](https://developers.openai.com/api/docs/changelog) · [API pricing](https://developers.openai.com/api/docs/pricing) · [Fast mode guide](https://developers.openai.com/api/docs/guides/fast-mode) · retrieved 2026-08-02
+> **Source:** OpenAI · official product announcement + API docs · [GPT-5.6 announcement](https://openai.com/index/gpt-5-6/) · [Jul 30 price-drop announcement](https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6/) · [API changelog](https://developers.openai.com/api/docs/changelog) · [API pricing](https://developers.openai.com/api/docs/pricing) · [Fast mode guide](https://developers.openai.com/api/docs/guides/fast-mode) · retrieved 2026-08-09
 > **Evidence grade:** A2 — official first-party vendor announcement and API reference documentation; independent-benchmark claims (Artificial Analysis, Agents' Last Exam) are OpenAI-reported, not third-party verified.
 
 ## Why this matters
@@ -35,6 +35,7 @@ GPT-5.6 (GA July 9, 2026) is OpenAI's direct frontier competitor to Claude Fable
 - **OpenAI-reported benchmarks (not independently verified):** Sol scores 53.6 on "Agents' Last Exam" (a 55-field long-horizon agentic-workflow eval), stated as 13.1 points above Claude Fable 5's adaptive-reasoning score; on the Artificial Analysis Coding Agent Index, Sol (max reasoning) scores 80, described as 2.8 points above Fable 5 while using under half the output tokens and roughly one-third the cost — openai.com/index/gpt-5-6.
 - **Jul 30, 2026 price cut (Terra/Luna) + Fast mode rename.** OpenAI says it used GPT-5.6 to optimise its own serving stack ("20% lower serving costs through production kernel improvements" and "more than 15% better token-generation efficiency through improved speculative decoding") and passed the savings on: Terra dropped from $2.50/$15 to $2.00/$12 per MTok (input/output, short context), Luna dropped from $1/$6 to $0.20/$1.20 — an 80% output-price cut; Sol's standard pricing is unchanged at $5/$30 — OpenAI, Jul 30 2026 price-drop announcement; developers.openai.com/api/docs/pricing.
 - **"Priority Processing" renamed "Fast mode."** Same mechanism (`service_tier: "priority"` or the new alias `"fast"`, backward compatible), but for Sol the max speed rose to up to 2.5x standard processing at 2x the standard per-token price, with no change in intelligence; long context, fine-tuned models, and embeddings are not supported in Fast mode — developers.openai.com/api/docs/guides/fast-mode.
+- **Aug 5, 2026: Fast mode extended to long-context requests.** Fast mode (all three tiers — Sol, Terra, Luna) now supports prompts exceeding 272K tokens, delivering up to 2.5x standard-tier speed on long-context calls that were previously excluded from Fast mode — OpenAI API changelog, Aug 5 2026.
 
 ## Durable principles (the teaching)
 1. Frontier-model releases now routinely bundle three things at once — a model-capability jump, a token-efficiency claim (fewer tokens/lower cost for equivalent output), and a new agent-orchestration primitive — so any competitive read of a launch has to separate "is it smarter" from "is it cheaper per unit of work" from "what new agentic composition does the API now permit."

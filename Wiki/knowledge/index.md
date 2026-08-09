@@ -399,6 +399,7 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 ## Agent Engineering & Automation
 - [[knowledge/agent-engineering/ai-safety-via-debate-irving]] — AI Safety via Debate · OpenAI (A2)
 - [[knowledge/agent-engineering/anthropic-introducing-mcp]] — Introducing the Model Context Protocol · Anthropic (A1)
+- [[knowledge/agent-engineering/anthropic-managed-agents-budgets-advisor-data-residency-aug-2026]] — Claude Managed Agents: Session Budgets, Advisor Pattern, Data Residency & GitHub-Sourced Skills · Anthropic (A2)
 - [[knowledge/agent-engineering/autogen-multi-agent-conversation-arxiv-2308-08155]] — AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation · Microsoft Research (A2)
 - [[knowledge/agent-engineering/barry-zhang-how-we-build-effective-agents-ai-engineer-2025]] — How We Build Effective Agents — Barry Zhang, Anthropic (AI Engineer Summit 2025) · Anthropic / AI Engineer Summit (C3)
 - [[knowledge/agent-engineering/claude-agent-sdk-hooks-lifecycle-docs]] — Intercept and Control Agent Behavior with Hooks — Claude Agent SDK · Anthropic (B2)
