@@ -1,0 +1,26 @@
+This repository is exempt from the PR release gate's receipt requirement.
+
+WHY. brain-1 is a direct-to-main Obsidian notes vault. It has no test suite, no build,
+and no pull-request flow, so an exact-SHA release receipt has nothing to bind to and no
+independent review has anything to review.
+
+WHY THIS FILE EXISTS RATHER THAN A RULE IN THE GATE. The gate used to identify this
+vault by inspecting git remotes and URLs. Seven rounds of independent review took that
+apart without converging — substrings matching `brain-10`, a bare name matching any
+owner, the fetch url standing in for the push destination, only the first pushurl, only
+the remote named `origin`, a repo with no remotes qualifying vacuously, query strings,
+hostname case, owner/repo case, a read-only mirror counted as writable, push options
+parsed as the destination. Detection of a repository kept losing to the variety of ways
+a repository can be spelled.
+
+So the repository declares itself instead, and the declaration is committed: presence at
+HEAD is the proof, which cannot be conjured on disk to slip one push through and cannot
+arrive without showing up in a diff.
+
+SCOPE. This exempts pushes OF THIS REPOSITORY. The gate separately refuses the exemption
+for any command naming another repository by URL, so `git push <other-url>` from here is
+still gated.
+
+Removing this file re-arms the full receipt chain for this repository.
+
+See CleanExpo/skills-library#30 and #31.
