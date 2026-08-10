@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-07-18
+updated: 2026-08-08
 ---
 
 
@@ -60,7 +60,9 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[fable-llamacpp-local-ai-loop]] — Codacus experiment (2026-07-06): Fable 5 freehand on llama.cpp → +64.5% prefill (1143→1880 tok/s) on a 12GB 3060 MoE-offload rig via memory pinning + PCIe upload/compute overlap; two honest failures; spec-draft cap 2-3 tip; gains are GPU+PCIe-specific (not CPU-VPS / Apple Silicon); patches at thecodacus/llama.cpp
 - [[claude-fable-5-launch-2026-06-10]] — Claude Fable 5 GA (Mythos tier above Opus 4.8): API surface (adaptive-thinking-only, effort lever), refusal/fallback wiring (`stop_reason: refusal` + `fallbacks` beta), prompting levers for long autonomous runs, and the 2026-06-10 skills prune-pass verdict
 - [[verified-data-plane-2026-07-16]] — Cold-audit protocol + compliant cross-model verification: 5x cache-purged battery, two-pass fleet (67% blind reproduction, coverage prose unverified), CLIProxyAPI rejected on primary evidence, codex-exec P1 cross-check proven, 8 Nexus P1s fixed + sweep-confirmed cleared
-- [[nexus-operating-model]] — Canonical operating-model spec (2026-07-02): Margot-fronted single interface → gate chain (/judge /spm /ceo-board /storm /nexus) → 15–20-move planner → autonomous fleet w/ quota-value-optimizer (3 Claude Max + Codex + Minimax + OpenRouter) → Board+Wiki dataset; marketing = sell-without-selling/spokesperson/FOMO. Judge 84/100 APPROVE BUILD (phased). Verified capability inventory §12
+- [[nexus-operating-model]] — Canonical operating model; 2026-07-17 Phase 1 locks the existing Mesh/lane/command-centre substrate to a seven-day Claude Code + Codex + Hermes control proof across MacBook, Mac mini and Windows before CCW/CRM revenue automation
+- [[enterprise-activation-program-2026-07-18]] — Constitutional architecture closure at v1.0; provider-independent assurance queue; Phase 34 autonomy maturity standard; Phase 35 ignition, heartbeat and permanent operating cycle; CCW client success locked as the first 18-move vertical proof loop, with no activation before exact-hash review and human gates
+- [[../Outcomes/2026-07-17-mission-control-phase1-linear-plan]] — Outcome: UNI-2246 reframed around the three-machine seven-day proof; review-gated UNI-2403–UNI-2415 backlog, dependencies, live-presence evidence and approval boundary
 - [[nexus-prompt]] — The single master Nexus Prompt (v1.0): wraps any task to lift Opus/Sonnet/Haiku toward Fable-5-grade behaviour (act-on-enough-info, scope discipline, closed verify loop, grounded claims, per-tier calibration); ≤120-line cap; recalibrated monthly (1st, 09:00) from fresh Anthropic guidance; local symlink `~/.claude/NEXUS_PROMPT.md`
 - [[prompting-claude-fable-5]] — Canonical Anthropic prompting/scaffolding guidance for Fable 5 / Mythos 5: behaviour deltas vs Opus 4.8 and the ready-to-paste instructions (longer turns, effort levels, brevity, grounded progress claims, boundaries, subagents, memory, early-stopping, context-budget, send-to-user tool, `reasoning_extraction` migration trap). Upstream source of truth for `~/.claude/FABLE_PLAYBOOK.md`
 - [[claude-code-guide]] — 27 essential Claude Code concepts, permissions, and best practices for non-technical users
@@ -222,6 +224,14 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 
 ## Marketing Agency
 
+- [[aeo-course-ahrefs-2026-08-03-ingest]] — Ahrefs AEO course: brand mentions across AI answers (not blue-link ranks); ~23× conversion on tiny AI traffic; query fan-out + platform citation divergence
+- [[seo-worth-it-patel-2026-08-03-ingest]] — Neil Patel scoreboard flip: SEO trained its replacement; citation/mention share > traffic; freshness 91% vs legacy authority 17%
+- [[aiso-gridrank-river-blue-2026-08-03-ingest]] — Local AISO + geo-grid rank scans + llms.txt; GridRank from a solo window-cleaner's climb
+- [[local-seo-one-person-claude-nico-2026-08-03-ingest]] — 30-day one-person local SEO retainer via Claude Code + GSC/GA/DataForSEO/Zernio
+- [[local-seo-rank-fast-ulku-2026-08-03-ingest]] — Map-pack Core 30 entity alignment (GBP categories ↔ site pages)
+- [[local-seo-microsites-cunningham-2026-08-03-ingest]] — 30-suburb microsite rank-and-rent playbook (intel + caution; not a PBN mandate)
+- [[facebook-ads-ai-agent-schneider-2026-08-03-ingest]] — Post-Andromeda FB ads: creative-as-targeting; warehouse reads + Marketing API writes
+- [[brandprint-claude-skill-prince-2026-08-04-ingest]] — Brandprint Claude skill: audit → asset-backed skill so every output is on-brand
 - [[marketing-agency-blueprint-2026]] — Full agency blueprint: VaynerMedia model, 5 service lines, AEO/GEO, pricing tiers, 90-day launch plan
 - [[synthex-marketing-agency-runtime-lifecycle-2026-05-19]] — Synthex Marketing Agency runtime reconciliation + ADLC deployment lifecycle; maps Convex-style prompts to Synthex Next.js/Prisma/Supabase/Vercel service-layer boundaries
 - [[synthex-marketing-agency-wikilinks-2026-05-19]] — Captured wiki link graph for Synthex Marketing Agency pages, source backlinks, portfolio surfaces, quality gates, and industry-association channel

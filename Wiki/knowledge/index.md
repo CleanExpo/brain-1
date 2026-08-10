@@ -6,7 +6,7 @@ One line per page: `- [[knowledge/<domain>/<slug>]] — title · institution (gr
 
 Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info … F6 = unreliable/unverifiable).
 
-**383 sources across 12 domains** · seeded 2026-07-12.
+**385 sources across 12 domains** · seeded 2026-07-12.
 
 ## Remediation & Restoration
 ### water-damage
@@ -313,6 +313,7 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 ## AI / LLM
 - [[knowledge/ai-llm/3blue1brown-but-what-is-a-gpt]] — But What Is a GPT? Visual Intro to Transformers (Deep Learning, Chapter 5) · 3Blue1Brown (Grant Sanderson) (B2)
 - [[knowledge/ai-llm/anthropic-building-effective-agents]] — Building Effective AI Agents · Anthropic (B2)
+- [[knowledge/ai-llm/anthropic-claude-opus-5-launch]] — Claude Opus 5 Launch: 1M-Context Default, Thinking-On-By-Default, Effort Ladder to `max` · Anthropic (A2)
 - [[knowledge/ai-llm/anthropic-claude-tool-use-documentation]] — Tool Use with Claude (Function Calling / Structured Tool Use) · Anthropic (B2)
 - [[knowledge/ai-llm/anthropic-model-context-protocol-announcement]] — Introducing the Model Context Protocol · Anthropic (B2)
 - [[knowledge/ai-llm/anthropic-prompt-engineering-overview]] — Prompt Engineering Overview (Claude Platform Documentation) · Anthropic (A1)
@@ -323,6 +324,7 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 - [[knowledge/ai-llm/direct-preference-optimization-dpo]] — Direct Preference Optimization: Your Language Model is Secretly a Reward Model · Stanford University (A1)
 - [[knowledge/ai-llm/flan-instruction-tuning-zero-shot]] — Finetuned Language Models Are Zero-Shot Learners (FLAN / Instruction Tuning) · Google Research (A1)
 - [[knowledge/ai-llm/flashattention-io-aware-exact-attention]] — FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness · Stanford University / University at Buffalo (A1)
+- [[knowledge/ai-llm/google-gemini-3-6-flash-family-launch]] — Gemini 3.6 Flash, 3.5 Flash-Lite & 3.5 Flash Cyber: Token-Efficient Flash Tier for Agentic Workloads · Google DeepMind (A2)
 - [[knowledge/ai-llm/gpt-3-language-models-are-few-shot-learners]] — Language Models are Few-Shot Learners (GPT-3) · OpenAI (A1)
 - [[knowledge/ai-llm/gptq-post-training-quantization]] — GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers · IST Austria / ETH Zurich (A1)
 - [[knowledge/ai-llm/graphrag-microsoft-local-to-global]] — From Local to Global: A Graph RAG Approach to Query-Focused Summarization (GraphRAG) · Microsoft Research (arXiv) (A2)
@@ -339,6 +341,7 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 - [[knowledge/ai-llm/mit-6s191-rnn-transformers-attention]] — MIT 6.S191: Recurrent Neural Networks, Transformers, and Attention · Massachusetts Institute of Technology (6.S191, 2026 edition) (A2)
 - [[knowledge/ai-llm/mixtral-of-experts-moe]] — Mixtral of Experts · Mistral AI (A2)
 - [[knowledge/ai-llm/openai-gpt-5-6-launch]] — GPT-5.6 Launch: Sol/Terra/Luna Family, Programmatic Tool Calling & Multi-Agent Orchestration · OpenAI (A2)
+- [[knowledge/ai-llm/openai-gpt-transcribe-live-transcribe-launch]] — GPT Transcribe & GPT Live Transcribe: OpenAI's Whisper Successors · OpenAI (A2)
 - [[knowledge/ai-llm/qlora-efficient-finetuning-quantized-llms]] — QLoRA: Efficient Finetuning of Quantized LLMs · University of Washington (A1)
 - [[knowledge/ai-llm/rag-survey-gao-2023]] — Retrieval-Augmented Generation for Large Language Models: A Survey · arXiv (Fudan University / Shanghai Research Institute for Intelligent Autonomous Systems) (A2)
 - [[knowledge/ai-llm/ragas-rag-evaluation-framework]] — Ragas: Automated Evaluation of Retrieval Augmented Generation · Cardiff University / Explosion AI (arXiv) (A2)
@@ -396,6 +399,7 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 ## Agent Engineering & Automation
 - [[knowledge/agent-engineering/ai-safety-via-debate-irving]] — AI Safety via Debate · OpenAI (A2)
 - [[knowledge/agent-engineering/anthropic-introducing-mcp]] — Introducing the Model Context Protocol · Anthropic (A1)
+- [[knowledge/agent-engineering/anthropic-managed-agents-budgets-advisor-data-residency-aug-2026]] — Claude Managed Agents: Session Budgets, Advisor Pattern, Data Residency & GitHub-Sourced Skills · Anthropic (A2)
 - [[knowledge/agent-engineering/autogen-multi-agent-conversation-arxiv-2308-08155]] — AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation · Microsoft Research (A2)
 - [[knowledge/agent-engineering/barry-zhang-how-we-build-effective-agents-ai-engineer-2025]] — How We Build Effective Agents — Barry Zhang, Anthropic (AI Engineer Summit 2025) · Anthropic / AI Engineer Summit (C3)
 - [[knowledge/agent-engineering/claude-agent-sdk-hooks-lifecycle-docs]] — Intercept and Control Agent Behavior with Hooks — Claude Agent SDK · Anthropic (B2)
@@ -410,6 +414,7 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 - [[knowledge/agent-engineering/karpathy-gpt-tokenizer-video]] — Let's Build the GPT Tokenizer · Independent (Andrej Karpathy, ex-OpenAI/Tesla) (B2)
 - [[knowledge/agent-engineering/knip-unused-dependencies-dead-code]] — Knip — Find Unused Files, Dependencies and Exports in JavaScript/TypeScript Projects · Knip (open-source project, maintained by Lars Kappert) (A1)
 - [[knowledge/agent-engineering/llm-evaluators-self-preference-bias]] — LLM Evaluators Recognize and Favor Their Own Generations · NYU / George Washington University (NeurIPS 2024) (A2)
+- [[knowledge/agent-engineering/mcp-2026-07-28-stateless-specification]] — MCP 2026-07-28 Specification: Stateless Core, Auth Hardening, Tasks/Apps Extensions · Model Context Protocol Working Group / Anthropic (A1)
 - [[knowledge/agent-engineering/mcp-official-specification]] — Model Context Protocol — Official Specification · Model Context Protocol (Anthropic-stewarded open standard) (A1)
 - [[knowledge/agent-engineering/mcp-workshop-mahesh-murag-ai-engineer]] — Building Agents with Model Context Protocol — Full Workshop · AI Engineer (conference) / Anthropic (B2)
 - [[knowledge/agent-engineering/moa-mixture-of-agents-arxiv-2406-04692]] — Mixture-of-Agents Enhances Large Language Model Capabilities · Together AI / Duke University / University of Chicago / Stanford University (A2)

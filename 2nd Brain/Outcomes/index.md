@@ -3,7 +3,7 @@ type: index
 name: Outcomes
 description: OKF index — 41 concepts, 7 subfolders
 okf_version: "0.1"
-updated: 2026-07-18
+updated: 2026-08-10
 ---
 
 <!-- okf:generated -->
@@ -62,6 +62,8 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-07-14-skills-adoption-backlog-pocock-indydevdan]] — Outcome — 2026-07-14 video-library ingest + skills-adoption backlog
 - [[2026-07-27-nexus-mission-control-shaping]] — Outcome — 2026-07-27 Mission Control shaped sketch→grill→pitch→epic spec; 3 code findings; no code authorised
 - [[2026-08-07-duncan-super-home-loan-aaa-definition]] — Outcome — provisional Advantage + Attribution + Auditability contract and validated 20-move plan for UNI-2441; external ratification still required
+- [[2026-07-17-mission-control-phase1-linear-plan]] — Mission Control Phase 1 Linear plan: UNI-2246, UNI-2403–UNI-2415, live three-machine evidence and seven-day proof gate
+- [[2026-07-18-enterprise-activation-programme]] — Phase 34/35 architecture closure and operational handover: provider-independent review queue, CCW-first vertical proof loop, 18-move plan, validation evidence and remaining activation gates
+- [[2026-07-27-performance-audit]] — Outcome — Performance audit ignore-filter patch and index drift cleanup
 - [[daily_ops_template]] — Daily ops — YYYY-MM-DD
 - [[weekly_scorecard]] — Weekly scorecard — Week YYYY-WW
-

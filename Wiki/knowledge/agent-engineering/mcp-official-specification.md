@@ -49,3 +49,4 @@ MCP is the standard the fleet's own MCP servers (Railway, Supabase, Vercel, x-do
 ## Links & further reading
 - [MCP Specification (2025-11-25)](https://modelcontextprotocol.io/specification/2025-11-25)
 - [Anthropic: Introducing the Model Context Protocol](https://www.anthropic.com/news/model-context-protocol)
+- **Superseded (Jul 28, 2026):** the "stateful connections" claim above is superseded by [[knowledge/agent-engineering/mcp-2026-07-28-stateless-specification]], which moves the protocol to a stateless request/response core. Host/client/server roles, consent, and capability-negotiation principles on this page remain current.
