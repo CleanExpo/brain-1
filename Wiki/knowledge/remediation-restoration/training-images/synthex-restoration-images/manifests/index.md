@@ -28,3 +28,6 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-07-13-iphone-recent-240-candidates]] — 2026-07-13 iPhone recent-240 job-site/restoration candidates
 - [[2026-07-13-iphone-training-corpus-production-readiness]] — 2026-07-13 iPhone training corpus production readiness
 
+- [[2026-07-24-water-damage-carpet-upholstery-training-intake]] — 2026-07-24 water-damage and carpet/upholstery training intake
+- [2026-07-24 batch card](2026-07-24-water-damage-carpet-upholstery-batch-card.md) — 6 internal candidates; 6 phone review/remediation holds; 10 Downloads rights holds.
+- [2026-07-24 batch card](2026-07-24-water-damage-carpet-upholstery-batch-card.md) — 6 internal candidates; 6 phone review/remediation holds; 10 Downloads rights holds.

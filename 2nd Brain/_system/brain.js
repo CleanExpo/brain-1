@@ -8,16 +8,30 @@
 //   node brain.js bench
 //
 // Default index sources (override by passing --root one or more times):
-//   1. Every OKF index.md under the vault root
-//   2. ~/.claude/projects/-Users-phill-mac/memory/MEMORY.md
+//   1. Every OKF index.md under the vault root (BRAIN_VAULT_DIR, else auto-detected)
+//   2. ~/.claude/projects/<HOME-with-slashes-as-dashes>/memory/MEMORY.md
 //   3. ~/.claude/skills/index.md (skill router table)
 
 const fs = require('fs');
 const path = require('path');
 
 const HOME = process.env.HOME;
-const VAULT = path.join(HOME, '2nd Brain', '2nd Brain');
-const MEMORY_DIR = path.join(HOME, '.claude', 'projects', '-Users-phill-mac', 'memory');
+
+// Vault root. The estate runs on two machines with two layouts (~/2nd-brain here,
+// ~/2nd Brain elsewhere), so resolve at runtime instead of hardcoding either.
+// Ordered by preference; BRAIN_VAULT_DIR overrides. Falls back to the original path.
+const VAULT_CANDIDATES = [
+  path.join(HOME, '2nd-brain'),
+  path.join(HOME, '2nd Brain', '2nd Brain'),
+];
+const VAULT = process.env.BRAIN_VAULT_DIR
+  || VAULT_CANDIDATES.find(p => fs.existsSync(p))
+  || VAULT_CANDIDATES[VAULT_CANDIDATES.length - 1];
+
+// Claude Code names a project dir by replacing '/' with '-' in its path. Deriving that
+// from HOME yields '-Users-phill-mac' where HOME=/Users/phill-mac — byte-identical to the
+// hardcoded value this replaces, so it is a no-op there and correct on every other machine.
+const MEMORY_DIR = path.join(HOME, '.claude', 'projects', HOME.replace(/\//g, '-'), 'memory');
 const MEMORY_MD = path.join(MEMORY_DIR, 'MEMORY.md');
 const SKILLS_DIR = path.join(HOME, '.claude', 'skills');
 const SKILLS_INDEX = path.join(SKILLS_DIR, 'index.md');
@@ -41,7 +55,9 @@ function safeRead(p) { try { return fs.readFileSync(p, 'utf8'); } catch { return
 function okfIndexes(root) {
   const out = [];
   (function walk(dir, depth) {
-    if (depth > 6) return;
+    // Deepest index.md measured from the vault root is exactly 6, so the old cap of 6 had
+    // zero headroom: one more nesting level and an index vanishes from recall silently.
+    if (depth > 10) return;
     let items; try { items = fs.readdirSync(dir, { withFileTypes: true }); } catch { return; }
     for (const it of items) {
       if (it.name.startsWith('.') || it.name === 'node_modules') continue;

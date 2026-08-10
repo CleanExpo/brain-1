@@ -1,9 +1,9 @@
 ---
 type: index
 name: Wiki/sources
-description: OKF index — 24 concepts, 0 subfolders
+description: OKF index — 26 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-15
+updated: 2026-07-28
 ---
 
 <!-- okf:generated -->
@@ -24,6 +24,8 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[catalog-manual-completed]] — Source catalog — manual: Completed (already-processed) sources
 - [[catalog-manual-repo-snapshots]] — Source catalog — manual: Portfolio repo snapshots
 - [[catalog-manual-seo-marketing]] — Source catalog — manual: SEO / GEO / marketing
+- [[hermes-use-cases-ai-abs-2026-07-24]] — Hermes powerful agent use cases (AI Abs) — desktop app + profiles, `wake_agent`, `no_agent`, company 2nd brain in Slack, Gmail lead replies, PRD-as-skill competitor analysis
+- [[hermes-use-cases-alex-finn-2026-07-24]] — Hermes 7 use cases (Alex Finn) — content multiplication, offer pricing, Hermes Kanban, CEO advisor, Obsidian command centre, evidence-aware researcher, phone-delegated work
 - [[signals-ai-tooling-2026-07-04]] — Source signals — AI tooling & agent engineering (ingest 2026-07-04)
 - [[signals-ai-tooling-2026-07-09]] — AI tooling & agent-engineering signals — 2026-07-05 → 2026-07-09 ingest
 - [[signals-carsi-2026-07-04]] — Source signals — CARSI (ingest 2026-07-04)

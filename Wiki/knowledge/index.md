@@ -418,6 +418,8 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 - [[knowledge/agent-engineering/openai-agents-sdk-orchestration-docs]] — OpenAI Agents SDK — Multi-Agent Orchestration & Handoffs · OpenAI (B2)
 - [[knowledge/agent-engineering/owasp-secrets-management-cheat-sheet]] — OWASP Secrets Management Cheat Sheet · OWASP (Open Worldwide Application Security Project) (A2)
 - [[knowledge/agent-engineering/renovate-automated-dependency-updates]] — Renovate Docs — Automated Dependency Updates · Mend.io (Renovate OSS project) (A1)
+- [[knowledge/agent-engineering/restoreassist-ci-red-gate-playbook-2026-07-17]] — RestoreAssist CI red-gate evidence-first playbook · local Nexus work-discovery synthesis (B2)
+- [[knowledge/agent-engineering/shipit-work-discovery-reconciliation-2026-07-17]] — Shipit/work-discovery reconciliation guard for quiet-state mismatches · local Nexus operations synthesis (B2)
 - [[knowledge/agent-engineering/rfc6749-oauth2-client-credentials]] — RFC 6749: The OAuth 2.0 Authorization Framework — Client Credentials Grant · IETF (Internet Engineering Task Force) (A1)
 - [[knowledge/agent-engineering/testcontainers-official-docs]] — Testcontainers — Official Documentation · Docker, Inc. / Testcontainers (A1)
 - [[knowledge/agent-engineering/webpack-tree-shaking-guide]] — Tree Shaking — webpack Guides · webpack (OpenJS Foundation project) (A1)

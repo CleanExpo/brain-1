@@ -81,3 +81,4 @@ Water, fire/smoke, mould, biohazard, and crime-scene/trauma restoration science 
 
 ## Open gaps
 - _Expand in Phase 2+ ingest passes; add AU-specific and university-lecture sources._
+- [[professional-carpet-cleaning-youtube-research-2026-07-16]] — Professional carpet cleaning research from public YouTube search · local ingest (2026-07-16)

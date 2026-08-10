@@ -193,6 +193,8 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[_archive-may-2026/duncan-tm-sweep-2026-05-14]] — Dimitri ITR Platform TM clearance sweep; 5 candidate names × AU/US/EU; Nice classes 9/36/42/35; domain reality check
 - [[proposal-duncan-itr-platform-2026-05-13]] — Written proposal to Duncan for Dimitri ITR Platform build; apples-to-apples vs Lumine pack; 12-month terms
 - [[duncan-fitr-venture-brief-2026-05-21]] — Plaud-derived venture brief for Duncan FITR, ITR Button, DIY Home Loan, referral economics, AI rule enforcement, and compliance gates
+- [[duncan-super-home-loan-aaa-readiness-contract-2026-08-07]] — Provisional internal AAA contract for The Super Home Loan: Advantage + Attribution + Auditability hard gates, first-release boundary, evidence and approval rules
+- [duncan-super-home-loan-aaa-forward-plan-2026-08-07.json](duncan-super-home-loan-aaa-forward-plan-2026-08-07.json) — Validated 20-move discovery-to-limited-pilot plan for UNI-2441
 - [[_archive-may-2026/command-center-current-state-2026-05-14]] — Brutal diagnostic of live /en/empire surface + dead /en/ceo + /en/dashboard/ceo redirect routes
 - [[_archive-may-2026/command-center-reference-2026-05-14]] — 29 large-org C2 / FUI visual references; brand-constrained to Gun Metal + Candy Red; no AI-slop gradients
 - [[_archive-may-2026/command-center-componentry-2026-05-14]] — 22 libraries + 10 demos componentry hunt; brand-fit assessed against Gun Metal + Candy Red monochrome+single-accent

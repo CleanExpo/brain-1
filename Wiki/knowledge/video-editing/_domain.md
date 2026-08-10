@@ -25,3 +25,4 @@ AI video production & editing — I2V workflows, character consistency (LoRA/IP-
 
 ## Open gaps
 - _Expand in Phase 2+ ingest passes; add AU-specific and university-lecture sources._
+- [[viral-video-production-youtube-research-2026-07-16]] — Viral video production research from public YouTube search · local ingest (2026-07-16)

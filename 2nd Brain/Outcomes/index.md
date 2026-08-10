@@ -61,6 +61,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-07-13-dr-ai-website-pilot]] — DR AI-Website pilot — first slice (2026-07-13)
 - [[2026-07-14-skills-adoption-backlog-pocock-indydevdan]] — Outcome — 2026-07-14 video-library ingest + skills-adoption backlog
 - [[2026-07-27-nexus-mission-control-shaping]] — Outcome — 2026-07-27 Mission Control shaped sketch→grill→pitch→epic spec; 3 code findings; no code authorised
+- [[2026-08-07-duncan-super-home-loan-aaa-definition]] — Outcome — provisional Advantage + Attribution + Auditability contract and validated 20-move plan for UNI-2441; external ratification still required
 - [[daily_ops_template]] — Daily ops — YYYY-MM-DD
 - [[weekly_scorecard]] — Weekly scorecard — Week YYYY-WW
 

@@ -54,3 +54,4 @@ Foundation-model canon: transformers, training, prompting, RAG, agents, alignmen
 
 ## Open gaps
 - _Expand in Phase 2+ ingest passes; add AU-specific and university-lecture sources._
+- [[youtube-history-ai-agent-signals-2026-07-16]] — Phill's YouTube-history-derived AI agent/model-routing signals · local ingest (2026-07-16)
