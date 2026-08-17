@@ -57,6 +57,8 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[4plan-designer]] — Conceptual home interior design / renovation app; not yet a portfolio business
 
 ## System
+- [[nexus-dynamic-knowledge-operations]] — Proposed federated knowledge operating standard: multi-channel monitoring, full senior-agent family routing, provenance-first direct writes, pointer-first context, 20-move rollout and zero-drift/value gates
+- [[client-programme-oversight-ivi-duncan-toby]] — Standing six-hour Chief-of-Staff mandate for Ivi/Bulcs, Duncan Ventures and Toby/CCW: apply verified inputs, generate programme artifacts, prove read-back and return concise updates
 - [[fable-llamacpp-local-ai-loop]] — Codacus experiment (2026-07-06): Fable 5 freehand on llama.cpp → +64.5% prefill (1143→1880 tok/s) on a 12GB 3060 MoE-offload rig via memory pinning + PCIe upload/compute overlap; two honest failures; spec-draft cap 2-3 tip; gains are GPU+PCIe-specific (not CPU-VPS / Apple Silicon); patches at thecodacus/llama.cpp
 - [[claude-fable-5-launch-2026-06-10]] — Claude Fable 5 GA (Mythos tier above Opus 4.8): API surface (adaptive-thinking-only, effort lever), refusal/fallback wiring (`stop_reason: refusal` + `fallbacks` beta), prompting levers for long autonomous runs, and the 2026-06-10 skills prune-pass verdict
 - [[verified-data-plane-2026-07-16]] — Cold-audit protocol + compliant cross-model verification: 5x cache-purged battery, two-pass fleet (67% blind reproduction, coverage prose unverified), CLIProxyAPI rejected on primary evidence, codex-exec P1 cross-check proven, 8 Nexus P1s fixed + sweep-confirmed cleared
@@ -66,6 +68,7 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[nexus-prompt]] — The single master Nexus Prompt (v1.0): wraps any task to lift Opus/Sonnet/Haiku toward Fable-5-grade behaviour (act-on-enough-info, scope discipline, closed verify loop, grounded claims, per-tier calibration); ≤120-line cap; recalibrated monthly (1st, 09:00) from fresh Anthropic guidance; local symlink `~/.claude/NEXUS_PROMPT.md`
 - [[prompting-claude-fable-5]] — Canonical Anthropic prompting/scaffolding guidance for Fable 5 / Mythos 5: behaviour deltas vs Opus 4.8 and the ready-to-paste instructions (longer turns, effort levels, brevity, grounded progress claims, boundaries, subagents, memory, early-stopping, context-budget, send-to-user tool, `reasoning_extraction` migration trap). Upstream source of truth for `~/.claude/FABLE_PLAYBOOK.md`
 - [[claude-code-guide]] — 27 essential Claude Code concepts, permissions, and best practices for non-technical users
+- [[agents/hermes-agent-skills]] — The ten ranked Hermes skills (Tech Jacks, v0.19.0, DATED); Curator 7/30/90 + pin + opt-in consolidation; three skill sources (69 bundled / self-generated via skill_manage with reflective patch / community across 8 sources); Koi Security ClawHub audit 341 malicious of 2,857 — OpenClaw's marketplace, not Hermes's hub; estate mapping: 6 SUPERSEDED, memory-hygiene PIN + Curator law + quarantine law ADOPTED, cybersecurity pack QUEUED, platform-bridge PARKED, docker-orchestrator N/A
 - [[hermes-agent]] — 7-level setup guide for Hermes agent, including VPS hosting, token-saving curator, and MCP server backend
 - [[hermes-agent-sprinkle-audit-2026-05-11]] — Audit of 27 Hermes cron jobs (memory said 19, was stale) for Cal Rueb "sprinkle in agent" embedding points; top-5 ranked candidates + jobs that should stay deterministic
 
@@ -103,6 +106,8 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[agentic-engineering-harness-2026-05-21]] — AI-layer operating standard from latest Source batch: lean rules, scoped skills, hooks, MCP/LSP navigation, subagents, goal loops, and close-loop evidence
 - [[building-great-agent-skills]] — Matt Pocock's "Missing Manual" Skill Checklist rubric (Trigger / Structure / Steering / Pruning): user-vs-model invocation trade (context load vs cognitive load), minimal SKILL.md + context pointers for branch-only reference, leading words + leg-work-by-splitting, and pruning sediment/no-ops via the deletion test. Foundation for the global skill-authoring standard.
 - [[agent-saas-playbook]] — Greg Isenberg "Building Agents is the New SaaS": sell the job not the tool, priced like labor. 7-step build (paycheck workflow → shadow the human → Minimum Useful Agent → wrapper-as-trust → evals-as-gym → sell pilot like labor → productize), workflow-teardown distribution, outcome pricing, 30-day zero-to-100 plan. Maps our Mission-Control wrapper + evals + MUA discipline to a go-to-market lens.
+- [[greg-isenberg-latest-video-system-gap-review-2026-08-13]] — Eight latest Greg Isenberg videos plus 428 retained discussion entries audited against Unite-Group: the constraint is customer/outcome proof, not more agents; seven ranked moves with kill criteria and owned Linear handoffs.
+- [[nate-b-jones-agent-context-security-portfolio-review-2026-08-13]] — Nate B Jones latest-video review: durable current-state contracts, opinionable checkpoints, governed multi-agent coordination, target allowlists and tool-enforced external-action boundaries mapped across Pi-CEO/Hermes, Nexus and the portfolio.
 - [[docker-agentic-substrate-2026-06-30]] — UNI-2213 spike: plain Docker as the agent-pilot isolation + local-inference substrate (OpenShell demoted to additive). Three Docker roles; squid deny-by-default egress proof; confidential lane is proxy-mediated (`--internal` alone severs Model Runner); host-vs-container Model Runner endpoint duality (localhost:12434 vs model-runner.docker.internal); linuxkit-VM isolation boundary; harness wired to live local lane + schema-valid confidential SUCCESS artifact on ai/qwen2.5; PRs #572/#575/#578/#579/#581/#583
 - [[_archive-may-2026/gemini-api-platform-notes-2026-05-21]] — Current Gemini API notes: stable `generateContent`, beta Interactions API, server-side state, retention, background tasks, and production gating
 
@@ -206,7 +211,20 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 
 - [[agency-hierarchy]] — The complete org chart: CEO → Margot → Board → Orchestrator → 25 agents + advisory layer
 - [[autonomous-sdlc]] — The full production pipeline: Margot → health monitor → specialist agents → sandbox → Board → production
-- [[gemma4-cost-strategy]] — Zero-cost automation via Gemma 4 locally; which tasks stay paid vs move to Gemma 4
+- [[gemma4-cost-strategy]] — Standing Gemma 4 DeepMind mandate: wiki-first cluster mapping, project reconciliation, continuous evidence research, direct-to-Wiki write-back, and reusable evaluation/training inputs
+
+## Portfolio constitutions and operating state
+
+- [[cerebras-knowledge-base-architecture-2026-07-21-ingest]] — Cerebras knowledge-base architecture ingest and transferable design patterns
+- [[duncan-constitution-2026-08-07]] — Draft Duncan operating charter
+- [[duncan-itr-button-constitution-2026-08-07]] — Draft ITR Button project constitution
+- [[duncan-nexus-constitution-2026-08-07]] — Cross-project Duncan Nexus operating constitution
+- [[duncan-super-home-loan-constitution-2026-08-07]] — Draft Super Home Loan project constitution
+- [[duncan-visible-win-contexts-2026-08-07]] — Small visible-win delivery contexts for Duncan work
+- [[pathway-to-success-2026-07-25]] — Four-project execution system and pathway to success
+- [[portfolio-linear-continuous-research-state]] — Canonical portfolio Linear continuous-research state
+- [[portfolio-nexus-council-packet-2026-07-25-1614]] — Unite Group Nexus portfolio Council packet from 25/07/2026
+- [[portfolio-nexus-council-state]] — Canonical Portfolio Nexus Council state
 
 ## Agency (roster)
 
@@ -430,3 +448,4 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[stop-burning-tokens-eval-first-self-improvement-2026-07-19-ingest]] — Langfuse (Annabell Schäfer, AI Engineer 2026-07-08): auto-improvement loops only pay with a narrow task + ground-truth target function; domain-expert/automation handoff beats full automation — supports self-improving-system's auto-apply-OFF gate; abstract-only capture
 - [[claude-cowork-one-person-company-2026-07-16-ingest]] — rari's "Claude Cowork to run like a one-person company" (338K views) distilled, plus a verified gap analysis of the estate against it. Headline: the brain-1 vault ALREADY IS a Company OS with a better ontology (~70% mapped) — the article is written for someone with nothing. Four real gaps: no Clients/ folder anywhere in the vault (biggest, and the CRM-shaped one); Templates/ nearly empty (5 files, 3 real — the article's single strongest claim is that templates stop output going random); the daily brief was built, ran 6 times 2026-05-26→06-04, and has been dead 6 weeks; sow-draft/stripe-milestone-invoice/cfo have no Sales/ or Finance/ home. NOT gaps: Cowork itself (Claude Code + skills is strictly stronger), the folder taxonomy, the rules model (estate enforces gates in code; the article prompts them).
 - [[improve-the-job-improve-the-restorer-2026-07-20]] — Portfolio operating thesis + shared engineering structure (design only, no build). Every restoration job emits signal about the work AND the worker; close the loop so it compounds into the restorer and back into standards/pricing/training. Flywheel stages: RestoreAssist (sense+act, Live Teacher/gate engine) → DR-NRPG (rulebook/pricing) → CARSI (school/designations) → Unite-Group/Synthex/Nexus (nervous system). Keystone gap: NO per-restorer competency aggregate exists — RA already writes the latent worker-signals (TeacherUtterance.userOverride, LiveTeacherSession completionPct RA-7052, ProgressTransition soft/auditGaps, ReportApproval/Feedback, MakeSafeAction) but never rolls them up. Five layers: taxonomy(S500 dims) → CompetencySignal(append-only) → RestorerCompetency(EWMA reducer) → feedback edges → cross-product contracts. Governance: coaching-not-surveillance default (restorer owns profile), A0 firewall unaffected, append-only audit. RA-anchored doc: RestoreAssist/docs/specs/2026-07-20-improve-the-job-improve-the-restorer.md. Provenance: founder brief 2026-07-20; parallel Codex phone session did NOT sync to this workstation — open questions flag what could not be pulled.
+- [[nate-herk-ai-automation-portfolio-review-2026-08-13]] — Nate Herk channel review: seven videos, 336,184 transcript characters; adopt outcome receipts, least privilege, regression evals and governed context; reject Grok Bot/one-day-SaaS hype
