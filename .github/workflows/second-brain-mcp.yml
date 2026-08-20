@@ -1,4 +1,9 @@
-# second-brain-mcp CI — the Docker definition-of-done, enforced on every push:
+# second-brain-mcp Docker definition-of-done.
+#
+# Automatic GitHub-hosted runs are intentionally disabled: this private
+# repository does not use paid Actions minutes. Run this workflow manually
+# only when Actions capacity is available; the same gate is also documented
+# in second-brain-mcp/README.md for local/Cursor execution.
 #   1. docker build is green (the build stage runs ALL test suites)
 #   2. docker run --rm second-brain-mcp test re-runs them in the container
 #   3. the registry resolves the real vault, zero-config auto-detection works,
@@ -6,14 +11,7 @@
 name: second-brain-mcp
 
 on:
-  push:
-    paths:
-      - "second-brain-mcp/**"
-      - ".github/workflows/second-brain-mcp.yml"
-  pull_request:
-    paths:
-      - "second-brain-mcp/**"
-      - ".github/workflows/second-brain-mcp.yml"
+  workflow_dispatch:
 
 jobs:
   docker:
