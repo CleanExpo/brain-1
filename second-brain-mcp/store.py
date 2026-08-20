@@ -153,8 +153,9 @@ class WikiStore:
         between close() and replace(). Keep same-fs atomicity by retrying the
         same os.replace call with a short bounded backoff.
         """
-        # 5ms -> 10ms -> ... -> 160ms (8 attempts, ~315ms total wait)
-        delays = [0.005 * (2 ** i) for i in range(6)] + [0.16, 0.16]
+        # 10ms -> 20ms -> 50ms -> 100ms -> 200ms -> 400ms -> 800ms -> 1200ms
+        # (~2.78s total), enough to ride out brief AV/indexer lock contention.
+        delays = [0.01, 0.02, 0.05, 0.1, 0.2, 0.4, 0.8, 1.2]
         last_exc: PermissionError | None = None
         for delay in delays:
             try:
