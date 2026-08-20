@@ -1,0 +1,4 @@
+{
+  "name": "brain-1 (second-brain-mcp)",
+  "install": "bash .cursor/install.sh"
+}
