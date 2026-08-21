@@ -51,6 +51,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[How I’d Start a 1-Person Local SEO Business With Claude AI in 30 Days]] — How I’d Start a 1-Person Local SEO Business With Claude AI in 30 Days: Get All Assets From The Video 👉🏼 https://clicktrack.nico-510.workers.dev/30-daysRank #1 In AI Search  👉🏼 https://clicktrack.nico-510.workers.dev/30daysVideos & Platforms Mentioned:DataForSEO:
 - [[How To Rank Fast In Your City]] — How To Rank Fast In Your City: 👉 Join our exclusive AI SEO Mastery group for templates and resources: https://www.skool.com/ai-seo-mastery/In extreme heat and monsoon season, a Phoenix homeowner with water pouring through the ce
 - [[How to Build Your Own Agent Operating System]] — How to Build Your Own Agent Operating System: Get the Agent OS 👉 https://www.skool.com/ai-profit-lab-7462/aboutWant to make money and save time with AI? Join here: https://www.skool.com/ai-profit-lab-7462/aboutVideo notes + links to the tool
+- [[GitHub's 1 Trending Author's New Claude Skill Is Insane]] — AI Labs walkthrough of Leonxlnx/unlazy: depth-tree decomposition, file-backed gates, parent re-verification, and a claimed parallel-dispatch modification; archived raw discovery source, not independent validation
 - [[How to Make Viral Videos with Artlist AI Apps (Full Tutorial)]] — How to Make Viral Videos with Artlist AI Apps (Full Tutorial): 🚀 Get Artlist's UNLIMITED Generations Here: https://artlist.io/artlist-70446/?artlist_aid=ai_guy_4070&utm_source=affiliate_p&utm_medium=ai_guy_4070&utm_campaign=ai_guy_4070Artlist AI Apps are the f
 - [[I Asked Claude Fable 5 to Improve llama.cpp.. and It Did]] — I Asked Claude Fable 5 to Improve llama.cpp.. and It Did: Ingested into wiki 2026-07-06; content cleared per founder instruction.
 - [[I Built My Entire Design System in Minutes With Claude Fable 5. Full Tutorial (Claude Code)]] — I Built My Entire Design System in Minutes With Claude Fable 5. Full Tutorial (Claude Code): 🚀 Apply to work with me in the Product Studio and make $5K-50K+ from your app idea: https://go.buildgreatproducts.com🛠️ Learn BuilderOS and build any app in 24 hours @ https://www.skool.com/aiapps
@@ -77,4 +78,3 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[github-synthex-README]] — synthex: Marketing Made Easy
 - [[github-synthex-docs-README]] — synthex — docs/README.md
 - [[github-synthex-tech-stack]] — synthex Tech Stack
-
