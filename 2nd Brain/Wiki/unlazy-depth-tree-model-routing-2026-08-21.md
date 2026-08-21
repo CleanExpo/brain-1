@@ -4,7 +4,7 @@ updated: 2026-08-21
 source: "Sources/Completed/GitHub's 1 Trending Author's New Claude Skill Is Insane.md"
 ---
 
-# Unlazy Depth Tree and model routing
+# Unlazy, model routing, and the Senior Harness
 
 ## Verdict
 
@@ -70,6 +70,111 @@ The leaf prompt carries only its deliverable, owned files, dependency contracts,
 
 The design is not complete until identical test tasks can run through Claude Code, Codex, and the VS Code/OpenRouter adapter; the router selects the expected lane; parallel leaves never overlap ownership; a failing gate blocks the final receipt; an `ABANDON` record exits honestly; integration gates run once; and benchmark results show the skills improve completion quality without unacceptable token, latency, or cost regression against no-skill baselines.
 
+## The larger correction: the Harness must sit above the LLM
+
+Unlazy and model routing solve useful bounded problems, but neither is the final control plane. The required authority ladder is:
+
+```text
+Senior Harness
+  -> Lead LLM under an issued contract
+  -> bounded specialist workers
+  -> immutable candidate
+  -> independent verifier / arbiter
+  -> accepted outcome or evidence-backed rejection
+  -> human only when authority, business judgment, ethics, finance,
+     credentials, or irreversibility genuinely require it
+```
+
+The Lead LLM may propose routes. It cannot directly authorize workers, widen scope or spend, skip a required source/capability, verify its own candidate, repeat an unchanged failed path, accept an outcome, or promote learning. The durable execution graph issues every work order and the Harness is the only writer of acceptance state.
+
+No system found in the 2026-08-21 primary-source survey supplies this complete control plane as one product. The strongest composable precedents are:
+
+- Temporal, Dapr Agents, Microsoft Agent Framework, and LangGraph for durable/graph execution;
+- Agent Skills for portable human-readable capability packages;
+- OpenHands path-triggered context injection as a recall pattern, while injection still does not prove compliance;
+- MCP for tools/resources and A2A for agent interoperability beneath Harness policy;
+- OPA or Amazon Bedrock AgentCore Policy for model-independent authorization;
+- OpenTelemetry for schema-pinned trace capture;
+- OpenRouter only as a downstream provider gateway;
+- Claude, Codex, OpenHands, Factory, Devin, Cursor, Replit, and similar systems as replaceable worker/runtime adapters.
+
+The Nexus-specific product is the governance and integration above those primitives: task contracts, project archaeology, evidence/claim truth, policy compilation, anti-spin, independent acceptance, Capability Pack lifecycle, Horizon Engine, and the truthful human experience.
+
+## Project archaeology and the first commercial wedge
+
+The narrow external product remains **Unfinished AI Project Recovery**:
+
+> Bring the project Codex, Lovable, Replit, or another AI builder could not finish. The system discovers what can actually be verified, why progress stalled, what can be salvaged, and the shortest evidence-backed pathway to market.
+
+Discovery attempts a read-only inventory across repositories/worktrees, provider branches, AI conversations, plans, Wiki decisions, deployments, databases/migrations, integrations, tests/CI, runtime telemetry, accounts, and paid entitlements. It never claims perfect access. The output includes a coverage manifest and marks each material claim `verified`, `stale`, `conflicting`, `inferred`, `inaccessible`, or `unknown`.
+
+Graphify is an **Assess** candidate for bootstrapping code/corpus and local agent-history graphs, not truth authority. Its extracted/inferred provenance and Claude/Codex/Gemini transcript attribution are promising, but it still needs estate-corpus precision/recall, scale, privacy, export-fidelity, API-availability, and candidate-lineage tests. Direct vendor APIs and exact runtime evidence remain authoritative.
+
+The visual studio may show named bots at desks, but every animation is downstream of the event/evidence ledger. A bot works only while a real span and heartbeat exist; a green check requires a non-stale receipt bound to the exact candidate; telemetry loss freezes the room; changed candidate bytes stale the earlier verdict.
+
+## Information-gain anti-spin
+
+A retry is admissible only when it adds at least one of:
+
+- new authoritative evidence;
+- a discriminating controlled experiment;
+- a materially different specialist, tool, model, or method;
+- a safely reduced scope.
+
+The Harness fingerprints the hypothesis, evidence set/freshness, tools, capability versions, candidate, and expected observation. The same fingerprint is rejected before another model call. This replaces arbitrary “think harder” loops with evidence gain.
+
+## Evidence-gated Capability Packs
+
+The lifecycle is:
+
+```text
+candidate
+  -> first independently verified success
+  -> provisional and immediately reusable
+  -> qualified independent replay or second application
+  -> durable
+  -> dependency/vendor drift
+  -> stale and revalidation required
+  -> durable | quarantined | retired
+```
+
+A qualified second application uses identical frozen pack bytes, a separate principal, fresh workspace/session, no cached answer, comparable compatibility fingerprint, and objective evaluation. A Markdown lesson or repeated observation is not promotion evidence.
+
+## Continuous Horizon Engine
+
+Every conversation is a signal, not a research boundary. The Harness separately records:
+
+1. the literal authorized request;
+2. the deeper outcome and frustration;
+3. inferred adjacent questions, portfolio effects, risks, and opportunities;
+4. conflicts with current evidence, stack, paid entitlements, and prior decisions.
+
+The current user instruction outranks the portfolio North Star. Inferred outcomes and adjacent opportunities retain provenance, confidence, and `authorization_status=proposal`; they cannot silently widen execution authority.
+
+For genuinely strategic tasks, “15–20 moves ahead” becomes a validated branching move graph—not a twenty-year story. Each meaningful move declares its state change, parents, prerequisites, evidence, counter-case, owner, value/cost contract, reversibility, observable trigger, expiry, status, and required authority. An independent validator rejects cycles, duplicates, filler moves, empty state changes, and unobservable triggers. Routine tasks are exempt.
+
+The requested time horizons serve different purposes:
+
+- **3 and 6 months:** executable options, trials, vendor/API changes, and immediate threats;
+- **12 months:** capability, contracts, architecture, and specialist capacity with explicit signposts;
+- **5, 10, 15, and 20 years:** divergent scenarios, stress tests, robust capabilities, and option-preserving moves—never an approved backlog.
+
+Discovery is open in topical breadth but each scan run is bounded by a scoping question, cadence, source/privacy allowlist, spend, retention, value-of-information threshold, and stop conditions. Daily AI/vendor/security intelligence updates the signal ledger and affected decisions; it does not dump a wall of news on the human.
+
+Forecasts are separately governed from scenarios. A scored forecast needs mutually exclusive outcomes, probabilities, resolution criteria/source/date, scoring-rule version, freeze time, and a resolution receipt. Scenarios and strategic moves are not laundered into predictions.
+
+The fixed folklore that ordinary people see 2–3 moves, elite thinkers 9–12, or a named founder 12–15 was not supported by authoritative evidence found in the survey. Chess expertise research supports a better design principle: strong performers recognize better candidate moves earlier, search selectively, preserve branches, and learn from feedback. The Harness should reproduce those mechanisms rather than celebrate unsupported depth.
+
+## Transcript-derived leads that survived primary-source checking
+
+- Screenshot-to-code supports screenshots, Figma, and screen recordings as multimodal intent evidence; generated interfaces remain candidates, not requirements truth.
+- PostHog is an Assess candidate for product outcomes, replay, feature exposure, experiments, errors, logs, traces, and AI observability; instrumentation quality and independent candidate acceptance remain mandatory.
+- Zapier MCP can widen connected-app access, but only explicitly configured tools are available, successful calls consume plan tasks, and deletion removes its server logs. Consequential actions need external content-addressed receipts.
+- RTK can reduce noisy shell output, but output reduction is not bill reduction or evidence reduction. Consequential gates retain hashed raw output under Harness control, with compact views as a reversible presentation layer.
+- Matt Pocock's composable skills and curated lists are discovery feeds. Popularity and reputation never bypass license, security, compatibility, controlled-test, and replay gates.
+
+The durable rule is: **watch broadly, verify narrowly, integrate only what survives the Harness.**
+
 ## Connections
 
-[[nexus-prompt]] · [[prompting-claude-fable-5]] · [[skills-architecture-audit-2026-07-03]] · [[oh-my-codex-orchestration-2026-06]] · [[verified-data-plane-2026-07-16]]
+[[nexus-operating-model]] · [[nexus-dynamic-knowledge-operations]] · [[nexus-prompt]] · [[prompting-claude-fable-5]] · [[skills-architecture-audit-2026-07-03]] · [[oh-my-codex-orchestration-2026-06]] · [[verified-data-plane-2026-07-16]]
