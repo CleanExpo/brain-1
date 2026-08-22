@@ -328,3 +328,86 @@ Success measures:
 1. **Audience:** Who must receive value first—industry professionals, consumers or both through separate paths?
 2. **Identity:** Which existing brand should be the public home of the hub?
 3. **Pilot:** Which five newsletters or sources should power the first driving briefing?
+
+
+# Full-circle authority model
+
+Added from Phill's mobile clarification on 2026-08-23.
+
+## The community is larger than the contractor network
+
+The hub serves two connected groups:
+
+### People delivering the work
+
+- Restorers.
+- Cleaners.
+- Hygienists and consultants.
+- Suppliers and trainers.
+- Approved NRPG contractors.
+- Property and insurance professionals.
+
+They receive:
+
+- Better education.
+- Current industry information.
+- Training and tools.
+- Standards and compliance guidance.
+- Trusted public recognition.
+- Local professional connections.
+- Better-informed customers.
+
+### People needing the work
+
+- Homeowners and tenants.
+- Businesses and facility managers.
+- Strata and property managers.
+- Insurers and brokers.
+- Community organisations.
+- Families dealing with stressful property events.
+
+They receive:
+
+- Plain-English explanations.
+- Help understanding risks and next steps.
+- Questions to ask a contractor.
+- Warnings about unsafe or misleading claims.
+- Access to trained and checked professionals.
+- A trusted place to learn before making a decision.
+
+## The full-circle learning loop
+
+1. The public asks a real question.
+2. The hub finds and checks the evidence.
+3. DRQ explains it in plain English.
+4. CARSI turns repeated gaps into education.
+5. NRPG contractors apply the learning.
+6. Customers receive a better service.
+7. Outcomes and feedback return to Mission Control.
+8. The hub improves its guidance, training and tools.
+9. Good contractors gain trust, work and recognition.
+10. The whole industry becomes stronger.
+
+## Authority advantage for members
+
+Membership should mean more than a logo.
+
+Approved contractors gain:
+
+- Shared public education they can give customers.
+- Verified resource links.
+- Local event and referral visibility.
+- Audio and written updates.
+- Access to training and implementation guides.
+- A clear code of conduct.
+- Evidence of active professional development.
+- Association with a proactive, helpful industry authority.
+
+The authority claim must be earned through:
+
+- Accurate sources.
+- Visible corrections.
+- Fair moderation.
+- Strong contractor checks.
+- Useful public education.
+- Measured service outcomes.
