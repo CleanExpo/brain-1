@@ -325,6 +325,7 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 - [[knowledge/ai-llm/direct-preference-optimization-dpo]] — Direct Preference Optimization: Your Language Model is Secretly a Reward Model · Stanford University (A1)
 - [[knowledge/ai-llm/flan-instruction-tuning-zero-shot]] — Finetuned Language Models Are Zero-Shot Learners (FLAN / Instruction Tuning) · Google Research (A1)
 - [[knowledge/ai-llm/flashattention-io-aware-exact-attention]] — FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness · Stanford University / University at Buffalo (A1)
+- [[knowledge/ai-llm/google-gemini-3-5-transcribe-launch]] — Gemini 3.5 Transcribe: Google's Dedicated Speech-to-Text Model Pair · Google DeepMind (B2)
 - [[knowledge/ai-llm/google-gemini-3-6-flash-family-launch]] — Gemini 3.6 Flash, 3.5 Flash-Lite & 3.5 Flash Cyber: Token-Efficient Flash Tier for Agentic Workloads · Google DeepMind (A2)
 - [[knowledge/ai-llm/google-gemini-3-7-flash-launch]] — Gemini 3.7 Flash Launch: Faster Coding/Agentic Benchmarks, Default Agentic Video, Halved Introductory Price · Google DeepMind (A2)
 - [[knowledge/ai-llm/gpt-3-language-models-are-few-shot-learners]] — Language Models are Few-Shot Learners (GPT-3) · OpenAI (A1)
