@@ -313,6 +313,7 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 ## AI / LLM
 - [[knowledge/ai-llm/3blue1brown-but-what-is-a-gpt]] — But What Is a GPT? Visual Intro to Transformers (Deep Learning, Chapter 5) · 3Blue1Brown (Grant Sanderson) (B2)
 - [[knowledge/ai-llm/anthropic-building-effective-agents]] — Building Effective AI Agents · Anthropic (B2)
+- [[knowledge/ai-llm/anthropic-claude-fable-5-1-mythos-5-1-launch]] — Claude Fable 5.1 & Mythos 5.1: Quartered Cache-Read Pricing, Mid-Conversation Effort & Thinking Controls · Anthropic (A2)
 - [[knowledge/ai-llm/anthropic-claude-opus-5-launch]] — Claude Opus 5 Launch: 1M-Context Default, Thinking-On-By-Default, Effort Ladder to `max` · Anthropic (A2)
 - [[knowledge/ai-llm/anthropic-claude-platform-aug-2026-watermarking-pricing]] — Anthropic Aug 2026: Claude Text Watermarking (SynthID-Text), Sonnet 5 Pricing Made Permanent, Workspace-ID Header · Anthropic (A2)
 - [[knowledge/ai-llm/anthropic-claude-tool-use-documentation]] — Tool Use with Claude (Function Calling / Structured Tool Use) · Anthropic (B2)
@@ -345,6 +346,7 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 - [[knowledge/ai-llm/mixtral-of-experts-moe]] — Mixtral of Experts · Mistral AI (A2)
 - [[knowledge/ai-llm/openai-gpt-5-6-cyber-daybreak-launch]] — GPT-5.6-Cyber & Daybreak: OpenAI's Gated Dual-Use Cybersecurity Model · OpenAI (A2)
 - [[knowledge/ai-llm/openai-gpt-5-6-launch]] — GPT-5.6 Launch: Sol/Terra/Luna Family, Programmatic Tool Calling & Multi-Agent Orchestration · OpenAI (A2)
+- [[knowledge/ai-llm/openai-gpt-6-astra-launch]] — GPT-6 Astra: OpenAI's First Model to Cross the Preparedness Framework's Critical Cybersecurity Threshold · OpenAI (B2)
 - [[knowledge/ai-llm/openai-gpt-transcribe-live-transcribe-launch]] — GPT Transcribe & GPT Live Transcribe: OpenAI's Whisper Successors · OpenAI (A2)
 - [[knowledge/ai-llm/qlora-efficient-finetuning-quantized-llms]] — QLoRA: Efficient Finetuning of Quantized LLMs · University of Washington (A1)
 - [[knowledge/ai-llm/rag-survey-gao-2023]] — Retrieval-Augmented Generation for Large Language Models: A Survey · arXiv (Fudan University / Shanghai Research Institute for Intelligent Autonomous Systems) (A2)
