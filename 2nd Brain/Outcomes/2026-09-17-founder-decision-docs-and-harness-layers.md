@@ -81,6 +81,23 @@ scratchpad (`branch_triage.py`, `branch_triage2.py`).
     - the migration-runner DIRECT_URL work (its PR #328 was closed).
   - **Active today:** `feat/owners-corner-0917a` (another session) and `fix/iicrc-guard-gaps-20260917`.
 
+## Direct-to-main commits (17/09/2026)
+
+- **What:** Rana pushed 10 commits straight to CARSI `main` (`508bdcdb..79b4d21b`, the admin "command board"). It is 1,313 lines added and 753 removed, across 11 files.
+- **No PR:** GitHub's commit→pulls API returns no PR for them.
+- **CI:** green on `79b4d21b`.
+- **Why it matters:** `main` deploys to production on push, so this is evidence for DECISIONS #10 (the merge lane).
+
+## Stripe prep (17/09/2026)
+
+- **The script:** `scratchpad/carsi_stripe.py`.
+  - It reads the key from 1Password Carsi → Stripe → `secret-key` and never prints it.
+  - By default it only reads.
+  - It creates the yearly Price only with `--create-yearly`, and never duplicates one.
+- **Controls:**
+  - With the placeholder in 1Password, it refused with exit 1.
+  - With the Synthex key, it refused with "REFUSING: account name 'Synthex' is not CARSI", exit 1.
+
 ## Next action
 
 Round 6 review of the compliance branch, once the builder fixes the round-5 findings and brings in the latest `main`.
