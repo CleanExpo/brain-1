@@ -46,6 +46,14 @@ next to CARSI.
   Banned claims like "CARSI training leads to certification" and "you're certified" got
   through. The builder is now switching the check to block by default and allow only
   known-safe wording. Round 7 follows.
+- **Round 7 (`7241de89`): FAIL, 2 P1s, same root cause.** Everything else passed.
+  "Renewal/status" counts as safe wording even with no IICRC or CEC context, so claims like
+  "Certification renewal is free with every CARSI course" still pass. The builder is narrowing
+  that safe wording. Round 8 follows.
+- **Round 8 (`c928014c`): FAIL, 2 P1s.** Adding "your" still got claims through, e.g. "Your
+  certification renewal is free with every CARSI course". Safe wording is now an exact list of
+  approved phrases, and any "free / included / through / managed by CARSI" wording blocks.
+  Round 9 follows.
 - **In CARSI's own queue:** row 24 of `DECISIONS.md` on this branch.
 - **Merging:** only you can merge. Merging `main` deploys to carsi.com.au.
 

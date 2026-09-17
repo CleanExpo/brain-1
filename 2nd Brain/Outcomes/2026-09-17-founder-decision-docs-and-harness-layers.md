@@ -61,7 +61,16 @@ scratchpad (`branch_triage.py`, `branch_triage2.py`).
   - the other two are old CI/a11y tweaks.
 - **16 never had a PR:**
   - **Licence fixes are covered.** GP-498 and the CEC fail-closed fix are on main. #638 was solved on main another way: CEC hours now come only from the approvals registry.
-  - **Real gap: Stripe checkout hardening, 24/07.** It lives on `fix/checkout-stripe-timeout-20260724`, `codex/carsi-checkout-release-20260724` and `pilot/carsi-checkout504-20260723`. It adds a client timeout, no in-process retries, an end-to-end deadline and a durable dedup record. None of it is on main, and `src/lib/api/stripe.ts` on main has no timeout. No issue or PR shows it was fixed another way.
+  - **Stripe checkout hardening, 24/07: stopped on purpose, not lost.** It lives on `fix/checkout-stripe-timeout-20260724`, `codex/carsi-checkout-release-20260724` and `pilot/carsi-checkout504-20260723`.
+    - **What it was meant to add:** a client timeout, no in-process retries, an end-to-end deadline and a durable dedup record.
+    - **Why it stopped:** three cross-vendor review rounds kept finding deeper defects in the dedup layer. See memory `nexus-portfolio-build-pilot-20260723`. The ruling on record: the 504 fix is separable, and dedup needs its own scope.
+    - **Waiting on founder calls:**
+      - dedup behaviour when its store is down (fail-open or fail-closed);
+      - the repurchase policy;
+      - the real DigitalOcean and Cloudflare gateway timeouts.
+    - **Since then:** #812 (merged 13/09) fixed guest lockout and duplicate course charges.
+    - **Checked 17/09:** main's `stripe.ts` still has no timeout, and no open issue reports checkout 504s.
+    - **Next:** do not revive these branches. Reopen the 504 part only if 504s are seen again.
   - **Unshipped work, needs a decision:**
     - the Turnstile skip announcement (RA-4190);
     - front-desk voice server phase 3 (flag-off);
