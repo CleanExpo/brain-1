@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-08-08
+updated: 2026-09-17
 ---
 
 
@@ -298,6 +298,8 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[tech-drops-q2-2026]] — Advances from the May 2026 clip batch + implementation paths per business
 
 ## Quality
+- [[reticle-verify]] — Browser half of Done: Reticle drives the dev app; `reticle-gate.mjs` exit code is the proof (CARSI PR #821, 17/09/2026)
+- [[skill-watch]] — Daily 06:17 check of outside skills/tools, context budget (44.5k-token baseline) and unreviewed Claude Code releases
 
 - [[qa-lead]] — QA Lead skill: pass/fail rubric for code PRs, content, SEO reports, and design; blocks merges via board_mandates ci_status; sourced from AKQA/Publicis Sapient Tier-1 gap analysis
 - [[brand-guardian]] — Brand Guardian skill: editorial standards enforcer for all non-code output; per-business brand voice, $2B filter, one-hallucination auto-reject for client-facing content

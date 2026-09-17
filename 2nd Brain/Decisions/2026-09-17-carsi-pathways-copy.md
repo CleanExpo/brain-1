@@ -1,0 +1,46 @@
+---
+type: decision
+component: carsi-pathways-copy
+status: pending-founder
+created: 2026-09-17
+queue: AQ-011
+---
+
+# CARSI pathways page: read the rewritten copy
+
+**Recommendation: approve the rewrite.** It removes claims that could cost CARSI its IICRC CEC
+provider licence. It changes only wording, not how anything works.
+
+## Why
+
+- **The problem:** the old pathways FAQ said each CARSI pathway "maps directly to an IICRC
+  discipline" (WRT, AMRT, CCT). It also said "every course you complete contributes towards
+  certification". CARSI is a CEC provider, not an IICRC school, so both claims are banned
+  ([[carsi-designations-not-iicrc]]).
+- **Where the fix is:** branch `fix/iicrc-guard-gaps-20260917`, which also makes the CARSI
+  compliance checks stricter.
+
+## The changes
+
+| Where | Before | After |
+|---|---|---|
+| Pathways FAQ, "What is a learning pathway?" | "CARSI's pathways align with IICRC certification requirements … maps directly to an IICRC discipline such as WRT, AMRT, CCT … contributes towards certification" | "each one leads to a CARSI Southern Hemisphere Restoration Designation in a subject area such as water restoration, mould remediation or carpet cleaning. Only where the IICRC has approved a course does it also earn CECs." |
+| `pathways/page.tsx` lines 82–84 | "CARSI's CEC-approved courses let you accumulate credits within a structured pathway" | "CARSI's pathways give a structured sequence of courses rather than ad-hoc training; only where the IICRC has approved a course does it earn CECs." *(done in `497ae906`)* |
+| Line 81 | uses the ASD acronym next to CARSI | reworded so no IICRC acronym names a CARSI offering *(done in `497ae906`)* |
+| Line 87 | "target certification for each" | "the CARSI designation each leads to" *(done in `497ae906`)* |
+
+About 20 other files also say "IICRC certification" now, instead of a bare "certification"
+next to CARSI.
+
+## Status
+
+- **Compliance check reviews:** the independent review failed rounds 1–4. The misses got smaller
+  each round, and round 4 found two false alarms plus one missed wording
+  ("accreditation from CARSI"). Fixed in `497ae906`; the compliance check now also blocks "CARSI … CEC-approved", including when it is split across lines.
+- **Round 5 (`88a47405`): FAIL, 2 P1s.** The check is now too strict. It blocks true wording
+  like "track your CEC accumulation towards certification renewal" and "park accreditation
+  bodies" near CARSI. Sent back to the builder. Round 6 follows, then a draft PR.
+- **In CARSI's own queue:** row 24 of `DECISIONS.md` on this branch.
+- **Merging:** only you can merge. Merging `main` deploys to carsi.com.au.
+
+**To answer:** reply `AQ-011: yes`, or name the lines you want changed.

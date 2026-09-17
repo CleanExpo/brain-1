@@ -1,0 +1,54 @@
+---
+type: outcome
+component: founder-decision-docs-and-harness-layers
+status: shipped
+created: 2026-09-17
+---
+
+# Founder decision docs, Reticle Done gate, and the daily skill-watch job (17/09/2026)
+
+## What was done
+
+- **Six founder decisions** were queued as AQ-011 to AQ-016 in `Decisions/approvals_queue.md`, each with its own doc:
+  - [[2026-09-17-carsi-pathways-copy]]
+  - [[2026-09-17-impeccable-upgrade]]
+  - [[2026-09-17-memory-index-compaction]]
+  - [[2026-09-17-reticle-auto-trigger]]
+  - [[2026-09-17-android-keystore-password]]
+  - [[2026-09-17-carsi-prs-ready-to-merge]]
+- **Two system guides** were added and listed under "Quality" in `Wiki/index.md`: [[reticle-verify]] and [[skill-watch]].
+- **Reticle on CARSI:** PR #821 is open as a draft.
+  - Release gate PASS at `db6016ae`.
+  - Cursor review: round 1 FAIL, round 2 PASS.
+  - Follow-ups are tracked in issue #820.
+- **skill-watch:** LaunchAgent `com.unite.skill-watch` runs daily at 06:17. It was proved through `launchctl kickstart`: 3 runs, last exit 0, and the model review completed.
+- **CARSI compliance-check branch** `fix/iicrc-guard-gaps-20260917`:
+  - `497ae906` fixed the round-4 findings.
+  - `88a47405` renumbered the founder-queue row to 24.
+  - Round-5 Cursor review FAILED (2 P1s, both over-blocking true copy); back with the builder.
+
+## Evidence paths
+
+- **Daily report:** `Outcomes/skill-watch/2026-09-17-skill-watch.md` (a copy of `~/.local/state/skill-watch/2026-09-17.md`)
+- **Reviewer reports** (disposable review worktrees):
+  - `~/CARSI-review-db6016ae/reviewer-report.json` (PASS)
+  - `~/CARSI-review-a1f9569c/reviewer-report.json` (FAIL, round 4)
+
+## Still missing
+
+- **Founder answers:** AQ-011 to AQ-016.
+- **Compliance branch:** a builder fix for the round-5 P1s, a round-6 review, then the receipt, push and draft PR.
+- **CI:** `github-advanced-security` fails because the account has no Copilot licence. It is not a code finding.
+
+## Cleanup (17/09/2026)
+
+- **AQ-016 is done:** Phill merged #817, #819 and #821.
+- **Removed 13 worktrees:**
+  - the 10 disposable CARSI review worktrees;
+  - the 3 merged ones. Their HEADs matched the merged PR heads exactly.
+- **Failed-review reports** are archived to `~/.local/state/carsi-review-archive/`.
+- **Stopped:** the dev server (port 3917) and the Reticle service (port 4400).
+
+## Next action
+
+Round 6 review of the compliance branch, once the builder fixes the round-5 findings and brings in the latest `main`.

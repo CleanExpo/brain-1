@@ -144,3 +144,7 @@ created: 2026-09-17
 
 **Phill (unprompted, mid-session, follow-up):** "1 month free to setup and start"
 **Resolution:** DECIDED. The first month is free, so the owner can set up their AI key and get started. Billing of $99/month begins after 30 days. Questions for the build, not the founder: the trial is once per owner, and a card is taken up front, matching the yearly checkout. Both are recorded as defaults in the pitch.
+
+## Founder answers to pitch F1–F3 and new scope (17/09/2026, event)
+**Phill:** "Drafts only, I review the lessons, start the build - there needs to be a method where business owners signup to group meetings so others no someone is also available to start or join a group The owners have the ability to start a group, invite members, keep it as a secret group, etc. Look into this and anyo ther add-ons or enhancments we can add to enhacen the Owners Corner"
+**Resolution:** F1 DECIDED (drafts only). F2 DECIDED (Phill reviews every lesson). F3 not answered: the checkout is built behind a flag with the Stripe price ID read from env. Build authorised for slice 1. NEW SCOPE: owner-led groups. Owners sign up as available so others can see who is ready to start or join a group, and they can start a group, invite members and keep it secret. Research and shaping follow in Grills/19.
