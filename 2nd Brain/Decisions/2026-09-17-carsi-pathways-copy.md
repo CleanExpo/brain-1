@@ -54,6 +54,14 @@ next to CARSI.
   certification renewal is free with every CARSI course". Safe wording is now an exact list of
   approved phrases, and any "free / included / through / managed by CARSI" wording blocks.
   Round 9 follows.
+- **Round 9 (`145d9710`): FAIL, 2 P1s.** Approved phrases could still wrap a claim, e.g. "keep your
+  IICRC certification current, issued by CARSI".
+  - **Checked on today's `main` (`79b4d21b`):** main blocks none of those lines, and not even
+    "Get certified by CARSI", so the branch is strictly better than what is live now.
+  - **Found on both main and the branch:** "CARSI courses are IICRC certified" passes, because
+    the word "IICRC" excuses the claim.
+  - **Round 10 design:** near CARSI, every certification word blocks, IICRC or not. The only
+    exceptions are exact, whole approved sentences already in the site copy.
 - **In CARSI's own queue:** row 24 of `DECISIONS.md` on this branch.
 - **Merging:** only you can merge. Merging `main` deploys to carsi.com.au.
 
