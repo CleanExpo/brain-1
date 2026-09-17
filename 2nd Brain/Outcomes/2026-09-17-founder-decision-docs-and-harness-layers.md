@@ -49,6 +49,29 @@ created: 2026-09-17
 - **Failed-review reports** are archived to `~/.local/state/carsi-review-archive/`.
 - **Stopped:** the dev server (port 3917) and the Reticle service (port 4400).
 
+## CARSI local-branch triage (17/09/2026, read-only, nothing deleted)
+
+82 local branches hold commits that are on no remote branch. The scripts and full output are in the session
+scratchpad (`branch_triage.py`, `branch_triage2.py`).
+
+- **61 are safe to delete.** Each branch's tip is exactly the head of a merged PR. One more branch is behind its merged head.
+- **4 have commits after the merge.** None of them matters now:
+  - the `llms.txt` licence fix is already on main;
+  - the CCW "bring a laptop" email line is stale, because the roadshows ran 22–31 July;
+  - the other two are old CI/a11y tweaks.
+- **16 never had a PR:**
+  - **Licence fixes are covered.** GP-498 and the CEC fail-closed fix are on main. #638 was solved on main another way: CEC hours now come only from the approvals registry.
+  - **Real gap: Stripe checkout hardening, 24/07.** It lives on `fix/checkout-stripe-timeout-20260724`, `codex/carsi-checkout-release-20260724` and `pilot/carsi-checkout504-20260723`. It adds a client timeout, no in-process retries, an end-to-end deadline and a durable dedup record. None of it is on main, and `src/lib/api/stripe.ts` on main has no timeout. No issue or PR shows it was fixed another way.
+  - **Unshipped work, needs a decision:**
+    - the Turnstile skip announcement (RA-4190);
+    - front-desk voice server phase 3 (flag-off);
+    - GYB courses N3–N6;
+    - media manifests for 37 courses;
+    - course-finalisation guards;
+    - the course-completion audit docs;
+    - the migration-runner DIRECT_URL work (its PR #328 was closed).
+  - **Active today:** `feat/owners-corner-0917a` (another session) and `fix/iicrc-guard-gaps-20260917`.
+
 ## Next action
 
 Round 6 review of the compliance branch, once the builder fixes the round-5 findings and brings in the latest `main`.

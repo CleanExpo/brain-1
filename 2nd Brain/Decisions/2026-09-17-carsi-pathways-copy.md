@@ -39,7 +39,13 @@ next to CARSI.
   ("accreditation from CARSI"). Fixed in `497ae906`; the compliance check now also blocks "CARSI … CEC-approved", including when it is split across lines.
 - **Round 5 (`88a47405`): FAIL, 2 P1s.** The check is now too strict. It blocks true wording
   like "track your CEC accumulation towards certification renewal" and "park accreditation
-  bodies" near CARSI. Sent back to the builder. Round 6 follows, then a draft PR.
+  bodies" near CARSI. Fixed in `0ccb5d8a`. The check now blocks only wording that credits
+  CARSI with the certification. The latest `main` was merged in as `57384d68`, and every
+  offline check passed (1,504 tests).
+- **Round 6 (`57384d68`): FAIL, 6 P1s.** The round-5 fix went too far the other way.
+  Banned claims like "CARSI training leads to certification" and "you're certified" got
+  through. The builder is now switching the check to block by default and allow only
+  known-safe wording. Round 7 follows.
 - **In CARSI's own queue:** row 24 of `DECISIONS.md` on this branch.
 - **Merging:** only you can merge. Merging `main` deploys to carsi.com.au.
 
