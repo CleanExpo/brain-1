@@ -65,3 +65,6 @@ _Credibility-tiered index of ingested sources. One line per source. Started 2026
 - [The most important concept to learn in AI... (Alex Finn — local AI masterclass)](Completed/The most important concept to learn in AI....md) — tier-3 — local-ai-sovereignty — ingested 2026-06-30
 - [This "Karpathy System" could 701x your AI Workflows (86,000 GitHub Stars!)](Completed/This "Karpathy System" could 701x your AI Workflows (86,000 GitHub Stars!).md) — tier-3 — agent-orchestration — ingested 2026-06-30
 - [CopilotKit OpenTag](Completed/CopilotKitOpenTag OpenTag.md) — tier-2 — telegram-agent — ingested 2026-06-30 (studied for Telegram impl)
+
+## Paperclip re-look — ingested 2026-09-25
+- [you need to try Paperclip RIGHT NOW! (NetworkChuck)](Completed/you need to try Paperclip RIGHT NOW!.md) — tier-3 — agent-orchestration — ingested 2026-09-25 (distilled to Wiki/paperclip-networkchuck-2026-09-24-ingest.md)
