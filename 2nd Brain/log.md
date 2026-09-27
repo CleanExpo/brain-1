@@ -6,3 +6,4 @@
 2026-07-14 | ingest | ccw-sds-catalog-2026-07-14.md | CCW SharePoint SDS library (425 PDFs, 315 current) extracted and cataloged; feeds Margot CCW bot via corpus sync
 2026-07-14 | outcome | Outcomes/2026-07-14-skills-adoption-backlog-pocock-indydevdan.md | CCW SDS ingest done via zip; Margot ping blocked (RA-2989 env debt)
 2026-07-14 | ingest | anthropic-course-ch1..ch4-2026-07-14-ingest.md | full 3h46m Anthropic course distilled from X-video subtitles into 4 chapter pages; pointer follow-up closed
+2026-09-27 | ingest | opus55-jev-routing-2026-09-27-ingest.md, nine-claude-skills-dubibubi-2026-09-27-ingest.md, test-catalogue-100-2026-09-27.md | 2 Web Clipper videos distilled, raw archived to Sources/Completed; 92-test catalogue, 8 built in RestoreAssist 3f8e836d
