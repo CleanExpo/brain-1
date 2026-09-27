@@ -78,3 +78,5 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[github-synthex-README]] — synthex: Marketing Made Easy
 - [[github-synthex-docs-README]] — synthex — docs/README.md
 - [[github-synthex-tech-stack]] — synthex Tech Stack
+- [[Opus 5.5 + Jev Might Be the Ultimate AI Combo]] — Zubair Trabzada, 2026-09-27; distilled into [[opus55-jev-routing-2026-09-27-ingest]]
+- [[9 Claude Skills I Use Every Single Day]] — Dubibubi, 2026-09-26; distilled into [[nine-claude-skills-dubibubi-2026-09-27-ingest]]
