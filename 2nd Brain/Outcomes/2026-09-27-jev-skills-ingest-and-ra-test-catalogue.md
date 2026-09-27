@@ -25,7 +25,7 @@ created: 2026-09-27
 ## Still missing
 
 - RA branch not pushed: it touches tenancy, so it needs the full independent review lane before push.
-- Type-check: first run crashed (out of memory); re-run pending at time of writing.
+- Type-check: UNPROVEN. Full tsc re-run gave 205 errors, 0 in the changed files; the errors come from the stale symlinked main-checkout node_modules, not this change. Needs a clean install to prove.
 - Live defect SEC-TOKEN-01 (portal token in localStorage) not fixed — next experiment.
 - 41 TODO tests.
 
