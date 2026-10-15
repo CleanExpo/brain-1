@@ -1,9 +1,9 @@
 ---
 type: index
 name: Outcomes
-description: OKF index — 41 concepts, 7 subfolders
+description: OKF index — 42 concepts, 7 subfolders
 okf_version: "0.1"
-updated: 2026-08-10
+updated: 2026-10-15
 ---
 
 <!-- okf:generated -->
@@ -68,3 +68,4 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-07-27-performance-audit]] — Outcome — Performance audit ignore-filter patch and index drift cleanup
 - [[daily_ops_template]] — Daily ops — YYYY-MM-DD
 - [[weekly_scorecard]] — Weekly scorecard — Week YYYY-WW
+- [[2026-10-15-wool-course-plaud-import]] — Six Plaud wool-course discussions imported with complete available transcripts, source provenance and coverage caveats

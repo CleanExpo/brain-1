@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-08-08
+updated: 2026-10-15
 ---
 
 
@@ -453,3 +453,7 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[opus55-jev-routing-2026-09-27-ingest]] — Zubair Trabzada: a cheap non-LLM decision model (TypeSafe Jev) triages requests so Opus 5.5 only writes when a reply is needed (creator demo: 12 to 4 Opus calls, UNVERIFIED). Jev API, price and question types verified; hosting region NOT published, so no Australian customer data until confirmed in writing
 - [[nine-claude-skills-dubibubi-2026-09-27-ingest]] — Dubibubi's 9 daily Claude skills mapped against the estate: adopt vibe-security's checklist as tests and autoresearch's keep-or-discard loop; skip Caveman (JetBrains measured 8.5% not 65%); Pocock, HyperFrames, Impeccable already in use
 - [[test-catalogue-100-2026-09-27]] — 92-test security/tenancy catalogue for RestoreAssist, portable to other projects: 8 built and proven red-then-green (RA branch tests/security-catalogue-20260927, 3f8e836d), 41 already exist, 41 to do, 1 live defect (portal token in localStorage)
+
+## Carpet Cleaning Courses
+
+- [[Carpet Cleaning - Wool Course/index]] — Six Plaud wool-course discussions: two each on 9, 12 and 14 October 2026; original AI notes and all 8,469 available transcript segments; sparse 14 October source coverage is flagged
