@@ -99,8 +99,8 @@ The context: Google removed Business Profile chat and call history in July 2024 
 | 1 | **AI receptionist (answering service)** | 24/7 voice answers, triage, quote request, books or requests a callback, urgent escalation to a human | Partner first (voice stack), our brain (knowledge, booking, CRM) | Disclose AI and recording at the start of every call (safest all-party rule; NSW is all-party, Victoria sources conflict); Privacy Act; emergency escalation | A$79–699/month plus setup A$0–1,000+; Hey Jodie A$99 flat; ReceptFlow A$79.99/199/399 | `lib/sms` (Twilio), voice generation; W1-06 bounded reception spec |
 | 2 | **Missed-call text-back** | Texts the caller within seconds when a call is missed | Build (Twilio already in `lib/sms`) | Keep it **transactional**: any promotional content makes it commercial under the Spam Act, needing consent, sender ID and unsubscribe; alphanumeric sender IDs can't receive "STOP" replies `[VERIFIED: ACMA]`; Sender ID Register labels unregistered IDs "Unverified" from 01/07/2026 | Bundled in GHL; standalone apps | `lib/sms` |
 | 3 | **Website agent/chat widget** | Answers from an approved knowledge base only, captures the lead, hands over to a human | Build (exists, bounded) | Tenant-bound leads; no invented answers; transcript retention policy | GHL Conversation AI bundled or US$97 add-on (sources conflict) | W1-06: widget, keys, quotas exist; lead-identity seam open |
-| 4 | **CRM** | Contacts, pipeline, every call/chat/form → one timeline, outcome receipt | Native Synthex CRM for small clients; **sync** to their field-service tool if they have one | Privacy Act APPs; data export | Durable from US$12–15/month with basic CRM; GHL US$97–497 | `app/api/contacts`, `app/api/leads`, CRM rollups (Phase 2 tenant fixes apply) |
-| 5 | **Booking and job sync** | Online booking or quote request → ServiceM8 / Tradify / simPRO / Xero | Integrate (don't rebuild field-service software) | — | ServiceM8 from A$29/month; Tradify per user; simPRO quote-based `[MARKET]` | Not built |
+| 4 | **CRM — RestoreAssist only** (founder decision 16/10/2026) | Every call, chat and form → one RestoreAssist customer and job record, with an outcome receipt | **RestoreAssist** is the CRM and job system; Synthex/Nexus capture leads and hand them to RestoreAssist. No third-party CRM. | Privacy Act APPs; data export; tenant isolation | Durable from US$12–15/month with basic CRM; GHL US$97–497 (for comparison only) | RestoreAssist (job capture → report → scope → invoice); `app/api/leads` hand-off seam (C2/F1) |
+| 5 | **Booking and job creation in RestoreAssist** | Online booking or quote request creates the job directly in RestoreAssist | Build the hand-off into RestoreAssist; **no ServiceM8, Tradify or simPRO sync** (founder decision 16/10/2026) | Consent; data minimisation | — | RestoreAssist jobs; not yet wired from websites |
 | 6 | **Reviews engine** | Post-job request (SMS/email), display, reply drafts for human approval | Build (mostly exists) | Maps policy: no incentives, gating or requested wording `[VERIFIED]`; ACCC fake-review rules | Bundled in GHL | `app/api/reviews`, public reviews route |
 | 7 | **Call tracking and attribution** | Which page, ad or GBP drove the call → booked job | Partner (WildJar or Jet: decision pending) | Recording disclosure | Vendor quotes | F1 lead→job join planned |
 | 8 | **Payments and deposits** | Deposit on booking; invoice link | Stripe (exists) | Consumer law on deposits and refunds | Card fees | `app/api/stripe` |
@@ -134,7 +134,7 @@ The context: Google removed Business Profile chat and call history in July 2024 
 | GoHighLevel | CRM, funnels, sites, SMS, AI chat/voice, SaaS mode | US$97 / 297 / 497 per month plus usage (US$20–150) | DIY and generic; no truth or proof loop; agencies resell templates |
 | Durable | AI site, basic CRM, invoicing | ~US$12–95 per month | Template sites; no refresh, evidence or local depth |
 | AU AI receptionists (Hey Jodie, ReceptFlow, Sophiie and others) | Call answering, booking | A$79–699 per month | Don't improve the site or the content |
-| ServiceM8 / Tradify / simPRO | Field-service job management | A$29+/month; per user; quote-based | Not marketing; we **integrate**, not compete |
+| ServiceM8 / Tradify / simPRO | Field-service job management | A$29+/month; per user; quote-based | Not integrated (founder decision): **RestoreAssist** is our job and CRM system, and a reason clients stay in the ecosystem |
 | Local SEO agencies (Localsearch etc.) | Sites and SEO packages | Not verified this round | Rarely capture or booked-job reporting |
 
 **Positioning:** "The website that answers the phone, books the job, and gets better every month — from your real work."
@@ -148,7 +148,7 @@ Labour, not tokens, sets the margin (W6). Founder rules apply: no ad spend, vett
 | Tier | Includes | Price test |
 |---|---|---|
 | **Care** | Monthly refresh loop (fact register, decay fixes, 1 evidence-led page update), reviews engine, missed-call text-back, consent and accessibility layer | Within the existing retainer band (A$1,490–2,500) — founder to set |
-| **Grow** | Care + recent-jobs feed, questions-to-content loop, website agent, CRM and booking sync, monthly video watch page | Upper retainer band |
+| **Grow** | Care + recent-jobs feed, questions-to-content loop, website agent, RestoreAssist CRM and booking, monthly video watch page | Upper retainer band |
 | **Concierge** | Grow + 24/7 AI receptionist, emergency dispatch mode, call tracking and booked-job reporting | Retainer + per-minute pass-through |
 
 Add-ons can also be sold one at a time to portfolio sites first (CCW, CARSI, RestoreAssist, DR, NRPG) to prove each one.
@@ -168,14 +168,14 @@ Add-ons can also be sold one at a time to portfolio sites first (CCW, CARSI, Res
 
 1. Brand and positioning: "Living Website" under Unite Group (Synthex stays internal)?
 2. Voice-stack partner versus build for the AI receptionist. A vendor trial is a new cost.
-3. Which field-service tools to integrate first (ServiceM8 is most common among small AU trades `[MARKET]`).
+3. ~~Which field-service tools to integrate~~ **Decided 16/10/2026: RestoreAssist only** — no ServiceM8/Tradify/simPRO sync.
 4. Pilot clients: DR + CCW as above?
 5. Legal review scope: call recording (Victoria), Privacy Act automated-decision disclosure, Spam Act templates.
 6. Tier prices.
 
 ## 10. What was not verified (next research round)
 
-- Official vendor pages for GoHighLevel, Durable, ServiceM8, Tradify, simPRO and each AI receptionist (figures above are aggregator or vendor-blog figures).
+- Official vendor pages for GoHighLevel, Durable and each AI receptionist (figures above are aggregator or vendor-blog figures).
 - Victorian call-recording law; the OAIC automated-decision guidance text itself.
 - Localsearch / AU agency website packages and prices.
 - Measured missed-call rates for AU trades (only vendor claims found).
