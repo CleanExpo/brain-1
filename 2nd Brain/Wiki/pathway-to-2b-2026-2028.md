@@ -69,6 +69,8 @@ Owner: PM-Core + per-business senior PMs (PM-[[ccw]], PM-RA, PM-DR, PM-[[synthex
 
 Owner: CMO bot (reframed 2026-05-13 — see [[pi-ceo-architecture]]). Quality gate: [[brand-guardian]].
 
+- **2026-10-16 (event):** REE search-intelligence + commercial plan aligned to these constraints: Synthex/REE as the in-house engine, vetted clients via a paid diagnostic, and an audio/video briefing for Phill. The research lanes' A$1,000 paid-amplification proposal was **removed** per NO AD SPEND. See [[ree-commercial-plan-2026-10]] and [[ree-top-50-initiatives-2026-10]].
+
 ### Pillar 3 — Customer Success (vetted only)
 
 First-client treatment ([[ccw|CCW]]) is the standard:

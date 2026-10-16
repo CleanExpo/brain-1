@@ -1,6 +1,6 @@
 ---
 type: wiki
-updated: 2026-07-16
+updated: 2026-10-16
 last_review_by: Margot overnight-prep 2026-06-09
 last_delta: 2026-07-16 — Unite-Hub → Unite-Group Nexus connector rename fully shipped to prod via PR #786 (merge ae1727bd), zero stale Unite-Hub strings live. Version contradiction still unresolved (package.json=2.0.1 vs CHANGELOG=v11.1 vs PROGRESS.md stuck 2026-02-16). 4 RLS leaks OPEN-TRUE. Awaiting [[founder]] call.
 ---
@@ -9,14 +9,14 @@ last_delta: 2026-07-16 — Unite-Hub → Unite-Group Nexus connector rename full
 
 > **Naming (2026-07-16):** Synthex is a *product under* the [[unite-group-nexus-architecture|Unite-Group Nexus]] umbrella — not the umbrella itself. The Unite-Hub→Unite-Group Nexus rename residuals (connector code, `unitehub` service keys, `UniteHubWidget`) were cleared in Synthex PR #786 and deployed to prod 2026-07-16.
 
-Marketing-automation SaaS and AI-powered social media management platform (MIT licensed). Unite-Group product — used internally across the portfolio, sold to external clients (including white-label agency portals), and hosted at synthex.social with over 1,000 active users.
+Marketing-automation and AI social/content platform, hosted at synthex.social. **State (16/10/2026):** Synthex's governance canon (`docs/governance/CLAUDE.md`, reconstructed 15/06/2026) defines it as an **internal Unite Group tool, not a public SaaS**; outside clients are served as a Unite Group **managed service** using Synthex internally. See [[ree-commercial-plan-2026-10]]. Earlier wording here — "sold to external clients (including white-label agency portals)" and "over 1,000 active users" — is **UNVERIFIED** legacy public-SaaS copy, also flagged in Synthex's README. Do not quote it. The [[pathway-to-2b-2026-2028|pathway]] still targets external Synthex revenue: founder decision on SaaS vs managed service ([[ree-contradictions-and-open-decisions-2026-10]]).
 
 **GitHub:** CleanExpo/Synthex  
 **Version:** 2.0.1 (package.json) / v11.1 latest changelog release (2026-03-24)  
 **Production:** https://synthex.social  
 **Primary external client using Synthex:** [[ccw]] — uses Synthex for outbound email, segmentation, and campaign triggers driven by CRM-ERP events.
 
-Synthex automation delivers a 2.2x average engagement boost and 87% time savings.
+**UNVERIFIED (16/10/2026):** the "2.2x average engagement boost and 87% time savings" figures are legacy README marketing copy with no measured source. Do not quote them. Search-intelligence work (REE) lives in [[search-intelligence/ree-reverse-engineer-everything|REE]].
 
 ## Operator Cockpits
 
