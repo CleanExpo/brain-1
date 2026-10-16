@@ -1,14 +1,14 @@
 ---
 type: wiki
 title: Claude Motion → Synthex Motion Studio (Oct 2026)
-description: What Claude Motion is (official facts), the method that makes it look expensive (brief not wish, house-style file, references, self-critique, one-defect fixes), why Synthex can't call it by API, and how Synthex delivers the same thing natively with Remotion, brand motion tokens, claims registers and its Remotion skill suite
+description: What Claude Motion is (official facts), the RoboNuggets guide (plan-first prompt shape, 6-words rule, green-screen overlay, HyperFrames vs Remotion licence), the method that makes it look expensive (brief not wish, house-style file, references, self-critique, one-defect fixes), why Synthex can't call it by API, and how Synthex delivers the same thing natively with Remotion, brand motion tokens, claims registers and its Remotion skill suite
 updated: 2026-10-16
 tags: [synthex, video, claude-motion, remotion, motion-graphics, ree]
 ---
 
 # Claude Motion → Synthex Motion Studio (16/10/2026)
 
-Sources: [[claude-motion-tutorial-transcripts-2026-10-16]] (6 tutorials). The founder's requested video "How to use Claude MOTION better than 99% of people (in 3 simple steps)" was **not found** on YouTube search or in any vault on 16/10/2026; add it when the link is known. Related: [[greg-isenberg-writing-style-2026-10]], [[living-website-engine-2026-10]].
+Sources: [[robonuggets-claude-motion-guide-2026-10-15]] (RoboNuggets guide PDF, supplied by Phill 16/10/2026 — the companion to the requested video) and [[claude-motion-tutorial-transcripts-2026-10-16]] (6 tutorials). The video itself ("How to use Claude MOTION better than 99% of people (in 3 simple steps)") was not found on YouTube search on 16/10/2026. Related: [[greg-isenberg-writing-style-2026-10]], [[living-website-engine-2026-10]].
 
 ## Official facts `[VERIFIED: support.claude.com/en/articles/17454997, claude.com/resources/articles/dashboards-and-motion, 16/10/2026]`
 
@@ -18,6 +18,19 @@ Sources: [[claude-motion-tutorial-transcripts-2026-10-16]] (6 tutorials). The fo
 - Counts toward plan usage limits; long or complex animations use more.
 - Hand-off partners: Adobe, Descript, HeyGen, Higgsfield, invideo, Luma AI, Runway (Canva, Captions coming).
 - **No public API was found**, so Synthex cannot call Claude Motion directly.
+
+## RoboNuggets guide — what it adds `[guide, facts checked 15/10/2026; beta details may change]`
+
+1. **Plan first in a normal chat** (cheap), then take the prompt into Motion (Artifacts → Motion, Output → Motion, `/motion`, or just ask). Model picker under the prompt box (they used Opus 5.5, Medium effort).
+2. **The prompt shape** (their coffee ad): first line = job, length, size, fps → **the look** (style + exact hex colours + texture details) → **who watches and where** → **scenes with seconds that add to the total**, one idea each → **Avoid** (more than 6 words on screen at once, text near edges, any fact or logo not given) → **Done means** (all scenes in order, readable at phone size, name holds at the end).
+3. **Edit without rebuilding:** Tweaks (words, scene length, speed 0.5×/1×/2×), Comment pinned on one object, or chat edits that say what stays the same.
+4. **Share/export:** private by default; view/comment/edit access; Export → MP4 (resolution, fps, quality in the beta).
+5. **Your own footage:** Motion can't take video in. Export graphics on solid green **#00B140** and key them over your footage in the editor (untested by the authors). Keep green out of the graphics.
+6. **Cost:** no extra fee; counts toward plan limits; no published per-animation figure.
+7. **AI images/video via Kie AI** (GPT Image 2 ≈ $0.05/2K image; Kling 3.0 ≈ $0.45/5s 1080p; Seedance 2.5 ≈ $1.58/5s 720p). **Not for Synthex brand output:** conflicts with the real-images-only rule (direct provider calls fail CI). Use real job photos instead.
+8. **No Motion plan?** HyperFrames (HeyGen, Apache 2.0, free incl. business use, renders locally, **holds your own video and audio**, Claude Code plugin + HyperFrames Studio). **Remotion is free only for individuals, non-profits and for-profit companies with up to 3 employees; bigger companies need a paid company licence** — Synthex uses Remotion today, so Unite Group must confirm its licence or move Motion Studio to HyperFrames.
+9. **Review rig:** a local app with one card per scene, comment pins at a second and a spot, "Copy comments" back to Claude, "Render". Matches our one-still-per-second critique loop.
+10. **8 style prompts** (kinetic type, risograph, blueprint-to-real, chalkboard, isometric, 8-bit select, sketchnote, pop-art comic) all share one template: length + style + colours/texture → what appears scene by scene with exact words → how things move → final frame and hold → "every key moment holds still for at least a second… big readable text" → "give me the plan in three lines first".
 
 ## The method that works `[UNCONFIRMED: creator tests]`
 
