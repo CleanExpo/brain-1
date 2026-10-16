@@ -7,7 +7,6 @@ tags: [synthex, websites, crm, ai-receptionist, content-refresh, compliance]
 ---
 
 Related: [[argon-writing-and-agent-ready-web-2026-10]], [[ree-commercial-plan-2026-10]], [[ree-top-50-initiatives-2026-10]].
-Related: [[argon-writing-and-agent-ready-web-2026-10]], [[ree-commercial-plan-2026-10]], [[ree-top-50-initiatives-2026-10]].
 
 # Living Website Engine — research brief (v1)
 
