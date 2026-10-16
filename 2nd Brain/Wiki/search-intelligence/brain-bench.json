@@ -6,5 +6,6 @@
   {"question": "Zanet Design google maps health path and the review keyword tip", "expect_file_contains": "zanet-design-doctrine"},
   {"question": "should we write in Gemini Argon style for Google and how do we make our website agent-friendly", "expect_file_contains": "argon-writing-and-agent-ready-web-2026-10"},
   {"question": "how do we keep client websites updated and add a CRM widget and AI answering service", "expect_file_contains": "living-website-engine-2026-10"},
-  {"question": "how does Greg Isenberg write and how do I write in his style", "expect_file_contains": "greg-isenberg-writing-style-2026-10"}
+  {"question": "how does Greg Isenberg write and how do I write in his style", "expect_file_contains": "greg-isenberg-writing-style-2026-10"},
+  {"question": "how do we make Claude Motion style motion graphics videos in Synthex", "expect_file_contains": "claude-motion-studio-2026-10"}
 ]

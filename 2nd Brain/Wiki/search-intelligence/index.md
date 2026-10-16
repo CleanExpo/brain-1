@@ -1,7 +1,7 @@
 ---
 type: index
 name: search-intelligence
-description: OKF index — 18 concepts, 0 subfolders
+description: OKF index — 19 concepts, 0 subfolders
 okf_version: "0.1"
 updated: 2026-10-16
 ---
@@ -13,6 +13,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 
 ## Concepts
 - [[argon-writing-and-agent-ready-web-2026-10]] — Argon writing and the agent-ready web — what to actually follow (Oct 2026): Greg Isenberg's Gemini 4 Argon video decoded (voice-skill writing method, references for creative, plan/subagents/goal/learn) and checked against Google's own AI-search and agent-friendly-site guidance — there is no "Argon style for Google"; write people-first non-commodity content in your own voice and build sites agents can read and act on
+- [[claude-motion-studio-2026-10]] — Claude Motion → Synthex Motion Studio (Oct 2026): What Claude Motion is (official facts), the method that makes it look expensive (brief not wish, house-style file, references, self-critique, one-defect fixes), why Synthex can't call it by API, and how Synthex delivers the same thing natively with Remotion, brand motion tokens, claims registers and its Remotion skill suite
 - [[greg-isenberg-writing-style-2026-10]] — Greg Isenberg writing style — corpus analysis behind the greg-style-writer skill (Oct 2026): How Greg Isenberg writes and speaks (measured from 20 video transcripts and 20 newsletter essays): sentence and paragraph dials, rhythm moves, spoken vs written lexicon, formats, and the guardrails for Phill writing in this style without copying Greg's identity
 - [[living-website-engine-2026-10]] — Living Website Engine — refresh, enrich and capture loops plus add-on catalogue (v1): Research brief for keeping client and portfolio websites true, alive and converting — Google's freshness rules, refresh triggers, recent-jobs and questions-to-content loops, AI receptionist, missed-call text-back, chat widget, CRM/booking sync, AU compliance (Privacy Act ADM 10/12/2026, Spam Act, call recording), market prices and pilot
 - [[ree-agent-engineering-lessons-2026-10]] — Agent-engineering lessons from the REE build (Cloudroom cloud, 16/10/2026): Reusable lessons — YouTube transcripts are bot-walled from cloud sandboxes (fetch read-only via room-cli mac run); the PR release gate cannot finish in a Cloudroom cloud sandbox (no container namespaces for CI-mirror services, codex bwrap fails); Cloudroom Codex threads work as independent reviewers; ugrep silently fails on long lines; resetMocks hollows collection-time mocks
