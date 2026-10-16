@@ -1,7 +1,7 @@
 ---
 type: index
 name: search-intelligence
-description: OKF index — 15 concepts, 0 subfolders
+description: OKF index — 16 concepts, 0 subfolders
 okf_version: "0.1"
 updated: 2026-10-16
 ---
@@ -12,6 +12,7 @@ updated: 2026-10-16
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 
 ## Concepts
+- [[argon-writing-and-agent-ready-web-2026-10]] — Argon writing and the agent-ready web — what to actually follow (Oct 2026): Greg Isenberg's Gemini 4 Argon video decoded (voice-skill writing method, references for creative, plan/subagents/goal/learn) and checked against Google's own AI-search and agent-friendly-site guidance — there is no "Argon style for Google"; write people-first non-commodity content in your own voice and build sites agents can read and act on
 - [[ree-agent-engineering-lessons-2026-10]] — Agent-engineering lessons from the REE build (Cloudroom cloud, 16/10/2026): Reusable lessons — YouTube transcripts are bot-walled from cloud sandboxes (fetch read-only via room-cli mac run); the PR release gate cannot finish in a Cloudroom cloud sandbox (no container namespaces for CI-mirror services, codex bwrap fails); Cloudroom Codex threads work as independent reviewers; ugrep silently fails on long lines; resetMocks hollows collection-time mocks
 - [[ree-board-decisions-2026-10]] — REE Board decisions — spec review and commercial review (16/10/2026): What the Board decided for REE — Board 1 revised the spec (seven changes, three roles + Executor); Board 2 decided the first 30 days of the commercial plan (month-one order A1, C1, A5, A6, C3, B8, F1, D1, H1, B1; DR + CCW pilots; manual A$900 diagnostic), cuts, riskiest assumption and kill-switches
 - [[ree-commercial-plan-2026-10]] — REE commercial plan — one engine, two markets (October 2026): How Synthex + REE grows the portfolio AND earns from vetted outside clients as a Unite Group managed service — Proof-to-Booking positioning, offer ladder with AUD price tests, hours-budget margin maths, AU legal guardrails, and alignment with the $2B pathway non-negotiables (no ad spend, vetted clients, video-first)

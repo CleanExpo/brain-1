@@ -1,7 +1,8 @@
 [
-  { "question": "what is the REE reverse engineer everything loop and the six evidence states", "expect_file_contains": "ree-reverse-engineer-everything" },
-  { "question": "how much should we charge for the REE evidence retainer and how many human hours keep a 60% margin", "expect_file_contains": "ree-commercial-plan-2026-10" },
-  { "question": "is llms.txt needed for Google AI search and when was the September 2026 spam update", "expect_file_contains": "ree-platform-facts-2025-2026" },
-  { "question": "what did the board decide for the first 30 days of the commercial plan", "expect_file_contains": "ree-board-decisions-2026-10" },
-  { "question": "Zanet Design google maps health path and the review keyword tip", "expect_file_contains": "zanet-design-doctrine" }
+  {"question": "what is the REE reverse engineer everything loop and the six evidence states", "expect_file_contains": "ree-reverse-engineer-everything"},
+  {"question": "how much should we charge for the REE evidence retainer and how many human hours keep a 60% margin", "expect_file_contains": "ree-commercial-plan-2026-10"},
+  {"question": "is llms.txt needed for Google AI search and when was the September 2026 spam update", "expect_file_contains": "ree-platform-facts-2025-2026"},
+  {"question": "what did the board decide for the first 30 days of the commercial plan", "expect_file_contains": "ree-board-decisions-2026-10"},
+  {"question": "Zanet Design google maps health path and the review keyword tip", "expect_file_contains": "zanet-design-doctrine"},
+  {"question": "should we write in Gemini Argon style for Google and how do we make our website agent-friendly", "expect_file_contains": "argon-writing-and-agent-ready-web-2026-10"}
 ]
