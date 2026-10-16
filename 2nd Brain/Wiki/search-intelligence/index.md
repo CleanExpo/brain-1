@@ -1,7 +1,7 @@
 ---
 type: index
 name: search-intelligence
-description: OKF index — 20 concepts, 0 subfolders
+description: OKF index — 21 concepts, 0 subfolders
 okf_version: "0.1"
 updated: 2026-10-16
 ---
@@ -31,5 +31,6 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[ree-top-50-initiatives-2026-10]] — REE Top 50 initiatives (October 2026, Board-ordered): The 50 ranked initiatives for growing Synthex/REE across the portfolio and for paying clients — score, horizon, Board month-one order (A1, C1, A5, A6, C3, B8, F1, D1, H1, B1), first step and KPI; H2 rewritten to honour NO AD SPEND
 - [[ree-vertical-competitor-teardown-2026-10]] — AU restoration, cleaning and training competitor teardown — DR, RestoreAssist, CARSI, NRPG, CCW (October 2026): Five priority competitors per brand (Steamatic/RestorX/Reztor/NLR, Encircle, IICRC trainers, insurance repair networks, Steamaster/Whyte/Restoration Warehouse/RapidClean/Cleanstar), 25 public asset teardowns, Brisbane Maps snapshot, and the gap map for our brands
 - [[seo-jesus-doctrine]] — SEO Jesus (Stewart Vickers) doctrine — AI-search velocity, Claude Code agents (policy-filtered): SEO Jesus (YouTube @seojesus, 180 transcripts): worldview, 13 usable methods (GSC opportunity agent, AI prompt panels, update response, crawler/WAF checks, Claude Code agent ops), claims checked against Google/Cloudflare/Ahrefs, and 11 manipulative methods REE refuses
+- [[unite-living-website-pricing-2026-10]] — Unite Living Website — industry-average pricing and seven-site pilot rollout (16/10/2026): Founder-named product Unite Living Website; Care $450, Grow $1,950, Concierge $2,950 + minutes (ex GST), build $4,950, onboarding $990, add-ons; ElevenLabs receptionist at US$0.08/min official; RestoreAssist-only CRM; all seven pilots (DR, NRPG, CCW, CARSI, RestoreAssist, Unite-Group, BEWG)
 - [[zanet-design-doctrine]] — Zanet Design doctrine — Google Maps / GBP method (policy-filtered): Zanet Design (YouTube @ZanetDesign, 146 transcripts): worldview, named frameworks (Google Maps health path, mirror/trust triangle, TRUST, RAPID), 26 GBP/local methods mapped to REE atoms with official corrections — incl. the prohibited review-keyword tip
 
