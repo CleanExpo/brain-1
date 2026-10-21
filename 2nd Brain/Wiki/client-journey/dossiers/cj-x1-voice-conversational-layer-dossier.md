@@ -188,3 +188,5 @@ Not legal advice. The statutes below could not be opened in this run (legislatio
 16. https://www.legislation.gov.au/C2004A02124/latest/text
 17. https://legislation.nsw.gov.au/view/html/inforce/current/act-2007-064
 18. https://www.armstronglegal.com.au/criminal-law/nsw/offences/perjury-and-public-order/legal-record-phone-calls/
+19. https://github.com/pipecat-ai/pipecat/blob/main/src/pipecat/serializers/twilio.py
+20. https://github.com/livekit/agents/blob/main/livekit-agents/livekit/agents/beta/workflows/dtmf_inputs.py

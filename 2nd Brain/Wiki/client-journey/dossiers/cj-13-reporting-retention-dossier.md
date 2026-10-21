@@ -212,3 +212,6 @@ Not legal advice; items marked "counsel" need a lawyer's view.
 23. https://github.com/evidence-dev/evidence
 24. https://www.acma.gov.au/avoid-sending-spam
 25. https://www.legislation.gov.au/C2004A01214/2016-03-10/2016-03-10/text/original/epub/OEBPS/document_1/document_1.html
+26. https://github.com/googleanalytics/google-analytics-mcp/blob/main/analytics_mcp/tools/reporting/core.py
+27. https://github.com/AminForou/mcp-gsc/blob/main/gsc_server.py
+28. https://github.com/chatwoot/chatwoot/blob/develop/enterprise/lib/captain/tools/handoff_tool.rb
