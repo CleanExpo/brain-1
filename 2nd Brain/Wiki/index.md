@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-10-15
+updated: 2026-10-22
 ---
 
 # Wiki Index
@@ -42,7 +42,8 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[businesses-overview]] — All 5 portfolio businesses + CCW at a glance
 - [[restore-assist]] — iOS app for restoration industry; TestFlight → App Store
 - [[play-console-account]] — Google Play Console developer account ID 8950300821619026235; restricted-account recovery + DUNS unblock plan (Margot deep research 2026-05-15)
-- [[synthex]] — Marketing-automation SaaS; internal + external (CCW uses it)
+- [[synthex]] — Unite Group's internal AI marketing agency for Nexus businesses and managed-service clients (CCW uses it); not a SaaS
+- [[synthex-intel-00-hub]] — Synthex intelligence (22/10/2026): Synthex as built, agency groups, AI marketing platforms, automation stacks, LLM vendor docs, trends, and 11 ranked proposals
 - [[_archive-may-2026/synthex-pipedream-planning-mode-2026-05-19]] — Sandbox-to-live plan for the Synthex autonomous operating pipeline: Brain-1/Wiki, Hermes/Margot, Command Centre, `@team`, Gen Media, provider adapters, presentation QA, and human approval gates
 - [[_archive-may-2026/synthex-close-loop-phase1-stabilisation-2026-05-21]] — Synthex UNI-2046 Phase 1 implementation note: semantic_search callable registration, secured internal route, weekly Close the Loop health cron, and PR #282 evidence
 - [[_archive-may-2026/synthex-health-loop-command-centre-2026-05-21]] — Synthex UNI-2046 Health Loop note: Command Center card for Close Loop runtime health, evidence freshness, and per-pipeline state in PR #283
