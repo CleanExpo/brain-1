@@ -66,9 +66,9 @@ Scan output across the 14-source batch landed in `Sources/Completed/` 2026-05-11
 
 ## Contradictions surfaced
 
-- **OpenManus local-agent thesis vs. our Anthropic-Max-first thesis.** OpenManus advocates running the same agent loop locally on free-tier Grok or Hyperbolic. Our [[gemma4-cost-strategy]] already explicitly bets the other direction: paid Claude Opus 4.7 for board-level work, Gemma 4 only for high-volume cheap tasks. The video is consistent with that — Open Manus' own author notes "smaller free models give worse results." No re-think needed; logged for completeness.
+- **OpenManus local-agent thesis vs. our Anthropic-Max-first thesis.** OpenManus advocates running the same agent loop locally on free-tier Grok or Hyperbolic. Our [[cheap-model-cost-strategy]] already explicitly bets the other direction: paid Claude Opus 4.7 for board-level work, Gemma 4 only for high-volume cheap tasks. The video is consistent with that — Open Manus' own author notes "smaller free models give worse results." No re-think needed; logged for completeness.
 - **9-tools video re-pitches Refero / Open Design / Impeccable** as net-new. They're not. We adopted them May 8. The wiki is ahead of the source feed here.
 
 ## Cross-refs
 
-[[index]] · [[design-system-approach]] · [[claude-code-guide]] · [[aip-architecture]] · [[tech-drops-q2-2026]] · [[autonomous-sdlc]] · [[seo-linkable-assets]] · [[mcp-ecosystem]] · [[creator-radar]] · [[gemma4-cost-strategy]]
+[[index]] · [[design-system-approach]] · [[claude-code-guide]] · [[aip-architecture]] · [[tech-drops-q2-2026]] · [[autonomous-sdlc]] · [[seo-linkable-assets]] · [[mcp-ecosystem]] · [[creator-radar]] · [[cheap-model-cost-strategy]]

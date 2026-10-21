@@ -163,4 +163,4 @@ You read the brief. The agency already acted.
 
 ## Cross-refs
 
-[[founder]] · [[pi-ceo-architecture]] · [[agency-blueprint]] · [[autonomous-sdlc]] · [[wave-roadmap]] · [[gemma4-cost-strategy]] · [[voice-klark-brown]]
+[[founder]] · [[pi-ceo-architecture]] · [[agency-blueprint]] · [[autonomous-sdlc]] · [[wave-roadmap]] · [[cheap-model-cost-strategy]] · [[voice-klark-brown]]

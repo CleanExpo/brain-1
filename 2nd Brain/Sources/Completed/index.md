@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sources/Completed
-description: OKF index — 62 concepts, 1 subfolders
+description: OKF index — 63 concepts, 1 subfolders
 okf_version: "0.1"
-updated: 2026-08-08
+updated: 2026-09-25
 ---
 
 <!-- okf:generated -->
@@ -73,6 +73,8 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[The Only 2 AI Agents I Sell to Make $48,583Month]] — The Only 2 AI Agents I Sell to Make $48,583/Month: Work With Me Directly 1-1 To Help Build And Scale Your Ai Agency:https://go.angelosailaunchpad.com/bd2ecce2
 - [[The ultimate step-by-step guide to Artlist Studio]] — The ultimate step-by-step guide to Artlist Studio: Artlist Studio Full WalkthroughDiscover how Artlist Studio is changing the way creators use AI for video production. Instead of generating random clips, this powerful platform lets you direct entire
 - [[We just figured out how AI actually works (J-Space)]] — We just figured out how AI actually works (J-Space): If scale is your next challenge check out DigitalOcean: https://do.co/matthewbermanJoin My Newsletter for Regular AI Updates 👇🏼https://forwardfuture.comMy Links 🔗👉🏻 X: https://x.com/matthew
+- [[you need to try Paperclip RIGHT NOW!]] — you need to try Paperclip RIGHT NOW!: I gave my AI agents a company with Paperclip. Paperclip is an open-source app for managing a team of AI agents, with shared goals, assigned tasks, budgets, and human oversight (NetworkChuck, 2026-09-24)
+- [[(5) Introducing Cloudroom]] — Introducing Cloudroom: open-source cloud agents, any harness/model on existing subscriptions, isolated sandbox per thread (David Ondrej, clipped 2026-10-14)
 - [[You're the Problem, Not Claude (6 Fixes to 10x Output)]] — You're the Problem, Not Claude (6 Fixes to 10x Output): Try Nexos Risk-Free for 14 days - https://nexos.ai/austinIn this video, I break down why Claude isn't the bottleneck; you are. These are the 6 Fixes I pulled from working directly with business owne
 - [[github-synthex-CHANGELOG]] — synthex — CHANGELOG.md
 - [[github-synthex-README]] — synthex: Marketing Made Easy

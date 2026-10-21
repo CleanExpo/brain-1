@@ -34,6 +34,20 @@ The agentic-automation stack — orchestration loops, MoA/swarm, hooks/harnesses
 - [[fowler-technical-debt-bliki]] — bliki: Technical Debt · martinfowler.com (Martin Fowler, ThoughtWorks Chief Scientist) · article (B1)
 - [[testcontainers-official-docs]] — Testcontainers — Official Documentation · Docker, Inc. / Testcontainers · documentation (A1)
 
+- [[ailabs-channel-2026-08-scan]] — AI Labs (@AILABS-393) — channel scan, 30 most recent videos · AI Labs (YouTube channel, autometa.dev) · video-index (B2)
+- [[agent-skills-open-standard]] — Agent Skills — the open SKILL.md standard · agentskills.io / Anthropic · documentation (A1)
+- [[anthropic-loop-engineering-getting-started]] — Loop engineering: Getting started with loops · Anthropic · documentation (A1)
+- [[anthropic-dynamic-workflows-claude-code]] — Dynamic workflows in Claude Code · Anthropic · documentation (A1)
+- [[anthropic-cross-session-messaging]] — Cross-session messaging in Claude Code · Anthropic · documentation (A1)
+- [[graph-engineering-community-coinage]] — Graph engineering and fleet engineering are community coinages, not Anthropic terms · Turing Post · analysis (C3)
+- [[google-open-knowledge-format]] — Open Knowledge Format (OKF) · Google Cloud · documentation (A1)
+- [[meta-astryx-design-system]] — Astryx — Meta's agent-first open source design system · Meta · documentation (A1)
+- [[anthropic-claude-design]] — Claude Design and /design-sync · Anthropic · documentation (A1)
+- [[nous-hermes-agent]] — Hermes Agent — Nous Research's self-improving open-source agent harness · Nous Research · documentation (A1)
+- [[block-buzz-agent-workspace]] — Buzz — Block's signed-identity workspace for humans and agents · Block · documentation (A1)
+
+_+11 sources from the AI Labs channel ingest, 2026-08-15._
+
 ## Open gaps
 - _Expand in Phase 2+ ingest passes; add AU-specific and university-lecture sources._
 - [[nexus-top-5-project-gap-research-2026-07-16]] — Nexus top-5 active project gap research from work-discovery + YouTube search · local ingest (2026-07-16)

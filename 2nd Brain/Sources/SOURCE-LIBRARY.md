@@ -79,6 +79,11 @@ Governance read-back for both: `Wiki/knowledge/agent-engineering/hermes-source-i
 - [The most important concept to learn in AI... (Alex Finn — local AI masterclass)](Completed/The most important concept to learn in AI....md) — tier-3 — local-ai-sovereignty — ingested 2026-06-30
 - [This "Karpathy System" could 701x your AI Workflows (86,000 GitHub Stars!)](Completed/This "Karpathy System" could 701x your AI Workflows (86,000 GitHub Stars!).md) — tier-3 — agent-orchestration — ingested 2026-06-30
 - [CopilotKit OpenTag](Completed/CopilotKitOpenTag OpenTag.md) — tier-2 — telegram-agent — ingested 2026-06-30 (studied for Telegram impl)
+
+## Paperclip re-look — ingested 2026-09-25
+- [you need to try Paperclip RIGHT NOW! (NetworkChuck)](Completed/you need to try Paperclip RIGHT NOW!.md) — tier-3 — agent-orchestration — ingested 2026-09-25 (distilled to Wiki/paperclip-networkchuck-2026-09-24-ingest.md)
+
+## SFC v1 pre-planning research — captured 2026-10-22
 - [ABR ABN Lookup web services: access terms, public data and sole-trader names](sfc-v1-abr-access-and-sole-trader-names-2026-10-22.md) — tier-1 — sfc-v1-intake — captured 2026-10-22
 - [Google OAuth verification for Search Console and GA4 read-only scopes](sfc-v1-google-oauth-gsc-ga4-verification-2026-10-22.md) — tier-2 — sfc-v1-intake — captured 2026-10-22
 - [DataForSEO pricing and terms of service](sfc-v1-dataforseo-pricing-terms-2026-10-22.md) — tier-2 — sfc-v1-spend-gate — captured 2026-10-22

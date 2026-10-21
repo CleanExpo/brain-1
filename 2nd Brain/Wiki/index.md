@@ -3,7 +3,6 @@ type: index
 updated: 2026-10-15
 ---
 
-
 # Wiki Index
 
 Content-oriented catalog of all pages. One line per page. See [[log]] for history. Narrative entry point: [[map-of-content]]. Today's firing state: [[now]].
@@ -21,16 +20,18 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 
 ## Industry Association
 
-- [[industry-association-vision-2026]] — ANZ Property Services Industry Association founding vision: expanded 2026-05-11 to biggest-ANZ-association-any-sector scope (cert + media + advocacy + events + member services); John Coutis confirmed as spokesman / podcast + YouTube host; Toby (CCW) co-founder; competitor stack mapped (IICRC, RIA, ISSA, Prime Creative, Endeavor B2B, National Media, Informa, COSBOA)
+- [[industry-association-vision-2026]] — ANZ Property Services Industry Association founding vision: expanded 2026-05-11 to biggest-ANZ-association-any-sector scope (cert + media + advocacy + events + member services); now points to the forward layer in [[authority-intelligence/industry-future-watchlist-and-capability-map-2026]]
+- [[authority-intelligence/industry-future-watchlist-and-capability-map-2026]] — Next-generation industry watchlist, future capability map and Linear action layer
 - [[association-launch-plan-2026]] — 6–12 month execution roadmap (Waves 0–4): Coutis onboarding → YouTube + podcast launch → membership tier → events + awards → cross-trade scale; per-wave deliverables, owning skills, success metrics, risk flags
 - [[nrpg-owners-forum-program]] — Proposed 10-month NRPG Owners Forum founding pilot: 5–10 restoration/property-recovery owners, $434 validation price, trust/competition rules, Margot + interrupt-driven human-on-the-loop boundary, and binding session-3 gate
 - [[nrpg-owners-forum-session-outlines]] — Ten distinct 60-minute sessions from foundation and decision quality through systems, resilience, AI adoption and 90-day continuation
 - [[nrpg-owners-forum-platform-market-scan]] — Exa-discovered, official-source-verified platform decision: LiveKit owned room preferred; self-hosted Australian sovereignty destination; VideoSDK challenger; Zoom + Recall compatibility fallback
-- [[nrpg-owners-forum-livekit-phase0-setup]] — Sandbox-verified local LiveKit Phase 0: six named RTC participants, Margot audio, transcript-free speaker events, human controls, competition hard stop, ephemeral credentials, clean teardown and no production/member data
+- [[nrpg-owners-forum-livekit-phase0-setup]] — Sandbox-verified local LiveKit Phase 0: six named RTC participants, Margot audio, transcript-free speaker event, human controls, competition hard stop, ephemeral credentials, clean teardown and no production/member data
 - [[nrpg-owners-forum-zoom-package-architecture]] — Retained Zoom Pro + Recall compatibility fallback and Zoom RTMS inbound branch, with exact room controls and fail-safe tests
 - [[nrpg-owners-forum-forward-plan]] — Validated 18-move path from internal template approval to a synthetic five-person rehearsal and gated founding-pilot decision
 - [[authority-intelligence/margot-industry-knowledge-desk-standard]] — Reusable governed Industry Knowledge Desk: source hierarchy, answer/non-advice contract, referral boundary and 20-move sector replication spine
 - [[authority-intelligence/nrpg/nrpg-professional-cleaning-industry-domain-map]] — Broad Professional Cleaning vertical covering technical practice, WHS/OHS, AU/NZ standards, electrical/building/indoor-environment interfaces, Small Business Degree and qualified-professional routing
+- [[restoreassist-market-signal-radar]] — RestoreAssist market-signal radar for buyer, standards and product shifts; watchlist → capabilities → Linear actions
 - [[competitor-service-stack-2026-05-11]] — Full competitor service-stack map: 20 orgs across cert/trade/publisher/event archetypes; must-offer / strategic-differentiator / skip / pioneer-play ranking; identifies Member-Services-Stack (SEO + AI tools + leads) as the unowned whitespace; flags thesis correction (demote Media as Pillar 1, promote Member Services)
 - [[competitor-serpentspore-mould-assessment-2026-07-08]] — SerpentSpore (Sam) Zoho Forms mould-assessment tool QA findings: strong S500/S520 domain content but CRITICAL silent numeric corruption (8.25→85, -2.3→2) + 8 more defect classes; transferable data-integrity checklist driving RestoreAssist reporting-model verification + CARSI documentation-integrity training content
 - [[atia-brand-brief-v1]] — Australian Trade Industry Association brand identity brief v1 for external designer; 6 verticals; pending naming-conflict resolution
@@ -57,6 +58,7 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[4plan-designer]] — Conceptual home interior design / renovation app; not yet a portfolio business
 
 ## System
+
 - [[nexus-dynamic-knowledge-operations]] — Proposed federated knowledge operating standard: multi-channel monitoring, full senior-agent family routing, provenance-first direct writes, pointer-first context, 20-move rollout and zero-drift/value gates
 - [[client-programme-oversight-ivi-duncan-toby]] — Standing six-hour Chief-of-Staff mandate for Ivi/Bulcs, Duncan Ventures and Toby/CCW: apply verified inputs, generate programme artifacts, prove read-back and return concise updates
 - [[fable-llamacpp-local-ai-loop]] — Codacus experiment (2026-07-06): Fable 5 freehand on llama.cpp → +64.5% prefill (1143→1880 tok/s) on a 12GB 3060 MoE-offload rig via memory pinning + PCIe upload/compute overlap; two honest failures; spec-draft cap 2-3 tip; gains are GPU+PCIe-specific (not CPU-VPS / Apple Silicon); patches at thecodacus/llama.cpp
@@ -69,6 +71,7 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[prompting-claude-fable-5]] — Canonical Anthropic prompting/scaffolding guidance for Fable 5 / Mythos 5: behaviour deltas vs Opus 4.8 and the ready-to-paste instructions (longer turns, effort levels, brevity, grounded progress claims, boundaries, subagents, memory, early-stopping, context-budget, send-to-user tool, `reasoning_extraction` migration trap). Upstream source of truth for `~/.claude/FABLE_PLAYBOOK.md`
 - [[unlazy-depth-tree-model-routing-2026-08-21]] — Unlazy/model routing expanded into the Senior Harness contract: Harness above LLM, read-only Project Truth Map, independent acceptance, information-gain anti-spin, evidence-gated Capability Packs, truthful visual studio, and a trigger-driven 15–20-move Horizon Engine; creator inputs seed broad discovery but never production truth
 - [[claude-code-guide]] — 27 essential Claude Code concepts, permissions, and best practices for non-technical users
+- [[mac-mini-vscode-menu-bar]] — Mini VS Code 1.133: File–Help live in the macOS menu bar, not the window skin; pin is System Settings menu bar → Never (was In Full Screen Only on 2026-08-14)
 - [[agents/hermes-agent-skills]] — The ten ranked Hermes skills (Tech Jacks, v0.19.0, DATED); Curator 7/30/90 + pin + opt-in consolidation; three skill sources (69 bundled / self-generated via skill_manage with reflective patch / community across 8 sources); Koi Security ClawHub audit 341 malicious of 2,857 — OpenClaw's marketplace, not Hermes's hub; estate mapping: 6 SUPERSEDED, memory-hygiene PIN + Curator law + quarantine law ADOPTED, cybersecurity pack QUEUED, platform-bridge PARKED, docker-orchestrator N/A
 - [[hermes-agent]] — 7-level setup guide for Hermes agent, including VPS hosting, token-saving curator, and MCP server backend
 - [[hermes-agent-sprinkle-audit-2026-05-11]] — Audit of 27 Hermes cron jobs (memory said 19, was stale) for Cal Rueb "sprinkle in agent" embedding points; top-5 ranked candidates + jobs that should stay deterministic
@@ -95,6 +98,10 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[system-opportunities-2026-05-11]] — System-introduction scan over 14-source batch; top 5 actionable opportunities (HTML Slides skill, DESIGN.md awesome repo, Cal Rueb Anthropic patterns, DataForSEO public skill diff, headless SDK + GH Actions audit)
 - [[_archive-may-2026/paperclip-integration-2026-05-14]] — Paperclip.ai integration proposal across Research / Engineering / SEO / Content / Community; honest assessment — convenience layer not capability unlock; conditional adoption gated on pricing + adapter SDK; Q1 2027 re-evaluation as per-vertical operator dashboard candidate
 - [[_archive-may-2026/board-deliberation-paperclip-2026-05-14]] — Pi-CEO Board deliberation on Paperclip integration; 9 personas + CEO synthesis; verdict: WAIT-AND-RESEARCH (6-question Margot deep-research gate); Moonshot reframe: ship Pi-CEO Plugin INTO Paperclip as Synthex content rather than import; NO engineering work in 14-day window
+- [[paperclip-networkchuck-2026-09-24-ingest]] — Paperclip second look (NetworkChuck clipping, Sept 2026): MIT self-hosted agent "company" meta-harness, 82k stars/5.6k open issues; May show-stopper questions answered; verdict DO NOT ADOPT now (duplicates Pi-Dev-Ops + Mission Control, tooling freeze); re-open at break-even
+- [[cloudroom-ondrej-2026-10-14-ingest]] — Cloudroom launch (David Ondrej clipping, Oct 2026): open-source harness-agnostic agent GUI, isolated VM sandbox per cloud thread, Mac↔cloud teleport, Mac reach-back permissions, `room` CLI automations; vendor claims only (class L), no adoption decision
+- [[cloudroom-nexus-playbook-2026-10-15]] — Cloudroom operating playbook for the Nexus: feature-to-need map, exact recommended settings (Mac access Full→Ask first, telemetry off, keep AI co-authors, cloudroom/ prefix, 7d retention, retry maxWait 24h), worktrees land on SSD via data-dir symlink, room-cli dispatch behind cli-adapter, automation candidates, 2-week scorecard vs T3 Code; account switching is manual, not automatic
+- [[website-revamp-with-claude-tjin-2026-10-19-ingest]] — Client website revamp reference (Aurelius Tjin, Oct 2026, Hostinger-sponsored): LLM-with-memory writes one complete build brief (pages, visual direction, voice, words to avoid) → AI builder generates → chat-prompt refinement + free manual edits → Coolors hex screenshot → per-page SEO metadata → custom domain; Claude/ChatGPT only write the prompt; includes Apply-to-a-client-revamp checklist
 - [[ai-service-ideas-catalogue]] — HUB (22/10/2026): service ideas, offers, playbooks and tools other builders show publicly, mapped onto Unite-Group's website-redesign flow (intake → profile/persona/scan → initial review → flashcards → build → AEO) plus candidate service lines; all Tier 3 leads. Episode notes (The Next New Thing, 22/10/2026):
 - [[aeo-answer-engine-optimisation-ethan-smith-nextnewthing-2026-10-22-ingest]] — How to do AEO, Ethan Smith (Graphite); idea: AEO agency (answer-engine optimisation plus adjacent channels)
 - [[aeo-guide-zapier-growth-nextnewthing-2026-10-22-ingest]] — AEO guide, Zapier growth team (Janine Anderson, Caro Velasco); idea: AI visibility tracking (citation and share-of-voice reports)
@@ -157,6 +164,7 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[deepmind-weather-response-spec]] — DR-933 decision-grade spec: GenCast/GraphCast → DR-NRPG weather early-warning surface; scopes the CC BY-NC-SA (NonCommercial) weight licence vs WeatherNext 2 managed outputs + the BOM authoritative-source liability boundary
 
 ## Audits
+- [[paid-creative-tools-developer-access]] — Current 2026-10-20 Artlist, Higgsfield, HeyGen and Remotion developer access: timestamped included credits, permanent branded render proof, four Claude identities/current capacity, two Cursor desktops and separate CLI boundaries
 - [[_archive-may-2026/spec-brain2-sync-infra-2026-05-15]] — Brain-2 Margot sync infra spec: 3 locked decisions (README-as-is, wiki_pages.brain column, recursive walker). One PR <=150 lines. Earliest fire Wed 20 May.
 - [[_archive-may-2026/spec-karpathy-pipeline-audit-2026-05-15]] — Audit of the Karpathy-style LLM Wiki pipeline (Phill pasted spec 2026-05-15) against Phill's actual stack. L2 + L3 + L4 all HAVE (Sources/ 247 archived files; wiki-ingest skill + sync_wiki_to_supabase.py 137 rows; 3 triage crons firing 6am/7am/Fri). Single genuine gap = L1 auto-scrape — zero scrape scripts exist. Build spec: one ≤200-line Hermes cron sources_auto_scrape.py (YouTube + X via Composio; LinkedIn deferred). 50-run shadow gate. 3 forks for Phill: Wave 1 YES, X YES, LinkedIn NO. Headline: Phill already runs ~85% of this; framing made it sound like he didn't.
 

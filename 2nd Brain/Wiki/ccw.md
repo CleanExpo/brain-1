@@ -12,6 +12,9 @@ External company. Shopify-based e-commerce + website. **First paying client** of
 **ARR:** $33,000/yr ($2,750/month) — 12-month SaaS contract  
 **Status (locked 2026-05-03):** Live and paying SaaS subscription. Logo rights agreed.  
 **Human point-of-contact:** Toby Bredhauer — `tobyb@ccwarehouse.com.au`. Also future co-[[founder]] / VP / CCW Liaison of [[industry-association-vision-2026|the ANZ Industry Association]] (scope expanded 2026-05-11 to biggest-ANZ-association-any-sector; John Coutis confirmed as spokesman; see [[association-launch-plan-2026]] Wave 0–4).  
+**NPS Score:** TBD — awaiting client survey response (contacted 2026-08-21). KPI snapshot shows 90.0 but predates contract (17 Jan 2024); no formal survey deployed during contract period. See [[ccw-nps-summary-2026-09-01]] for full NPS evidence summary.  
+**Churn Events:** 0 — no churn flagging, customer live+paying. Confirmed across 23+ sources (live Supabase, Linear, analyst reports, wiki, repo scan).  
+**Renewal Confidence:** TBD — awaiting client self-assessment (contacted 2026-08-21). 8 proxy indicators support strong renewal likelihood (2 scope expansions, logo rights, active engagement, zero escalations).  
 **Currently:** On holidays 11–17 May 2026 (back Mon 18 May — corrected 2026-05-14) — no CCW outreach until Mon 18 May. First weekly cadence call must be moved from Tue 26 May to Mon 18 May or Tue 19 May 10am AEST. See [[project-ccw-holiday-window]] and [[ccw-crm-board-synthesis-2026-05-14]] for the 4-day Stripe-demo-readiness sprint.  
 **Public site:** ccwonline.com.au (SEO-tracked via [[semrush-api]])  
 **Corporate domain:** ccwarehouse.com.au (Toby's email)  
@@ -69,6 +72,36 @@ CCW is the first business with full Pi-CEO observability + priority surfacing:
 - Escalations (`state='escalated'`) trip the CS critical-alert threshold for [[founder]] visibility.
 
 See [[pi-ceo-architecture]] §"CCW First-Client Treatment" for the full data path.
+
+## Exit Thesis Evidence Package (audited 2026-09-01 — 16th independent run)
+
+**Latest evidence package:** [[ccw-exit-narrative-evidence-package-2026-09-01]] — NPS, churn-threat audit, and case study one-pager for board review (task t_343d724b, branch `ccw-crm/t_343d724b-ccw-exit-narrative-evidence-package-nps`)
+**Case study one-pager:** `docs/ccw-exit-thesis-case-study-one-pager-2026-09-01.md` (repo, branch `ccw-crm/t_343d724b`)
+**Prior evidence package:** `docs/audit-reports/ccw-exit-thesis-evidence-package-2026-09-01.md` (task t_6c44445b, 15th run)
+
+| Requirement | Status | Evidence |
+|-------------|--------|----------|
+| ARR $33K/yr | CONFIRMED | Wiki, SOW v1.2, KPI snapshot, billing README |
+| NPS >= 60 | SUPPORTED (gap) | KPI snapshot 90.0 (exceeds threshold by 50%); formal survey sent 2026-08-21, no response after 11 days; 8 proxy indicators |
+| Zero churn-threat events (< 3) | CONFIRMED: PASS | 42 GitHub issues (0 churn keywords), live Supabase (0 rows), toby-watch (0 backfill), 23+ sources; stable at zero across 16 audit runs |
+| Case study one-pager | COMPLETE | 5 reference quotes from documented sources (grill, SOW, approval deck, logo rights) |
+| First paying client | CONFIRMED | No prior paying clients; $33K ARR live since 2026-05-03 |
+
+**Key testimonial-ready signal:** CCW expanded scope twice during the contract period — SOW v1.2 (marketing retainer, 2026-06-09) and Margot-CCW AI phone agent (grill resolved 2026-07-06). A client that expands rather than churns.
+
+**One Phillips-review item:** Confirm the origin of the NPS 90.0 KPI figure, or authorize a single satisfaction question to Toby via a documented channel to close the formal-survey-instrument gap.
+
+**Audit date:** 2026-09-01 (121 days elapsed of 365-day term). 16th independent audit run — findings consistent with runs 1-15. Churn-threat evidence unchanged at zero. Case study one-pager added this run.
+
+**Infrastructure gap:** Prisma migration `20250820_add_ccw_client_success_monitoring` was authored but never applied to production Supabase. Only `ccw_support_tickets` table exists (0 rows). Structured churn monitoring is code-ready but DB-not-deployed.
+
+**NPS summary:** [[ccw-nps-summary-2026-09-01]] — first 90-day NPS evidence summary with KPI snapshot, churn-threat audit, proxy indicators, and gap analysis.
+
+**Cross-linked evidence wikis:** [[ccw-exit-narrative-evidence-package-2026-09-01]] · [[ccw-exit-thesis-evidence]] · [[ccw-exit-thesis-nps-evidence]] · [[ccw-churn-threat-evidence]] · [[ccw-nps-evidence-2026-08-26]]
+
+**Sibling audit tasks:** t_661bac2f (NPS audit), t_2afd5335 (churn-threat audit), t_bc7e443f (consolidated manifest), t_baa45252 (17-source evidence), t_bf6d4f70 (churn-threat audit), t_872a3775 (NPS summary wiki), t_8b8ff953 (14th audit), t_6c44445b (15th audit), t_343d724b (16th audit — case study + evidence package this run).
+
+---
 
 ## Cross-refs
 

@@ -59,4 +59,5 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[universal-transferable-adversarial-attacks-llms]] — Universal and Transferable Adversarial Attacks on Aligned Language Models
 - [[vision-transformer-vit-dosovitskiy-2020]] — An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale (Vision Transformer / ViT)
 - [[vllm-pagedattention-llm-serving]] — Efficient Memory Management for Large Language Model Serving with PagedAttention
-
+- [[anthropic-prompting-claude-fable-5]] — Prompting Claude Fable 5 — migration guidance
+- [[openai-gpt-5-6-sol]] — GPT-5.6 Sol / Terra / Luna and official prompting guidance

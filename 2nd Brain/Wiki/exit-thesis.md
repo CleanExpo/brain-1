@@ -101,3 +101,25 @@ Competitor X recently secured $50M in Series B funding, indicating continued hig
 ## Conclusion
 
 To maximize exit value, the company must transition from being a successful product to being a *platform* that solves a critical, growing industry problem, backed by demonstrable international scalability and strong unit economics.
+
+## CCW First-Client Evidence (Operational Priority #1)
+
+**Evidence package:** `docs/ccw-exit-thesis-nps-churn-one-pager-2026-09-01.md` (CCW-CRM repo, branch `ccw-crm/t_adfe3b4c-ccw-exit-thesis-nps-and-churn-threat-evi`)
+**Full NPS summary:** [[ccw-nps-summary-2026-09-01]]
+**CCW wiki page:** [[ccw]] (Exit Thesis Evidence Package section)
+
+| Requirement | Status | Evidence |
+|-------------|--------|----------|
+| ARR $33K/yr | CONFIRMED | Wiki, SOW v1.2, KPI snapshot, billing README |
+| NPS >= 60 | GAP (one item) | KPI snapshot 90.0 (predates contract); 8 proxy indicators; formal survey sent 2026-08-21, no response yet |
+| Zero churn-threat events | CONFIRMED | 0 events across 23+ sources, 42 GitHub issues, 649 Linear rows; trend stable at zero |
+| Referenceable client | SUPPORTED | 8 proxy indicators (2 scope expansions, zero escalations, active engagement) |
+| First-response < 30 min | INFRASTRUCTURE-READY | toby-watch.py 5-min ingestion path (never exercised — 0 tickets ingested) |
+
+**Key testimonial-ready signal:** CCW expanded scope twice during the contract period — SOW v1.2 (marketing retainer, 2026-06-09) and Margot-CCW AI phone agent (grill resolved 2026-07-06). A client that expands rather than churns.
+
+**One Phillips-review item:** Confirm the origin of the NPS 90.0 KPI figure, or authorize a single satisfaction question to Toby via a documented channel to close the formal-survey-instrument gap.
+
+**ARR correction:** The task brief (t_adfe3b4c) states "ARR 3K/yr, $750/mo" — this is a truncation typo. Correct figure is $33K/yr ($2,750/mo), confirmed across all primary sources.
+
+**Audit date:** 2026-09-01 (121 days elapsed of 12-month term)

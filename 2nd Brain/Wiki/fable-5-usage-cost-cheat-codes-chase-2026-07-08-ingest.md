@@ -68,4 +68,4 @@ Sonnet sub-agents, never Fable. Reinforces getting off a Fable-only substrate
 - [[fable-5-three-use-cases-kochel-2026-07-03]]
 - [[fable-free-orchestration-2026-07-08]]
 - [[prompting-claude-fable-5]]
-- [[gemma4-cost-strategy]]
+- [[cheap-model-cost-strategy]]

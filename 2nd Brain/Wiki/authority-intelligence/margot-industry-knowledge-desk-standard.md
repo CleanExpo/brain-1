@@ -174,4 +174,4 @@ Clone the **schema, workflows, quality gates and referral logic**. Do not clone 
 
 ## Related
 
-[[authority-intelligence/nrpg/_index]] · [[nrpg-professional-cleaning-industry-domain-map]] · [[nrpg-owners-forum-program]] · [[authority-intelligence/industry-world-hub-master-architecture-2026-06-09]] · [[authority-intelligence/smb-trades-owner-target-profile-2026-06-09]] · [[synthex]] · [[unite-crm]]
+[[authority-intelligence/nrpg/_index]] · [[nrpg-professional-cleaning-industry-domain-map]] · [[nrpg-owners-forum-program]] · [[authority-intelligence/industry-world-hub-master-architecture-2026-06-09]] · [[authority-intelligence/industry-future-watchlist-and-capability-map-2026]] · [[authority-intelligence/smb-trades-owner-target-profile-2026-06-09]] · [[synthex]] · [[unite-crm]]
