@@ -66,7 +66,9 @@ from unmerged branch `feat/mission-control-llm-docs` (cbd738a4), run unchanged.
 - **MERGED (21/10, state):** Codex round 5 PASS on cf386f12 (round 4's refused-group-kill wait fixed). PR #936
   was squash-merged as 6bbb8a5e by the `CleanExpo` account at 08:44Z (automation, not this session). On main, every
   workflow is green except CI's `Smoke test (prod)`, which fails only because prod still serves 82096e66 during the
-  Railway build-pause incident.
+  Railway build-pause incident. **11:30Z update:** Railway's status page no longer shows the pause, but a rerun smoke
+  test still sees 82096e66 in prod. The builds dropped during the pause were never retried, so a Railway redeploy of
+  main is needed (founder: production action).
 
 ## Review lanes — Claude Code + Codex CLIs, model deprecations
 
@@ -102,6 +104,11 @@ from unmerged branch `feat/mission-control-llm-docs` (cbd738a4), run unchanged.
   `bench` (1/5 before and after) and fixes neither miss query.** Substring matching is a real quirk but not
   the cause. The ranking problem is broader: name-weighting (×3) plus one-line index descriptions lose to
   pages whose names share a generic word. Do not ship the token-only fix as the remedy.
+- **skills-library main does not require the release receipt** (read 21/10 via the branch-protection API).
+  The only required status is `checks` (admins enforced; no rulesets). The `nexus/release-receipt` status is
+  not required, so the automation merges on green `checks` alone: #106 merged 16 s before its receipt, and #108
+  (TaskOutput fix) merged at 09:22:43Z on 118c9509 with a Codex PASS but no receipt. Fix = add
+  `nexus/release-receipt` to the required contexts, a founder-only permission change.
 - **cloud_secrets_gate false positives** (hook change = founder-gated, not edited): blocked a heredoc whose
   *text* said "railway public"; blocked a command for "emitting" `.venv/bin/ruff`; blocked reads that never
   named `/tmp/ccdoc-hooks.md`.
