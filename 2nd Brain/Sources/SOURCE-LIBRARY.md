@@ -89,3 +89,4 @@ Governance read-back for both: `Wiki/knowledge/agent-engineering/hermes-source-i
 - [DataForSEO pricing and terms of service](sfc-v1-dataforseo-pricing-terms-2026-10-22.md) — tier-2 — sfc-v1-spend-gate — captured 2026-10-22
 - [PageSpeed Insights API: key, quota and terms](sfc-v1-pagespeed-insights-quota-2026-10-22.md) — tier-2 — sfc-v1-site-scan — captured 2026-10-22
 - [Brand-scan tools for per-client DESIGN.md: licences and a trial on carsi.com.au](sfc-v1-brand-scan-tools-trial-2026-10-22.md) — tier-2 — sfc-v1-brand-persona — captured 2026-10-22
+- [Australian agency website design and redesign: published prices, inclusions and onboarding](sfc-v1-au-agency-redesign-pricing-onboarding-2026-10-22.md) — tier-2 — sfc-v1-market — captured 2026-10-22
