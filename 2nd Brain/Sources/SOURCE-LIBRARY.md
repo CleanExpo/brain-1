@@ -90,3 +90,5 @@ Governance read-back for both: `Wiki/knowledge/agent-engineering/hermes-source-i
 - [PageSpeed Insights API: key, quota and terms](sfc-v1-pagespeed-insights-quota-2026-10-22.md) — tier-2 — sfc-v1-site-scan — captured 2026-10-22
 - [Brand-scan tools for per-client DESIGN.md: licences and a trial on carsi.com.au](sfc-v1-brand-scan-tools-trial-2026-10-22.md) — tier-2 — sfc-v1-brand-persona — captured 2026-10-22
 - [Australian agency website design and redesign: published prices, inclusions and onboarding](sfc-v1-au-agency-redesign-pricing-onboarding-2026-10-22.md) — tier-2 — sfc-v1-market — captured 2026-10-22
+- [Privacy Act, Spam Act and Australian Consumer Law obligations for the website-redesign sign-up flow](sfc-v1-au-privacy-spam-acl-obligations-2026-10-22.md) — tier-1 — sfc-v1-compliance — captured 2026-10-22
+- [Sign-up, instant-review and taste-card UI patterns from real products](sfc-v1-signup-flashcard-ui-patterns-2026-10-22.md) — tier-2 — sfc-v1-onboarding-ux — captured 2026-10-22
