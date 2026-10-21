@@ -45,4 +45,5 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[SANDBOX_AND_VERIFICATION_SPEC]] — Sandbox and Verification Spec
 - [[SPECIALIST_AGENT_ORG_CHART]] — Specialist Agent Org Chart
 - [[TASK_QUEUE_SCHEMA]] — Task Queue Schema
+- [[sfc-v1-website-redesign/spec]] — SFC v1: the Service Fulfilment Contract (customer → Nexus → Synthex → return) with website redesign as service 1; build-ready Slice 0 + 1a; engineering gate PASS at round 2 (22/10/2026)
 

@@ -69,3 +69,4 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[daily_ops_template]] — Daily ops — YYYY-MM-DD
 - [[weekly_scorecard]] — Weekly scorecard — Week YYYY-WW
 - [[2026-10-15-wool-course-plaud-import]] — Six Plaud wool-course discussions imported with complete available transcripts, source provenance and coverage caveats
+- [[2026-10-22-ai-service-ideas-catalogue]] — AI service ideas catalogue first intake: 31 Next New Thing episodes, 171-video channel catalog, GitHub/HF/X tools radar; YouTube history and Discord not reached; not committed

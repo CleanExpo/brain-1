@@ -95,6 +95,40 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[system-opportunities-2026-05-11]] — System-introduction scan over 14-source batch; top 5 actionable opportunities (HTML Slides skill, DESIGN.md awesome repo, Cal Rueb Anthropic patterns, DataForSEO public skill diff, headless SDK + GH Actions audit)
 - [[_archive-may-2026/paperclip-integration-2026-05-14]] — Paperclip.ai integration proposal across Research / Engineering / SEO / Content / Community; honest assessment — convenience layer not capability unlock; conditional adoption gated on pricing + adapter SDK; Q1 2027 re-evaluation as per-vertical operator dashboard candidate
 - [[_archive-may-2026/board-deliberation-paperclip-2026-05-14]] — Pi-CEO Board deliberation on Paperclip integration; 9 personas + CEO synthesis; verdict: WAIT-AND-RESEARCH (6-question Margot deep-research gate); Moonshot reframe: ship Pi-CEO Plugin INTO Paperclip as Synthex content rather than import; NO engineering work in 14-day window
+- [[ai-service-ideas-catalogue]] — HUB (22/10/2026): service ideas, offers, playbooks and tools other builders show publicly, mapped onto Unite-Group's website-redesign flow (intake → profile/persona/scan → initial review → flashcards → build → AEO) plus candidate service lines; all Tier 3 leads. Episode notes (The Next New Thing, 22/10/2026):
+- [[aeo-answer-engine-optimisation-ethan-smith-nextnewthing-2026-10-22-ingest]] — How to do AEO, Ethan Smith (Graphite); idea: AEO agency (answer-engine optimisation plus adjacent channels)
+- [[aeo-guide-zapier-growth-nextnewthing-2026-10-22-ingest]] — AEO guide, Zapier growth team (Janine Anderson, Caro Velasco); idea: AI visibility tracking (citation and share-of-voice reports)
+- [[agent-loops-matthew-berman-nextnewthing-2026-10-22-ingest]] — Learning to loop, Matthew Berman; idea: verifiable-goal optimisation loop (e.g. page load under a target)
+- [[agent-retainer-nick-vasilescu-nextnewthing-2026-10-22-ingest]] — USD 5,000-a-month agent retainers, Nick Vasilescu (Orgo); idea: managed AI agent retainer
+- [[ai-business-tier-list-jon-cheney-nextnewthing-2026-10-22-ingest]] — Dan Martell's AI-business tier list, Jon Cheney; idea: AI audit leading to implementation
+- [[ai-client-system-neil-patel-np-digital-nextnewthing-2026-10-22-ingest]] — Neil Patel's AI client system (NP Digital); idea: AI Overview recovery via key-points/FAQ summaries
+- [[ai-cold-calls-rezora-matsay-richards-nextnewthing-2026-10-22-ingest]] — AI cold calls, Rezora (Yevgeniy Matsay, Aidan Richards); idea: one-vertical AI outbound calling
+- [[ai-engineering-firm-tarun-thummala-pressw-nextnewthing-2026-10-22-ingest]] — Custom AI for companies, Tarun Thummala (PressW); idea: custom AI apps; intake call → fixed-fee proposal
+- [[ai-sales-emails-kristen-jeffrey-zapier-nextnewthing-2026-10-22-ingest]] — AI sales emails, Kristen Jeffrey (Zapier); idea: coordinator over single-purpose agents
+- [[ai-transformation-tenex-lieberman-hezarkhani-nextnewthing-2026-10-22-ingest]] — Selling AI transformation, Tenex (Alex Lieberman, Arman Hezarkhani); idea: free AI diagnostic leading into paid work
+- [[claude-github-repos-adam-brakhane-nextnewthing-2026-10-22-ingest]] — Claude design/build repos, Adam Brakhane; idea: DESIGN.md brand language extracted from a website
+- [[claude-marketing-skills-mert-duzgun-nextnewthing-2026-10-22-ingest]] — Five Claude marketing skills, Mert Duzgun; idea: AI-SEO/answer-engine audit and fix pack
+- [[ecc-affaan-mustafa-nextnewthing-2026-10-22-ingest]] — ECC skill stack, Affaan Mustafa; idea: chained skills from idea to prototype; brief challenger
+- [[every-ai-first-apps-dan-shipper-nextnewthing-2026-10-22-ingest]] — Every's AI-first apps, Dan Shipper; idea: interviewer-agent ghostwriting
+- [[first-index-josh-pigford-nextnewthing-2026-10-22-ingest]] — First Index, Josh Pigford; idea: done-for-you SEO/AEO retainer; per-client truth document
+- [[five-ways-sell-ai-joe-apfelbaum-nextnewthing-2026-10-22-ingest]] — Five ways to sell AI, Joe Apfelbaum; idea: one-industry template library (restoration franchises)
+- [[fractional-caio-jon-cheney-nextnewthing-2026-10-22-ingest]] — $4.5M implementing AI, Jon Cheney; idea: fractional Chief AI Officer retainer
+- [[impeccable-paul-bakaus-nextnewthing-2026-10-22-ingest]] — Impeccable anti-slop design, Paul Bakaus; idea: AI design critique; "worlds" style picker
+- [[incorruptible-eric-ries-nextnewthing-2026-10-22-ingest]] — Eric Ries on founders; idea: human-in-the-loop writing; record client picks and rejections
+- [[nas-com-photo-to-store-nuseir-yassin-nextnewthing-2026-10-22-ingest]] — nas.com one photo to store, Nuseir Yassin; idea: infer-first, confirm-after onboarding
+- [[omnisend-mcp-email-agent-nextnewthing-2026-10-22-ingest]] — Omnisend MCP email agent (Bernard); idea: agent-run email campaigns; competitor checklist style guide
+- [[openseo-agent-seo-ben-senescu-nextnewthing-2026-10-22-ingest]] — OpenSEO, Ben Senescu; idea: agent SEO on real DataForSEO data
+- [[paper-design-agent-canvas-cathryn-lavery-nextnewthing-2026-10-22-ingest]] — Paper design canvas, Cathryn Lavery; idea: agent-built style boards as flashcards
+- [[pepper-content-engine-anirudh-singla-nextnewthing-2026-10-22-ingest]] — Pepper content engine, Anirudh Singla; idea: AI-plus-human content engine; AI-readable page layout
+- [[personalised-media-ricardo-dream-stories-nextnewthing-2026-10-22-ingest]] — Dream Stories personalised media (Ricardo); idea: a few yes/no picks drive every page
+- [[polsia-ben-cera-nextnewthing-2026-10-22-ingest]] — Polsia zero-employee company, Ben Cera; idea: instant first artefact at onboarding; cautionary case
+- [[sell-to-agents-nevo-david-nextnewthing-2026-10-22-ingest]] — Selling to AI agents, Nevo David (Postiz); idea: CLI plus skill wrapper so agents can drive a service
+- [[shipper-site-to-app-david-nextnewthing-2026-10-22-ingest]] — Shipper site-to-app (David); idea: look signed off first, data wired after
+- [[wpvibe-john-turner-nextnewthing-2026-10-22-ingest]] — WPVibe, John Turner; idea: agent-managed WordPress redesign in place
+- [[yc-vertical-ai-playbook-garry-tan-nextnewthing-2026-10-22-ingest]] — YC vertical AI playbook, Garry Tan; idea: AI phone receptionist for trades
+- [[zero-employee-agents-shashank-agarwal-nextnewthing-2026-10-22-ingest]] — USD 100k/year with OpenClaw agents, Shashank Agarwal; idea: voice-interview profile; human-only Done
+- [[next-new-thing-video-catalog-2026-10-22]] — The Next New Thing (Andrew Warner) full channel catalog, 171 videos, 32 linked to ingest notes; pick the next ingest here
+- [[ai-tools-radar-2026-10-22]] — GitHub (~58 repos, 27 API-confirmed), Hugging Face (9) and X (15 posts) radar for website redesign, brand extraction, intake, AEO and marketing agents; licences noted; 8 screenshots
 - [[board-deliberation-browser-harness-2026-05-14]] — Pi-CEO Board deliberation on browser-use/browser-harness adoption; 9 personas + CEO synthesis; verdict: PILOT-ONE scoped to RestoreAssist restricted-portal data pipeline; fork-private with domain-skills gitignored from upstream; 6-month sunset clock keyed to Anthropic shipping native CDP-self-heal; sequenced AFTER autonomy-gap-audit items #1–3; Wave 7 competitive-intel fleet moonshot queued-not-committed; 5 forks for Phill
 - [[_archive-may-2026/agency-bot-design-2026-05-14]] — Pilot — internal-only Telegram bot for Phill that runs 24/7, generates $2B-pathway suggestions every 30min, swipe-yes/no UX with 6 inline-keyboard buttons. Adopts Magnus Mueller's "Agency" pattern from Browser Harness podcast. 4-phase plan at docs/superpowers/plans/2026-05-14-agency-bot-pilot.md. Awaits Phill name ratification + Phase 1 fire.
 - [[buy-log]] — Per-buy audit log for agent-shopping-safe-checkout; every row = one halt-gate event; last-4 only per secrets handling
