@@ -18,6 +18,7 @@ import pathlib
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.request
 
 FN_URL = os.environ["KD_FN_URL"]
@@ -59,11 +60,22 @@ def post(batch, attempt=1):
     try:
         with urllib.request.urlopen(req, timeout=120) as res:
             return json.load(res)
+    except urllib.error.HTTPError as e:
+        # Print why it was refused: a gateway firewall 403 on one note's content
+        # (e.g. a raw <iframe>) looked like an auth failure because the body was dropped.
+        detail = e.read().decode("utf-8", errors="replace")[:2000]
+        first = batch[0]["path"] if isinstance(batch, list) and batch else "prune"
+        print(f"HTTP {e.code} on batch starting {first!r} (attempt {attempt}): {detail}",
+              file=sys.stderr)
+        # 4xx other than 429 will not change on retry.
+        if attempt >= 4 or (e.code < 500 and e.code != 429):
+            raise
     except Exception as e:
         if attempt >= 4:
             raise
-        time.sleep(2 ** attempt)
-        return post(batch, attempt + 1)
+        print(f"request failed (attempt {attempt}): {e}", file=sys.stderr)
+    time.sleep(2 ** attempt)
+    return post(batch, attempt + 1)
 
 batch, batch_bytes, sent = [], 0, 0
 batches = []
