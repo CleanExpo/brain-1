@@ -62,7 +62,11 @@ from unmerged branch `feat/mission-control-llm-docs` (cbd738a4), run unchanged.
 - **MATCH after the round-4 fix.** Codex round 3 found a continuously readable pipe skipped the deadline
   (select with timeout 0 still reports ready). Fixed in 91f86a77: deadline checked before every select/read.
   Control 7 (`yes` flooding the pipe): old head still draining at the 10 s alarm, new head TimeoutError at 0.31 s.
-  Evidence: `~/session-handoffs/reviews/pdo-race-91f86a77/`. Codex round 4 pending.
+  Evidence: `~/session-handoffs/reviews/pdo-race-91f86a77/`.
+- **MERGED (21/10, state):** Codex round 5 PASS on cf386f12 (round 4's refused-group-kill wait fixed). PR #936
+  was squash-merged as 6bbb8a5e by the `CleanExpo` account at 08:44Z (automation, not this session). On main, every
+  workflow is green except CI's `Smoke test (prod)`, which fails only because prod still serves 82096e66 during the
+  Railway build-pause incident.
 
 ## Review lanes — Claude Code + Codex CLIs, model deprecations
 
@@ -82,6 +86,25 @@ from unmerged branch `feat/mission-control-llm-docs` (cbd738a4), run unchanged.
   `claude-opus-5-5` in 3 files. Refreshed list saved but NOT committed (library push = merge; it needs its own
   gated release). Snapshot `anthropic/deprecations.md`.
 - `claude-haiku-4-5-20251001`'s "not sooner than" date (15/10/2026) has passed with no notice yet — watch.
+
+## Issues found while working (21/10, events)
+
+- **PDO prod deploy of cf294617 stalled** behind a Railway incident ("Builds are temporarily paused", posted
+  07:24 UTC). Vercel serves cf294617; the Railway backend still serves 82096e66, which is healthy. Founder
+  action only if it is still stuck after Railway resolves the incident.
+- **Opus 5.5 API 400 rules** are latent in PDO (temperature, thinking disabled/budget_tokens, forced
+  tool_choice) → RA-8044.
+- **TaskOutput removed (Claude Code 2.1.277)**, but `gs-plan-ceo-review` / `gs-plan-eng-review` still wait on
+  it → library fix branch in progress.
+- **brain.js matches substrings**: "core" hits "scorecard", "models" hits "trains-models". `bench` is
+  1/5 on 21/10. `_system/brain.js` already has another session's uncommitted edits, so it was left untouched.
+  Owner: whoever holds those edits. **Tested 21/10 on a scratch copy: whole-token matching does NOT move
+  `bench` (1/5 before and after) and fixes neither miss query.** Substring matching is a real quirk but not
+  the cause. The ranking problem is broader: name-weighting (×3) plus one-line index descriptions lose to
+  pages whose names share a generic word. Do not ship the token-only fix as the remedy.
+- **cloud_secrets_gate false positives** (hook change = founder-gated, not edited): blocked a heredoc whose
+  *text* said "railway public"; blocked a command for "emitting" `.venv/bin/ruff`; blocked reads that never
+  named `/tmp/ccdoc-hooks.md`.
 
 ## Next
 
