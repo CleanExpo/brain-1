@@ -1,0 +1,46 @@
+{
+  "schema": "done/1",
+  "work_id": "w_a4d6fc248d4e",
+  "version": 1,
+  "supersedes": null,
+  "goal": "Nexus Mission Control research phase: sourced, indexed D1-D10 pages in Wiki/nexus-mission-control, new vendor-docs digests, consolidation recommendations, and brain.js answering 20 test questions from one section each",
+  "created_at_utc": "2026-10-21T19:45:51Z",
+  "identity_key": "main@/Users/phillmcgurk/2nd-brain/.git",
+  "baseline_observed": {
+    "head": "783919224227da541f7e18ce4d51ed7630b34412",
+    "branch": "main",
+    "dirty_count": 10084
+  },
+  "criteria": [
+    {
+      "id": "C1",
+      "text": "All ten D1-D10 pages exist in Wiki/nexus-mission-control with an updated: date, >=5 distinct source URLs and >=400 words each",
+      "recipe": "python3 \"$HOME/2nd-brain/.claude/done/checks/nmc_research_phase.py\" pages",
+      "timeout": 120
+    },
+    {
+      "id": "C2",
+      "text": "New vendor-docs digests for DeepSeek, xAI and Mistral exist, dated, each citing >=3 URLs on the vendor's official domain",
+      "recipe": "python3 \"$HOME/2nd-brain/.claude/done/checks/nmc_research_phase.py\" vendors",
+      "timeout": 120
+    },
+    {
+      "id": "C3",
+      "text": "Consolidation page gives a recommendation for each of the 8 duplicate families",
+      "recipe": "python3 \"$HOME/2nd-brain/.claude/done/checks/nmc_research_phase.py\" consolidation",
+      "timeout": 120
+    },
+    {
+      "id": "C4",
+      "text": "Area index lists every page and Wiki/index.md links the area",
+      "recipe": "python3 \"$HOME/2nd-brain/.claude/done/checks/nmc_research_phase.py\" hub",
+      "timeout": 120
+    },
+    {
+      "id": "C5",
+      "text": "brain.js find answers all 20 test questions with the expected page as its single best hit",
+      "recipe": "python3 \"$HOME/2nd-brain/.claude/done/checks/nmc_research_phase.py\" recall",
+      "timeout": 900
+    }
+  ]
+}

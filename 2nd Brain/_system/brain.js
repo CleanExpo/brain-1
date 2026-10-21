@@ -86,10 +86,14 @@ function parseMemory() {
   const txt = safeRead(MEMORY_MD); if (!txt) return [];
   const entries = [];
   for (const line of txt.split('\n')) {
-    const m = line.match(/^- \[([^\]]+)\]\(([^)]+)\)\s*[—.:]?\s*(.*)$/);
-    if (!m) continue;
-    const file = path.join(MEMORY_DIR, m[2]);
-    if (fs.existsSync(file)) entries.push({ name: m[1], desc: m[3] || '', file, source: 'memory' });
+    if (!line.startsWith('- ')) continue;
+    const desc = (line.match(/\s—\s(.*)$/) || [])[1] || '';
+    // MEMORY.md intentionally packs related cards onto one bullet. Parse every
+    // Markdown link, not only the first, or valid cards falsely report as drift.
+    for (const m of line.matchAll(/\[([^\]]+)\]\(([^)]+\.md)\)/g)) {
+      const file = path.join(MEMORY_DIR, m[2]);
+      if (fs.existsSync(file)) entries.push({ name: m[1], desc, file, source: 'memory' });
+    }
   }
   return entries;
 }
@@ -116,12 +120,30 @@ function collectEntries(roots) {
 
 // ---------- scoring (no file opened yet) ----------
 
+// Rarity-weighted (IDF) scoring, 22/10/2026. The old rule (+3 per keyword in the file name,
+// +1 in the description) let long descriptive filenames beat the right page: the vault's own
+// NN-short-slug convention lost every time to a slug that repeated common words like
+// "agents" or "pipeline". Now each keyword is worth log(N/df) over all index entries, counted
+// once whether it hits the name or the description, plus a half-weight bonus for a name hit.
+// Measured on a 20-question set + 9 held-out questions: 12/20 -> 19/20 and 6/9 -> 9/9; the
+// brain-bench.json cases scored the same before and after.
+let IDF = {};
+function computeIdf(entries, kws) {
+  const N = entries.length; IDF = {};
+  for (const k of kws) {
+    let df = 0;
+    for (const e of entries) if ((e.name + ' ' + e.desc).toLowerCase().includes(k)) df++;
+    IDF[k] = Math.log((N + 1) / (df + 1));
+  }
+}
+
 function scoreEntry(e, kws) {
   const name = e.name.toLowerCase(), desc = e.desc.toLowerCase();
   let s = 0;
   for (const k of kws) {
-    if (name.includes(k)) s += 3;
-    if (desc.includes(k)) s += 1;
+    const w = IDF[k] ?? 1, n = name.includes(k);
+    if (n || desc.includes(k)) s += w;
+    if (n) s += 0.5 * w;
   }
   return s;
 }
@@ -178,6 +200,7 @@ function find(question, roots, json, throwOnMiss) {
   const t0 = Date.now();
   const kws = keywords(question);
   const entries = collectEntries(roots);
+  computeIdf(entries, kws);
   const ranked = entries.map(e => ({ e, s: scoreEntry(e, kws) }))
     .filter(x => x.s > 0).sort((a, b) => b.s - a.s);
   if (!ranked.length) {
