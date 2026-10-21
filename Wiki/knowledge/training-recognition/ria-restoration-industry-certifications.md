@@ -36,12 +36,12 @@ RIA's designations are a senior tier above entry certificates, with a three-year
 
 ## Durable principles
 1. Senior designations rest on prerequisites plus continuing education.
-2. Alternative-prerequisite evaluation is a form of RPL.
+2. Alternative-prerequisite evaluation is a form of RPL. (our design)
 
 ## In the game
-- **Year 4 aspiration (our design):** advanced designations exist beyond Certificate IV as senior goals; the game shows these as optional prestige tiers.
+- **Year 4 aspiration (our design):** the game shows RIA-style designations as optional prestige tiers.
 - **Alternative prerequisite (our design):** the game models evidence evaluation for prior experience, as RIA does, with a documented review.
-- **CEC planning (year 4):** a three-year CEC budget decision for senior staff.
+- **CEC planning (year 4):** a three-year CEC budget decision for senior staff. (our design)
 
 ## Links
 - Source: [Restoration Industry Association: advanced pillar designations](https://restorationindustry.org/certifications)

@@ -40,7 +40,7 @@ CPP is the package that holds the cleaning, restoration, real estate, strata and
 ## In the game
 - **Status flag (our design):** each unit card shows 'Current as of [date]' from the register, and a banner if it becomes superseded.
 - **Real estate and strata units** such as [[cpp41419-cert-iv-real-estate-practice]] sit in the same package; the property manager track maps to CPPREP units (see [[_domain]] status table).
-- **Content cost:** package release changes trigger a content review task.
+- **Content cost:** package release changes trigger a content review task. (our design)
 
 ## Links
 - Source: [CPP Property Services Training Package: release status](https://training.gov.au/api/training/CPP)

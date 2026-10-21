@@ -41,7 +41,7 @@ First aid is a baseline competence for any site crew lead and a common licence-l
 ## In the game
 - **Crew-lead requirement (our design):** a job above a stated risk level requires at least one verified first aid holder on site; the game checks the upload against HLTAID011 or an equivalent.
 - **Event (our design):** in a gas, chemical or fall incident scenario the first aid holder's skill level changes the injury outcome.
-- **Evidence:** first aid needs practical assessment; do not map an in-game test to this unit without checking its assessment conditions.
+- **Evidence (our design):** the unit's assessment conditions were not read, so do not map an in-game test to this unit until they are checked.
 
 ## Links
 - Source: [HLTAID011 Provide First Aid](https://training.gov.au/api/training/HLTAID011)

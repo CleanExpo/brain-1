@@ -40,7 +40,7 @@ The recognised unit for fire and smoke damage, including bushfire events and pac
 ## In the game
 - **Scenario (year 3, our design):** post-fire assessment of a house; decide on-site cleaning versus pack-out and what is restorable.
 - **Staff skill (our design):** a Fire and smoke attribute gated by this unit.
-- **Evidence mapping:** choose two of three performance tasks for assessment-grade scenarios; log the choices.
+- **Evidence mapping:** choose two of three performance tasks for assessment-grade scenarios; log the choices. (our design)
 
 ## Links
 - Source: [CPPCLO4108 Restore fire and smoke-affected structures and contents](https://training.gov.au/TrainingComponentFiles/CPP/CPPCLO4108_R1.pdf)

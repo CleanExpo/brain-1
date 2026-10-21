@@ -41,7 +41,7 @@ The key trap for a training game: finishing a course is not certification. This 
 ## In the game
 - **Unlock rule (our design):** finishing a course lesson never unlocks an advanced tier on its own. Tier unlocks need a demonstrated-competence event (a timed, observed or independently verified task).
 - **Wording (our design):** in-game credentials earned by completing content are labelled completion or training, never certified. Certified is reserved for an externally accredited scheme.
-- **Year 4 business rule:** employers in the game can ask for certified staff; the player learns the difference between a certificate of completion and a competence-based certification.
+- **Year 4 business rule:** employers in the game can ask for certified staff; the player learns the difference between a certificate of completion and a competence-based certification. (our design)
 
 ## Links
 - Source: [IAF: accredited certification for persons, ISO/IEC 17024 explained](https://iaf.nu/iaf_system/uploads/documents/IAF_Brochure_personnel_certification_06420231.pdf)

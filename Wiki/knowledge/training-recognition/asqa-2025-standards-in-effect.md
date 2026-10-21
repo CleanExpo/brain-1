@@ -39,7 +39,7 @@ These are the rules that decide whether an RTO partner may accept game evidence.
 
 ## In the game
 - **Partner RTO term (our design):** any agreement with an RTO is written against the 2025 Standards, and names the practice guides it relies on.
-- **Why flexibility matters:** an outcomes-based regime lets an RTO propose game-based evidence, but the RTO carries the risk, so it will want strong logs.
+- **Why flexibility matters:** an outcomes-based regime lets an RTO propose game-based evidence, but the RTO carries the risk, so it will want strong logs. (our design)
 - **Content note:** do not reuse examples written for the 2015 Standards without checking they still hold.
 
 ## Links

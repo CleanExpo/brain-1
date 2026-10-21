@@ -40,8 +40,8 @@ Asbestos is a recognition-and-stop hazard in restoration. The register shows the
 
 ## In the game
 - **Hazard scenario, year 1-2 (our design):** suspected asbestos in a water-damaged ceiling; the correct move is stop work and call a licensed assessor and remover, not to demolish.
-- **Licence gate, year 3 (our design):** the player cannot perform removal in game without a verified CPCCDE3028 or CPCCDE3014 certificate plus the state licence, matching the real two-part gate (state rules to be sourced).
-- **Certificate handling:** accept the superseded equivalent codes on uploads but display the register status.
+- **Licence gate, year 3 (our design):** the player cannot perform removal in game without a verified CPCCDE3028 or CPCCDE3014 certificate plus the state licence, state licensing rules are not sourced here.
+- **Certificate handling:** accept the superseded equivalent codes on uploads but display the register status. (our design)
 
 ## Links
 - Source: [CPCCDE3028 and CPCCDE3029 asbestos removal units](https://training.gov.au/api/training/CPCCDE3028)

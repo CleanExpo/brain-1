@@ -40,7 +40,7 @@ The game's own certificates are small, assessed credentials. This framework says
 ## In the game
 - **Game certificate spec (our design):** every Restoration World certificate states outcomes, assessment method, volume of learning, quality assurance statement and recognition status, using this framework as the template.
 - **Stacking (our design):** show which in-game modules combine towards a real unit, labelled 'recognised only by agreeing RTO'.
-- **Industry recognition field:** a certificate can list 'CEC-approved by [body]' only once that approval exists.
+- **Industry recognition field:** a certificate can list 'CEC-approved by [body]' only once that approval exists. (our design)
 
 ## Links
 - Source: [National Microcredentials Framework (Australia)](https://www.education.gov.au/download/13591/national-microcredentials-framework/26500/document/pdf)

@@ -26,7 +26,7 @@ status: draft
 A founder question was whether the game could be held to a NATA-style bar. This page shows what NATA's bar is applied to, so the game knows which accreditor is the right door.
 
 ## Key claims
-- NATA describes itself as accrediting organisations that perform specific technical and scientific activities, including measurement, testing, calibration and inspection.
+- The page is organised as a list of accreditation programs, each tied to a named standard or scheme (listed next).
 - Listed programs: testing and calibration (ISO/IEC 17025), human pathology (ISO 15189), inspection (ISO/IEC 17020), proficiency testing providers (ISO/IEC 17043), reference materials producers (ISO 17034), medical imaging, good laboratory practice, biobanking (ISO 20387), sleep disorders services and respiratory function laboratories.
 - The bodies named are laboratories, inspection bodies, proficiency testing providers, reference material producers, imaging services, biobanks and sleep and respiratory services.
 - The page lists no program for certification of persons and no program for training providers. This is absence on one page, not an explicit exclusion by NATA.

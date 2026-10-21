@@ -30,7 +30,7 @@ This is the nationally recognised qualification that names water, fire, mould, t
 - The Specialty Cleaning and Restoration description covers cleaning and restoring fire, smoke and water damage to structures and contents, remediating mould, and decontaminating clandestine drug, trauma and crime scene sites.
 - Packaging: 14 units, being 4 core and 10 electives; the restoration specialisation needs at least 5 units from Group B (specialty cleaning and restoration) and 5 more from Groups A, B or C.
 - Core units: BSBPEF402, BSBWHS308, BSBWRT311 and CPPCLO4100. Group B includes CPPCLO4103 to CPPCLO4111 (collaborative practice, water, odour, clandestine, mould, fire and smoke, trauma, restorative carpet cleaning, strip and seal).
-- Group C electives include CPCCCM2012 Work safely at heights (prerequisite CPCWHS1001), CPCCWHS2001, MSMPER200, MSMPER205, PUAFIR210, PUAFIR306 and PUAWHS002.
+- Group C electives include CPCCCM2012 Work safely at heights (prerequisite CPCCWHS1001, the code the qualification names), CPCCWHS2001, MSMPER200, MSMPER205, PUAFIR210, PUAFIR306 and PUAWHS002.
 - Up to 2 of the electives may come from any current training package or accredited course if they keep the AQF level and a valid industry outcome.
 - No entry requirements apply, and no licensing, legislative, regulatory or certification requirements apply to the qualification at the time of endorsement.
 
@@ -41,7 +41,7 @@ This is the nationally recognised qualification that names water, fire, mould, t
 ## In the game
 - **Year 3 pathway (our design):** completing the in-game restoration pathway aligns with the Group B units; a partner RTO could award CPP40421 units on assessed evidence. Verified upload of the qualification unlocks the year 4 business and insurer tier.
 - **Staff attribute (our design):** an employee's units populate a skills sheet: Water (4104), Mould (4107), Fire (4108), Trauma (4109), Odour (4105), Carpet (4110).
-- **Elective rule:** a player can use up to two outside electives; map this to a free choice slot to teach package flexibility.
+- **Elective rule:** a player can use up to two outside electives; map this to a free choice slot to teach package flexibility. (our design)
 
 ## Links
 - Source: [CPP40421 Certificate IV in Cleaning (Specialty Cleaning and Restoration)](https://training.gov.au/assets/CPP/CPP40421_R1.pdf)

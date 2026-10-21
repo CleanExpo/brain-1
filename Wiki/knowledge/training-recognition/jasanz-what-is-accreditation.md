@@ -32,6 +32,7 @@ JASANZ is the Australian and New Zealand accreditor for bodies that certify prod
 - Example schemes listed include quality management (ISO 9001), information security (ISO/IEC 27001:2022), occupational health and safety management (ISO 45001), approved quality auditors for the NDIS Quality and Safeguards Commission, and the WaterMark certification scheme.
 - ISO/IEC 17024 is not named on this page. Its link to JASANZ person certification is shown in [[aindt-jasanz-accredited-ndt-person-certification]].
 - The only date shown is a 2026 copyright footer.
+- Jurisdiction note: JASANZ is a joint Australia and New Zealand body, so it covers both countries.
 
 ## Durable principles
 1. Accreditation judges the body that certifies, not the person.

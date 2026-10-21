@@ -29,7 +29,7 @@ The game's restoration units come from training packages. This page says what a 
 - Training packages specify the knowledge and skills needed to perform effectively in the workplace, expressed as units of competency, and show how units can be packaged into nationally recognised, portable AQF-compliant qualifications.
 - A package consists of nationally endorsed products: units of competency, assessment requirements for each unit, AQF-aligned qualifications (Certificate I to Advanced Diploma, Vocational Degree, Graduate Certificate and Graduate Diploma) and credit arrangements.
 - Registered training providers can deliver package qualifications and units only if they are on the provider's scope of registration.
-- From 1 January 2023 the Department of Employment and Workplace Relations (DEWR) established an independent Training Package Assurance function to check that training products meet national standards.
+- From 1 January 2023 the Department of Employment and Workplace Relations (DEWR) announced it will establish an independent Training Package Assurance function to check that training products meet national standards.
 - When a package is revised, the relevant Jobs and Skills Council publishes a Companion Volume Implementation Guide, available through the package entry on training.gov.au or VETNet.
 - ASQA's role is to ensure providers are ready to deliver, and are delivering, training and assessment that meets package requirements, and it automatically updates scope of registration when equivalent new products are released.
 - Providers must transition to the newest version of a training product when packages are updated.

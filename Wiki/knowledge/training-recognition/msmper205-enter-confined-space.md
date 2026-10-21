@@ -40,7 +40,7 @@ Crawl spaces and roof cavities are typical restoration sites; confined-space ent
 ## In the game
 - **Hazard scenario, year 2 (our design):** subfloor or roof cavity with limited egress; the player must treat as a confined space or justify why not.
 - **Unlock (our design):** verified MSMPER205 unlocks entry to flagged confined-space jobs.
-- **Mapping check:** units from other packages need their own owner and release shown.
+- **Mapping check:** units from other packages need their own owner and release shown. (our design)
 
 ## Links
 - Source: [MSMPER205 Enter confined space](https://training.gov.au/api/training/MSMPER205)

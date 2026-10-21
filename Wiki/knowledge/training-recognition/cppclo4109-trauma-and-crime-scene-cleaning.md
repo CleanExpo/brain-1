@@ -40,7 +40,7 @@ Trauma and crime scene work is high-risk and emotionally heavy; the unit sets ou
 ## In the game
 - **Year 4 gated content (our design):** the player needs a verified unit or a supervised sim run before taking these jobs; the game shows no graphic imagery and uses text and abstract icons.
 - **Wellbeing mechanic (our design):** crew fatigue and distress track; after a job the player must schedule a debrief and point staff to support services such as Lifeline or Beyond Blue (names only; not sourced here).
-- **Legal step:** a police-release check is a mandatory decision gate before work starts.
+- **Legal step:** a police-release check is a mandatory decision gate before work starts. (our design)
 
 ## Links
 - Source: [CPPCLO4109 Clean and decontaminate trauma and crime scene sites](https://training.gov.au/TrainingComponentFiles/CPP/CPPCLO4109_R1.pdf)

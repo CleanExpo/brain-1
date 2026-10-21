@@ -7,7 +7,7 @@ source_type: standard
 institution: "International Organization for Standardization (ISO)"
 authors: ["International Organization for Standardization (ISO)"]
 url: "https://www.iso.org/standard/17024"
-published: 2026-03-31
+published: 2026-03
 retrieved: 2026-10-22
 evidence_grade: A1
 jurisdiction: [AU, NZ]
@@ -26,7 +26,7 @@ status: draft
 If the game ever wants an accredited person credential, this is the standard the certification body is judged against, and the edition changed in 2026.
 
 ## Key claims
-- ISO/IEC 17024:2026 is Edition 3, published 2026-03-31, price CHF 179, from technical committee ISO/CASCO.
+- ISO/IEC 17024:2026 is Edition 3, published 2026-03 (ISO shows the month only), price CHF 179, from technical committee ISO/CASCO.
 - The 2012 edition (ISO/IEC 17024:2012) shows as withdrawn on 2026-03-31 and as revised by the 2026 edition (ISO catalogue page for 17024:2012, https://www.iso.org/standard/52993.html).
 - Scope, paraphrased: it sets requirements for bodies operating certification of persons so they work in a consistent, reliable and internationally recognised way.
 - It can be used for accreditation, peer assessment or designation by governmental authorities, scheme owners and others.

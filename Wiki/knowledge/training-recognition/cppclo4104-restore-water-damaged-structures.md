@@ -41,7 +41,7 @@ This is the nationally recognised unit for water damage mitigation, and the one 
 ## In the game
 - **Core water scenario, year 2 (our design):** inspect, categorise water, set containment, extract, place dryers and meters, monitor to dry, record. The assessment-grade version includes the required black water, grey water and clean water carpet cases.
 - **Evidence mapping (our design):** each decision (water category, dispose versus dry, PPE, containment) writes a timestamped log row tied to a performance criterion code (for example 1.3, 2.5, 3.2) for an RTO assessor.
-- **Fidelity checklist for an RTO:** industry-standard equipment modelled, PPE selection step, manufacturer instructions available in-game, and workplace-like conditions; a live assessor or recorded observation sits on top (see [[asqa-online-training-assessment]]).
+- **Fidelity checklist for an RTO:** industry-standard equipment modelled, PPE selection step, manufacturer instructions available in-game, and workplace-like conditions; a live assessor or recorded observation sits on top (see [[asqa-online-training-assessment]]). (our design)
 
 ## Links
 - Source: [CPPCLO4104 Restore water-damaged structures and contents](https://training.gov.au/TrainingComponentFiles/CPP/CPPCLO4104_R1.pdf)

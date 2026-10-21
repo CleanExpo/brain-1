@@ -29,12 +29,12 @@ This is a worked example of a trade and safety field where individuals hold a cr
 - AINDT says its certification programs assess and validate the competence of individuals in non-destructive testing and condition monitoring techniques.
 - AINDT says it has third-party JAS-ANZ accreditation for its certification scheme to meet ISO/IEC 17024, and that it was among the first to achieve this when the 2005 edition of ISO 9712 was issued.
 - It says it has a mutual recognition agreement with the European Federation of Non-Destructive Testing.
-- Examinations are provided through a network of Authorised Qualifying Bodies and its own examination centres across Australia.
+- AINDT says it promotes and maintains high standards in non-destructive testing and condition monitoring in Australia.
 - The page is a statement by AINDT; an independent JASANZ register entry was not opened.
-- Training providers and the certification body are separate roles in this model (Authorised Qualifying Bodies versus the Certification Board).
+- It says it has played a leading role in harmonising NDT personnel certification schemes in the SE Asia region through the International Atomic Energy Agency's Regional Cooperation Agreement.
 
 ## Durable principles
-1. Separate teaching from certifying: the body that examines is not the one that sells the course.
+1. Keep examining independent of teaching (our design principle, not stated on this page).
 2. A mutual recognition agreement lets a credential travel across borders.
 
 ## In the game

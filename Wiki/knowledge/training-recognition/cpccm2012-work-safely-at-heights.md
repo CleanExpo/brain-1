@@ -30,7 +30,7 @@ Falls from height are a standard restoration hazard when working at ceilings, ro
 - Release 2 (2024-12-24) is current; release 1 (2020-11-27) is replaced.
 - It maps as equivalent to CPCCCM2010B.
 - The developer shown is BuildSkills Australia.
-- The CPP40421 qualification lists it as an elective with CPCWHS1001 as a prerequisite (footnote in the qualification document).
+- The CPP40421 qualification lists it as an elective with CPCCWHS1001 as a prerequisite (footnote in the qualification document).
 - Unit content (elements, assessment conditions) was not read; whether simulation is allowed for this unit is unknown.
 
 ## Durable principles
