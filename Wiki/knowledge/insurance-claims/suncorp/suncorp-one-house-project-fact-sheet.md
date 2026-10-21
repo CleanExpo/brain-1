@@ -43,7 +43,7 @@ One House is the nearest thing to an insurer-published feature list for a house 
 
 ## In the game
 - **Building model (year 3):** give each house type a "One House feature" flag set per hazard. Flood: raised power points above 1 m, wiring in ceiling, demountable fibre-cement linings, tile or concrete floors, services in roof. Cyclone: slab tie-down, cyclone-rated fixings, debris screens. Bushfire: non-combustible cladding, ember-proof glazing frames, sacrificial gutter fixings, dual tanks. Each flag cuts repair scope for that hazard in the claim engine.
-- **Decision (year 3):** after a flood the player can reinstate with standard plasterboard (cheap now, same loss next time) or with demountable fibre-cement lining (dearer now, cheap clean-and-refit later). The right answer depends on who pays: the insurer pays like-for-like, so the extra cost needs an owner contribution or a resilience benefit (see [[suncorp-build-it-back-better]]).
+- **Decision (year 3):** after a flood the player can reinstate with standard plasterboard (cheap now, same loss next time) or with demountable fibre-cement lining (dearer now, cheap clean-and-refit later). The right answer depends on who pays: the fact sheet does not say who pays for the extra cost of resilient materials; check the policy and [[suncorp-build-it-back-better]] before assuming the insurer will fund the upgrade.
 - **Year-4 service line:** price "resilience upgrade" quotes from this list as an add-on to every reinstatement the player quotes.
 - **Staff skill:** a builder with a flood-lining or screen-install specialty unlocks these items without a subcontractor.
 

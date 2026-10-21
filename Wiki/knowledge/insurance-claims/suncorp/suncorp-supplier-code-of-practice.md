@@ -44,7 +44,7 @@ A restorer who joins an insurer's panel signs a contract, but the code is the ba
 4. Payment terms are a negotiation point: 30 days for eligible small suppliers under the voluntary code.
 
 ## In the game
-- **Business rule (year 4):** panel application requires a policy pack (WHS plan, modern slavery statement for larger firms, continuity plan, subcontractor register). Missing items delay onboarding; the insurer's audit event can suspend referrals.
+- **Business rule (year 4):** panel application requires a policy pack (our design, not a code requirement; the code itself supports only a business continuity plan, passing the code to subcontractors, and compliance with the Modern Slavery Act and safety duties). Missing items delay onboarding and an audit event can suspend referrals (our design, not stated in the code).
 - **Decision (year 4):** a subcontractor breaches safety rules on a panel job. Right: notify the insurer within 48 hours and fix; wrong: hide it and risk panel removal.
 - **Staff skill (year 4):** a compliance officer role (part-time) that keeps the pack current.
 - **Evidence task (year 4):** the player records emissions and waste for each job to answer climate maturity questions that the FY25 climate report says Suncorp will ask of panel builders ([[suncorp-fy25-climate-related-disclosures]]).

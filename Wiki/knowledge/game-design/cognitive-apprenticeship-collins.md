@@ -33,6 +33,7 @@ Apprenticeship teaches by an expert showing, watching and then stepping back. Th
 - Sequencing: increasing complexity, increasing diversity, global skills before local skills.
 - Target knowledge: domain knowledge, heuristic strategies, control strategies and learning strategies.
 - Assessment is performance-based; cited evidence includes a randomised chemistry-class study (Chiu, Chou, Liu 2002) favouring the apprenticeship group.
+- Jurisdiction note: this is a US learning theory (1989) summarised on a US university page, not an AU or NZ rule. Using it for AU and NZ apprenticeship design is our choice.
 
 ## Durable principles
 1. Show, coach, support, then withdraw support.

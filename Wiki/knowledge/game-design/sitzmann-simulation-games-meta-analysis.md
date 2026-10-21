@@ -33,6 +33,7 @@ The game is a computer simulation game used for training. This is the best-known
 - Learning was greater when trainees could replay as often as they wanted.
 - Learning was greater when the game supplemented other instruction rather than being stand-alone.
 - Trainees learned less than the comparison group when the comparison instruction actively engaged learners.
+- Jurisdiction note: this is a US journal meta-analysis read through a US blog summary, not an AU or NZ source. Using it for AU and NZ training design is our choice.
 
 ## Durable principles
 1. A game is a supplement to real work and teaching, not a replacement.
@@ -42,7 +43,7 @@ The game is a computer simulation game used for training. This is the best-known
 ## In the game
 - **Supplement positioning (all years):** the game states it supplements on-the-job training and RTO assessment; real-world sign-off still needs a human assessor and the training contract. See [[australian-apprenticeships-structure-act]].
 - **Unlimited replay of scenarios (year 1-2):** every scenario can be retried with a new random seed so a player cannot memorise one answer.
-- **Confidence vs competence check:** the player rates their confidence before a job; a gap against measured performance is shown, because the evidence says confidence rises faster than skill.
+- **Confidence vs competence check:** the player rates their confidence before a job; a gap against measured performance is shown (our design: in the meta-analysis self-efficacy rose about 20% against 11-14% for knowledge, so confidence is not used as a measure of skill).
 
 ## Links
 - Source: [Karl Kapp summary](https://karlkapp.com/?p=4333)
