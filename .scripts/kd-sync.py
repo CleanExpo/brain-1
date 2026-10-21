@@ -73,7 +73,7 @@ def post(batch, attempt=1):
     except Exception as e:
         if attempt >= 4:
             raise
-        print(f"request failed (attempt {attempt}): {e}", file=sys.stderr)
+        print(f"request failed (attempt {attempt}): {type(e).__name__}", file=sys.stderr)
     time.sleep(2 ** attempt)
     return post(batch, attempt + 1)
 
