@@ -22,6 +22,7 @@ Exit 0 = pass, 1 = a check failed, 2 = could not run.
 """
 import os
 import re
+import shutil
 import ssl
 import subprocess
 import sys
@@ -30,6 +31,8 @@ import urllib.error
 import urllib.request
 
 KNOW = "Wiki/knowledge/"
+# donectl runs recipes with a system-only PATH, so fall back to Git for Windows' standard location.
+GIT = shutil.which("git") or "C:/Program Files/Git/cmd/git.exe"
 BASE = "55e040a"
 GAME = {"hazard", "decision", "staff-skill", "scenario", "insurance-rule", "client-trait", "curriculum", "equipment",
         "regulation", "business-rule", "building-model"}
@@ -152,7 +155,7 @@ def url_dead(url):
 
 
 def added_notes(base):
-    out = subprocess.run(["git", "diff", "--name-only", "--diff-filter=A", base, "HEAD", "--", KNOW],
+    out = subprocess.run([GIT, "diff", "--name-only", "--diff-filter=A", base, "HEAD", "--", KNOW],
                          capture_output=True, text=True)
     if out.returncode != 0:
         return None
