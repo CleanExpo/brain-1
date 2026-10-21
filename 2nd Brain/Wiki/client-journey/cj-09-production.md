@@ -54,7 +54,7 @@ Production is where Synthex's agents turn the frozen scope and the client's bran
 - **Riverside** — records local 4K multi-track footage, text-based editing, clips; also offers AI-generated B-roll (conflict) — https://riverside.com/ [VERIFIED]
 
 ## Open-source candidates
-- **remotion-dev/remotion** — React-based programmatic video, the strongest fit for branded templates in our TypeScript stack. Licence is NOT open source for us: free only for "a for-profit organization with up to 3 employees"; larger companies need a paid Company Licence (API reports NOASSERTION), 66,031 stars, last push 2026-10-21 — https://github.com/remotion-dev/remotion/blob/main/LICENSE.md [VERIFIED]
+- **remotion-dev/remotion** — React-based programmatic video, the strongest fit for branded templates in our TypeScript stack. Source-available, not open source: the free licence covers "a for-profit organization with up to 3 employees", commercially, and larger companies need a paid Company Licence (API reports NOASSERTION). Unite Group is Phill and Rana (stated by Phill, 22/10/2026), so it fits the free licence today and may render client videos with it. Recheck if headcount passes 3 or another group entity runs it; the licence text does not define "employee" (for example, whether contractors count) [UNCONFIRMED]. The free licence also bars reselling a modified Remotion, 66,031 stars, last push 2026-10-21 — https://github.com/remotion-dev/remotion/blob/main/LICENSE.md [VERIFIED]
 - **redotvideo/revideo** (now midrender/revideo) — code-to-video fork of Motion Canvas with headless rendering; MIT avoids the Remotion licence question — MIT, 4,126 stars, last push 2026-07-15 — https://github.com/redotvideo/revideo [VERIFIED]
 - **motion-canvas/motion-canvas** — code-driven animation for explainers and branded motion — MIT, 19,419 stars, last push 2026-07-02 — https://github.com/motion-canvas/motion-canvas [VERIFIED]
 - **All-Hands-AI/OpenHands** — autonomous coding agent to assemble sites from a starter repo — MIT, 91,491 stars, last push 2026-10-21 — https://github.com/All-Hands-AI/OpenHands [VERIFIED]
@@ -89,7 +89,7 @@ The client does not direct production by voice step by step; they answer the few
 ## Human checkpoint
 - **Operator: scope ambiguity and escalations.** When a module exhausts retries or the scope is unclear, an operator decides. Could be reduced later with better templates, but never removed, because guessing silently ships the wrong thing.
 - **Operator or founder: taste on video story beats and Shorts selection.** Community evidence says auto-clippers miss the best moment. Keep a human pick until an independent critic's choices match human picks on a measured sample.
-- **Founder: spend.** Hosted render APIs, paid AI site builders and the Remotion company licence are new direct cost and remain founder-gated. Per-job cost caps stop the run; they do not approve more spend.
+- **Founder: spend.** Hosted render APIs and paid AI site builders are new direct cost and remain founder-gated. Remotion is free at today's 2-person headcount; a Company Licence becomes a founder spend decision only if Unite Group grows past 3 employees. Per-job cost caps stop the run; they do not approve more spend.
 - **Client: missing real assets.** Only the client can supply owned photos and footage. The system must block, not substitute stock or AI imagery.
 - **Nothing in Production publishes.** Publishing in the client's name happens only after QA (CJ-10) and client approval in a later stage.
 
