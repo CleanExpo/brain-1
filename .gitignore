@@ -1,8 +1,8 @@
-# Obsidian workspace (per-machine UI state, not content)
-.obsidian/workspace*.json
-.obsidian/cache
-.obsidian/community-plugins.json
-.obsidian/plugins/*/data.json
+# Obsidian workspace (per-machine UI state, not content); **/ so the nested vault folder matches too
+**/.obsidian/workspace*.json
+**/.obsidian/cache
+**/.obsidian/community-plugins.json
+**/.obsidian/plugins/*/data.json
 
 # macOS
 .DS_Store

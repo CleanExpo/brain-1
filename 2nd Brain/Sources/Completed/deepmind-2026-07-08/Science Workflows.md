@@ -32,7 +32,7 @@ To examine how the system handles formally and stylistically distinctive languag
 
 Curse tablet with complaint about the theft of Vilbia. Photograph by Mike Peel.
 
-<iframe src="https://storage.googleapis.com/deepmind-media/DeepMind.com/Science/workflows/prompt/index.html#case-study-1" title="The ring thief of Aquae Sulis - Prompts" height="380"></iframe>
+Interactive prompts (embedded on the source page): [The ring thief of Aquae Sulis - Prompts](https://storage.googleapis.com/deepmind-media/DeepMind.com/Science/workflows/prompt/index.html#case-study-1)
 
 In this case, Aeneas places the inscription within the chronological and geographical ranges proposed by historians, while providing a transparent account of how that conclusion was reached. More interestingly, the explanation it produces begins to resemble a piece of epigraphic commentary in its own right: an interpretation of the textual features that underpin historical attribution.
 
@@ -46,7 +46,7 @@ Reconstructing damaged text and analyzing regional patterns across a wider corpu
 
 Heidelberger Akademie der Wissenschaften/Epigraphische Datenbank Heidelberg: © AG-OS Fremdfoto
 
-<iframe src="https://storage.googleapis.com/deepmind-media/DeepMind.com/Science/workflows/prompt/index.html#case-study-2" title="Mapping the cult of the Aufaniae - Prompts" height="355"></iframe>
+Interactive prompts (embedded on the source page): [Mapping the cult of the Aufaniae - Prompts](https://storage.googleapis.com/deepmind-media/DeepMind.com/Science/workflows/prompt/index.html#case-study-2)
 
 In this example, the Skill moves beyond the analysis of a single inscription, while remaining grounded in evidence that historians can inspect and verify. It identifies patterns across an entire corpus and traces how religious practices travelled through the movement of people across the Roman Empire.
 
@@ -62,7 +62,7 @@ Thousands of lead tablets survive from the sanctuary, preserving the questions t
 
 Lead plaque asking questions of an oracle at Dodona. Zde, CC BY-SA 4.0, via Wikimedia Commons.
 
-<iframe src="https://storage.googleapis.com/deepmind-media/DeepMind.com/Science/workflows/prompt/index.html#case-study-3" title="Who came to Dodona? - Prompts" height="514"></iframe>
+Interactive prompts (embedded on the source page): [Who came to Dodona? - Prompts](https://storage.googleapis.com/deepmind-media/DeepMind.com/Science/workflows/prompt/index.html#case-study-3)
 
 In this example, the Skill moves beyond attributing individual inscriptions. It reconstructs the wider community of people who visited Dodona, allowing historians to explore the sanctuary not only as a collection of texts, but as a network of connected individuals moving through the ancient Mediterranean.
 

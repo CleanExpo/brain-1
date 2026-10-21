@@ -18,6 +18,7 @@ import pathlib
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.request
 
 FN_URL = os.environ["KD_FN_URL"]
@@ -49,21 +50,37 @@ for entry in ls.split("\0"):
         meta, path = entry.split("\t", 1)
         sha_map[path] = meta.split()[1]
 
-def post(batch, attempt=1):
+MAX_ATTEMPTS = 4
+
+def post(batch):
     body = json.dumps(batch).encode()
-    req = urllib.request.Request(FN_URL, data=body, method="POST", headers={
-        "Authorization": f"Bearer {ANON_KEY}",
-        "x-github-token": GH_TOKEN,
-        "Content-Type": "application/json",
-    })
-    try:
-        with urllib.request.urlopen(req, timeout=120) as res:
-            return json.load(res)
-    except Exception as e:
-        if attempt >= 4:
-            raise
+    first = batch[0]["path"] if isinstance(batch, list) and batch else "prune"
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        req = urllib.request.Request(FN_URL, data=body, method="POST", headers={
+            "Authorization": f"Bearer {ANON_KEY}",
+            "x-github-token": GH_TOKEN,
+            "Content-Type": "application/json",
+        })
+        try:
+            with urllib.request.urlopen(req, timeout=120) as res:
+                return json.load(res)
+        except urllib.error.HTTPError as e:
+            # Print why it was refused: a gateway firewall 403 on one note's content
+            # (e.g. a raw <iframe>) looked like an auth failure because the body was dropped.
+            detail = e.read().decode("utf-8", errors="replace")[:2000]
+            print(f"HTTP {e.code} on batch starting {first!r} (attempt {attempt}): {detail}",
+                  file=sys.stderr)
+            # 4xx other than 429 will not change on retry: fail now.
+            if e.code < 500 and e.code != 429:
+                raise
+            if attempt == MAX_ATTEMPTS:
+                raise
+        except Exception as e:
+            print(f"request failed (attempt {attempt}): {type(e).__name__}", file=sys.stderr)
+            if attempt == MAX_ATTEMPTS:
+                raise
+        # 5xx, 429 or a network error: back off, then the loop retries.
         time.sleep(2 ** attempt)
-        return post(batch, attempt + 1)
 
 batch, batch_bytes, sent = [], 0, 0
 batches = []
