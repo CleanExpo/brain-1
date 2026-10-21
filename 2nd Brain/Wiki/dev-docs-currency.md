@@ -120,8 +120,17 @@ from unmerged branch `feat/mission-control-llm-docs` (cbd738a4), run unchanged.
   Codex quota is exhausted until 27/10/2026 16:33. On 27/10, run the ready brief in
   `~/session-handoffs/reviews/skills-board-88d56b63…/brief.md`; on PASS run issue, the CI mirror and verify, then push.
   Cursor was not used (cap/billing unclear; Codex is the founder's chosen lane).
-- **PDO money fix**: draft PR #939, green on 92093649. Merge and two env vars are founder actions.
-- **PDO prod stuck on 82096e66** after the Railway incident: a founder redeploy is needed.
+- **PDO money fix**: #939 MERGED as 11477bea (CleanExpo automation, 21/10 17:10Z). It is not live until the
+  backend deploys. `TAO_FOUNDER_TELEGRAM_USER_ID` (numeric Telegram user id; NOT `TAO_FOUNDER_USER_ID`, which is
+  the Unite-Hub id) and `TAO_TELEGRAM_BOT_USERNAME` are still unset, so `/resume` fails closed until they are set.
+- **PDO prod stuck on 82096e66** (read 21/10 17:20Z): Railway created NO deployment of backend service
+  dbb16ce2 for 6bbb8a5e, 6e5bd85c or 11477bea. The GitHub→Railway trigger for this service is not firing (the
+  sibling service 514ae749 still logs SKIPPED). This session cannot deploy: the Railway agent errors
+  (`permission denied for schema mastra_memory`), the CLI is gated, and an upload deploy would drop
+  `RAILWAY_GIT_COMMIT_SHA` (revision reporting). Founder action: Railway → Pi-Dev-Ops → Deploy latest commit,
+  and check the GitHub connection. Rollback target: 0e22d8db (82096e66, canRollback true).
+- **Done 21/10 17:15Z (founder yes):** `nexus/release-receipt` is now a required status on skills-library main
+  (contexts = checks, nexus/release-receipt).
 
 - Recurrence: a weekly docs-currency + retired-models rerun belongs in skill-freshness Step 6 (not built here).
 - OpenRouter account tier (`GET /api/v1/key`) still UNPROVEN.
