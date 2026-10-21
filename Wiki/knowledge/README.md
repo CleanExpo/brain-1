@@ -36,6 +36,7 @@ Restoration World library (wave 1, 22/10/2026). Notes here also carry `apprentic
 - `occupant-welfare/` — health conditions, vulnerable people, pets and plants
 - `game-design/` — Football Manager depth, apprenticeship models, learning science
 - `property-durability/insulation/` — insulated and uninsulated buildings in restoration
+- `training-recognition/` — how the game's training could be recognised: training packages and units, RTOs and RPL, micro-credentials, NATA, JAS-ANZ and ISO/IEC 17024, industry bodies
 
 ## The unit: one page per source
 Every ingested source becomes one markdown page following [`_TEMPLATE.md`](_TEMPLATE.md):
