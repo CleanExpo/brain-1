@@ -1,4 +1,5 @@
 ---
+title: "Agency holding groups, reverse-engineered"
 type: wiki
 updated: 2026-10-22
 tags: [synthex-intelligence, agencies, competitors, wpp, publicis, omnicom]

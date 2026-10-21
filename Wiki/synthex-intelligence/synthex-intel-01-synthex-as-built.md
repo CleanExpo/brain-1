@@ -1,4 +1,5 @@
 ---
+title: "Synthex as built (22/10/2026)"
 type: wiki
 updated: 2026-10-22
 tags: [synthex-intelligence, synthex, as-built, capabilities, gaps]

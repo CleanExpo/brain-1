@@ -1,4 +1,5 @@
 ---
+title: "Synthex intelligence: hub"
 type: wiki
 updated: 2026-10-22
 tags: [synthex-intelligence, hub, index]

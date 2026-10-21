@@ -1,4 +1,5 @@
 ---
+title: "Synthex: advantages of an autonomous agency, and proposals"
 type: wiki
 updated: 2026-10-22
 tags: [synthex-intelligence, proposals, advantages, roadmap-input]

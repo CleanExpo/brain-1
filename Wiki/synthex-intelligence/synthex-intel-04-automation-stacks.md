@@ -1,4 +1,5 @@
 ---
+title: "Automation and agent stacks"
 type: wiki
 updated: 2026-10-22
 tags: [synthex-intelligence, n8n, replit, higgsfield, atlas, agents, patterns]

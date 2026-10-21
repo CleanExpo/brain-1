@@ -1,4 +1,5 @@
 ---
+title: "AI marketing platform landscape"
 type: wiki
 updated: 2026-10-22
 tags: [synthex-intelligence, platforms, competitors, build-buy-call, geo]

@@ -1,4 +1,5 @@
 ---
+title: "AI marketing trends and signals"
 type: wiki
 updated: 2026-10-22
 tags: [synthex-intelligence, trends, x, discord, reddit, tracking-list]

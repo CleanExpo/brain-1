@@ -48,6 +48,8 @@ Model and platform facts now go stale in weeks. Nobody re-reads 300 wiki pages. 
 - Campaign results go back to `Outcomes/` so the next brief learns from what happened.
 
 ## What already exists (reuse, do not rebuild)
+- **`academy-weekly-llm-monitor`** already writes vendor model launches into the agent wiki (`Wiki/knowledge/ai-llm`). Its last log entry is 06/09/2026, so it has stalled. Loop 1 should revive and extend it, not replace it.
+- The research pages live in the agent wiki at `Wiki/synthex-intelligence/` (moved 22/10/2026), where `second-brain-mcp` serves them. Obsidian sees them through a symlink.
 - `source-ingest`, `wiki-ingest`, `wiki-query` and `wiki-lint` skills; the `claude-api` skill for model facts.
 - The scheduled-task runners on the Mini.
 - Synthex's image registry already carries `deprecated` flags. Loop 1 should feed it rather than duplicate it.

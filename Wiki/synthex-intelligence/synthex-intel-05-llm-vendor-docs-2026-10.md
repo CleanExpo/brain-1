@@ -1,4 +1,5 @@
 ---
+title: "LLM vendor developer docs, October 2026"
 type: wiki
 updated: 2026-10-22
 tags: [synthex-intelligence, llm, models, deprecations, routing]
