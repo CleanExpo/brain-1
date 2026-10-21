@@ -56,10 +56,13 @@ On-page and content SEO decides what each page is about, which real searches it 
 - **apify/crawlee** — for fetching competitor SERP pages to study intent and page types (respecting robots.txt and terms) — Apache-2.0, 26,214 stars, last push 2026-10-21 — https://github.com/apify/crawlee [VERIFIED]
 
 ## What we have
-_To be filled by the coordinator from the capability inventory._
+- `lib/seo/rank-tracker.ts` via the `rank-snapshot` cron (cron present) and `lib/seo/keyword-seeder.ts` seeding keywords from GBP. [VERIFIED] (cron)
+- Competitor displacement, page analysis and recommendations routes; GSC search analytics via `gsc-topic-sync`. Models `KeywordTarget`, `KeywordRankSnapshot`, `CompetitorKeywordGap`. [UNCONFIRMED]
+
+Inventory of Synthex `3f399d12c` and Unite-Group `origin/main` `e4d92d8ff` (22/10/2026, read-only agent). "Wired" means a route or cron imports it, not that it works with live credentials.
 
 ## Gap
-_To be filled by the coordinator._
+Rank tracking exists; missing is real search volumes in keyword choice (DataForSEO client absent) and a people-first/scaled-content check on AI drafts before publish. [INFERENCE] (from What we have and this note's research)
 
 ## KPIs and tests
 KPIs:

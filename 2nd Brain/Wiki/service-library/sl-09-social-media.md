@@ -13,17 +13,17 @@ Social media covers organic publishing and community management on Facebook, Ins
 Prior leads (Tier 3, not proof): [[social-media-researcher-platform-stack-2026-05-19]] (refresh official docs every session), [[content-automation-blotato-higgsfield-zubair-2026-07-08b-ingest]] (brand-voice file driving per-platform formatting).
 
 ## What good looks like
-- Meta ranks by predicted value per person: it considers "thousands of “signals”" and orders posts by a "relevance score". Near-duplicate posts are measurable: one listed signal is "The percentage of identical content between this post and other posts". Post native, not identical copies — https://transparency.meta.com/features/ranking-and-content/ [VERIFIED]
-- Instagram Reels are ranked on saves, shares and comments, and reposted or watermarked clips are pushed down: Instagram makes less visible "reels that have already been posted on Instagram" and "low-resolution or watermarked reels". Export clean, original masters per platform — https://about.instagram.com/blog/announcements/instagram-ranking-explained [VERIFIED]
+- Meta ranks by predicted value per person: it considers "thousands of “signals”" and orders posts by a "relevance score". Near-duplicate posts are measurable: one listed signal is "The percentage of identical content between this post and other posts". Post native, not identical copies — https://transparency.meta.com/features/ranking-and-content/ [UNCONFIRMED]
+- Instagram Reels are ranked on saves, shares and comments, and reposted or watermarked clips are pushed down: Instagram makes less visible "reels that have already been posted on Instagram" and "low-resolution or watermarked reels". Export clean, original masters per platform — https://about.instagram.com/blog/announcements/instagram-ranking-explained [UNCONFIRMED]
 - Realistic AI video or audio on Meta must carry the AI label: Meta will "require people to use this disclosure and label tool" for photorealistic video or realistic-sounding audio and "may apply penalties if they fail to do so" — https://about.fb.com/news/2024/02/labeling-ai-generated-images-on-facebook-instagram-and-threads/ [VERIFIED]
-- TikTok requires labels on realistic AI content and reads C2PA: "We also require creators to label all AI-generated content that contains realistic images, audio and video". TikTok may auto-label content with Content Credentials — https://www.tiktok.com/support/faq_detail?id=7636670084747893268 [VERIFIED]
+- TikTok requires labels on realistic AI content and reads C2PA: "We also require creators to label all AI-generated content that contains realistic images, audio and video". TikTok may auto-label content with Content Credentials — https://www.tiktok.com/support/faq_detail?id=7636670084747893268 [UNCONFIRMED]
 - LinkedIn bans undisclosed synthetic media and engagement pods: "Do not share synthetic or manipulated media that depicts a person saying something they did not say" without disclosure, and "Don't do things to artificially increase engagement with your content" — https://www.linkedin.com/legal/professional-community-policies [VERIFIED]
 - X automation must not duplicate: "You may not post duplicative or substantially similar posts on one account or over multiple accounts you operate". Automated posting about trending topics is banned, and scripting the website risks "permanent suspension" — https://help.x.com/en/rules-and-policies/x-automation [VERIFIED]
 - Pinterest creative is vertical 2:3 with clear branding: "We recommend using a 2:3 aspect ratio, or 1000 x 1500 pixels". Logo or brand name "clearly visible", and Pin titles where "The first 40 are most likely to show" — https://business.pinterest.com/creative-best-practices/ [VERIFIED]
 - YouTube sponsored content must use the paid promotion setting: creators "have to let YouTube know by selecting the paid promotion button", which adds a disclosure label — https://support.google.com/youtube/answer/154235 [VERIFIED]
-- Australian law applies to every post, paid or organic, including influencer posts: ACL rules cover "social media posts that a business offers incentives to influencers to make" — https://www.accc.gov.au/business/advertising-and-promotions/social-media-promotions [VERIFIED]
-- The business owns its comment section: "Businesses are also responsible for comments and posts that others make on their social media pages which are false or likely to mislead". Publish house rules, block repeat offenders, and remove rather than reply where the post misleads — https://www.accc.gov.au/business/advertising-and-promotions/social-media-promotions [VERIFIED]
-- Influencer content must be real experience: the ACCC example of a paid influencer who "has never actually been to the resort" is "likely to be false, misleading or deceptive" — https://www.accc.gov.au/business/advertising-and-promotions/social-media-promotions [VERIFIED]
+- Australian law applies to every post, paid or organic, including influencer posts: ACL rules cover "social media posts that a business offers incentives to influencers to make" — https://www.accc.gov.au/business/advertising-and-promotions/social-media-promotions [UNCONFIRMED]
+- The business owns its comment section: "Businesses are also responsible for comments and posts that others make on their social media pages which are false or likely to mislead". Publish house rules, block repeat offenders, and remove rather than reply where the post misleads — https://www.accc.gov.au/business/advertising-and-promotions/social-media-promotions [UNCONFIRMED]
+- Influencer content must be real experience: the ACCC example of a paid influencer who "has never actually been to the resort" is "likely to be false, misleading or deceptive" — https://www.accc.gov.au/business/advertising-and-promotions/social-media-promotions [UNCONFIRMED]
 - Sponsored posts must be clearly marked as ads: AANA Code 2.7 "Advertising shall be clearly distinguishable as such", applied by Ad Standards to influencer posts — https://aana.com.au/code-of-ethics/ [VERIFIED]
 
 ## How Synthex produces it
@@ -42,7 +42,7 @@ Prior leads (Tier 3, not proof): [[social-media-researcher-platform-stack-2026-0
 - **Cadence:** posting per the agreed calendar; comment triage at least daily, with a 24-hour human service level for escalations; platform-rule refresh weekly and before every new platform launch.
 
 ## Tools and APIs
-- **Instagram Graph API (content publishing)** — feed, reels, carousels (up to 20 items) and stories; scopes `instagram_business_content_publish` or `instagram_content_publish`; "limited to 100 API-published posts within a 24-hour moving period"; "JPEG is the only image format supported"; shopping tags and filters not supported; free — https://developers.facebook.com/docs/instagram-platform/content-publishing [VERIFIED]
+- **Instagram Graph API (content publishing)** — feed, reels, carousels (up to 20 items) and stories; scopes `instagram_business_content_publish` or `instagram_content_publish`; "limited to 100 API-published posts within a 24-hour moving period"; "JPEG is the only image format supported"; shopping tags and filters not supported; free — https://developers.facebook.com/docs/instagram-platform/content-publishing [UNCONFIRMED]
 - **TikTok Content Posting API** — direct post or draft upload; "All content posted by unaudited clients will be restricted to private viewing mode" until an audit passes; 6 requests per minute per user token; `post_info.is_aigc` applies the AI-generated label; `brand_content_toggle` / `brand_organic_toggle` handle commercial disclosure; free — https://developers.tiktok.com/doc/content-posting-api-get-started and https://developers.tiktok.com/doc/content-posting-api-reference-direct-post [VERIFIED]
 - **LinkedIn Posts API (Community Management API)** — organisation posts need `w_organization_social` and an ADMINISTRATOR or CONTENT_ADMIN page role; `Linkedin-Version` header required; Marketing version 202511 sunsets 16/11/2026 — https://learn.microsoft.com/en-us/linkedin/marketing/community-management/shares/posts-api [VERIFIED]
 - **LinkedIn Community Management API access** — "Vetted Product with development and standard tiers"; Development tier is 500 requests per app and 100 per member; Standard needs a screencast per use case; `r_member_social` is closed — https://learn.microsoft.com/en-us/linkedin/marketing/community-management/community-management-overview [VERIFIED]
@@ -55,10 +55,12 @@ Prior leads (Tier 3, not proof): [[social-media-researcher-platform-stack-2026-0
 - **inovector/mixpost** — self-hosted social scheduling (Laravel) — MIT, 3,845 stars, pushed 16/03/2026 — https://github.com/inovector/mixpost [VERIFIED]
 
 ## What we have
-_To be filled by the coordinator from the capability inventory._
+- `lib/social` posting for Twitter/X, LinkedIn, Facebook, Instagram, Threads, TikTok, Pinterest, Reddit and YouTube, with the `publish-scheduled` cron; post-metric ingest and follower snapshots. Unite-Group has a second publisher. [UNCONFIRMED]
+
+Inventory of Synthex `3f399d12c` and Unite-Group `origin/main` `e4d92d8ff` (22/10/2026, read-only agent). "Wired" means a route or cron imports it, not that it works with live credentials.
 
 ## Gap
-_To be filled by the coordinator._
+Posting exists twice (both repos); pick one publisher and add per-platform AI-content labelling. [INFERENCE] (from What we have and this note's research)
 
 ## KPIs and tests
 **KPIs**

@@ -58,10 +58,13 @@ Analytics and attribution is the measurement layer under every other service: GA
 Licence note: AGPL-3.0 (Plausible) obliges source release if Synthex modifies it and serves it over a network; MIT (Umami) does not. Self-hosted analytics still needs GA4 for Google Ads conversion import; treat these as a privacy-first second source, not a replacement.
 
 ## What we have
-_To be filled by the coordinator from the capability inventory._
+- GSC OAuth used by crons and analytics routes; attribution engine partly wired; anomaly detector; UTM builder. [UNCONFIRMED]
+- No GA4 Data API (`runReport|analyticsdata`: 0 hits in lib and app/api) and no call tracking (`callrail|calltrackingmetrics`: 0). [VERIFIED]
+
+Inventory of Synthex `3f399d12c` and Unite-Group `origin/main` `e4d92d8ff` (22/10/2026, read-only agent). "Wired" means a route or cron imports it, not that it works with live credentials.
 
 ## Gap
-_To be filled by the coordinator._
+No GA4 Data API and no call tracking, so reports cannot yet show the client's conversions; GSC is the only wired source. [INFERENCE] (from What we have and this note's research)
 
 ## KPIs and tests
 KPIs:

@@ -56,10 +56,13 @@ Links and digital PR earn other credible websites (industry bodies, Australian n
 - **linkchecker/linkchecker** — crawls a site for broken links (own-site hygiene and broken-link outreach targets) — GPL-2.0, 1,076 stars, last push 22/09/2026 — https://github.com/linkchecker/linkchecker [INFERENCE] (licence and stats from gh api; description not quoted)
 
 ## What we have
-_To be filled by the coordinator from the capability inventory._
+- `lib/backlinks/backlink-analyzer.ts` (file exists) with opportunity finder and outreach templates behind `/api/backlinks/*`. [VERIFIED] (file)
+- PR tooling: press-release builder, pitch drafter, journalist enrichment (Hunter). Models `BacklinkProspect`, `JournalistContact`, `PressRelease`. [UNCONFIRMED]
+
+Inventory of Synthex `3f399d12c` and Unite-Group `origin/main` `e4d92d8ff` (22/10/2026, read-only agent). "Wired" means a route or cron imports it, not that it works with live credentials.
 
 ## Gap
-_To be filled by the coordinator._
+Backlink and PR tools exist; missing is a policy guard that blocks link schemes, and reporting that ties links to the client metric. [INFERENCE] (from What we have and this note's research)
 
 ## KPIs and tests
 **KPIs**

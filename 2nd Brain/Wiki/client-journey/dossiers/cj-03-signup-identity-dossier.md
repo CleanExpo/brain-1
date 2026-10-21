@@ -184,8 +184,8 @@ Non-functional:
 - **Privacy Act 1988 / APPs:** APP 5 collection notice before collecting contact and business details; APP 3 collect only what is reasonably necessary (hence one field first and ask only gaps); APP 11 security; APP 8 if any processor is offshore — https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-quick-reference [VERIFIED]. A sole trader's ABR legal name is their personal name and is personal information (see [[sfc-v1-abr-access-and-sole-trader-names-2026-10-22]]).
 - **ABN Lookup web services agreement:** deletion on withdrawal notice; no implied government endorsement in UI copy (the source label says "from the public ABN register", not "verified by the government") — https://abr.business.gov.au/Tools/WebServicesAgreement [VERIFIED].
 - **Spam Act 2003:** marketing opt-in separate and unticked; transactional sign-in emails are not marketing but must not carry promotions — https://www.acma.gov.au/avoid-sending-spam [VERIFIED].
-- **Electronic Transactions Act 1999 / contract formation:** accepting terms by tick is standard but the terms text and its versioning need **counsel** sign-off [UNCONFIRMED: not researched in this run].
-- **Australian Consumer Law:** unfair contract terms rules apply to standard-form small-business contracts; **counsel** to review Nexus terms [UNCONFIRMED: ACCC pages 403].
+- **Electronic Transactions Act 1999 / contract formation:** accepting terms by tick is standard but the terms text and its versioning need **counsel** sign-off [UNCONFIRMED] (not researched in this run).
+- **Australian Consumer Law:** unfair contract terms rules apply to standard-form small-business contracts; **counsel** to review Nexus terms [UNCONFIRMED] (ACCC pages 403).
 - **Paid identity checks (ASIC extracts, document verification):** founder decision on cost and on whether the Identity Verification Services framework applies [UNCONFIRMED].
 
 ## Test pack

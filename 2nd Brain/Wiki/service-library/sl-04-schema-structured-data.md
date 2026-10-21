@@ -70,10 +70,13 @@ Example output shape (Organization, values illustrative only):
 - **garmeeh/next-seo** — Next.js helper that "makes managing your SEO easier in Next.js projects", including JSON-LD components — MIT, 8,530 stars, last push 29/07/2026 — https://github.com/garmeeh/next-seo [VERIFIED]
 
 ## What we have
-_To be filled by the coordinator from the capability inventory._
+- `lib/seo/schema-markup-service.ts` (validate, templates, extract) behind `/api/seo/schema-markup/*`; the file exists. [VERIFIED] (file)
+- Author Person schema route; JSON-LD in the AI website generator (`lib/site-generator/jsonld.ts`); VideoObject injector for Remotion videos. `lib/aeo/faq-schema.ts` probably unused. [UNCONFIRMED]
+
+Inventory of Synthex `3f399d12c` and Unite-Group `origin/main` `e4d92d8ff` (22/10/2026, read-only agent). "Wired" means a route or cron imports it, not that it works with live credentials.
 
 ## Gap
-_To be filled by the coordinator._
+Schema tools exist; missing is a QA gate that validates every built page against Google's rich-result rules before publish. [INFERENCE] (from What we have and this note's research)
 
 ## KPIs and tests
 **KPIs**

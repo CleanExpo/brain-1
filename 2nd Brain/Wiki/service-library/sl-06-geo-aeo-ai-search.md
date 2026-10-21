@@ -61,10 +61,13 @@ Generative Engine Optimisation (GEO) and Answer Engine Optimisation (AEO) are na
 - **AnswerDotAI/llms-txt** — reference spec and tooling for "The /llms.txt file, helping language models use your website" — Apache-2.0, 2,665 stars, last push 24/09/2026 — https://github.com/AnswerDotAI/llms-txt [VERIFIED]
 
 ## What we have
-_To be filled by the coordinator from the capability inventory._
+- `geo-citation-monitor` cron (present) runs a weekly AI-citation monitor; `lib/geo/geo-analyzer.ts` (file exists) with citability scoring behind `/api/geo/*`. [VERIFIED]
+- GEO-readiness service and citation aggregator routes; `lib/aeo/tracking.ts` unused; AI-overview adapter has no DataForSEO client. Unite-Group has its own citation tracker. [UNCONFIRMED]
+
+Inventory of Synthex `3f399d12c` and Unite-Group `origin/main` `e4d92d8ff` (22/10/2026, read-only agent). "Wired" means a route or cron imports it, not that it works with live credentials.
 
 ## Gap
-_To be filled by the coordinator._
+More GEO code exists than any other area; missing is one source of truth (two trackers: Synthex and Unite-Group), crawler-access checks for OAI-SearchBot/ClaudeBot/PerplexityBot, and AI-referral measurement. [INFERENCE] (from What we have and this note's research)
 
 ## KPIs and tests
 **KPIs**

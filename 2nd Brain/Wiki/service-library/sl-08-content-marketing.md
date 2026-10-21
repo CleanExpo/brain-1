@@ -23,8 +23,8 @@ Prior leads (Tier 3, not proof): [[marketing-brain-system]] (topic-cluster workb
 - Refresh, prune or delete decaying content, honestly: Google says "Check in on previously published content and update it as needed, or even delete it if it's not relevant anymore" — https://developers.google.com/search/docs/fundamentals/seo-starter-guide [VERIFIED]
 - Never fake freshness: Google lists "changing the date of pages to make them seem fresh when the content has not substantially changed" as a warning sign; visible dates must be labelled "Publish" or "Last updated" and match structured data — https://developers.google.com/search/docs/fundamentals/creating-helpful-content and https://developers.google.com/search/docs/appearance/publication-dates [VERIFIED]
 - Topic clusters live in a sensible URL structure: Google says directories that "group similar topics" help it learn how often URLs change, and links "connect your users and search engines to other parts of your site" (cluster hub ↔ spoke internal links) — https://developers.google.com/search/docs/fundamentals/seo-starter-guide [VERIFIED]
-- Every claim is substantiated before it ships: the ACCC says claims "must be accurate, truthful and based on reasonable grounds" and businesses should "back up claims with facts and evidence" and "be prepared to prove claims" — https://www.accc.gov.au/business/advertising-and-promotions/false-or-misleading-claims [VERIFIED]
-- No guessed facts, vague promises or unsupported predictions: the ACCC says businesses shouldn't "guess the facts" or "make predictions without solid evidence" — https://www.accc.gov.au/business/advertising-and-promotions/false-or-misleading-claims [VERIFIED]
+- Every claim is substantiated before it ships: the ACCC says claims "must be accurate, truthful and based on reasonable grounds" and businesses should "back up claims with facts and evidence" and "be prepared to prove claims" — https://www.accc.gov.au/business/advertising-and-promotions/false-or-misleading-claims [UNCONFIRMED]
+- No guessed facts, vague promises or unsupported predictions: the ACCC says businesses shouldn't "guess the facts" or "make predictions without solid evidence" — https://www.accc.gov.au/business/advertising-and-promotions/false-or-misleading-claims [UNCONFIRMED]
 - Branded or native content must still read as advertising where it is advertising: AANA Code clause 2.7 says "Advertising shall be clearly distinguishable as such", and the Code covers native and integrated content — https://aana.com.au/code-of-ethics/ [VERIFIED]
 - Australian English uses one Australian dictionary: the Australian Government Style Manual says to "choose one dictionary of Australian English" (Macquarie). Synthex should pin Macquarie spellings in its lint dictionary — https://www.stylemanual.gov.au/grammar-punctuation-and-conventions/spelling [VERIFIED]
 
@@ -57,10 +57,12 @@ Prior leads (Tier 3, not proof): [[marketing-brain-system]] (topic-cluster workb
 - **adbar/trafilatura** — clean main-text extraction for content inventories, duplicate and decay audits — Apache-2.0, 7,002 stars, pushed 21/10/2026 — https://github.com/adbar/trafilatura [VERIFIED]
 
 ## What we have
-_To be filled by the coordinator from the capability inventory._
+- Calendar generation cron, content calendar service, marketing-agents scheduler, Hermes discover/draft/digest crons, daily-post and autopilot. Many writing skills (senior-copywriter, anti-ai-slop, content-pipeline). [UNCONFIRMED]
+
+Inventory of Synthex `3f399d12c` and Unite-Group `origin/main` `e4d92d8ff` (22/10/2026, read-only agent). "Wired" means a route or cron imports it, not that it works with live credentials.
 
 ## Gap
-_To be filled by the coordinator._
+Lots of generation; missing is a refresh/decay loop and a scaled-content-abuse guard. [INFERENCE] (from What we have and this note's research)
 
 ## KPIs and tests
 **KPIs**

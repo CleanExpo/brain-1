@@ -20,8 +20,8 @@ Conversion rate optimisation (CRO) turns visitors who already arrived into enrol
 - **Fix the sample size before starting; peeking inflates false wins.** Evan Miller shows that "if you peek at an ongoing experiment ten times, then what you think is 1% significance is actually just 5% significance". The rule is "Decide on a sample size in advance". Low-traffic group pages often cannot reach significance, so they need larger effect sizes, longer tests or qualitative methods instead — https://www.evanmiller.org/how-not-to-run-an-ab-test.html [VERIFIED]
 - **If you must look early, use sequential testing.** GrowthBook describes sequential testing as "the frequentist solution to the peeking problem in AB testing". It also offers Bayesian and frequentist engines. Synthex fixes one engine per experiment before launch — https://docs.growthbook.io/statistics/sequential · https://docs.growthbook.io/statistics/overview [VERIFIED]
 - **Forms are short, labelled and forgiving.** NN/g: "Keep it short". Labels sit "immediately above the field for mobile". Avoid placeholder-as-label ("placeholder text causes many usability problems") and destructive Clear buttons. For RestoreAssist trials, ask only for what is needed to start the trial — https://www.nngroup.com/articles/web-form-design/ [VERIFIED]
-- **Trust signals must be true.** The ACCC rule that claims must be "accurate, truthful and based on reasonable grounds" explicitly covers "testimonials" and "websites". Reviews, logos, accreditations, student numbers and "as seen in" badges need a stored source. Fabricated or cherry-picked testimonials are misleading — https://www.accc.gov.au/consumers/advertising-and-promotions/false-or-misleading-claims [VERIFIED]
-- **No drip pricing.** ACCC: "'Drip pricing' is when a price is advertised at the beginning of an online purchase, but then extra fees and charges ... are gradually added". Businesses "must be upfront and clearly disclose ... at the start of a purchasing process the types of fees that will apply and when". CARSI course fees, materials fees and any card surcharges must show on the landing page — https://www.accc.gov.au/business/pricing/price-displays [VERIFIED]
+- **Trust signals must be true.** The ACCC rule that claims must be "accurate, truthful and based on reasonable grounds" explicitly covers "testimonials" and "websites". Reviews, logos, accreditations, student numbers and "as seen in" badges need a stored source. Fabricated or cherry-picked testimonials are misleading — https://www.accc.gov.au/consumers/advertising-and-promotions/false-or-misleading-claims [UNCONFIRMED]
+- **No drip pricing.** ACCC: "'Drip pricing' is when a price is advertised at the beginning of an online purchase, but then extra fees and charges ... are gradually added". Businesses "must be upfront and clearly disclose ... at the start of a purchasing process the types of fees that will apply and when". CARSI course fees, materials fees and any card surcharges must show on the landing page — https://www.accc.gov.au/business/pricing/price-displays [UNCONFIRMED]
 - **No fake urgency or scarcity.** Allens reports the ACL unfair-trading-practices amendments passed, commencing 1 July 2027. It lists "misleading countdown timers or low stock cues to create false urgency" and "confirm shaming" as targeted dark patterns, with "no materiality threshold". Countdowns only for real deadlines, such as an actual course intake closing date. This was not confirmed on the Parliament register; Treasury's release returned 503 — https://www.allens.com.au/insights-news/insights/2026/07/australias-new-unfair-trading-practices-regime-what-businesses-need-to-know/ [INFERENCE]
 - **One page, one goal, message match with the ad.** Google's Misrepresentation policy bans offers "unavailable or aren't easily found from the destination". The landing page must show the offer, price and terms the ad promised, above the fold — https://support.google.com/adspolicy/answer/6020955 [VERIFIED]
 
@@ -46,15 +46,17 @@ Conversion rate optimisation (CRO) turns visitors who already arrived into enrol
 - **PageSpeed Insights / CrUX** — real-user CWV at the 75th percentile, per the web.dev thresholds; API quota not checked this run — https://web.dev/articles/vitals [INFERENCE] (from the web.dev CWV methodology)
 
 ## Open-source candidates
-- **growthbook/growthbook** — experimentation and feature-flag platform. GitHub reports NOASSERTION; the LICENSE file says content outside `enterprise/` directories is "MIT Expat", with the enterprise directories under the GrowthBook Enterprise License. 8,521 stars, last push 21/10/2026 — https://github.com/growthbook/growthbook [VERIFIED]
+- **growthbook/growthbook** — experimentation and feature-flag platform. GitHub reports NOASSERTION; the LICENSE file says content outside `enterprise/` directories is "MIT Expat", with the enterprise directories under the GrowthBook Enterprise License. 8,521 stars, last push 21/10/2026 — https://github.com/growthbook/growthbook [UNCONFIRMED]
 - **PostHog/posthog** — analytics, replay, flags and experiments. GitHub reports NOASSERTION; the LICENSE says content outside `ee/` is "MIT Expat" and `ee/` is under its own licence. 40,378 stars, last push 21/10/2026 — https://github.com/PostHog/posthog [VERIFIED]
-- **microsoft/clarity** — the open-source Clarity client library (the hosted service is closed). MIT, 2,755 stars, last push 21/10/2026 — https://github.com/microsoft/clarity [VERIFIED]
+- **microsoft/clarity** — the open-source Clarity client library (the hosted service is closed). MIT, 2,755 stars, last push 21/10/2026 — https://github.com/microsoft/clarity [UNCONFIRMED]
 
 ## What we have
-_To be filled by the coordinator from the capability inventory._
+- A/B tests on `ABTest` models with results routes and the `ab-rollout` cron (present) that promotes winners; experiment designer; landing-page builder flag-gated. [VERIFIED] (cron)
+
+Inventory of Synthex `3f399d12c` and Unite-Group `origin/main` `e4d92d8ff` (22/10/2026, read-only agent). "Wired" means a route or cron imports it, not that it works with live credentials.
 
 ## Gap
-_To be filled by the coordinator._
+A/B infrastructure exists; missing is sample-size/peeking guards and tying experiments to the client metric. [INFERENCE] (from What we have and this note's research)
 
 ## KPIs and tests
 **KPIs**

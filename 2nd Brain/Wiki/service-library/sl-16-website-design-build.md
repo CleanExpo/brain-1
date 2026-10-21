@@ -15,7 +15,7 @@ The website service is the build itself: information architecture, accessible an
 ## What good looks like
 - **WCAG 2.2 AA is the accessibility bar.** WCAG 2.2 (W3C Recommendation, 12/12/2024) "extends WCAG 2.1 by adding new success criteria", including AA criteria Focus Not Obscured (Minimum), Dragging Movements, Target Size (Minimum) and Accessible Authentication (Minimum), and A criteria Consistent Help and Redundant Entry — https://www.w3.org/TR/WCAG22/ [VERIFIED]
 - **Tap targets at least 24 by 24 CSS pixels** (2.5.8, with listed exceptions) — matters for mobile forms and booking buttons — https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html [VERIFIED]
-- **Australian DDA context.** The AHRC advisory notes (archived, written against WCAG 2.0) say a disability discrimination complaint is "much less likely to succeed if reasonable steps" were taken on accessibility at design stage. No newer WCAG 2.2 statement from the AHRC was read this run; WCAG 2.2 AA is Synthex's inferred current bar — https://humanrights.gov.au/our-work/disability-rights/world-wide-web-access-disability-discrimination-act-advisory-notes-ver-41-2014 [VERIFIED]
+- **Australian DDA context.** The AHRC advisory notes (archived, written against WCAG 2.0) say a disability discrimination complaint is "much less likely to succeed if reasonable steps" were taken on accessibility at design stage. No newer WCAG 2.2 statement from the AHRC was read this run; WCAG 2.2 AA is Synthex's inferred current bar — https://humanrights.gov.au/our-work/disability-rights/world-wide-web-access-disability-discrimination-act-advisory-notes-ver-41-2014 [UNCONFIRMED]
 - **Automated tools are not the whole audit.** W3C: "Human judgement is required"; tools can only assist, and can give false results — so QA pairs axe/Pa11y with a keyboard and screen-reader pass — https://www.w3.org/WAI/test-evaluate/tools/selecting/ [VERIFIED]
 - **Mobile-first, with content parity.** "Google uses the mobile version of a site's content" for indexing; mobile must carry "the same content as your desktop site" (accordions are fine, removal is not) — https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing [VERIFIED]
 - **Core Web Vitals pass at the 75th percentile:** LCP ≤ 2.5 s, INP ≤ 200 ms, CLS ≤ 0.1, mobile and desktop separately — https://web.dev/articles/vitals [VERIFIED]
@@ -62,10 +62,12 @@ Follows catalogue Stages A–F; the production steps per stage:
 - **withastro/astro** — content-site framework — GitHub SPDX NOASSERTION (licence text not read this run), 63,368 stars, pushed 2026-10-21 — https://github.com/withastro/astro [VERIFIED]
 
 ## What we have
-_To be filled by the coordinator from the capability inventory._
+- AI website generator (`lib/ai-websites/generate-for-org.ts` → `lib/site-generator/pipeline.ts`) and web-projects CRUD; DR repo writer and landing pages flag-gated; design skills (synthex-design, ui-ux, site-smoke-test). See also [[cj-09-production]]. [UNCONFIRMED]
+
+Inventory of Synthex `3f399d12c` and Unite-Group `origin/main` `e4d92d8ff` (22/10/2026, read-only agent). "Wired" means a route or cron imports it, not that it works with live credentials.
 
 ## Gap
-_To be filled by the coordinator._
+Generator exists; missing is SEO-safe migration (redirect map), WCAG 2.2 AA gate, and deploy to the client's hosting (see [[cj-12-delivery-publishing]]). [INFERENCE] (from What we have and this note's research)
 
 ## KPIs and tests
 KPIs:

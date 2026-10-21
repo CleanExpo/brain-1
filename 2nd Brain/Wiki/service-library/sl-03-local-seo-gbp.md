@@ -59,10 +59,13 @@ Local SEO gets a business into the map pack and local organic results for "servi
 - **apify/crawlee** — build a polite NAP checker that fetches each citation page we hold a link to and extracts name/address/phone — Apache-2.0, 26,214 stars, last push 2026-10-21 — https://github.com/apify/crawlee [VERIFIED]
 
 ## What we have
-_To be filled by the coordinator from the capability inventory._
+- `lib/google/business-profile.ts` (locations, posts, photos, insights, NAP audit) used by `/api/google-business/*` and the `gbp-monitor` cron (cron present). [VERIFIED] (cron)
+- Bing Places client and GBP service-area updater exist but run only inside the flag-gated NRPG pipeline. Models `GBPLocation`, `NapCitation`. [UNCONFIRMED]
+
+Inventory of Synthex `3f399d12c` and Unite-Group `origin/main` `e4d92d8ff` (22/10/2026, read-only agent). "Wired" means a route or cron imports it, not that it works with live credentials.
 
 ## Gap
-_To be filled by the coordinator._
+GBP management exists; missing is per-client multi-location setup through the journey's access step, AU citation management outside the flag-gated pipeline, and Bing Places/Apple Business Connect for clients. [INFERENCE] (from What we have and this note's research)
 
 ## KPIs and tests
 KPIs:

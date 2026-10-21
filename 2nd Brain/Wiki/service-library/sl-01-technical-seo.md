@@ -31,7 +31,7 @@ Technical SEO makes sure search engines (and AI crawlers) can find, render, inde
 1. **Inputs** from [[cj-04-access-connections]]: Search Console property access (OAuth), the site's domain, CMS/hosting type, and any planned URL changes. No GSC access means the field half of the audit is BLOCKED, not "clean".
 2. **Crawl** the site (DataForSEO On-Page via the `seo-technical` skill, or Screaming Frog / crawlee for larger or JS-heavy sites). Capture status codes, redirect chains, canonicals, robots directives, `noindex`, hreflang, sitemap membership, duplicate titles, rendered vs raw HTML differences.
 3. **Index truth** from Search Console: Synthex already has GSC routes (`app/api/seo/search-console/{indexing,indexing-status,sitemaps,analytics}`) and services `lib/google/search-console.ts`, plus `app/api/cron/gsc-auto-index`. Join crawl URLs to GSC URL Inspection and Page indexing to classify each important URL.
-4. **Field performance**: pull Core Web Vitals (LCP, INP, CLS at p75, mobile and desktop) per origin and per key URL. Today `lib/seo/pagespeed-service.ts` reads field data from the PSI API's `loadingExperience` and still maps `FIRST_INPUT_DELAY_MS`. Google now says PSI's real-world data is "soon to be discontinued" and recommends the CrUX API; this service should switch its field source to the CrUX API (and CrUX History API for trends) and drop FID [INFERENCE from the PSI and INP docs read this run plus the code].
+4. **Field performance**: pull Core Web Vitals (LCP, INP, CLS at p75, mobile and desktop) per origin and per key URL. Today `lib/seo/pagespeed-service.ts` reads field data from the PSI API's `loadingExperience` and still maps `FIRST_INPUT_DELAY_MS`. Google now says PSI's real-world data is "soon to be discontinued" and recommends the CrUX API; this service should switch its field source to the CrUX API (and CrUX History API for trends) and drop FID [INFERENCE] (from the PSI and INP docs read this run plus the code).
 5. **Lab diagnostics**: Lighthouse (via PSI lab data, Lighthouse CI or unlighthouse for whole-site scans) to explain *why* a field metric fails.
 6. **Prioritised fix list** produced by the `seo-technical` skill (Technical Score 0–100) and `pi-seo-scanner`/`pi-seo-remediation` skills; Synthex service `lib/seo/technical-seo-service.ts` and `lib/seo/audit-scheduler.ts` hold the recurring audit.
 7. **Fix production** in [[cj-09-production]]: robots/sitemap/canonical/redirect maps generated as code changes or CMS instructions; `seo-sitemap` skill for sitemaps; `nextjs-image-seo` skill for LCP image issues on Next.js sites.
@@ -62,10 +62,14 @@ Technical SEO makes sure search engines (and AI crawlers) can find, render, inde
 - **GoogleChrome/web-vitals** — small JS library to collect real-user LCP/INP/CLS on owned sites into our own analytics (fills the gap when CrUX has no URL data) — Apache-2.0, 8,653 stars, last push 2026-10-16 — https://github.com/GoogleChrome/web-vitals [VERIFIED]
 
 ## What we have
-_To be filled by the coordinator from the capability inventory._
+- `lib/seo/technical-seo-service.ts` (robots, mobile parity, Core Web Vitals history) and `lib/seo/pagespeed-service.ts` behind `/api/seo/technical/*` and PageSpeed routes. [UNCONFIRMED]
+- `seo-audits` cron runs `lib/seo/audit-scheduler.ts` + `enhancement-engine.ts` (cron present in vercel.json). [VERIFIED]
+- `lib/google/indexing.ts`, `gsc-auto-index` cron and sitemap submission. Models `SEOAudit`, `SiteHealthSnapshot`. [UNCONFIRMED]
+
+Inventory of Synthex `3f399d12c` and Unite-Group `origin/main` `e4d92d8ff` (22/10/2026, read-only agent). "Wired" means a route or cron imports it, not that it works with live credentials.
 
 ## Gap
-_To be filled by the coordinator._
+Scanners exist; missing is CrUX field data alongside lab scores, a site-move/redirect workflow for redesigns, and wiring results into the CJ-05 initial review and CJ-10 QA gates. [INFERENCE] (from What we have and this note's research)
 
 ## KPIs and tests
 KPIs:

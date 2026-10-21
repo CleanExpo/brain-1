@@ -58,10 +58,12 @@ Prior leads (Tier 3, not proof): [[video-to-video-editing-pipeline-saraev-2026-0
 - **remotion-dev/remotion** — programmatic video already used by Synthex; licence shows as NOASSERTION on GitHub (custom Remotion licence, company licence may apply), 66,036 stars, pushed 21/10/2026 — https://github.com/remotion-dev/remotion [VERIFIED]
 
 ## What we have
-_To be filled by the coordinator from the capability inventory._
+- Video production pipeline (cron `video-production`) with YouTube uploader, social cuts, HeyGen routes and video canaries. No YouTube-specific SEO code (titles, chapters, tags) was seen; not separately grepped. [UNCONFIRMED]
+
+Inventory of Synthex `3f399d12c` and Unite-Group `origin/main` `e4d92d8ff` (22/10/2026, read-only agent). "Wired" means a route or cron imports it, not that it works with live credentials.
 
 ## Gap
-_To be filled by the coordinator._
+Production exists; missing is YouTube metadata/chapters/captions optimisation and VideoObject + key moments on the client site. [INFERENCE] (from What we have and this note's research)
 
 ## KPIs and tests
 **KPIs**

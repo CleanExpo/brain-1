@@ -49,13 +49,15 @@ Email and SMS marketing means lifecycle and drip sequences, newsletters, and tra
 
 ## Open-source candidates
 - **knadh/listmonk** — self-hosted newsletter and mailing-list manager (Go plus Postgres) that sends through any SMTP or API relay. AGPL-3.0, 23,902 stars, last push 21/10/2026 — https://github.com/knadh/listmonk [VERIFIED]
-- **mautic/mautic** — open-source marketing automation (campaigns, segments, lead scoring, drip sequences). GitHub reports NOASSERTION; the LICENSE file says "Mautic is released under the GPL v3". 10,822 stars, last push 21/10/2026 — https://github.com/mautic/mautic [VERIFIED]
+- **mautic/mautic** — open-source marketing automation (campaigns, segments, lead scoring, drip sequences). GitHub reports NOASSERTION; the LICENSE file says "Mautic is released under the GPL v3". 10,822 stars, last push 21/10/2026 — https://github.com/mautic/mautic [UNCONFIRMED]
 
 ## What we have
-_To be filled by the coordinator from the capability inventory._
+- Welcome and drip crons, email queue, visibility-push emails; SendGrid service and Twilio SMS exist but nothing calls them; `EmailCampaign` model unused. [UNCONFIRMED]
+
+Inventory of Synthex `3f399d12c` and Unite-Group `origin/main` `e4d92d8ff` (22/10/2026, read-only agent). "Wired" means a route or cron imports it, not that it works with live credentials.
 
 ## Gap
-_To be filled by the coordinator._
+Email sends exist; missing is a Spam Act consent register, Gmail/Yahoo bulk-sender compliance checks (SPF, DKIM, DMARC, one-click unsubscribe) and wired SMS. [INFERENCE] (from What we have and this note's research)
 
 ## KPIs and tests
 **KPIs**

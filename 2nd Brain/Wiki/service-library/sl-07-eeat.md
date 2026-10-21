@@ -54,10 +54,13 @@ E-E-A-T is Google's framework for judging whether content and the people behind 
 - **exiftool/exiftool** — reads capture date, camera and GPS metadata to check a photo is a real, dated job capture (strip GPS before publishing) — GPL-3.0 (run as a separate CLI to avoid licence mixing), 5,180 stars, last push 27/05/2026 — https://github.com/exiftool/exiftool [INFERENCE] (licence and stats from gh api; description not quoted)
 
 ## What we have
-_To be filled by the coordinator from the capability inventory._
+- `lib/eeat/content-scorer.ts` (file exists) behind `/api/eeat/v2/audit`; the older `lib/eeat/eeat-scorer.ts` has no importers outside `lib/eeat`. [VERIFIED]
+- Authority analyzer (claim validation, sources), author profiles and Person schema; E-E-A-T digest in the weekly digest cron. [UNCONFIRMED]
+
+Inventory of Synthex `3f399d12c` and Unite-Group `origin/main` `e4d92d8ff` (22/10/2026, read-only agent). "Wired" means a route or cron imports it, not that it works with live credentials.
 
 ## Gap
-_To be filled by the coordinator._
+Two scorers with one unused; missing is proof of real experience (owned photos, real job evidence, named authors with credentials) built into every page by default. [INFERENCE] (from What we have and this note's research)
 
 ## KPIs and tests
 **KPIs**
