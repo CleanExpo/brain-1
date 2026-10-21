@@ -14,7 +14,7 @@ import sys
 import tempfile
 
 DOMAINS = ["electrical-solar", "plumbing-gas", "whs-chemicals", "insurance-claims", "property-management",
-           "occupant-welfare", "game-design"]
+           "occupant-welfare", "game-design", "training-recognition"]
 SKETCHES = {
     "Sketches/08-rw-knowledge-pipeline.md": ["## Discover", "## Store", "## Recall", "## Skills", "## Hooks",
                                              "## Game export", "## Rabbit holes"],
