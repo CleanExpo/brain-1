@@ -147,3 +147,36 @@ From the consolidated document §5 and the Phase 1 gap map. Each has one recomme
   - a build rewriting AGENTS.md;
   - the missing visual baselines;
   - the four specs CI never runs.
+
+## JEV whole-system test run 22/10/2026 (afternoon)
+
+Full report on the Mini: `RestoreAssist/evidence/jev-20261022/REPORT.md`. Measured at commit 48a1dce on branch `feat/jev-harness`, not yet pushed.
+
+- **Scale.** 31,680 script-judged tests in five families:
+  - every API route x method x six users across two synthetic firms;
+  - the claim lifecycle, 45 claims x 88 steps;
+  - the maths and rules;
+  - attack inputs;
+  - yesterday's known failures.
+- **Throwaway setup.** A throwaway local database; all outside services blocked.
+- **Proof the tests can fail.** All 30 planted faults were caught.
+- **Works.**
+  - No cross-firm data leak in any test.
+  - CRM create, edit and search; readings; IICRC category and class; scope; estimate; report as PDF and Excel.
+  - Floor-plan images pulled from a listing; sketch area.
+  - GST; manual payments; Stripe signed payments, exactly once.
+- **Broken, top five.**
+  1. Xero sync always fails, because it asks for a non-existent `company` field.
+  2. House-plan scraping reports a failed fetch as an empty success.
+  3. Invoices crash on bad dates, NUL characters and text amounts.
+  4. The water category is misread: dishwasher leaks come out as Category 1, and a mild source wins over a severe one.
+  5. Re-saving a client double-encodes punctuation.
+- **Not reached.**
+  - Photo upload, submit, invoice from a submitted claim and emails, because photo storage and mail were blocked.
+  - The screens and the phone app.
+- **Corrections to the simulation section above.**
+  - The "3×3 m room gives 0 area lines" result was a test misread; the room gives a 9 m² line.
+  - Setup Activate does not fail on pricing through the API; it needs one screen check.
+- **Corrections to "Next: Jev harness" above.**
+  - The harness now exists: `tests/eval/jev/` plus the project skill `jev-harness` and agents `jev-generator`, `jev-runner` and `jev-triage`.
+  - Model triage (TypeSafe Jev) is DISABLED until its spend is approved. Proposed ceiling: US$5/day.
