@@ -33,7 +33,7 @@ import urllib.request
 KNOW = "Wiki/knowledge/"
 # donectl runs recipes with a system-only PATH, so fall back to Git for Windows' standard location.
 GIT = shutil.which("git") or "C:/Program Files/Git/cmd/git.exe"
-BASE = "55e040a"
+BASE = "0d60c7737"  # parent of the #37 squash merge on main; 55e040a was lost in that squash
 GAME = {"hazard", "decision", "staff-skill", "scenario", "insurance-rule", "client-trait", "curriculum", "equipment",
         "regulation", "business-rule", "building-model"}
 REQUIRED = ["title", "slug", "domain", "source_type", "url", "retrieved", "evidence_grade", "jurisdiction", "game",
