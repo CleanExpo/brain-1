@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "proof_status": "passed",
-  "generated_at": "2026-07-13T02:42:20Z",
+  "generated_at": "2026-07-14T19:33:04Z",
   "workspace": "/Users/phillmcgurk/2nd-brain/.agentic_nexus/outputs/continuous_agentic_ops/atomic_claim_dry_run_workspace",
   "proof_path": "/Users/phillmcgurk/2nd-brain/.agentic_nexus/outputs/continuous_agentic_ops/atomic_claim_dry_run_proof.json",
   "live_task_queue_touched": false,
@@ -10,7 +10,7 @@
     "task_id": "cao_atomic_claim_dry_run_task",
     "worker_id": "mac-mini-supervisor-01",
     "claim_path": "/Users/phillmcgurk/2nd-brain/.agentic_nexus/outputs/continuous_agentic_ops/atomic_claim_dry_run_workspace/audit/cao_atomic_claim_dry_run_task.claim",
-    "lease_expires_at": "2026-07-13T03:12:20Z"
+    "lease_expires_at": "2026-07-14T20:03:04Z"
   },
   "second_claim": {
     "claim_status": "atomic_task_already_claimed",
@@ -20,7 +20,7 @@
   },
   "final_task_status": "claimed",
   "final_assigned_worker_id": "mac-mini-supervisor-01",
-  "claim_lease_expires_at": "2026-07-13T03:12:20Z",
+  "claim_lease_expires_at": "2026-07-14T20:03:04Z",
   "collision_prevention": true,
   "prohibited_actions": {
     "op_or_1password_touched": false,

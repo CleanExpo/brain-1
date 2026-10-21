@@ -39,5 +39,9 @@ Sources/Completed/*.mp3
 # Python bytecode cache (regenerates on every run)
 __pycache__/
 *.pyc
+
+# Python virtualenvs (recreated by .cursor/install.sh, not vault content)
+.venv/
+**/.venv/
 .gemini-key
 *.key-transfer

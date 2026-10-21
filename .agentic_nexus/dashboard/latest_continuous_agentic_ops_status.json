@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "local_supervisor_degraded",
-  "generated_at": "2026-07-13T02:42:20Z",
+  "generated_at": "2026-07-14T19:33:04Z",
   "supervisor": {
     "name": "Continuous Agentic Operations Supervisor",
     "mode": "local_only_founder_visible",
@@ -254,7 +254,7 @@
   },
   "senior_pm_conductor": {
     "status": "ready_for_local_refill_loop",
-    "last_pm_refill": "2026-07-13T02:09:00Z",
+    "last_pm_refill": "2026-07-14T07:32:35Z",
     "maintain_next_actions": "15-20 safe local actions from DoD gaps, forward-planner branches, and dashboard risks",
     "next_autonomous_project": "unite_hub_nexus_mission_control"
   },

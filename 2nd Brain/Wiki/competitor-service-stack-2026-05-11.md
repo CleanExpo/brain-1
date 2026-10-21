@@ -72,3 +72,7 @@ This analysis is **A+**. You have the strategic framework. The next phase must b
 ***
 
 **Prime Creative Media** is a forward-looking media organisation. It is Australia’s largest B2B Publisher, specializing in integrated marketing communications in high-growth industries. The organization provides industry-leading multi-channel communications platforms and helps clients connect with decision makers. Its decisions and policies are guided by four core values, fostering a highly motivated and aligned team.
+
+## Update 2026-10-16 (event)
+
+- REE Wave-2 market research (33 competitors, Blue Ocean canvas) independently converged on the same whitespace for restoration and cleaning: an **Australian Restoration Proof-to-Booking Service**. It combines permitted real-job evidence, verified technician expertise, local and AI discovery, and enquiry→booked-job reporting. Unproven until paid pilots. See [[ree-market-and-competitors-2026-10]].

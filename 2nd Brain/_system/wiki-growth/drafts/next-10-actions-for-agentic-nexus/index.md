@@ -3,7 +3,7 @@ type: index
 name: _system/wiki-growth/drafts/next-10-actions-for-agentic-nexus
 description: OKF index — 1 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-14
+updated: 2026-07-18
 ---
 
 <!-- okf:generated -->

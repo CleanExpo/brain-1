@@ -145,6 +145,28 @@ class WikiStore:
         if self.readonly:
             raise ReadOnlyStore(f"store at {self.root} is read-only (inherited scope)")
 
+    @staticmethod
+    def _replace_with_retry(tmp: Path, dest: Path) -> None:
+        """Retry os.replace on transient file-lock races (common on Windows).
+
+        On Windows, background scanners/indexers can briefly hold `dest`
+        between close() and replace(). Keep same-fs atomicity by retrying the
+        same os.replace call with a short bounded backoff.
+        """
+        # 10ms -> 20ms -> 50ms -> 100ms -> 200ms -> 400ms -> 800ms -> 1200ms
+        # (~2.78s total), enough to ride out brief AV/indexer lock contention.
+        delays = [0.01, 0.02, 0.05, 0.1, 0.2, 0.4, 0.8, 1.2]
+        last_exc: PermissionError | None = None
+        for delay in delays:
+            try:
+                os.replace(tmp, dest)
+                return
+            except PermissionError as exc:
+                last_exc = exc
+                time.sleep(delay)
+        if last_exc is not None:
+            raise last_exc
+
     def _atomic_write(self, dest: Path, content: str) -> Path:
         """Atomic write: unique tmp file in the same dir + os.replace.
 
@@ -157,7 +179,7 @@ class WikiStore:
         dest.parent.mkdir(parents=True, exist_ok=True)
         tmp = dest.parent / f".{dest.name}.{os.getpid()}.{uuid.uuid4().hex[:8]}.tmp"
         tmp.write_text(content, encoding="utf-8")
-        os.replace(tmp, dest)  # atomic on the same filesystem
+        self._replace_with_retry(tmp, dest)
         return dest
 
     def _create_new(self, folder: str, slug: str, content: str) -> tuple[str, Path]:
@@ -419,7 +441,7 @@ class WikiStore:
         dest.parent.mkdir(parents=True, exist_ok=True)
         tmp = dest.parent / f".{dest.name}.{os.getpid()}.{uuid.uuid4().hex[:8]}.tmp"
         tmp.write_text(render_frontmatter(page.meta) + page.body, encoding="utf-8")
-        os.replace(tmp, dest)
+        self._replace_with_retry(tmp, dest)
         return {"page_id": page_id, "delivered_to": str(dest), "content": page.body}
 
     # ------------------------------------------------------------------ #

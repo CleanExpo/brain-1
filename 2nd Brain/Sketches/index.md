@@ -3,7 +3,7 @@ type: index
 name: Sketches
 description: OKF index — 8 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-14
+updated: 2026-07-18
 ---
 
 <!-- okf:generated -->
@@ -20,4 +20,5 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[08-prove-it-gate]] — Sketch 08 — Prove-It Gate (Cap 5, RA-7014)
 - [[09-mission-control-live-fleet]] — Sketch 09 — Mission Control Live Fleet (Cap 3, RA-7012)
 - [[12-control-panel-shell]] — Fat-marker sketch — Control Panel shell (UNI-2339 implement path)
+- [[13-nexus-mission-control]] — Fat-marker sketch — Nexus Mission Control: founder-decision queue with receipts (rev 3, grill-closed)
 

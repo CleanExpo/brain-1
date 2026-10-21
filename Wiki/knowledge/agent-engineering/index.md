@@ -17,11 +17,13 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[anthropic-introducing-mcp]] — Introducing the Model Context Protocol
 - [[autogen-multi-agent-conversation-arxiv-2308-08155]] — AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation
 - [[barry-zhang-how-we-build-effective-agents-ai-engineer-2025]] — How We Build Effective Agents — Barry Zhang, Anthropic (AI Engineer Summit 2025)
+- [[boris-cherny-corpus]] — Boris Cherny (creator of Claude Code) — full publication corpus: talks, podcasts, posts, and the operational claims worth acting on
 - [[claude-agent-sdk-hooks-lifecycle-docs]] — Intercept and Control Agent Behavior with Hooks — Claude Agent SDK
 - [[deep-learning-book-goodfellow]] — Deep Learning (Goodfellow, Bengio & Courville)
 - [[dev-container-specification]] — Development Container Specification (containers.dev)
 - [[docker-tutorial-beginners-techworld-nana]] — Docker Tutorial for Beginners [FULL COURSE in 3 Hours]
 - [[dorfmeister-dead-code-knip-jsnation-2026]] — Dead Code Shouldn't Exist! How We Removed 28k Lines of Code, One Knip at a Time
+- [[founder-intent-synthesis-2026-07-29]] — What Phill is actually building, derived from 3,432 mined session transcripts rather than a brief
 - [[fowler-technical-debt-bliki]] — bliki: Technical Debt
 - [[frugalgpt-llm-cascade-routing]] — FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance
 - [[github-actions-running-jobs-in-container]] — Running Jobs in a Container — GitHub Actions Documentation
@@ -39,6 +41,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[renovate-automated-dependency-updates]] — Renovate Docs — Automated Dependency Updates
 - [[rfc6749-oauth2-client-credentials]] — RFC 6749: The OAuth 2.0 Authorization Framework — Client Credentials Grant
 - [[testcontainers-official-docs]] — Testcontainers — Official Documentation
+- [[varick-agents-vasuman-moza]] — Varick Agents / Vasuman Moza — agent-orchestration practice (85% code / 15% model, checkpointing, escalation rules); perf numbers are unverified vendor marketing
 - [[webpack-tree-shaking-guide]] — Tree Shaking — webpack Guides
 - [[agent-skills-open-standard]] — Agent Skills — the open SKILL.md standard
 - [[ailabs-channel-2026-08-scan]] — AI Labs (@AILABS-393) — channel scan, 30 most recent videos

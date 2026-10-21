@@ -3,7 +3,7 @@ type: index
 name: Specs/nightly-autonomous-run
 description: OKF index — 4 concepts, 1 subfolders
 okf_version: "0.1"
-updated: 2026-07-14
+updated: 2026-07-18
 ---
 
 <!-- okf:generated -->

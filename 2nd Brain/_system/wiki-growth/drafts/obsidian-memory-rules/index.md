@@ -3,7 +3,7 @@ type: index
 name: _system/wiki-growth/drafts/obsidian-memory-rules
 description: OKF index — 2 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-14
+updated: 2026-07-18
 ---
 
 <!-- okf:generated -->

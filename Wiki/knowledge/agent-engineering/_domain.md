@@ -50,3 +50,8 @@ _+11 sources from the AI Labs channel ingest, 2026-08-15._
 
 ## Open gaps
 - _Expand in Phase 2+ ingest passes; add AU-specific and university-lecture sources._
+- [[nexus-top-5-project-gap-research-2026-07-16]] — Nexus top-5 active project gap research from work-discovery + YouTube search · local ingest (2026-07-16)
+- [[restoreassist-ci-red-gate-playbook-2026-07-17]] — RestoreAssist CI red-gate evidence-first playbook for PR #1970/#1969/#1968, `.nvmrc`, DESIGN.md lint, and Shipit/work-discovery mismatch · local operations synthesis (2026-07-17)
+- [[shipit-work-discovery-reconciliation-2026-07-17]] — Shipit quiet-state vs work-discovery red-packet reconciliation guard · local operations synthesis (2026-07-17)
+- [[youtube-transcript-helper-api-drift-2026-07-17]] — YouTube transcript-helper API drift blocker and repair acceptance checks · local operations synthesis (2026-07-17)
+- [[ai-cybersecurity-risk-intake-2026-07-17]] — AI ransomware / cybersecurity clearinghouse source-intake for CARSI, RestoreAssist, Synthex · local research-ingest synthesis (2026-07-17)

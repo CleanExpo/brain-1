@@ -3,7 +3,7 @@ type: index
 name: Sources/ccw-exec-boardroom-emails
 description: OKF index — 0 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-14
+updated: 2026-07-18
 ---
 
 <!-- okf:generated -->

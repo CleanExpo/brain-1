@@ -1,0 +1,13 @@
+[
+  {"question": "what is the REE reverse engineer everything loop and the six evidence states", "expect_file_contains": "ree-reverse-engineer-everything"},
+  {"question": "how much should we charge for the REE evidence retainer and how many human hours keep a 60% margin", "expect_file_contains": "ree-commercial-plan-2026-10"},
+  {"question": "is llms.txt needed for Google AI search and when was the September 2026 spam update", "expect_file_contains": "ree-platform-facts-2025-2026"},
+  {"question": "what did the board decide for the first 30 days of the commercial plan", "expect_file_contains": "ree-board-decisions-2026-10"},
+  {"question": "Zanet Design google maps health path and the review keyword tip", "expect_file_contains": "zanet-design-doctrine"},
+  {"question": "should we write in Gemini Argon style for Google and how do we make our website agent-friendly", "expect_file_contains": "argon-writing-and-agent-ready-web-2026-10"},
+  {"question": "how do we keep client websites updated and add a CRM widget and AI answering service", "expect_file_contains": "living-website-engine-2026-10"},
+  {"question": "how does Greg Isenberg write and how do I write in his style", "expect_file_contains": "greg-isenberg-writing-style-2026-10"},
+  {"question": "how do we make Claude Motion style motion graphics videos in Synthex", "expect_file_contains": "claude-motion-studio-2026-10"},
+  {"question": "what is wrong with the 2750 upfront payment on disaster recovery and how should NRPG be structured", "expect_file_contains": "dr-nrpg-pricing-and-structure-2026-10"},
+  {"question": "what do Unite Living Website tiers cost and which sites are the pilots", "expect_file_contains": "unite-living-website-pricing-2026-10"}
+]
