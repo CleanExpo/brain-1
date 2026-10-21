@@ -115,5 +115,13 @@ from unmerged branch `feat/mission-control-llm-docs` (cbd738a4), run unchanged.
 
 ## Next
 
+- **Library safety branch** (`feat/skills-board-safety`, head 88d56b63d82897fa4472177c90462b673f605b8d, unpushed): every
+  Codex finding through round 41 is fixed; drift cleared (pin → PDO 6e5bd85c). The 88d56b6 review is blocked because
+  Codex quota is exhausted until 27/10/2026 16:33. On 27/10, run the ready brief in
+  `~/session-handoffs/reviews/skills-board-88d56b63…/brief.md`; on PASS run issue, the CI mirror and verify, then push.
+  Cursor was not used (cap/billing unclear; Codex is the founder's chosen lane).
+- **PDO money fix**: draft PR #939, green on 92093649. Merge and two env vars are founder actions.
+- **PDO prod stuck on 82096e66** after the Railway incident: a founder redeploy is needed.
+
 - Recurrence: a weekly docs-currency + retired-models rerun belongs in skill-freshness Step 6 (not built here).
 - OpenRouter account tier (`GET /api/v1/key`) still UNPROVEN.
