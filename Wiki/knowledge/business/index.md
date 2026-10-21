@@ -44,4 +44,4 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[toyota-production-system-primer]] — Toyota Production System (Just-in-Time and Jidoka)
 - [[wickman-traction-eos]] — Traction: Get a Grip on Your Business
 - [[yc-startup-school-seibel-building-product]] — Building Product
-
+- [[forward-deployed-engineering-2026]] — Forward Deployed Engineering as a 2026 AI career

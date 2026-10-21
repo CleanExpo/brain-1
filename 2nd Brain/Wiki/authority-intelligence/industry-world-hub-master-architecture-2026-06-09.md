@@ -69,7 +69,8 @@ This master architecture consolidates:
 
 - [[exit-thesis]] — $2B by 30/06/2028 filter.
 - [[operational-priorities-q2-2026]] — no ad spend, vetted clients, video-first, agents execute, critical-only updates.
-- [[industry-association-vision-2026]] — central hub, membership, standards, education, advocacy and member services.
+- [[industry-association-vision-2026]] — central hub, membership, standards, education, advocacy and member services
+- [[authority-intelligence/industry-future-watchlist-and-capability-map-2026]] — forward layer: watchlist, future capabilities and Linear actions
 - [[authority-intelligence/authority-alpha-operating-doctrine-2026-06-09]] — authority arbitrage, Disaster Recovery language ownership, data products and public memory hooks.
 - [[authority-intelligence/unite-group-institution-category-engine-2026-06-09]] — manufactured professional organisation, CleanExpo247 Trade World, Standing Agenda, Question Time, Open Standards Chamber.
 - [[authority-intelligence/deep-self-learning-agent-operating-model-2026-06-09]] — stateful learning, evidence ledgers, claim registers, audience ZPD and learning-style transformations.

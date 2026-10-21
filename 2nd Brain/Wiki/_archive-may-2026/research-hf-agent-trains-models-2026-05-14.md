@@ -28,7 +28,7 @@ Headline OSS model: **GLM-5.1** (top of Artificial Analysis index, beating close
 | Fine-tune VLM/LLM via agent prompt | 🟡 EVALUATE | Useful, but HF Jobs = paid GPU rental. Phill prefers to own. |
 | Train on `preamble_trainer.py` corpus | 🔴 SKIP for ≥6 months | Daily preambles started landing recently. <1k examples ≠ training signal. `[[simplicity-first]]` says wait. |
 | Train traces / Linear-ticket classifier | 🟢 ADOPT (Q3 2026) | Once Hermes Kanban ships and we have 10k+ ticket→outcome pairs, a narrow classifier (priority, agent-routing, dup-detection) is a clean small-model job. |
-| Benchmark datasets for picking next OSS model | 🟢 ADOPT [[now]] | Free, zero infra. Already useful for [[gemma4-cost-strategy]] selection. |
+| Benchmark datasets for picking next OSS model | 🟢 ADOPT [[now]] | Free, zero infra. Already useful for [[cheap-model-cost-strategy]] selection. |
 | HF Traces dataset type for Pi-CEO swarm | 🟢 ADOPT [[now]] | Push agent traces → Hub private repo → free, parsed viewer → corpus we own. Foundation for the future fine-tune. |
 | Inference Providers as fallback router | 🟡 EVALUATE | Composio + Vercel AI Gateway already cover routing — duplicative. |
 | Train a *frontier-replacement* swarm model | 🔴 SKIP | `[[quality-over-quantity]]` — fine-tune ≠ Claude/Gemini for reasoning. Narrow tasks only. |
@@ -62,7 +62,7 @@ When trace corpus ≥ 5k labelled examples:
 ## Wiki updates
 
 - [[pi-ceo-architecture]] — append "Future: narrow-task local model for preamble/triage/trace-summary (Q3 2026, needs 5k corpus)".
-- [[gemma4-cost-strategy]] — add GLM-5.1 as benchmark-leading OSS alternative.
+- [[cheap-model-cost-strategy]] — add GLM-5.1 as benchmark-leading OSS alternative.
 - [[hermes-agent]] — Merve confirmed Hermes Agent is mainstream OSS recommendation; validates Phill's bet.
 - [[tech-drops-q2-2026]] — add HF Traces dataset type, HF Skills, benchmark datasets.
 - [[index.md]] — add this page under Research.

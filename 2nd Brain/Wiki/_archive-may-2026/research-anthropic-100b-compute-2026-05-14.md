@@ -37,7 +37,7 @@ verdict: SUPPORTS the $2B-by-2028 master plan with caveats. Anthropic trajectory
 
 1. **Inference efficiency is compounding per Opus generation.** Rao: "going from Opus 4 to 4.5, 4.6, and [[now]] 4.7… each one of those leaps has a multiplier in terms of how much more efficient it is at processing tokens." (9:10) → Pi-CEO swarm cost per agentic loop is dropping inside Anthropic's pricing, not just at API level. **Implication:** the agency unit economics underwriting $200M ARR get easier each model gen, not harder.
 
-2. **Pricing is stable, not falling-and-volatile.** "Our pricing has been relatively stable across Haiku, Sonnet and Opus… we made very few pricing changes." (33:39) The only meaningful change was a **cut to Opus 4.5** that triggered Jevons paradox. → No surprise price hikes are coming. Hermes [[gemma4-cost-strategy|cost model]] can plan with confidence on the current $/MTok ladder.
+2. **Pricing is stable, not falling-and-volatile.** "Our pricing has been relatively stable across Haiku, Sonnet and Opus… we made very few pricing changes." (33:39) The only meaningful change was a **cut to Opus 4.5** that triggered Jevons paradox. → No surprise price hikes are coming. Hermes [[cheap-model-cost-strategy|cost model]] can plan with confidence on the current $/MTok ladder.
 
 3. **Frontier returns "extremely high especially in enterprise" is the explicit company thesis.** (0:00, 7:40, 47:48) Rao repeated this 4+ times. → Validates Phill's bet that staying on the frontier model (opus-4-7 → next) compounds vs commodity LLMs. The 6-month-old-model-at-fraction-of-cost play "just hasn't been the case." (12:32)
 

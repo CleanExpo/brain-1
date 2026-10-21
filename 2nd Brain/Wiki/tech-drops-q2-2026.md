@@ -156,7 +156,7 @@ Quick reference for portfolio architecture choices:
 
 Source: `Sources/OpenManus The Free Open Source Manus AI Agent You Can Run Locally.md`. MIT-licensed MetaGPT-team project; 56k stars / 10k forks. Mirrors the Manus product loop (plan → tool select → execute → observe → re-plan) in code you can read. Install via `uv` + `playwright install` for browser tool. Config takes any OpenAI-format provider (OpenAI / Anthropic / Gemini / DeepSeek / Ollama / Grok / Hyperbolic). Sister project `OpenManus-RL` uses GRPO for tool-use improvement.
 
-**Empire position:** Not adopting. Direction-of-stack contradiction with [[gemma4-cost-strategy]] (Claude Opus 4.7 for board-level work, Gemma 4 for cheap high-volume). Documented as escape hatch only — if Anthropic Max ever hard-rate-limits us, OpenManus + Ollama is the known-good substitute. See [[system-opportunities-2026-05-11]] § Contradictions.
+**Empire position:** Not adopting. Direction-of-stack contradiction with [[cheap-model-cost-strategy]] (Claude Opus 4.7 for board-level work, Gemma 4 for cheap high-volume). Documented as escape hatch only — if Anthropic Max ever hard-rate-limits us, OpenManus + Ollama is the known-good substitute. See [[system-opportunities-2026-05-11]] § Contradictions.
 
 ## App Scaling Cost Reference
 

@@ -328,4 +328,4 @@ This list is the input to the second-pass ingest. Margot deep-research should cr
 
 ## 10. Cross-refs
 
-[[pi-ceo-architecture]] · [[marketing-brain-system]] · [[master-plan-2b-by-2028-v3]] · [[unite-group-nexus-architecture]] · [[agent-memory-patterns]] · [[agency-hierarchy]] · [[claude-code-guide]] · [[gemma4-cost-strategy]] · [[hermes-agent]] · [[wave-roadmap]] · [[mcp-ecosystem]] · [[autonomous-sdlc]]
+[[pi-ceo-architecture]] · [[marketing-brain-system]] · [[master-plan-2b-by-2028-v3]] · [[unite-group-nexus-architecture]] · [[agent-memory-patterns]] · [[agency-hierarchy]] · [[claude-code-guide]] · [[cheap-model-cost-strategy]] · [[hermes-agent]] · [[wave-roadmap]] · [[mcp-ecosystem]] · [[autonomous-sdlc]]

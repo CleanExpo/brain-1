@@ -38,6 +38,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-07-05-fable-upgrade-wave1]] — Outcome — Gap-closer 1 + Wave 1 executed (2026-07-05)
 - [[2026-07-05-fable-upgrade-wave2]] — Outcome — Wave-1 merges + Wave 2 executed and merged (2026-07-05)
 - [[2026-07-05-fable-upgrade-wave3-board]] — Outcome — Wave 3 Board ruling + SDK refusal verification (2026-07-05)
+- [[2026-08-26-linear-cleanup-pass]] — Outcome — Linear cleanup pass (2026-08-26)
 - [[2026-07-05-skool-silent-genius-pilot]] — Outcome — Skool silent-genius pilot batch 1 (2026-07-05)
 - [[2026-07-06-floorcare-field-tool-feasibility]] — Outcome — Floor-Care in RestoreAssist: feasibility answer (2026-07-06)
 - [[2026-07-06-industry-takeover-research]] — Outcome — industry-takeover thesis research (2026-07-06)
@@ -67,3 +68,5 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-07-27-performance-audit]] — Outcome — Performance audit ignore-filter patch and index drift cleanup
 - [[daily_ops_template]] — Daily ops — YYYY-MM-DD
 - [[weekly_scorecard]] — Weekly scorecard — Week YYYY-WW
+- [[2026-10-22-ai-service-ideas-catalogue]] — AI service ideas catalogue first intake: 31 Next New Thing episodes, 171-video channel catalog, GitHub/HF/X tools radar; YouTube history and Discord not reached; not committed
+- [[2026-10-20-codex-paid-tools-readiness]] — Codex paid tools readiness evidence snapshot: native hooks/editor authentication, 03:48 creative credits, permanent branded Remotion route, four Claude identities/current capacity, two Cursor desktops, remaining review and storage gates

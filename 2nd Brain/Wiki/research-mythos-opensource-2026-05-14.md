@@ -30,7 +30,7 @@ There is no `provider: nous_portal` Mythos. Any swap proposal premised on "cheap
 | Replace claude-sonnet-4-6 as computer-use brain in `swarm/screen/hermes_dispatch.py` | 🔴 SKIP | Mythos is not generally available; even if it were, there is zero published evidence of tool-call JSON reliability. Per `[[incident-botfather-rate-limit]]`, the swarm has already been burned by JSON-as-code hallucination on llama-3.3-70b. Computer-use brain must stay on sonnet-4-6. |
 | Replace qwen3.6-plus as Hermes default | 🔴 SKIP | Mythos isn't a general chat model — it's pitched as a security analysis specialist. Wrong shape for Hermes default routing. |
 | Non-grounded LLM for `preamble_trainer.py` | 🔴 SKIP | Same — wrong shape, no public access, gemini-3.1-pro stays correct here. |
-| Cheap fallback for Anthropic rate-limit events | 🔴 SKIP | Mythos *is* Anthropic. It does not diversify rate-limit risk. For genuine fallback see `[[gemma4-cost-strategy]]` and qwen path. |
+| Cheap fallback for Anthropic rate-limit events | 🔴 SKIP | Mythos *is* Anthropic. It does not diversify rate-limit risk. For genuine fallback see `[[cheap-model-cost-strategy]]` and qwen path. |
 
 Net: **no Pi-CEO swap is justified by this source.** The `[[quality-over-quantity]]` rule binds — Mythos is not demonstrably competitive with sonnet-4-6 on the swarm's actual reliability axis (tool-call JSON), and its claimed axis (security audit) isn't a swarm hot path.
 
@@ -44,7 +44,7 @@ Net: **no Pi-CEO swap is justified by this source.** The `[[quality-over-quantit
 ## Proposed wiki updates (do not write yet)
 
 - **`hermes-agent.md`** — add a "Model swap discipline" subsection citing Glasswing-style staged rollout; explicit "computer-use brain stays sonnet-4-6 until tool-call-JSON benchmark passes" rule.
-- **`gemma4-cost-strategy.md`** — add Mythos to the "not a fallback option" list with one-line reason (closed Anthropic model, no diversification).
+- **`cheap-model-cost-strategy.md`** — add Mythos to the "not a fallback option" list with one-line reason (closed Anthropic model, no diversification).
 - **`autonomous-sdlc.md`** — insert "confidence-vs-ground-truth gate" pattern with curl 5→1 example.
 - **`no-repeating-alerts.md`** — cross-link denial-of-attention framing.
 - **NEW `model-routing-rollout-protocol.md`** — staged-rollout pattern for any future swarm model pin change.

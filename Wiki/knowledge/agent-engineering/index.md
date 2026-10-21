@@ -40,4 +40,14 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[rfc6749-oauth2-client-credentials]] — RFC 6749: The OAuth 2.0 Authorization Framework — Client Credentials Grant
 - [[testcontainers-official-docs]] — Testcontainers — Official Documentation
 - [[webpack-tree-shaking-guide]] — Tree Shaking — webpack Guides
-
+- [[agent-skills-open-standard]] — Agent Skills — the open SKILL.md standard
+- [[ailabs-channel-2026-08-scan]] — AI Labs (@AILABS-393) — channel scan, 30 most recent videos
+- [[anthropic-claude-design]] — Claude Design and /design-sync
+- [[anthropic-cross-session-messaging]] — Cross-session messaging in Claude Code
+- [[anthropic-dynamic-workflows-claude-code]] — Dynamic workflows in Claude Code
+- [[anthropic-loop-engineering-getting-started]] — Loop engineering: Getting started with loops
+- [[block-buzz-agent-workspace]] — Buzz — Block's signed-identity workspace for humans and agents
+- [[google-open-knowledge-format]] — Open Knowledge Format (OKF)
+- [[graph-engineering-community-coinage]] — Graph engineering and fleet engineering are community coinages, not Anthropic terms
+- [[meta-astryx-design-system]] — Astryx — Meta's agent-first open source design system
+- [[nous-hermes-agent]] — Hermes Agent — Nous Research's self-improving open-source agent harness
