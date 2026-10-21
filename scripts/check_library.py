@@ -22,6 +22,7 @@ Exit 0 = pass, 1 = a check failed, 2 = could not run.
 """
 import os
 import re
+import ssl
 import subprocess
 import sys
 import tempfile
@@ -129,9 +130,10 @@ def folder_problems(folder, names):
 
 def url_dead(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (rw-library-check)"})
-    for _ in range(2):
+    ctx = None
+    for _ in range(3):
         try:
-            with urllib.request.urlopen(req, timeout=20) as r:
+            with urllib.request.urlopen(req, timeout=20, context=ctx) as r:
                 return None if r.status < 400 else f"HTTP {r.status}"
         except urllib.error.HTTPError as e:
             if e.code in (401, 403, 405, 429):
@@ -141,6 +143,11 @@ def url_dead(url):
             last = f"HTTP {e.code}"
         except Exception as e:  # DNS failure, timeout, TLS
             last = type(e).__name__
+            # An expired or untrusted certificate still means a live server: ask again without certificate checks,
+            # and the page counts only if it then answers.
+            if isinstance(getattr(e, "reason", None), ssl.SSLCertVerificationError) and ctx is None:
+                ctx = ssl._create_unverified_context()
+                last = "certificate rejected"
     return last
 
 
