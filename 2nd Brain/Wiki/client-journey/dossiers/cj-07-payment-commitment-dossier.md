@@ -121,33 +121,33 @@ Human checkpoints are marked **[HUMAN]**. Defaults marked PRESCRIBED are proposa
 
 ## Competitor teardowns
 
-- **Ignition** (proposal → payment → billing for professional-services firms) — Steps:
+- **Ignition** (proposal → payment → billing for professional-services firms) — https://www.ignitionapp.com/ [VERIFIED] — Steps:
   1. The firm builds a proposal from its service library.
   2. The client reviews and signs online.
   3. On the same page the client enters a card or bank account, under the promise "Collect client payment details upfront in the proposal. Once signed, billing and payment happen automatically".
   4. Invoices are then raised on the agreed schedule and synced to the accounting system. It brands itself "Trusted by 4,000+ Xero partners".
   5. Pricing is not public: the pricing page shows only a 14-day trial, "Custom enterprise pricing" and add-ons with no amounts (read 22/10/2026).
-  **Copy:** no gap between signing and payment authority. The mandate is captured in the same session as acceptance. **Avoid:** an all-in-one where payment, proposal and ledger live in a third-party SaaS. We would lose the `externalRef#scopeRevision` binding that our admission check needs, and pay a per-seat fee for a two-person business — https://www.ignitionapp.com/ [VERIFIED]
-- **Stripe Quotes** — Steps:
+  **Copy:** no gap between signing and payment authority. The mandate is captured in the same session as acceptance. **Avoid:** an all-in-one where payment, proposal and ledger live in a third-party SaaS. We would lose the `externalRef#scopeRevision` binding that our admission check needs, and pay a per-seat fee for a two-person business
+- **Stripe Quotes** — https://docs.stripe.com/quotes [UNCONFIRMED] — Steps:
   1. Create a draft quote with recurring and one-off lines plus tax.
   2. Finalise it, which assigns a number like `QT-…-0001-1`; a revision increments the last part.
   3. Send the PDF.
   4. **The merchant marks it accepted** (Dashboard "Convert to invoice/subscription", or `POST /v1/quotes/:id/accept`). "Accepted quotes automatically generate an invoice, subscription or subscription schedule". One-off quotes create a draft invoice with `auto_advance:false`.
   5. Requires the **Invoicing Plus** plan.
-  **Copy:** the quote-revision numbering, which maps cleanly to our `scope.revision`. **Avoid:** using Quotes as the acceptance record. The client has no native accept button, so acceptance must stay in CJ-06's captured "I accept" with consent fields. The extra plan cost is not justified when Checkout plus Invoicing covers deposits, milestones and retainers — https://docs.stripe.com/quotes [UNCONFIRMED]
-- **HoneyBook** (creative-services CRM) — Steps:
+  **Copy:** the quote-revision numbering, which maps cleanly to our `scope.revision`. **Avoid:** using Quotes as the acceptance record. The client has no native accept button, so acceptance must stay in CJ-06's captured "I accept" with consent fields. The extra plan cost is not justified when Checkout plus Invoicing covers deposits, milestones and retainers
+- **HoneyBook** (creative-services CRM) — https://www.honeybook.com/pricing [VERIFIED] — Steps:
   1. A service and pricing guide.
   2. A proposal that combines selection, contract and invoice, which the page sums up as "Let clients book, sign, and pay from a single file".
   3. Invoices on one-time, recurring or custom schedules.
   4. Automations (Essentials and up) for reminders.
   5. Pricing (USD/month, billed yearly, read 22/10/2026): Starter $29, Essentials $49, Premium $109. Card fees "start at 2.7% + 10¢". The page conflicts on whether Australia is supported.
-  **Copy:** one artefact that holds scope, signature and payment schedule. **Avoid:** US-centric fees and ACH, and no evidence of ATO-compliant tax invoices or BECS — https://www.honeybook.com/pricing [VERIFIED]
-- **GoCardless + Xero** (bank-debit retainers for AU SMEs) — Steps:
+  **Copy:** one artefact that holds scope, signature and payment schedule. **Avoid:** US-centric fees and ACH, and no evidence of ATO-compliant tax invoices or BECS
+- **GoCardless + Xero** (bank-debit retainers for AU SMEs) — https://gocardless.com/en-au/pricing/ [VERIFIED] — Steps:
   1. The client completes a branded mandate form once.
   2. Invoices raised in Xero are collected automatically on the due date.
   3. Failed payments are recovered with the "Success+" add-on.
   4. Fees 1% + $0.40, capped at $4 (ex GST). This beats card fees on retainers above roughly A$300/month (our inference from the two price lists).
-  **Copy:** Xero as the invoice source of truth, with the payment rail as collector, which gives one Xero writer by design. **Avoid:** adding a second rail before Stripe BECS or PayTo is proven, because it doubles webhook surfaces and reconciliation — https://gocardless.com/en-au/pricing/ [VERIFIED]
+  **Copy:** Xero as the invoice source of truth, with the payment rail as collector, which gives one Xero writer by design. **Avoid:** adding a second rail before Stripe BECS or PayTo is proven, because it doubles webhook surfaces and reconciliation
 
 ## Reference implementation
 
