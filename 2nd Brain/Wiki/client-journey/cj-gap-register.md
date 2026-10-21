@@ -23,7 +23,7 @@ What Unite Group already has at each stage of the [[client-journey-map]], and wh
 | Stage | Owner | Maturity | Biggest gap | Suggested first slice |
 |---|---|---|---|---|
 | [[cj-01-discovery]] | Nexus | partial | No free instant-check lead magnet feeding the conversation | Free check (speed, SEO, GBP, AI mentions) with its result passed to CJ-02 |
-| [[cj-02-conversation-qualification]] | Nexus | stub | No chat/voice intake, no approved-facts base, no qualification record [VERIFIED stub] | Text chat on the U front-desk route, sharing one "brain" with voice later |
+| [[cj-02-conversation-qualification]] | Nexus | stub | No chat/voice intake, no approved-facts base, no qualification record (stub) [VERIFIED] | Text chat on the U front-desk route, sharing one "brain" with voice later |
 | [[cj-03-signup-identity]] | Nexus | partial | No ABN pre-fill at intake [VERIFIED]; identity confirmation fix pending | ABN Lookup pre-fill + identity confirm (SFC v1 Slice 1a) |
 | [[cj-04-access-connections]] | Nexus → Synthex | partial | No one-link access request; no GA4 Data API or CMS connections | One-link access checklist; client adds us in GSC/GBP themselves |
 | [[cj-05-analysis-initial-review]] | Synthex | partial | Scan parts exist but no single initial-review report | Join scan + brand + speed into one report before sign-up ends |

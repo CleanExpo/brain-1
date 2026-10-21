@@ -92,8 +92,8 @@ Service-specific differences: website redesign weights the crawl, speed, accessi
 - reddit.com-filtered searches for practitioner views on instant audits returned no Reddit threads in this run; Reddit opinion is not covered here. [INFERENCE] (from two site-filtered searches returning only non-Reddit results)
 
 ## What we have
-- S `runOnboardingPipeline` (`lib/ai/onboarding-pipeline.ts`): site scan used by onboarding and the opportunity map. [VERIFIED]
-- S `lib/brand-dna/extractor.ts`: brand extraction (colours, voice). [VERIFIED]
+- S `runOnboardingPipeline` (`lib/ai/onboarding-pipeline.ts`): site scan; the function exists [VERIFIED]. That onboarding and the opportunity map call it is from the inventory agent only [UNCONFIRMED].
+- S `lib/brand-dna/extractor.ts`: the file exists [VERIFIED]; that it extracts colours and voice and is wired to routes is from the inventory agent only [UNCONFIRMED].
 - S PageSpeed, technical SEO and a scheduled `seo-audits` cron. [UNCONFIRMED]
 - S AI-overview citation adapter is a stub (no DataForSEO client). U `lib/campaigns/brand-extractor.ts` is a second brand scanner. [UNCONFIRMED]
 
