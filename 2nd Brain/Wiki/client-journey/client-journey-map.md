@@ -47,6 +47,43 @@ Phill asked for this on 22/10/2026: "map out that whole transaction", research e
 | 12 | Delivery and publishing | Synthex → Nexus | The work goes live on their site, YouTube or socials, or is handed back as files | [[cj-12-delivery-publishing]] |
 | 13 | Reporting, support and retention | Both | Gets results against the agreed metric; can ask "how is it going?" | [[cj-13-reporting-retention]] |
 
+## Deep dossiers for building and testing (added 22/10/2026)
+Each stage also has a dossier. A dossier gives an engineer what they need to build the stage and a tester what they need to prove it works. It contains:
+- numbered requirements
+- Given/When/Then acceptance tests
+- the data contract
+- dated vendor and API limits
+- competitor teardowns
+- an open-source reference implementation
+- failure modes and KPIs
+- Australian legal points
+- a test pack (fixtures and test accounts)
+
+The dossiers:
+- **Stages 01–07:**
+  - [[cj-01-discovery-dossier]]
+  - [[cj-02-conversation-qualification-dossier]]
+  - [[cj-03-signup-identity-dossier]]
+  - [[cj-04-access-connections-dossier]]
+  - [[cj-05-analysis-initial-review-dossier]]
+  - [[cj-06-proposal-scope-agreement-dossier]]
+  - [[cj-07-payment-commitment-dossier]]
+- **Stages 08–13:**
+  - [[cj-08-creative-direction-dossier]]
+  - [[cj-09-production-dossier]]
+  - [[cj-10-quality-assurance-dossier]]
+  - [[cj-11-client-review-revisions-dossier]]
+  - [[cj-12-delivery-publishing-dossier]]
+  - [[cj-13-reporting-retention-dossier]]
+- **Cross-cutting layers:**
+  - [[cj-x1-voice-conversational-layer-dossier]]
+  - [[cj-x2-client-portal-notifications-dossier]]
+  - [[cj-x3-orchestration-exceptions-dossier]]
+  - [[cj-x4-privacy-consent-cost-dossier]]
+
+## What the journey delivers: the service library
+The journey moves a job; the [[service-library]] covers the marketing work the job delivers. It holds 16 services: technical SEO, on-page SEO, local SEO and Business Profile, schema, links, GEO/AEO (AI search), E-E-A-T, content, social, video and YouTube, paid media, email and SMS, CRO, analytics, reviews, and website build. The [[service-stage-matrix]] shows where each service plugs into each stage.
+
 ## Cross-cutting layers (they run through every stage)
 
 | Layer | What it is | Note |
