@@ -164,11 +164,11 @@ All vendor pages read 22/10/2026 unless a page date is shown. Hatchet is not ado
 
 ## Australian legal specifics
 
-- Orchestration itself creates records that may hold personal information (job events, exception cards, call ids). The Privacy Act 1988 and APPs apply as set out in [[cj-x4-privacy-consent-cost]] and its dossier; keep payloads to ids and hashes (R-X3-25).
-- From 10/12/2026 APP 1 requires the privacy policy to describe automated decisions that significantly affect individuals. Confidence-threshold routing that only decides *whether a person reviews* is likely not such a decision; anything that auto-rejects a client's request could be. Flag for counsel: whether auto-routing to `cancelled` or auto-closing a silent client counts (see [[sfc-v1-au-privacy-spam-acl-obligations-2026-10-22]]).
-- Client reminders and `client.action_requested` messages about an existing job are likely transactional rather than commercial under the Spam Act 2003; any reminder that promotes extra services is commercial and needs consent and unsubscribe. Needs counsel.
-- Australian Consumer Law: services must be supplied within a reasonable time; the `client_silent` and SLA timers are the evidence trail. Not legal advice.
-- Data location: Vercel Workflow stores run events in managed persistence; check region and retention before storing anything beyond ids (APP 8 if offshore).
+- Orchestration itself creates records that may hold personal information (job events, exception cards, call ids). The Privacy Act 1988 and APPs apply as set out in [[cj-x4-privacy-consent-cost]] and its dossier; keep payloads to ids and hashes (R-X3-25). [INFERENCE] (from the linked CJ-X4 dossier's Privacy Act section)
+- From 10/12/2026 APP 1 requires the privacy policy to describe automated decisions that significantly affect individuals. Confidence-threshold routing that only decides *whether a person reviews* is likely not such a decision; anything that auto-rejects a client's request could be. Flag for counsel: whether auto-routing to `cancelled` or auto-closing a silent client counts (see [[sfc-v1-au-privacy-spam-acl-obligations-2026-10-22]]). [UNCONFIRMED] (no source fetched this run; relies on the linked vault note)
+- Client reminders and `client.action_requested` messages about an existing job are likely transactional rather than commercial under the Spam Act 2003; any reminder that promotes extra services is commercial and needs consent and unsubscribe. Needs counsel. [UNCONFIRMED] (no source cited or fetched this run)
+- Australian Consumer Law: services must be supplied within a reasonable time; the `client_silent` and SLA timers are the evidence trail. Not legal advice. [UNCONFIRMED] (no source cited or fetched this run)
+- Data location: Vercel Workflow stores run events in managed persistence; check region and retention before storing anything beyond ids (APP 8 if offshore). [UNCONFIRMED] (Vercel Workflow region and retention not read this run)
 
 ## Test pack
 

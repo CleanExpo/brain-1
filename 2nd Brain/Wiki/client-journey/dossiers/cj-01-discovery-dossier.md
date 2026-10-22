@@ -189,7 +189,7 @@ Storage: on creation of a `lead`, Nexus writes a `crm_leads` row with `additiona
 - **Australian Consumer Law (ACCC):** the scorecard makes statements about a third party's business and Unite Group's capabilities; misleading or deceptive conduct rules apply to both. ACCC pages returned 403 in this run — **counsel** to approve templates (R-01-25) [UNCONFIRMED].
 - **Fake/incentivised reviews:** Google bans incentives for reviews (verified above); ACCC guidance on fake reviews not reachable in this run [UNCONFIRMED].
 - **Automated decision-making transparency (APP 1.7–1.9, from 10/12/2026):** law-firm sources only in this run; the free check makes no decision about the person, so likely out of scope — **counsel** to confirm [UNCONFIRMED].
-- See [[cj-x4-privacy-consent-cost-dossier]] for the shared consent record.
+- See [[cj-x4-privacy-consent-cost-dossier]] for the shared consent record. [INFERENCE] (pointer only; the claims are in that dossier)
 
 ## Test pack
 

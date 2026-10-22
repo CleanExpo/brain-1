@@ -199,7 +199,7 @@ Rules: each finding carries one evidence class: O (our instrument observed it th
 - **Australian Consumer Law (misleading or deceptive conduct, comparative advertising)**: statements comparing the client with named competitors, or claims such as "ChatGPT recommends your competitor", must be accurate and verifiable at the time; the ACCC page returned 403 this run. Counsel should approve the competitor and AI-answer template wording — https://www.accc.gov.au/consumers/advertising-and-promotions/comparative-advertising [UNCONFIRMED]
 - **Spam Act 2003**: the review link is sent only to the client who asked for it (a transactional message); any follow-up marketing needs `consent_marketing` from SFC facts. Not re-fetched this run. [INFERENCE] (from SFC §9.2 rule on outbound email)
 - **Google APIs terms**: caching and display limits on PSI and other Google API output; summarise in our own words (from [[sfc-v1-pagespeed-insights-quota-2026-10-22]]). [UNCONFIRMED]
-- **Copyright**: screenshots of the client's own site for the client's own review are low risk; do not reproduce competitor logos or page content beyond names and measured facts. Counsel for any wider use.
+- **Copyright**: screenshots of the client's own site for the client's own review are low risk; do not reproduce competitor logos or page content beyond names and measured facts. Counsel for any wider use. [UNCONFIRMED] (no source cited or fetched this run)
 
 ## Test pack
 
