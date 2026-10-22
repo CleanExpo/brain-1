@@ -716,3 +716,235 @@ Each note also carries apprentice_year, jurisdiction and game facets (see README
 - [[knowledge/training-recognition/tga-cpc-package-and-white-card-units]] — CPC Construction, Plumbing and Services package and the white card unit · Training.gov.au (National Register of VET), Australian Government (A1) · year 1
 - [[knowledge/training-recognition/tga-cpp-property-services-package]] — CPP Property Services Training Package: release status · Training.gov.au (National Register of VET), Australian Government (A1) · year 1
 - [[knowledge/training-recognition/uow-vr-mine-rescue-training-evaluation]] — VR safety training evaluation in NSW coal mine rescue brigades · University of Wollongong (Research Online) (B3) · year 3
+### game-development/strategy-sim-design
+- [[knowledge/game-development/strategy-sim-design/football-manager-espn-researcher-network-2025]] — Football Manager's Alan Granger on the game's soccer influence · ESPN (C2) · year 2
+- [[knowledge/game-development/strategy-sim-design/football-manager-match-engine-collyer-2009]] — Miles interviews game guru Paul C. (Football Manager match engine) · FM Scout (interview by Sports Interactive's Miles Jacobson) (C3) · year 2
+- [[knowledge/game-development/strategy-sim-design/frostpunk-gamepressure-moral-choices-2021]] — A shard of ice instead of a heart: moral choices in video games · Gamepressure.com (C3) · year 3
+- [[knowledge/game-development/strategy-sim-design/frostpunk-solski-igc-2018-scenario-writing]] — Empathize with Numbers: The Process of Frostpunk Scenario Writing (IGC 2018) · Inven Global (report of a talk at the Game Industry Conference 2018) (C2) · year 3
+- [[knowledge/game-development/strategy-sim-design/hunicke-chapman-dynamic-difficulty-adjustment]] — AI for Dynamic Difficulty Adjustment in Games · Northwestern University, Computer Science Department (B2) · year 1
+- [[knowledge/game-development/strategy-sim-design/juul-open-and-closed-emergence-progression]] — The Open and the Closed: Games of Emergence and Games of Progression · Computer Games and Digital Cultures Conference, Tampere University Press (B2) · year 1
+- [[knowledge/game-development/strategy-sim-design/kerbal-space-program-gameinformer-2013]] — The Story Of A Developer, A Generous Employer, And Little Green Men (Kerbal Space Program) · Game Informer (C3) · year 1
+- [[knowledge/game-development/strategy-sim-design/mda-framework-hunicke-leblanc-zubek]] — MDA: A Formal Approach to Game Design and Game Research · AAAI Workshop on Challenges in Game AI (author copy hosted by Northwestern University) (B2) · year 1
+- [[knowledge/game-development/strategy-sim-design/paradox-andersson-design-philosophy-2013]] — Interview: Paradox Development Studio on strategy games, design, and why this genre doesn't work on consoles · Digitally Downloaded (C3) · year 4
+- [[knowledge/game-development/strategy-sim-design/rimworld-storyteller-gamedeveloper-2016]] — How RimWorld fleshes out the Dwarf Fortress formula · Game Developer (formerly Gamasutra) (C3) · year 3
+- [[knowledge/game-development/strategy-sim-design/sid-meier-gdc-2008-who-is-having-the-fun]] — GDC 08: Sid Meier on Civilization, Portal, and Dinosaurs · Shacknews (report of a GDC 2008 Q&A session) (C3) · year 1
+- [[knowledge/game-development/strategy-sim-design/sid-meier-gdc-2012-interesting-decisions]] — Video: Sid Meier explores interesting decisions in gameplay · Game Developer (page about a GDC 2012 talk) (C4) · year 1
+- [[knowledge/game-development/strategy-sim-design/two-point-studios-ten-years-shacknews-2026]] — Two Point Studios looks back at 10 years from Hospital to Museum · Shacknews (C3) · year 4
+### game-development/progression-and-rewards
+- [[knowledge/game-development/progression-and-rewards/aifs-loot-box-simulated-gambling-harms-review-2022]] — Harms associated with loot boxes, simulated gambling and other in-game purchases: a review of the evidence · Australian Gambling Research Centre, Australian Institute of Family Studies (A2) · year 1
+- [[knowledge/game-development/progression-and-rewards/au-games-guidelines-2023-gambling-like-content]] — Guidelines for the Classification of Computer Games 2023: explanatory statement · Australian Government (Minister for Communications), Federal Register of Legislation (A2) · year 1
+- [[knowledge/game-development/progression-and-rewards/gameanalytics-2026-mobile-pc-retention-benchmarks]] — 2026 Mobile and PC gaming benchmarks: retention · GameAnalytics (C3) · year 4
+- [[knowledge/game-development/progression-and-rewards/hamari-koivisto-sarsa-2014-does-gamification-work]] — Does gamification work? A literature review of empirical studies on gamification · 47th Hawaii International Conference on System Sciences (HICSS), IEEE (University of Tampere; Aalto University) (B2) · year 2
+- [[knowledge/game-development/progression-and-rewards/hopson-2001-behavioral-game-design]] — Behavioral game design · Game Developer (formerly Gamasutra) (C3) · year 2
+- [[knowledge/game-development/progression-and-rewards/open-badges-3-0-specification-1edtech]] — Open Badges Specification v3.0 · 1EdTech Consortium (IMS Global Learning Consortium) (A2) · year 3
+- [[knowledge/game-development/progression-and-rewards/przybylski-rigby-ryan-2010-motivational-model-of-video-game-engagement]] — A motivational model of video game engagement · Review of General Psychology, American Psychological Association (University of Rochester; Immersyve Inc.) (B1) · year 2
+- [[knowledge/game-development/progression-and-rewards/ryan-deci-2000-self-determination-theory]] — Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being · American Psychologist, American Psychological Association (University of Rochester) (B1) · year 1
+- [[knowledge/game-development/progression-and-rewards/ryan-rigby-przybylski-2006-motivational-pull-of-video-games]] — The motivational pull of video games: a self-determination theory approach · Motivation and Emotion, Springer (University of Rochester; Immersyve Inc.) (B1) · year 1
+- [[knowledge/game-development/progression-and-rewards/sailer-homner-2020-gamification-of-learning-meta-analysis]] — The gamification of learning: a meta-analysis · Educational Psychology Review, Springer (LMU Munich) (B1) · year 2
+- [[knowledge/game-development/progression-and-rewards/sweetser-wyeth-2005-gameflow]] — GameFlow: a model for evaluating player enjoyment in games · ACM Computers in Entertainment, University of Queensland (B2) · year 1
+- [[knowledge/game-development/progression-and-rewards/w3c-verifiable-credentials-data-model-2-0]] — Verifiable Credentials Data Model v2.0 · World Wide Web Consortium (W3C) (A2) · year 3
+- [[knowledge/game-development/progression-and-rewards/zagal-bjork-lewis-dark-patterns-in-game-design]] — Dark patterns in the design of games · DePaul University; Gothenburg University and Interactive Institute; University of California, Santa Cruz (B3) · year 2
+- [[knowledge/game-development/progression-and-rewards/zendle-cairns-2018-loot-boxes-problem-gambling]] — Video game loot boxes are linked to problem gambling: results of a large-scale survey · PLOS ONE (York St John University; University of York) (B2) · year 2
+### game-development/serious-games-assessment
+- [[knowledge/game-development/serious-games-assessment/adl-xapi-data-specification]] — Experience API (xAPI) specification: About and Data · Advanced Distributed Learning (ADL) Initiative, US Department of Defense (A2) · year 2
+- [[knowledge/game-development/serious-games-assessment/casa-part-60-synthetic-training-devices]] — CASA Part 60 synthetic training devices: Manual of Standards update (CD 1815FS) · Civil Aviation Safety Authority (Australia) (A1) · year 4
+- [[knowledge/game-development/serious-games-assessment/chan-2022-vr-ar-virtual-welding-review]] — VR and AR virtual welding for psychomotor skills: a systematic review · Multimedia Tools and Applications (Springer Nature) (B2) · year 2
+- [[knowledge/game-development/serious-games-assessment/clark-2016-digital-games-meta-analysis]] — Digital Games, Design, and Learning: A Systematic Review and Meta-Analysis · SRI International; Vanderbilt University; Review of Educational Research (AERA) (B2) · year 1
+- [[knowledge/game-development/serious-games-assessment/cook-2011-simulation-meta-analysis-jama]] — Technology-enhanced simulation for health professions education: systematic review and meta-analysis · Mayo Medical School and partners; JAMA (B2) · year 2
+- [[knowledge/game-development/serious-games-assessment/cook-hatala-2016-validation-primer]] — Validation of educational assessments: a primer for simulation and beyond · Mayo Clinic; University of British Columbia; Advances in Simulation (open access) (B2) · year 4
+- [[knowledge/game-development/serious-games-assessment/faa-14-cfr-part-60-fstd-qualification]] — 14 CFR Part 60: Flight simulation training device initial and continuing qualification and use · Federal Aviation Administration (via the Electronic Code of Federal Regulations) (A1) · year 4
+- [[knowledge/game-development/serious-games-assessment/glasslab-psychometrics-game-based-assessment]] — Psychometric Considerations in Game-Based Assessment (GlassLab white paper) · GlassLab Research and Institute of Play (authors from ETS, Institute of Play, Pearson, Electronic Arts) (C2) · year 4
+- [[knowledge/game-development/serious-games-assessment/hamstra-2014-reconsidering-fidelity]] — Reconsidering fidelity in simulation-based training · University of Ottawa; University of Toronto; University of British Columbia; Mayo Clinic; Academic Medicine (B2) · year 2
+- [[knowledge/game-development/serious-games-assessment/inacsl-2021-evaluation-of-learning-and-performance]] — Healthcare Simulation Standards of Best Practice: Evaluation of Learning and Performance · International Nursing Association for Clinical Simulation and Learning (INACSL) Standards Committee (B2) · year 4
+- [[knowledge/game-development/serious-games-assessment/mislevy-ecd-brief-introduction]] — A Brief Introduction to Evidence-Centered Design (CSE Report 632) · CRESST, UCLA (with Educational Testing Service authors) (C2) · year 2
+- [[knowledge/game-development/serious-games-assessment/neal-2020-airplane-simulation-transfer-review]] — Research Recommendations from the Airplane Simulation Transfer Literature · Embry-Riddle Aeronautical University; Kent State University; Journal of Aviation/Aerospace Education and Research (B2) · year 3
+- [[knowledge/game-development/serious-games-assessment/rahimi-shute-2023-stealth-assessment-method]] — Stealth assessment: a theoretically grounded and psychometrically sound method (Rahimi and Shute 2023) · University of Florida; Florida State University; Educational Technology Research and Development (B2) · year 3
+- [[knowledge/game-development/serious-games-assessment/shute-2011-stealth-assessment-chapter]] — Stealth Assessment in Computer-Based Games to Support Learning (Shute 2011) · Florida State University; Information Age Publishing (Computer Games and Instruction) (B2) · year 2
+- [[knowledge/game-development/serious-games-assessment/stealth-assessment-systematic-review-93-studies]] — Stealth Assessment: A Systematic Review of the Literature · Valerie Shute's research group, Florida State University (as hosted on her site) (C3) · year 3
+- [[knowledge/game-development/serious-games-assessment/wouters-2013-serious-games-meta-analysis]] — A meta-analysis of the cognitive and motivational effects of serious games · Utrecht University; Journal of Educational Psychology (APA) (B2) · year 1
+### game-development/graphics-and-art
+- [[knowledge/game-development/graphics-and-art/ambientcg-licence]] — ambientCG licence (CC0 1.0) · ambientCG (A2) · year 1
+- [[knowledge/game-development/graphics-and-art/fab-standard-license]] — Fab Standard License (EULA summary) · Fab (Epic Games) (B2) · year 3
+- [[knowledge/game-development/graphics-and-art/game-accessibility-guidelines]] — Game Accessibility Guidelines (full list) · Game Accessibility Guidelines (B3) · year 1
+- [[knowledge/game-development/graphics-and-art/godot-3d-formats-gltf-blender]] — Godot docs: Available 3D formats (glTF and Blender) · Godot Engine documentation (A2) · year 1
+- [[knowledge/game-development/graphics-and-art/godot-decals]] — Godot docs: Using Decals · Godot Engine documentation (A2) · year 1
+- [[knowledge/game-development/graphics-and-art/godot-global-illumination-overview]] — Godot docs: Introduction to global illumination · Godot Engine documentation (A2) · year 1
+- [[knowledge/game-development/graphics-and-art/godot-gpu-particles-3d]] — Godot docs: 3D particle systems · Godot Engine documentation (A2) · year 2
+- [[knowledge/game-development/graphics-and-art/godot-lightmapgi]] — Godot docs: Using LightmapGI · Godot Engine documentation (A2) · year 2
+- [[knowledge/game-development/graphics-and-art/godot-lights-and-shadows]] — Godot docs: 3D lights and shadows · Godot Engine documentation (A2) · year 2
+- [[knowledge/game-development/graphics-and-art/godot-mesh-lod]] — Godot docs: Mesh level of detail (LOD) · Godot Engine documentation (A2) · year 3
+- [[knowledge/game-development/graphics-and-art/godot-model-export-considerations]] — Godot docs: Model export considerations · Godot Engine documentation (A2) · year 1
+- [[knowledge/game-development/graphics-and-art/godot-occlusion-culling]] — Godot docs: Occlusion culling · Godot Engine documentation (A2) · year 3
+- [[knowledge/game-development/graphics-and-art/godot-optimizing-3d-performance]] — Godot docs: Optimizing 3D performance · Godot Engine documentation (A2) · year 3
+- [[knowledge/game-development/graphics-and-art/godot-renderers-overview]] — Godot docs: Renderers (Forward+, Mobile, Compatibility) · Godot Engine documentation (A2) · year 1
+- [[knowledge/game-development/graphics-and-art/godot-sdfgi]] — Godot docs: Using SDFGI · Godot Engine documentation (A2) · year 2
+- [[knowledge/game-development/graphics-and-art/godot-standard-material-3d]] — Godot docs: StandardMaterial3D and ORMMaterial3D · Godot Engine documentation (A2) · year 1
+- [[knowledge/game-development/graphics-and-art/godot-visibility-ranges]] — Godot docs: Visibility ranges (HLOD) · Godot Engine documentation (A2) · year 3
+- [[knowledge/game-development/graphics-and-art/godot-volumetric-fog]] — Godot docs: Volumetric fog and FogVolumes · Godot Engine documentation (A2) · year 2
+- [[knowledge/game-development/graphics-and-art/godot-voxelgi]] — Godot docs: Using VoxelGI · Godot Engine documentation (A2) · year 2
+- [[knowledge/game-development/graphics-and-art/polyhaven-licence]] — Poly Haven licence (CC0) · Poly Haven (A2) · year 1
+- [[knowledge/game-development/graphics-and-art/wcag-non-text-contrast]] — WCAG 2.2 Understanding SC 1.4.11 Non-text Contrast · W3C Web Accessibility Initiative (A1) · year 1
+- [[knowledge/game-development/graphics-and-art/wcag-use-of-colour]] — WCAG 2.2 Understanding SC 1.4.1 Use of Color · W3C Web Accessibility Initiative (A1) · year 1
+### game-development/engine-and-architecture
+- [[knowledge/game-development/engine-and-architecture/age-of-empires-lockstep-determinism]] — 1500 Archers on a 28.8: Network Programming in Age of Empires · Ensemble Studios (Paul Bettner, republished by Game Developer) (B2) · year 3
+- [[knowledge/game-development/engine-and-architecture/fix-your-timestep-gaffer]] — Fix Your Timestep! · Gaffer On Games (Glenn Fiedler) (C3) · year 2
+- [[knowledge/game-development/engine-and-architecture/gdunit4-test-framework]] — gdUnit4: Godot unit testing for GDScript and C# · MikeSchulze (gdUnit4 project, GitHub) (C3) · year 1
+- [[knowledge/game-development/engine-and-architecture/godot-command-line-and-headless]] — Godot docs: Command line tutorial · Godot Engine documentation (godotengine.org) (B2) · year 1
+- [[knowledge/game-development/engine-and-architecture/godot-csharp-basics-and-limits]] — Godot docs: C# basics · Godot Engine documentation (godotengine.org) (B2) · year 1
+- [[knowledge/game-development/engine-and-architecture/godot-export-for-web-limits]] — Godot docs: Exporting for the Web · Godot Engine documentation (godotengine.org) (B2) · year 1
+- [[knowledge/game-development/engine-and-architecture/godot-exporting-packs-patches-mods]] — Godot docs: Exporting packs, patches and mods · Godot Engine documentation (godotengine.org) (B2) · year 2
+- [[knowledge/game-development/engine-and-architecture/godot-exporting-projects-presets]] — Godot docs: Exporting projects · Godot Engine documentation (godotengine.org) (B2) · year 1
+- [[knowledge/game-development/engine-and-architecture/godot-foundation-governance]] — Godot Foundation · Stichting Godot (Godot Foundation) (B2) · year 4
+- [[knowledge/game-development/engine-and-architecture/godot-idle-and-physics-processing]] — Godot docs: Idle and physics processing · Godot Engine documentation (godotengine.org) (B2) · year 2
+- [[knowledge/game-development/engine-and-architecture/godot-mit-licence]] — Godot Engine licence (MIT) · Godot Engine (B1) · year 4
+- [[knowledge/game-development/engine-and-architecture/godot-release-policy-versions]] — Godot docs: Release policy · Godot Engine documentation (godotengine.org) (B2) · year 1
+- [[knowledge/game-development/engine-and-architecture/godot-resources-data-containers]] — Godot docs: Resources · Godot Engine documentation (godotengine.org) (B2) · year 1
+- [[knowledge/game-development/engine-and-architecture/godot-saving-games-persistence]] — Godot docs: Saving games · Godot Engine documentation (godotengine.org) (B2) · year 1
+- [[knowledge/game-development/engine-and-architecture/godot-scene-organization-best-practices]] — Godot docs: Scene organization · Godot Engine documentation (godotengine.org) (B2) · year 1
+- [[knowledge/game-development/engine-and-architecture/godot-signals-observer-pattern]] — Godot docs: Using signals · Godot Engine documentation (godotengine.org) (B2) · year 1
+- [[knowledge/game-development/engine-and-architecture/godot-thread-safe-apis]] — Godot docs: Thread-safe APIs · Godot Engine documentation (godotengine.org) (B2) · year 3
+- [[knowledge/game-development/engine-and-architecture/godot-why-not-ecs]] — Godot: Why isn't Godot an ECS-based game engine? · Godot Engine (Juan Linietsky) (B3) · year 3
+- [[knowledge/game-development/engine-and-architecture/gut-unit-test-framework]] — GUT: Godot Unit Test · bitwes (GUT project, GitHub) (C3) · year 1
+- [[knowledge/game-development/engine-and-architecture/nz-information-privacy-principles]] — Office of the Privacy Commissioner NZ: Privacy principles · Office of the Privacy Commissioner (New Zealand) (A2) · year 1
+- [[knowledge/game-development/engine-and-architecture/oaic-australian-privacy-principles]] — OAIC: Australian Privacy Principles quick reference · Office of the Australian Information Commissioner (OAIC) (A1) · year 1
+- [[knowledge/game-development/engine-and-architecture/semantic-versioning-spec]] — Semantic Versioning 2.0.0 · semver.org (Semantic Versioning specification) (B2) · year 2
+### game-development/ux-accessibility
+- [[knowledge/game-development/ux-accessibility/able-gamers-apx-patterns]] — AbleGamers Accessible Player Experiences (APX) patterns · The AbleGamers Foundation (B3) · year 1
+- [[knowledge/game-development/ux-accessibility/almustanyir-colour-vision-deficiency-2025]] — A Global Perspective of Color Vision Deficiency: Awareness, Diagnosis, and Lived Experiences · Healthcare (Basel), MDPI; indexed in PubMed Central (B2) · year 1
+- [[knowledge/game-development/ux-accessibility/andersen-tutorials-games-varying-complexity]] — The Impact of Tutorials on Games of Varying Complexity · University of Washington (Center for Game Science) and CHI 2012 (B2) · year 1
+- [[knowledge/game-development/ux-accessibility/dda-1992-goods-services-facilities]] — Disability Discrimination Act 1992 (Cth): goods, services and facilities · Australian Government, Office of Parliamentary Counsel (legislation.gov.au) (A2) · year 4
+- [[knowledge/game-development/ux-accessibility/denisova-playtesting-indie-gur-2024]] — Towards Democratisation of Games User Research: playtesting challenges of indie developers · University of York, Ontario Tech University and IT University of Copenhagen (CHI PLAY 2024) (B2) · year 4
+- [[knowledge/game-development/ux-accessibility/fm26-jacobson-interview-onemoregame]] — How Football Manager 26 Sets the Next 20 Years: Miles Jacobson on UI, Accessibility, and Growing the Game · One More Game (trade press) (C3) · year 1
+- [[knowledge/game-development/ux-accessibility/fm26-mastering-ui-official]] — Football Manager 26: Mastering the FM26 UI (official tutorial blog) · Sports Interactive / Football Manager (SEGA) (B3) · year 1
+- [[knowledge/game-development/ux-accessibility/game-accessibility-guidelines-full-list]] — Game Accessibility Guidelines: full list · Game Accessibility Guidelines (collaboration of studios, specialists and academics) (B2) · year 1
+- [[knowledge/game-development/ux-accessibility/hodent-gdc-masterclass-psychology-game-ux-2021]] — GDC Masterclass on UX brings psychology into game development (Psychology and Game UX, 2021) · Game Developer (trade press covering GDC) (C3) · year 1
+- [[knowledge/game-development/ux-accessibility/hodent-gdc-podcast-game-ux]] — GDC Podcast ep. 8: Games, psychology, and UX with Celia Hodent · GDC (Game Developers Conference, Informa) (C2) · year 1
+- [[knowledge/game-development/ux-accessibility/wcag-22-accessible-authentication-minimum]] — WCAG 2.2 Understanding 3.3.8: Accessible Authentication (Minimum) · World Wide Web Consortium (W3C) (A2) · year 4
+- [[knowledge/game-development/ux-accessibility/wcag-22-recommendation]] — Web Content Accessibility Guidelines (WCAG) 2.2 · World Wide Web Consortium (W3C) (A1) · year 4
+- [[knowledge/game-development/ux-accessibility/wcag-22-target-size-minimum]] — WCAG 2.2 Understanding 2.5.8: Target Size (Minimum) · World Wide Web Consortium (W3C) (A2) · year 3
+- [[knowledge/game-development/ux-accessibility/xag-101-text-display]] — XAG 101: Text display · Microsoft (Microsoft Game Dev, Microsoft Learn) (B2) · year 1
+- [[knowledge/game-development/ux-accessibility/xag-102-contrast]] — XAG 102: Contrast · Microsoft (Microsoft Game Dev, Microsoft Learn) (B2) · year 1
+- [[knowledge/game-development/ux-accessibility/xag-103-additional-channels-and-colour]] — XAG 103: Additional channels for visual and audio cues · Microsoft (Microsoft Game Dev, Microsoft Learn) (B2) · year 1
+- [[knowledge/game-development/ux-accessibility/xag-107-input]] — XAG 107: Input · Microsoft (Microsoft Game Dev, Microsoft Learn) (B2) · year 1
+- [[knowledge/game-development/ux-accessibility/xbox-accessibility-guidelines-overview]] — Xbox Accessibility Guidelines (XAG): overview and structure · Microsoft (Microsoft Game Dev, Microsoft Learn) (B2) · year 1
+### game-development/production-and-business
+- [[knowledge/game-development/production-and-business/accc-sony-playstation-penalty-digital-games]] — Sony to pay $3.5 million penalty for misrepresenting PlayStation gamers' rights · Australian Competition and Consumer Commission (ACCC) (A1) · year 4
+- [[knowledge/game-development/production-and-business/acma-avoid-sending-spam]] — Avoid sending spam (Spam Act 2003 guidance) · Australian Communications and Media Authority (ACMA) (A1) · year 4
+- [[knowledge/game-development/production-and-business/apple-app-review-guidelines-business-rules]] — App Store Review Guidelines (business and kids rules) · Apple Inc. (B2) · year 4
+- [[knowledge/game-development/production-and-business/australian-classification-classify-once]] — Classify once: classification of computer games · Australian Classification (Classification Board and Department) (A1) · year 4
+- [[knowledge/game-development/production-and-business/classification-gambling-like-games-content-2023]] — New mandatory minimum classifications for gambling-like games content · Australian Classification (A1) · year 4
+- [[knowledge/game-development/production-and-business/cmi5-project-overview]] — The cmi5 Project · cmi5 working group (originated in the AICC, now stewarded by ADL) (B1) · year 3
+- [[knowledge/game-development/production-and-business/dgto-factsheet-2023]] — Digital Games Tax Offset Factsheet (July 2023) · Office for the Arts, Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts, Australian Government (A2) · year 4
+- [[knowledge/game-development/production-and-business/godot-exporting-for-the-web]] — Exporting for the Web (Godot stable documentation) · Godot Engine (B1) · year 1
+- [[knowledge/game-development/production-and-business/igea-agds-fy2025-industry-snapshot]] — Australia's video game industry shows revenue of AU$608.5 million (IGEA AGDS FY25) · Interactive Games & Entertainment Association (IGEA) (B2) · year 4
+- [[knowledge/game-development/production-and-business/ijsg-business-models-serious-games]] — Business models for Serious Games developers: transition from a product centric to a service centric approach · International Journal of Serious Games (Serious Games Society) (B3) · year 4
+- [[knowledge/game-development/production-and-business/itch-io-payments-and-revenue-share]] — itch.io: Getting paid and open revenue sharing · itch.io (B2) · year 4
+- [[knowledge/game-development/production-and-business/oaic-childrens-online-privacy-code]] — Children's Online Privacy Code (OAIC) · Office of the Australian Information Commissioner (OAIC) (A1) · year 4
+- [[knowledge/game-development/production-and-business/oaic-small-business-privacy-act-coverage]] — Small business and the Privacy Act (OAIC) · Office of the Australian Information Commissioner (OAIC) (A1) · year 4
+- [[knowledge/game-development/production-and-business/scorm-com-elearning-standards-timeline]] — SCORM Versions: the Evolution of eLearning Standards · Rustici Software (SCORM.com) (B3) · year 3
+- [[knowledge/game-development/production-and-business/screen-australia-games-production-fund-guidelines]] — Games Production Fund Guidelines · Screen Australia (A1) · year 4
+- [[knowledge/game-development/production-and-business/steam-direct-onboarding-and-fee]] — Steam Direct: joining the Steamworks distribution program · Valve Corporation (Steamworks) (B2) · year 4
+- [[knowledge/game-development/production-and-business/steam-early-access-guide]] — Steam Early Access (Steamworks Documentation) · Valve Corporation (Steamworks) (B2) · year 4
+- [[knowledge/game-development/production-and-business/steam-playtest-feature-guide]] — Steam Playtest (Steamworks Documentation) · Valve Corporation (Steamworks) (B2) · year 2
+- [[knowledge/game-development/production-and-business/vicscreen-digital-games-funding]] — VicScreen: Digital Games funding and incentives · VicScreen (Victorian Government screen agency) (A2) · year 4
+### game-development/ai-and-procedural
+- [[knowledge/game-development/ai-and-procedural/booth-ai-systems-of-left-4-dead]] — The AI Systems of Left 4 Dead · Valve (B2) · year 2
+- [[knowledge/game-development/ai-and-procedural/colledanchise-behavior-trees]] — Behavior Trees in Robotics and AI: An Introduction · Chapman & Hall/CRC (arXiv preprint) (B2) · year 3
+- [[knowledge/game-development/ai-and-procedural/disr-voluntary-ai-safety-standard]] — Voluntary AI Safety Standard (Australia) · Department of Industry, Science and Resources, Australian Government (A2) · year 4
+- [[knowledge/game-development/ai-and-procedural/gallotta-llms-and-games-survey]] — Large Language Models and Games: A Survey and Roadmap · IEEE Transactions on Games (arXiv preprint) (B1) · year 4
+- [[knowledge/game-development/ai-and-procedural/gumin-wavefunctioncollapse-readme]] — WaveFunctionCollapse (reference implementation README) · Maxim Gumin (GitHub user mxgmn) (B2) · year 1
+- [[knowledge/game-development/ai-and-procedural/ji-hallucination-survey]] — Survey of Hallucination in Natural Language Generation · ACM Computing Surveys (arXiv preprint) (B1) · year 4
+- [[knowledge/game-development/ai-and-procedural/karth-smith-wfc-constraint-solving]] — WaveFunctionCollapse is Constraint Solving in the Wild · University of California Santa Cruz (FDG 2017) (B1) · year 1
+- [[knowledge/game-development/ai-and-procedural/lewis-retrieval-augmented-generation]] — Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks · NeurIPS 2020 (arXiv preprint) (B1) · year 4
+- [[knowledge/game-development/ai-and-procedural/merrell-computer-generated-residential-layouts]] — Computer-Generated Residential Building Layouts · Stanford University (B1) · year 1
+- [[knowledge/game-development/ai-and-procedural/mueller-procedural-modeling-of-buildings]] — Procedural Modeling of Buildings (CGA shape) · ETH Zurich and Arizona State University (B1) · year 2
+- [[knowledge/game-development/ai-and-procedural/owasp-llm-top-10-2025]] — OWASP Top 10 for LLM Applications 2025 · OWASP GenAI Security Project (B2) · year 4
+- [[knowledge/game-development/ai-and-procedural/park-generative-agents]] — Generative Agents: Interactive Simulacra of Human Behavior · Stanford University; Google Research; Google DeepMind (B1) · year 4
+- [[knowledge/game-development/ai-and-procedural/smith-whitehead-expressive-range]] — Analyzing the Expressive Range of a Level Generator · University of California Santa Cruz, Expressive Intelligence Studio (B1) · year 2
+- [[knowledge/game-development/ai-and-procedural/steam-content-survey-ai-disclosure]] — Steam Content Survey: AI Generated Content disclosure · Valve (Steamworks documentation) (A2) · year 4
+- [[knowledge/game-development/ai-and-procedural/summerville-pcgml-survey]] — Procedural Content Generation via Machine Learning (PCGML) · arXiv (cs.AI); authors from several universities and industry (B2) · year 3
+- [[knowledge/game-development/ai-and-procedural/togelius-search-based-pcg-survey]] — Search-based Procedural Content Generation: A Taxonomy and Survey · Authors' universities (affiliations not read on the page) (B2) · year 1
+- [[knowledge/game-development/ai-and-procedural/zheng-llm-as-a-judge]] — Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena · NeurIPS 2023 Datasets and Benchmarks Track (arXiv preprint) (B1) · year 4
+### trade-events/exhibition-industry
+- [[knowledge/trade-events/exhibition-industry/abea-formation-eeaa-merger]] — Australian Business Events Association: history and membership · Australian Business Events Association (ABEA) (B3) · year 4
+- [[knowledge/trade-events/exhibition-industry/bcec-about-venue]] — Brisbane Convention and Exhibition Centre: venue facts · Brisbane Convention & Exhibition Centre (BCEC) (B3) · year 4
+- [[knowledge/trade-events/exhibition-industry/beca-ey-value-of-business-events-fy19]] — Value of Business Events to Australia: FY19 high level update (EY for BECA) · Business Events Council of Australia (BECA), prepared by Ernst & Young (B3) · year 4
+- [[knowledge/trade-events/exhibition-industry/beca-prebudget-submission-2021-22]] — BECA pre-budget submission 2021-22 (COVID recovery and rebound) · Business Events Council of Australia (BECA) (B3) · year 4
+- [[knowledge/trade-events/exhibition-industry/diversified-communications-australia-divestment-2016]] — Diversified Communications divests consumer events portfolio in Australia (2016) · Diversified Communications Australia (B3) · year 4
+- [[knowledge/trade-events/exhibition-industry/eeaa-explori-research-partnership]] — EEAA and Explori research partnership (Market Monitor refresh) · Travel Weekly (Australian trade press), reporting an EEAA announcement (C3) · year 4
+- [[knowledge/trade-events/exhibition-industry/icc-sydney-about-venue]] — ICC Sydney: venue facts · ICC Sydney (operated by Legends Global) (B3) · year 4
+- [[knowledge/trade-events/exhibition-industry/mcec-about-venue]] — Melbourne Convention and Exhibition Centre: venue facts · Melbourne Convention and Exhibition Centre (MCEC) (B3) · year 4
+- [[knowledge/trade-events/exhibition-industry/mea-voluntary-administration-2025]] — MEA to cease operations, enters voluntary administration · Spice News (Australian travel and events trade press) (C3) · year 4
+- [[knowledge/trade-events/exhibition-industry/nzicc-opening-announcement-2025]] — SkyCity announces NZICC opening date (1 December 2025) · SkyCity Entertainment Group (NZX/ASX market release, republished by BusinessDesk) (A2) · year 4
+- [[knowledge/trade-events/exhibition-industry/tra-business-events-data]] — Tourism Research Australia: business events data · Tourism Research Australia (Austrade) (A2) · year 4
+- [[knowledge/trade-events/exhibition-industry/ufi-global-exhibition-barometer-35th]] — UFI Global Exhibition Barometer, 35th edition (July 2025) · UFI, The Global Association of the Exhibition Industry (B2) · year 4
+- [[knowledge/trade-events/exhibition-industry/ufi-global-exhibition-barometer-36th]] — UFI Global Exhibition Barometer, 36th edition (January 2026) · UFI, The Global Association of the Exhibition Industry (B2) · year 4
+- [[knowledge/trade-events/exhibition-industry/ufi-global-exhibition-industry-statistics-2025]] — UFI Global Exhibition Industry Statistics, May 2025 · UFI, The Global Association of the Exhibition Industry (B2) · year 4
+### trade-events/virtual-trade-platforms
+- [[knowledge/trade-events/virtual-trade-platforms/cvent-form-10k-fy2022]] — Cvent Holding Corp Form 10-K for fiscal year 2022 · Cvent Holding Corp. (filed with the US SEC) (A2) · year 4
+- [[knowledge/trade-events/virtual-trade-platforms/decentraland-metaverse-fashion-week-2023]] — Decentraland Metaverse Fashion Week attendance falls 76% · The Block (crypto trade press) (C3) · year 4
+- [[knowledge/trade-events/virtual-trade-platforms/godot-web-export-docs]] — Godot Engine documentation: Exporting for the Web · Godot Engine (official documentation, stable branch, 4.7) (A2) · year 1
+- [[knowledge/trade-events/virtual-trade-platforms/hopin-events-sale-to-ringcentral-2023]] — Hopin Events and Session products sold to RingCentral · Skift Meetings (trade press), with RingCentral's own blog as a second source (C3) · year 4
+- [[knowledge/trade-events/virtual-trade-platforms/mdn-webgpu-api]] — MDN Web Docs: WebGPU API · MDN Web Docs (Mozilla and contributors) (B2) · year 1
+- [[knowledge/trade-events/virtual-trade-platforms/meta-horizon-workrooms-shutdown-2026]] — Meta closes Horizon Workrooms as part of wider Reality Labs cuts · Engadget (trade press) (C3) · year 4
+- [[knowledge/trade-events/virtual-trade-platforms/mozilla-hubs-shutdown-2024]] — Mozilla shuts down development of the WebXR social app Hubs · Road to VR (trade press), reporting Mozilla's announcement (C3) · year 4
+- [[knowledge/trade-events/virtual-trade-platforms/on24-form-10k-fy2024]] — ON24 Form 10-K for fiscal year 2024 · ON24, Inc. (filed with the US SEC) (A2) · year 4
+- [[knowledge/trade-events/virtual-trade-platforms/rsna-2020-virtual-vs-2019-twitter-study]] — Twitter usage at RSNA, virtual 2020 versus in-person 2019 · Insights into Imaging (Springer Nature) (A2) · year 4
+- [[knowledge/trade-events/virtual-trade-platforms/sarmento-simoes-trade-fairs-engagement-platforms-2019]] — Trade fairs as engagement platforms: physical and virtual touch points · European Journal of Marketing (NOVA School of Business and Economics) (A3) · year 4
+- [[knowledge/trade-events/virtual-trade-platforms/sharda-virtual-world-trade-fair-design-science-2012]] — A Design Science Approach to Virtual World Implementation of Trade Fairs · Pacific Asia Journal of the Association for Information Systems (A3) · year 4
+- [[knowledge/trade-events/virtual-trade-platforms/sips-2021-virtual-conference-platform-study]] — Integration of virtual platforms for enhanced conference experience: SIPS 2021 data · Frontiers in Communication (PMC author manuscript) (A3) · year 4
+- [[knowledge/trade-events/virtual-trade-platforms/ufi-explori-global-recovery-project-2020]] — UFI and Explori Global Recovery Project: first findings on online and hybrid events · UFI, the Global Association of the Exhibition Industry, with Explori (B2) · year 4
+- [[knowledge/trade-events/virtual-trade-platforms/w3c-wcag-22]] — Web Content Accessibility Guidelines (WCAG) 2.2 · W3C Accessibility Guidelines Working Group (A1) · year 2
+- [[knowledge/trade-events/virtual-trade-platforms/w3c-xr-accessibility-user-requirements]] — W3C XR Accessibility User Requirements (XAUR) · W3C Accessible Platform Architectures Working Group (A2) · year 2
+### trade-events/regulation-and-cpd
+- [[knowledge/trade-events/regulation-and-cpd/aana-code-of-ethics]] — AANA Code of Ethics · Australian Association of National Advertisers (B2) · year 4
+- [[knowledge/trade-events/regulation-and-cpd/accc-selling-tickets-to-events]] — Selling tickets to events (ACCC) · Australian Competition and Consumer Commission (A1) · year 4
+- [[knowledge/trade-events/regulation-and-cpd/acma-avoid-sending-spam]] — Avoid sending spam (ACMA) · Australian Communications and Media Authority (A1) · year 4
+- [[knowledge/trade-events/regulation-and-cpd/aidr-safe-and-healthy-crowded-places-handbook]] — Safe and Healthy Crowded Places Handbook · Australian Institute for Disaster Resilience (B2) · year 3
+- [[knowledge/trade-events/regulation-and-cpd/dda-1992-access-to-premises-and-services]] — Disability Discrimination Act 1992 (Cth) · Australian Government (Office of Parliamentary Counsel) (A1) · year 4
+- [[knowledge/trade-events/regulation-and-cpd/gccec-events-health-and-safety-guidelines]] — Events Health and Safety Guidelines (Gold Coast Convention and Exhibition Centre) · Gold Coast Convention and Exhibition Centre (C3) · year 3
+- [[knowledge/trade-events/regulation-and-cpd/iicrc-faq-cec-and-trade-shows]] — IICRC FAQs: continuing education credits and trade shows · Institute of Inspection Cleaning and Restoration Certification (B2) · year 4
+- [[knowledge/trade-events/regulation-and-cpd/nz-privacy-act-2020-ipp12-overseas-disclosure]] — Privacy Act 2020: Principle 12 - Disclosure outside New Zealand · Office of the Privacy Commissioner (New Zealand) (A1) · year 4
+- [[knowledge/trade-events/regulation-and-cpd/nz-unsolicited-electronic-messages-act-2007]] — Unsolicited Electronic Messages Act 2007 (NZ) · New Zealand Parliamentary Counsel Office (A1) · year 4
+- [[knowledge/trade-events/regulation-and-cpd/oaic-app-7-direct-marketing]] — Australian Privacy Principles Guidelines, Chapter 7: APP 7 Direct marketing · Office of the Australian Information Commissioner (A1) · year 4
+- [[knowledge/trade-events/regulation-and-cpd/oaic-app-8-cross-border-disclosure]] — Australian Privacy Principles Guidelines, Chapter 8: APP 8 Cross-border disclosure of personal information · Office of the Australian Information Commissioner (A1) · year 4
+- [[knowledge/trade-events/regulation-and-cpd/oaic-small-business-privacy-act-coverage]] — Small business and the Privacy Act (OAIC) · Office of the Australian Information Commissioner (A1) · year 4
+- [[knowledge/trade-events/regulation-and-cpd/premises-standards-2010]] — Disability (Access to Premises - Buildings) Standards 2010 · Australian Government (Department of Industry, Science and Resources) (A1) · year 3
+- [[knowledge/trade-events/regulation-and-cpd/swa-construction-work-code-2024]] — Construction Work Code of Practice (November 2024) · Safe Work Australia (A1) · year 3
+- [[knowledge/trade-events/regulation-and-cpd/swa-consultation-cooperation-coordination-code-2018]] — Work health and safety consultation, cooperation and coordination Code of Practice · Safe Work Australia (A1) · year 3
+- [[knowledge/trade-events/regulation-and-cpd/swa-traffic-management-guide-for-events]] — Traffic management: Guide for events · Safe Work Australia (A2) · year 3
+- [[knowledge/trade-events/regulation-and-cpd/worksafe-nz-managing-risks-at-events]] — Managing risks at events (WorkSafe NZ quick guide) · WorkSafe New Zealand (A2) · year 3
+### trade-events/cleaning-restoration-shows
+- [[knowledge/trade-events/cleaning-restoration-shows/as-iicrc-s500-2025-inclean]] — AS-IICRC S500:2025 published in Australia · INCLEAN (Intermedia), Australian cleaning industry magazine (C3) · year 2
+- [[knowledge/trade-events/cleaning-restoration-shows/iicrc-standards-summit-2026]] — IICRC Standards Summit and Annual Instructors Meetings 2026 · FMLink event listing for the IICRC (C3) · year 4
+- [[knowledge/trade-events/cleaning-restoration-shows/interclean-amsterdam-2026-post-show]] — Interclean Amsterdam 2026 post-show release · Interclean (organiser) (B2) · year 4
+- [[knowledge/trade-events/cleaning-restoration-shows/interclean-amsterdam-2026-preview]] — Interclean Amsterdam 2026 show preview · Interclean (organiser) (B3) · year 4
+- [[knowledge/trade-events/cleaning-restoration-shows/issa-expo-australia-launch-2016]] — ISSA Cleaning & Hygiene Expo Australia launch announcement (2016) · CleanLink (Cleaning & Maintenance Management trade publication), reporting an ISSA announcement (C2) · year 4
+- [[knowledge/trade-events/cleaning-restoration-shows/issa-expo-melbourne-2023-review]] — ISSA Cleaning & Hygiene Expo Melbourne 2023 in review · ISSA Oceania (B3) · year 4
+- [[knowledge/trade-events/cleaning-restoration-shows/issa-expo-melbourne-2026-about-page]] — ISSA Cleaning & Hygiene Expo 2026 about page · ISSA Oceania (B3) · year 4
+- [[knowledge/trade-events/cleaning-restoration-shows/issa-expo-melbourne-2026-inclean-preview]] — ISSA Cleaning & Hygiene Expo Melbourne 2026 registrations open · INCLEAN (Intermedia), Australian cleaning industry magazine (C3) · year 4
+- [[knowledge/trade-events/cleaning-restoration-shows/issa-expo-sydney-2022-results]] — ISSA Cleaning & Hygiene Expo Sydney 2022 results · ISSA, the worldwide cleaning industry association (B2) · year 4
+- [[knowledge/trade-events/cleaning-restoration-shows/issa-expo-sydney-2024-registration]] — ISSA Cleaning & Hygiene Expo Sydney 2024 registration announcement · ISSA, the worldwide cleaning industry association (B3) · year 4
+- [[knowledge/trade-events/cleaning-restoration-shows/issa-expo-sydney-2025-inclean-preview]] — ISSA Cleaning & Hygiene Expo Sydney 2025 preview · INCLEAN (Intermedia), Australian cleaning industry magazine (C3) · year 4
+- [[knowledge/trade-events/cleaning-restoration-shows/issa-show-na-2024-post-show-report]] — ISSA Show North America 2024 post-show report · ISSA, the worldwide cleaning industry association (B2) · year 4
+- [[knowledge/trade-events/cleaning-restoration-shows/issa-show-na-2026-event-page]] — ISSA Show North America 2026 event page · ISSA, the worldwide cleaning industry association (B3) · year 4
+- [[knowledge/trade-events/cleaning-restoration-shows/ria-2026-exhibitor-prospectus]] — RIA 2026 exhibitor, sponsor and year-round media kit · Restoration Industry Association (RIA) (B3) · year 4
+- [[knowledge/trade-events/cleaning-restoration-shows/ria-australasia-2018-big-win-down-under]] — RIA first Australasian conference (2018): A Big Win Down Under · Restoration Industry Association (RIA) (B3) · year 4
+- [[knowledge/trade-events/cleaning-restoration-shows/ria-convention-savannah-2026]] — RIA Restoration Convention & Industry Expo 2026 (Savannah) · Restoration Industry Association (RIA) (B3) · year 4
+- [[knowledge/trade-events/cleaning-restoration-shows/ria-inc-2024-melbourne-conference]] — RIA Inc. 2024 Restoration Conference and Trade Show (Melbourne) · INCLEAN (Intermedia), Australian cleaning industry magazine (C3) · year 4
+- [[knowledge/trade-events/cleaning-restoration-shows/ria-inc-australasia-website]] — RIA Inc. Australasia home page · Restoration Industry Association (RIA) Inc. Australasia (B3) · year 4
+- [[knowledge/trade-events/cleaning-restoration-shows/ria-national-2026-gold-coast]] — 2026 RIA National Conference & Trade Show (Gold Coast) · INCLEAN (Intermedia), Australian cleaning industry magazine (C3) · year 4
+### trade-events/business-models
+- [[knowledge/trade-events/business-models/abea-australian-business-events-association]] — Australian Business Events Association (ABEA) about and history · Australian Business Events Association (B2) · year 4
+- [[knowledge/trade-events/business-models/ceir-2015-exhibitor-roi-metrics-study]] — CEIR 2015 study on exhibitor ROI and performance metrics · Center for Exhibition Industry Research (CEIR), reported by Exhibitor Online (B3) · year 3
+- [[knowledge/trade-events/business-models/cta-form-990-ces-association-owner]] — Consumer Technology Association Form 990 financials (ProPublica) · ProPublica Nonprofit Explorer (data from US IRS Form 990 filings) (B2) · year 4
+- [[knowledge/trade-events/business-models/emerald-holding-fy2025-form-10-k]] — Emerald Holding Form 10-K for fiscal year 2025 · Emerald Holding Inc (filed with the US SEC) (A1) · year 4
+- [[knowledge/trade-events/business-models/gartner-2025-rep-free-b2b-buyer-survey]] — Gartner sales survey: 61% of B2B buyers prefer a rep-free buying experience · Gartner Inc (B2) · year 4
+- [[knowledge/trade-events/business-models/hopin-ringcentral-sale-techcrunch]] — Hopin sells its events business to RingCentral (TechCrunch) · TechCrunch (C2) · year 4
+- [[knowledge/trade-events/business-models/informa-2025-full-year-results]] — Informa PLC 2025 full-year results statement · Informa PLC (A2) · year 4
+- [[knowledge/trade-events/business-models/informa-lead-insights-mro-americas]] — Informa Markets Lead Insights for exhibitors (MRO Americas page) · Informa Markets (page on the MRO Americas site) (C3) · year 3
+- [[knowledge/trade-events/business-models/mea-administration-march-2025-micenet]] — Meetings & Events Australia goes into voluntary administration (micenet) · micenet (Australian business events trade press) (C2) · year 4
+- [[knowledge/trade-events/business-models/messe-frankfurt-annual-report-2025]] — Messe Frankfurt annual report 2025 · Messe Frankfurt GmbH (A2) · year 4
+- [[knowledge/trade-events/business-models/relx-2025-results-presentation-exhibitions]] — RELX 2025 results presentation, Exhibitions (RX) division · RELX PLC (A2) · year 4
+- [[knowledge/trade-events/business-models/ria-2026-exhibitor-sponsor-prospectus]] — RIA 2026 International Restoration Convention exhibitor and sponsor prospectus · Restoration Industry Association (RIA) (B2) · year 4
+- [[knowledge/trade-events/business-models/ufi-global-exhibition-barometer-37th-edition]] — UFI Global Exhibition Barometer, 37th edition (July 2026) · UFI The Global Association of the Exhibition Industry (B2) · year 4

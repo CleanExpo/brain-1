@@ -1,0 +1,26 @@
+# Engine and architecture: index
+
+Godot 4.7 engine, simulation and content-pipeline sources for Restoration World and the CleanExpo247 hall. Retrieved 2026-10-22.
+
+- [[knowledge/game-development/engine-and-architecture/age-of-empires-lockstep-determinism]] ([file](age-of-empires-lockstep-determinism.md)) — 1500 Archers on a 28.8: Network Programming in Age of Empires (B2)
+- [[knowledge/game-development/engine-and-architecture/fix-your-timestep-gaffer]] ([file](fix-your-timestep-gaffer.md)) — Fix Your Timestep! (C3)
+- [[knowledge/game-development/engine-and-architecture/gdunit4-test-framework]] ([file](gdunit4-test-framework.md)) — gdUnit4: Godot unit testing for GDScript and C# (C3)
+- [[knowledge/game-development/engine-and-architecture/godot-command-line-and-headless]] ([file](godot-command-line-and-headless.md)) — Godot docs: Command line tutorial (B2)
+- [[knowledge/game-development/engine-and-architecture/godot-csharp-basics-and-limits]] ([file](godot-csharp-basics-and-limits.md)) — Godot docs: C# basics (B2)
+- [[knowledge/game-development/engine-and-architecture/godot-export-for-web-limits]] ([file](godot-export-for-web-limits.md)) — Godot docs: Exporting for the Web (B2)
+- [[knowledge/game-development/engine-and-architecture/godot-exporting-packs-patches-mods]] ([file](godot-exporting-packs-patches-mods.md)) — Godot docs: Exporting packs, patches and mods (B2)
+- [[knowledge/game-development/engine-and-architecture/godot-exporting-projects-presets]] ([file](godot-exporting-projects-presets.md)) — Godot docs: Exporting projects (B2)
+- [[knowledge/game-development/engine-and-architecture/godot-foundation-governance]] ([file](godot-foundation-governance.md)) — Godot Foundation (B2)
+- [[knowledge/game-development/engine-and-architecture/godot-idle-and-physics-processing]] ([file](godot-idle-and-physics-processing.md)) — Godot docs: Idle and physics processing (B2)
+- [[knowledge/game-development/engine-and-architecture/godot-mit-licence]] ([file](godot-mit-licence.md)) — Godot Engine licence (MIT) (B1)
+- [[knowledge/game-development/engine-and-architecture/godot-release-policy-versions]] ([file](godot-release-policy-versions.md)) — Godot docs: Release policy (B2)
+- [[knowledge/game-development/engine-and-architecture/godot-resources-data-containers]] ([file](godot-resources-data-containers.md)) — Godot docs: Resources (B2)
+- [[knowledge/game-development/engine-and-architecture/godot-saving-games-persistence]] ([file](godot-saving-games-persistence.md)) — Godot docs: Saving games (B2)
+- [[knowledge/game-development/engine-and-architecture/godot-scene-organization-best-practices]] ([file](godot-scene-organization-best-practices.md)) — Godot docs: Scene organization (B2)
+- [[knowledge/game-development/engine-and-architecture/godot-signals-observer-pattern]] ([file](godot-signals-observer-pattern.md)) — Godot docs: Using signals (B2)
+- [[knowledge/game-development/engine-and-architecture/godot-thread-safe-apis]] ([file](godot-thread-safe-apis.md)) — Godot docs: Thread-safe APIs (B2)
+- [[knowledge/game-development/engine-and-architecture/godot-why-not-ecs]] ([file](godot-why-not-ecs.md)) — Godot: Why isn't Godot an ECS-based game engine? (B3)
+- [[knowledge/game-development/engine-and-architecture/gut-unit-test-framework]] ([file](gut-unit-test-framework.md)) — GUT: Godot Unit Test (C3)
+- [[knowledge/game-development/engine-and-architecture/nz-information-privacy-principles]] ([file](nz-information-privacy-principles.md)) — Office of the Privacy Commissioner NZ: Privacy principles (A2)
+- [[knowledge/game-development/engine-and-architecture/oaic-australian-privacy-principles]] ([file](oaic-australian-privacy-principles.md)) — OAIC: Australian Privacy Principles quick reference (A1)
+- [[knowledge/game-development/engine-and-architecture/semantic-versioning-spec]] ([file](semantic-versioning-spec.md)) — Semantic Versioning 2.0.0 (B2)
