@@ -1,6 +1,6 @@
 # Index
 
-_1096 pages. Auto-generated — do not edit._
+_1099 pages. Auto-generated — do not edit._
 
 ## root
 - [[ccw-churn-threat-evidence]] — Ccw Churn Threat Evidence
@@ -9,6 +9,9 @@ _1096 pages. Auto-generated — do not edit._
 - [[log]] — Log
 - [[nexus-wave-3-progressive-search-plan]] — Nexus Wave 3 Progressive Search Plan
 - [[tradehall-booth-catalogue]] — Trade Hall booth catalogue
+- [[tradehall-exhibitor-prospects]] — Trade Hall exhibitor prospects (23/10/2026)
+- [[tradehall-growth-strategy]] — Trade Hall growth strategy (council verdict, 23/10/2026)
+- [[tradehall-industry-calendar]] — Trade Hall industry calendar
 - [[unite-group-nexus-architecture]] — Unite Group Nexus Architecture
 
 ## analyst

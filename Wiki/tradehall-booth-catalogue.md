@@ -27,6 +27,12 @@ Use: answering "what does X sell / cost", stocking the Hall's booths and Drying 
 
 "Booth Available" is an empty booth and has no catalogue.
 
+## Strategy, calendar and prospects
+
+- [[tradehall-growth-strategy]]: council verdict 23/10/2026: win the Australian niche first; services to booth holders first, booth fees after an outside supplier pays, commission last.
+- [[tradehall-industry-calendar]]: 92 confirmed trade shows, conferences and training across 8 countries and the trades around cleaning; country chooser in the Hall.
+- [[tradehall-exhibitor-prospects]]: 68 businesses to invite as booth holders, from magazine and expo sponsor pages; nobody contacted yet.
+
 ## How it was collected
 
 - CCW: the public Shopify storefront feed (https://ccwonline.com.au/products.json), all pages, read 2026-10-23. Control: the feed price for the XPOWER X-400 ($429.00) matched its product page.
