@@ -48,3 +48,21 @@ What Unite Group already has at each stage of the [[client-journey-map]], and wh
 
 ## Correction to the SFC v1 spec
 §6 cites `apps/web/src/lib/showroom/capture.ts` as verified. It is not on Unite-Group `origin/main` (0 `showroom` hits). It exists only on the unpushed `codex/agency-showroom` branch. [VERIFIED]
+
+## Code defects found
+Found while writing the stage dossiers and the [[service-library]]. Each was re-checked by grep or by reading the file on Synthex `3f399d12c` (22/10/2026). These are recorded here, not fixed.
+- No AI-content labels on uploads: 0 hits for `is_aigc` (TikTok) or `containsSyntheticMedia` (YouTube) in `lib/` and `app/`. Platforms that require disclosure of synthetic media get none. See [[sl-09-social-media]], [[sl-10-video-youtube-seo]]. [VERIFIED]
+- `app/robots.ts` names GPTBot, PerplexityBot and ClaudeBot but not OAI-SearchBot or Claude-SearchBot, the crawlers that feed ChatGPT search and Claude search answers. See [[sl-06-geo-aeo-ai-search]]. [VERIFIED]
+- YouTube uploads default to public: `lib/social/youtube-service.ts` sets `privacyStatus = 'public'` unless the content says private or connections. A client video could go live before client review ([[cj-11-client-review-revisions]]). [VERIFIED]
+- Share links point to a page that does not exist: `app/api/content/share/route.ts` returns `${NEXT_PUBLIC_APP_URL}/shared/<accessLink>`, and there is no `shared` directory anywhere under `app/`. [VERIFIED]
+- The Lighthouse job cannot fail: in `.github/workflows/deploy.yml` the job is `continue-on-error: true` and runs `lhci assert ... || true`. A separate health check after deploy does block. See [[sl-01-technical-seo]]. [VERIFIED]
+- `lib/seo/pagespeed-service.ts` still reads and reports `FIRST_INPUT_DELAY_MS` (lines 179 and 190). INP replaced FID as a Core Web Vital on 12/03/2024 (https://web.dev/blog/inp-cwv-march-12). [VERIFIED]
+- `public/llms.txt` describes Synthex as serving "solo creators through to multi-brand agencies". That is a public product pitch, which conflicts with FD-8 (Synthex is the internal agency). See [[sl-06-geo-aeo-ai-search]]. [VERIFIED]
+- No ad-platform API client, no GA4 Data API, and no call tracking. Reports cannot yet show a client's conversions or paid results. See [[sl-11-paid-media]], [[sl-14-analytics-attribution]]. [VERIFIED]
+
+## Decisions
+For Phill. Nothing here is decided unless it says so.
+- **Who holds client OAuth tokens.** The SFC v1 spec puts the token vault in Synthex; the framework puts it in Nexus (Unite-Group). Tokens are stored in both repos today. One owner is needed before [[cj-04-access-connections]] is built. [UNCONFIRMED]
+- **When the initial scan runs.** Recommendation: scan after the client's email is confirmed, not before, so a scan is not spent on a fake sign-up. See [[cj-05-analysis-initial-review]]. [INFERENCE] (from the CJ-03 and CJ-05 dossiers)
+- **Flashcard picks versus scope.** Whether a client's flashcard choices ([[cj-08-creative-direction]]) can change scope after hand-off, or only inside the agreed revision allowance ([[cj-11-client-review-revisions]]). [UNCONFIRMED]
+- **Remotion version.** Settled 22/10/2026: Unite Group is two people, so Remotion's free licence applies. Recommendation: stay on 4.x until the 5.0 licence terms are read, in case 5.0 counts contractors toward the employee limit. See [[cj-09-production]]. [INFERENCE] (from the cj-09 licence note)
