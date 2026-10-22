@@ -7,3 +7,4 @@
 2026-07-14 | outcome | Outcomes/2026-07-14-skills-adoption-backlog-pocock-indydevdan.md | CCW SDS ingest done via zip; Margot ping blocked (RA-2989 env debt)
 2026-07-14 | ingest | anthropic-course-ch1..ch4-2026-07-14-ingest.md | full 3h46m Anthropic course distilled from X-video subtitles into 4 chapter pages; pointer follow-up closed
 2026-09-27 | ingest | opus55-jev-routing-2026-09-27-ingest.md, nine-claude-skills-dubibubi-2026-09-27-ingest.md, test-catalogue-100-2026-09-27.md | 2 Web Clipper videos distilled, raw archived to Sources/Completed; 92-test catalogue, 8 built in RestoreAssist 3f8e836d
+2026-10-22 | ingest | Wiki/synthex-intelligence/synthex-intel-00..07 (8 pages), Sketches/synthex-intel-refresh-2026-10-22.md, synthex.md | six research lanes (as-built, agency groups, AI platforms, automation stacks, LLM vendor docs, trends) placed with sources; SaaS framing removed from the synthex hub and index line; refresh loop sketched (draft)

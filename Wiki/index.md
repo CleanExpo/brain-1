@@ -1,16 +1,14 @@
 # Index
 
-_581 pages. Auto-generated — do not edit._
+_832 pages. Auto-generated — do not edit._
 
 ## root
-- [[dpbvrs-build-pipeline]] — Dpbvrs Build Pipeline
+- [[ccw-churn-threat-evidence]] — Ccw Churn Threat Evidence
+- [[ccw-exit-thesis-evidence]] — Ccw Exit Thesis Evidence
+- [[ccw-exit-thesis-nps-evidence]] — Ccw Exit Thesis Nps Evidence
 - [[log]] — Log
 - [[nexus-wave-3-progressive-search-plan]] — Nexus Wave 3 Progressive Search Plan
-- [[overnight-build-queue-2026-07-25]] — Overnight Build Queue 2026 07 25
 - [[unite-group-nexus-architecture]] — Unite Group Nexus Architecture
-
-## Research/Industry Newsletters
-- [[Research/Industry Newsletters/industry-newsletter-digest-july-2026]] — Industry Newsletter Digest — July 2026
 
 ## analyst
 - [[analyst/2026-06-17-what-does-the-evidence-say-about-ccw-churn-risk]] — 2026 06 17 What Does The Evidence Say About Ccw Churn Risk
@@ -26,16 +24,6 @@ _581 pages. Auto-generated — do not edit._
 - [[analyst/breach-review-2026-06-23]] — Breach Review 2026 06 23
 - [[analyst/index]] — Index
 
-## governance
-- [[governance/ug-autonomy-001-continuous-product-delivery-mandate]] — UG-AUTONOMY-001 — Continuous Product Delivery Mandate
-
-## inbox
-- [[inbox/carsi-cec-auto-submission-fully-fail-closed-follow-up-19-07-2026]] — CARSI CEC auto-submission fully fail-closed follow-up — 19/07/2026
-- [[inbox/carsi-pr-641-independent-release-safety-review-19-07-2026]] — CARSI PR 641 independent release-safety review — 19/07/2026
-- [[inbox/claudecodexhermes-shared-second-brain-mcp-wiring-19-07-2026]] — Claude–Codex–Hermes shared Second Brain MCP wiring — 19/07/2026
-- [[inbox/restoreassist-ra-7091-exact-candidate-review-25-07-2026]] — RestoreAssist RA-7091 exact-candidate review — 25/07/2026
-- [[inbox/restoreassist-rana-hardening-reconciliation-28-07-2026]] — RestoreAssist Rana hardening reconciliation — 28/07/2026
-
 ## knowledge
 - [[knowledge/Academy Dashboard]] — Academy Dashboard
 - [[knowledge/Academy MOC]] — Academy MOC
@@ -45,87 +33,61 @@ _581 pages. Auto-generated — do not edit._
 
 ## knowledge/agent-engineering
 - [[knowledge/agent-engineering/_domain]] — _Domain
-- [[knowledge/agent-engineering/agentic-coding-model-routing-watchlist-2026-07-18]] — Agentic Coding Model Routing Watchlist 2026-07-18
-- [[knowledge/agent-engineering/ai-cybersecurity-risk-intake-2026-07-17]] — AI Cybersecurity Risk Intake 2026-07-17
+- [[knowledge/agent-engineering/agent-skills-open-standard]] — Agent Skills — the open SKILL.md standard
 - [[knowledge/agent-engineering/ai-safety-via-debate-irving]] — AI Safety via Debate
+- [[knowledge/agent-engineering/ailabs-channel-2026-08-scan]] — AI Labs (@AILABS-393) — channel scan, 30 most recent videos
+- [[knowledge/agent-engineering/anthropic-claude-design]] — Claude Design and /design-sync
+- [[knowledge/agent-engineering/anthropic-cross-session-messaging]] — Cross-session messaging in Claude Code
+- [[knowledge/agent-engineering/anthropic-dynamic-workflows-claude-code]] — Dynamic workflows in Claude Code
 - [[knowledge/agent-engineering/anthropic-introducing-mcp]] — Introducing the Model Context Protocol
+- [[knowledge/agent-engineering/anthropic-loop-engineering-getting-started]] — Loop engineering: Getting started with loops
+- [[knowledge/agent-engineering/anthropic-managed-agents-budgets-advisor-data-residency-aug-2026]] — Claude Managed Agents: Session Budgets, Advisor Pattern, Data Residency & GitHub-Sourced Skills
+- [[knowledge/agent-engineering/anthropic-tool-use-ga-browser-tool-python-sdk-v1-aug-2026]] — Claude API: Computer/Browser Use Tools Reach GA, Files/Skills APIs Exit Beta, Python SDK v1.0
 - [[knowledge/agent-engineering/autogen-multi-agent-conversation-arxiv-2308-08155]] — AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation
 - [[knowledge/agent-engineering/barry-zhang-how-we-build-effective-agents-ai-engineer-2025]] — How We Build Effective Agents — Barry Zhang, Anthropic (AI Engineer Summit 2025)
-- [[knowledge/agent-engineering/boris-cherny-corpus]] — Boris Cherny (Creator & Head of Claude Code, Anthropic) — Public Corpus
-- [[knowledge/agent-engineering/cisa-ics-local-assessment-approval-gate-2026-07-18]] — CISA ICS Local Assessment Approval Gate 2026-07-18
+- [[knowledge/agent-engineering/block-buzz-agent-workspace]] — Buzz — Block's signed-identity workspace for humans and agents
 - [[knowledge/agent-engineering/claude-agent-sdk-hooks-lifecycle-docs]] — Intercept and Control Agent Behavior with Hooks — Claude Agent SDK
-- [[knowledge/agent-engineering/daily-brief-freshness-correction-gate-2026-07-18]] — Daily Brief Freshness Correction Gate 2026-07-18
-- [[knowledge/agent-engineering/daily-ops-1password-auth-parked-lane-2026-07-18]] — Daily Ops 1Password Auth Parked Lane 2026-07-18
+- [[knowledge/agent-engineering/claude-code-auto-mode-default-and-agent-sdk-updates-aug-2026]] — Claude Code Aug 2026: Auto Mode Becomes Default, Subagent Forking On By Default, Cross-Session @Mentions, Todo Tools Removed From Default Surface
 - [[knowledge/agent-engineering/deep-learning-book-goodfellow]] — Deep Learning (Goodfellow, Bengio & Courville)
 - [[knowledge/agent-engineering/dev-container-specification]] — Development Container Specification (containers.dev)
 - [[knowledge/agent-engineering/docker-tutorial-beginners-techworld-nana]] — Docker Tutorial for Beginners [FULL COURSE in 3 Hours]
 - [[knowledge/agent-engineering/dorfmeister-dead-code-knip-jsnation-2026]] — Dead Code Shouldn't Exist! How We Removed 28k Lines of Code, One Knip at a Time
-- [[knowledge/agent-engineering/founder-intent-synthesis-2026-07-29]] — Founder intent synthesis — what Phill is actually building (corpus-derived)
 - [[knowledge/agent-engineering/fowler-technical-debt-bliki]] — bliki: Technical Debt
 - [[knowledge/agent-engineering/frugalgpt-llm-cascade-routing]] — FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance
 - [[knowledge/agent-engineering/github-actions-running-jobs-in-container]] — Running Jobs in a Container — GitHub Actions Documentation
-- [[knowledge/agent-engineering/github-collector-degraded-evidence-mode-2026-07-18]] — GitHub Collector Degraded Evidence Mode 2026-07-18
-- [[knowledge/agent-engineering/green-pr-human-disposition-gate-2026-07-18]] — Green PR Human Disposition Gate 2026-07-18
+- [[knowledge/agent-engineering/google-open-knowledge-format]] — Open Knowledge Format (OKF)
+- [[knowledge/agent-engineering/graph-engineering-community-coinage]] — Graph engineering and fleet engineering are community coinages, not Anthropic terms
 - [[knowledge/agent-engineering/gvisor-sandboxed-container-runtime]] — What is gVisor? (Sandboxed Container Runtime)
-- [[knowledge/agent-engineering/hermes-source-intake-operating-opportunities-for-unite-group-24-07-2026]] — Hermes Source Intake — Operating Opportunities for Unite Group (24/07/2026)
 - [[knowledge/agent-engineering/index]] — Index
 - [[knowledge/agent-engineering/karpathy-gpt-tokenizer-video]] — Let's Build the GPT Tokenizer
 - [[knowledge/agent-engineering/knip-unused-dependencies-dead-code]] — Knip — Find Unused Files, Dependencies and Exports in JavaScript/TypeScript Projects
 - [[knowledge/agent-engineering/llm-evaluators-self-preference-bias]] — LLM Evaluators Recognize and Favor Their Own Generations
-- [[knowledge/agent-engineering/local-workspace-drift-containment-2026-07-18]] — Local Workspace Drift Containment 2026-07-18
+- [[knowledge/agent-engineering/mcp-2026-07-28-stateless-specification]] — MCP 2026-07-28 Specification: Stateless Core, Auth Hardening, Tasks/Apps Extensions
 - [[knowledge/agent-engineering/mcp-official-specification]] — Model Context Protocol — Official Specification
 - [[knowledge/agent-engineering/mcp-workshop-mahesh-murag-ai-engineer]] — Building Agents with Model Context Protocol — Full Workshop
+- [[knowledge/agent-engineering/meta-astryx-design-system]] — Astryx — Meta's agent-first open source design system
 - [[knowledge/agent-engineering/moa-mixture-of-agents-arxiv-2406-04692]] — Mixture-of-Agents Enhances Large Language Model Capabilities
-- [[knowledge/agent-engineering/mobile-operation-spine-mac-mini-2026-07-28]] — Mobile-operation spine — unite-mac-mini verified state and the vault-divergence blocker (28/07/2026)
-- [[knowledge/agent-engineering/nexus-0535-control-plane-correction-packet-2026-07-19]] — Nexus 05:35 Control Plane Correction Packet 2026-07-19
-- [[knowledge/agent-engineering/nexus-0743-current-work-discovery-gap-refresh-2026-07-19]] — Nexus 07:43 Current Work-Discovery Gap Refresh 2026-07-19
-- [[knowledge/agent-engineering/nexus-0852-youtube-agent-infrastructure-source-intake-2026-07-19]] — Nexus 08:52 YouTube Agent-Infrastructure Source Intake 2026-07-19
-- [[knowledge/agent-engineering/nexus-1059-current-gap-refresh-2026-07-19]] — Nexus 10:59 Current Gap Refresh 2026-07-19
-- [[knowledge/agent-engineering/nexus-1713-source-health-and-quiet-tick-refresh-2026-07-19]] — Nexus 17:13 Source Health and Quiet Tick Refresh 2026-07-19
-- [[knowledge/agent-engineering/nexus-approval-queue-hygiene-2026-07-18]] — Nexus Approval Queue Hygiene 2026-07-18
-- [[knowledge/agent-engineering/nexus-top-5-project-gap-research-2026-07-16]] — Nexus Top 5 Project Gap Research 2026-07-16
 - [[knowledge/agent-engineering/nist-ir-7966-ssh-access-management]] — NIST IR 7966: Security of Interactive and Automated Access Management Using Secure Shell (SSH)
 - [[knowledge/agent-engineering/nist-sp-800-218-ssdf]] — NIST SP 800-218: Secure Software Development Framework (SSDF) v1.1
+- [[knowledge/agent-engineering/nous-hermes-agent]] — Hermes Agent — Nous Research's self-improving open-source agent harness
 - [[knowledge/agent-engineering/openai-agents-sdk-orchestration-docs]] — OpenAI Agents SDK — Multi-Agent Orchestration & Handoffs
 - [[knowledge/agent-engineering/owasp-secrets-management-cheat-sheet]] — OWASP Secrets Management Cheat Sheet
-- [[knowledge/agent-engineering/pi-devops-and-unite-group-vercel-red-status-evidence-2026-07-18]] — Pi-Dev-Ops and Unite-Group Vercel Red Status Evidence 2026-07-18
-- [[knowledge/agent-engineering/pi-devops-combined-red-status-disposition-2026-07-18]] — Pi-Dev-Ops Combined Red Status Disposition 2026-07-18
-- [[knowledge/agent-engineering/pi-devops-linear-evidence-audit-401-2026-07-18]] — Pi-Dev-Ops Linear Evidence Audit 401 Repair Packet 2026-07-18
-- [[knowledge/agent-engineering/pi-devops-pipeline-smoke-clone-auth-failure-2026-07-18]] — Pi-Dev-Ops Pipeline Smoke Clone-Auth Failure 2026-07-18
-- [[knowledge/agent-engineering/pi-devops-pipeline-smoke-e2e-failure-2026-07-18]] — Pi-Dev-Ops Pipeline Smoke E2E Failure 2026-07-18
-- [[knowledge/agent-engineering/pi-devops-pr-597-python-pytest-failure-2026-07-19]] — Pi-Dev-Ops PR 597 Python Pytest Failure 2026-07-19
-- [[knowledge/agent-engineering/pi-devops-sandbox-framework-drift-failure-2026-07-18]] — Pi-Dev-Ops Sandbox Framework Drift Failure 2026-07-18
-- [[knowledge/agent-engineering/production-smoke-observation-handoff-2026-07-18]] — Production Smoke Observation Handoff 2026-07-18
 - [[knowledge/agent-engineering/renovate-automated-dependency-updates]] — Renovate Docs — Automated Dependency Updates
-- [[knowledge/agent-engineering/research-ingest-quiet-source-health-checkpoint-2026-07-18]] — Research Ingest Quiet Source-Health Checkpoint 2026-07-18
-- [[knowledge/agent-engineering/restoreassist-ci-red-gate-playbook-2026-07-17]] — RestoreAssist CI Red-Gate Playbook 2026-07-17
-- [[knowledge/agent-engineering/restoreassist-pilot-canary-tsconfig-regression-2026-07-18]] — RestoreAssist Pilot Canary Tsconfig Regression 2026-07-18
-- [[knowledge/agent-engineering/restoreassist-pr-1974-dirty-gate-disposition-2026-07-18]] — RestoreAssist PR 1974 Dirty Gate Disposition 2026-07-18
-- [[knowledge/agent-engineering/restoreassist-pr-1975-unit-failure-triage-2026-07-17]] — RestoreAssist PR 1975 Unit Failure Triage 2026-07-17
-- [[knowledge/agent-engineering/restoreassist-roomplan-fallback-truthfulness-2026-07-25]] — RestoreAssist RoomPlan fallback truthfulness
-- [[knowledge/agent-engineering/restoreassist-security-red-gate-triage-2026-07-17]] — RestoreAssist Security Red-Gate Triage 2026-07-17
 - [[knowledge/agent-engineering/rfc6749-oauth2-client-credentials]] — RFC 6749: The OAuth 2.0 Authorization Framework — Client Credentials Grant
-- [[knowledge/agent-engineering/second-brain-agent-system-source-intake-2026-07-18]] — Second-Brain Agent System Source Intake 2026-07-18
-- [[knowledge/agent-engineering/shipit-work-discovery-reconciliation-2026-07-17]] — Shipit / Work-Discovery Reconciliation Guard 2026-07-17
-- [[knowledge/agent-engineering/synthex-deploy-waiting-release-gate-2026-07-18]] — Synthex Deploy Waiting Release Gate 2026-07-18
 - [[knowledge/agent-engineering/testcontainers-official-docs]] — Testcontainers — Official Documentation
-- [[knowledge/agent-engineering/unite-group-official-docs-material-change-gate-2026-07-19]] — Unite-Group Official Docs Material Change Gate 2026-07-19
-- [[knowledge/agent-engineering/unite-group-official-docs-pr-permission-failure-2026-07-19]] — Unite-Group Official Docs PR Permission Failure 2026-07-19
-- [[knowledge/agent-engineering/unite-group-pr-898-mergeability-recheck-2026-07-18]] — Unite-Group PR 898 Mergeability Recheck 2026-07-18
-- [[knowledge/agent-engineering/unite-group-pr-899-draft-clean-disposition-gate-2026-07-18]] — Unite-Group PR 899 Draft Clean Disposition Gate 2026-07-18
-- [[knowledge/agent-engineering/unite-hub-github-visibility-authority-2026-07-18]] — Unite-Hub GitHub Visibility Authority 2026-07-18
-- [[knowledge/agent-engineering/varick-agents-vasuman-moza]] — Varick Agents & Vasuman Moza — enterprise agent deployment practice
 - [[knowledge/agent-engineering/webpack-tree-shaking-guide]] — Tree Shaking — webpack Guides
-- [[knowledge/agent-engineering/youtube-transcript-helper-api-drift-2026-07-17]] — YouTube Transcript Helper API Drift 2026-07-17
-- [[knowledge/agent-engineering/youtube-transcript-helper-repair-spec-2026-07-19]] — YouTube Transcript Helper Repair Spec 2026-07-19
 
 ## knowledge/ai-llm
 - [[knowledge/ai-llm/3blue1brown-but-what-is-a-gpt]] — But What Is a GPT? Visual Intro to Transformers (Deep Learning, Chapter 5)
 - [[knowledge/ai-llm/_domain]] — _Domain
 - [[knowledge/ai-llm/anthropic-building-effective-agents]] — Building Effective AI Agents
+- [[knowledge/ai-llm/anthropic-claude-fable-5-1-mythos-5-1-launch]] — Claude Fable 5.1 & Mythos 5.1: Quartered Cache-Read Pricing, Mid-Conversation Effort & Thinking Controls
+- [[knowledge/ai-llm/anthropic-claude-opus-5-launch]] — Claude Opus 5 Launch: 1M-Context Default, Thinking-On-By-Default, Effort Ladder to `max`
+- [[knowledge/ai-llm/anthropic-claude-platform-aug-2026-watermarking-pricing]] — Anthropic Aug 2026: Claude Text Watermarking (SynthID-Text), Sonnet 5 Pricing Made Permanent, Workspace-ID Header
 - [[knowledge/ai-llm/anthropic-claude-tool-use-documentation]] — Tool Use with Claude (Function Calling / Structured Tool Use)
 - [[knowledge/ai-llm/anthropic-model-context-protocol-announcement]] — Introducing the Model Context Protocol
 - [[knowledge/ai-llm/anthropic-prompt-engineering-overview]] — Prompt Engineering Overview (Claude Platform Documentation)
+- [[knowledge/ai-llm/anthropic-prompting-claude-fable-5]] — Prompting Claude Fable 5 — migration guidance
 - [[knowledge/ai-llm/attention-is-all-you-need]] — Attention Is All You Need
 - [[knowledge/ai-llm/bert-pretraining-deep-bidirectional-transformers]] — BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding
 - [[knowledge/ai-llm/chain-of-thought-prompting]] — Chain-of-Thought Prompting Elicits Reasoning in Large Language Models
@@ -133,6 +95,9 @@ _581 pages. Auto-generated — do not edit._
 - [[knowledge/ai-llm/direct-preference-optimization-dpo]] — Direct Preference Optimization: Your Language Model is Secretly a Reward Model
 - [[knowledge/ai-llm/flan-instruction-tuning-zero-shot]] — Finetuned Language Models Are Zero-Shot Learners (FLAN / Instruction Tuning)
 - [[knowledge/ai-llm/flashattention-io-aware-exact-attention]] — FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness
+- [[knowledge/ai-llm/google-gemini-3-5-transcribe-launch]] — Gemini 3.5 Transcribe: Google's Dedicated Speech-to-Text Model Pair
+- [[knowledge/ai-llm/google-gemini-3-6-flash-family-launch]] — Gemini 3.6 Flash, 3.5 Flash-Lite & 3.5 Flash Cyber: Token-Efficient Flash Tier for Agentic Workloads
+- [[knowledge/ai-llm/google-gemini-3-7-flash-launch]] — Gemini 3.7 Flash Launch: Faster Coding/Agentic Benchmarks, Default Agentic Video, Halved Introductory Price
 - [[knowledge/ai-llm/gpt-3-language-models-are-few-shot-learners]] — Language Models are Few-Shot Learners (GPT-3)
 - [[knowledge/ai-llm/gptq-post-training-quantization]] — GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers
 - [[knowledge/ai-llm/graphrag-microsoft-local-to-global]] — From Local to Global: A Graph RAG Approach to Query-Focused Summarization (GraphRAG)
@@ -149,7 +114,11 @@ _581 pages. Auto-generated — do not edit._
 - [[knowledge/ai-llm/mamba-selective-state-spaces]] — Mamba: Linear-Time Sequence Modeling with Selective State Spaces
 - [[knowledge/ai-llm/mit-6s191-rnn-transformers-attention]] — MIT 6.S191: Recurrent Neural Networks, Transformers, and Attention
 - [[knowledge/ai-llm/mixtral-of-experts-moe]] — Mixtral of Experts
+- [[knowledge/ai-llm/openai-gpt-5-6-cyber-daybreak-launch]] — GPT-5.6-Cyber & Daybreak: OpenAI's Gated Dual-Use Cybersecurity Model
 - [[knowledge/ai-llm/openai-gpt-5-6-launch]] — GPT-5.6 Launch: Sol/Terra/Luna Family, Programmatic Tool Calling & Multi-Agent Orchestration
+- [[knowledge/ai-llm/openai-gpt-5-6-sol]] — GPT-5.6 Sol / Terra / Luna and official prompting guidance
+- [[knowledge/ai-llm/openai-gpt-6-astra-launch]] — GPT-6 Astra: OpenAI's First Model to Cross the Preparedness Framework's Critical Cybersecurity Threshold
+- [[knowledge/ai-llm/openai-gpt-transcribe-live-transcribe-launch]] — GPT Transcribe & GPT Live Transcribe: OpenAI's Whisper Successors
 - [[knowledge/ai-llm/qlora-efficient-finetuning-quantized-llms]] — QLoRA: Efficient Finetuning of Quantized LLMs
 - [[knowledge/ai-llm/rag-survey-gao-2023]] — Retrieval-Augmented Generation for Large Language Models: A Survey
 - [[knowledge/ai-llm/ragas-rag-evaluation-framework]] — Ragas: Automated Evaluation of Retrieval Augmented Generation
@@ -168,7 +137,6 @@ _581 pages. Auto-generated — do not edit._
 - [[knowledge/ai-llm/universal-transferable-adversarial-attacks-llms]] — Universal and Transferable Adversarial Attacks on Aligned Language Models
 - [[knowledge/ai-llm/vision-transformer-vit-dosovitskiy-2020]] — An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale (Vision Transformer / ViT)
 - [[knowledge/ai-llm/vllm-pagedattention-llm-serving]] — Efficient Memory Management for Large Language Model Serving with PagedAttention
-- [[knowledge/ai-llm/youtube-history-ai-agent-signals-2026-07-16]] — YouTube History AI Agent Signals 2026-07-16
 
 ## knowledge/branding
 - [[knowledge/branding/_domain]] — _Domain
@@ -209,17 +177,16 @@ _581 pages. Auto-generated — do not edit._
 - [[knowledge/business/blue-ocean-strategy]] — Blue Ocean Strategy
 - [[knowledge/business/business-model-canvas]] — Business Model Canvas
 - [[knowledge/business/cagan-inspired-svpg]] — Inspired: How to Create Tech Products Customers Love (2nd Edition)
-- [[knowledge/business/carsi-restoreassist-gulf-attacks-content-intake-2026-07-19]] — CARSI RestoreAssist Gulf Attacks Content Intake 2026-07-19
 - [[knowledge/business/carta-cap-table-101-dilution]] — Cap Table 101 (Cap Tables, Dilution, and Fully Diluted Ownership)
 - [[knowledge/business/christensen-disruptive-innovation]] — What Is Disruptive Innovation?
 - [[knowledge/business/damodaran-dcf-valuation-lecture-notes]] — Damodaran Online — Valuation Lecture Notes (Discounted Cash Flow Valuation)
 - [[knowledge/business/doerr-measure-what-matters-okrs]] — Measure What Matters: How Google, Bono, and the Gates Foundation Rock the World with OKRs
 - [[knowledge/business/doerr-ted-talk-right-goals-okrs]] — Why the Secret to Success Is Setting the Right Goals
+- [[knowledge/business/forward-deployed-engineering-2026]] — Forward Deployed Engineering as a 2026 AI career
 - [[knowledge/business/grove-high-output-management]] — High Output Management
 - [[knowledge/business/hbr-porter-five-competitive-forces]] — The Five Competitive Forces That Shape Strategy
 - [[knowledge/business/helmer-7-powers]] — 7 Powers: The Foundations of Business Strategy
 - [[knowledge/business/index]] — Index
-- [[knowledge/business/insurance-market-and-safety-compliance-source-intake-2026-07-17]] — Insurance Market and Safety Compliance Source Intake 2026-07-17
 - [[knowledge/business/jobs-to-be-done]] — Know Your Customers' Jobs to Be Done
 - [[knowledge/business/lean-startup-build-measure-learn]] — Why the Lean Start-Up Changes Everything
 - [[knowledge/business/mit-15401-finance-theory-lo-session1]] — Session 1: Introduction and Course Overview — Finance Theory I
@@ -229,7 +196,6 @@ _581 pages. Auto-generated — do not edit._
 - [[knowledge/business/oxford-sbs-christensen-disruptive-innovation]] — Disruptive Innovation (Clarendon Lectures)
 - [[knowledge/business/paul-graham-default-alive-or-dead]] — Default Alive or Default Dead?
 - [[knowledge/business/porter-five-forces]] — The Five Competitive Forces That Shape Strategy
-- [[knowledge/business/restoreassist-insurance-cleaning-research-queue-2026-07-18]] — RestoreAssist Insurance and Cleaning Research Queue 2026-07-18
 - [[knowledge/business/rumelt-good-strategy-bad-strategy]] — Good Strategy Bad Strategy: The Difference and Why It Matters
 - [[knowledge/business/sec-beginners-guide-financial-statements]] — Beginners' Guide to Financial Statements
 - [[knowledge/business/siepr-patrick-collison-remarks]] — Remarks by Patrick Collison at the SIEPR Economic Summit
@@ -293,6 +259,57 @@ _581 pages. Auto-generated — do not edit._
 - [[knowledge/copywriting/tested-advertising-methods-caples]] — Tested Advertising Methods
 - [[knowledge/copywriting/youtube-ann-handley-marketing-writing]] — Author Ann Handley on the Secrets of Great Marketing Writing
 
+## knowledge/electrical-solar
+- [[knowledge/electrical-solar/_domain]] — _Domain
+- [[knowledge/electrical-solar/cec-advice-on-as-nzs-5033-pv-arrays]] — Advice on AS/NZS 5033 (Clean Energy Council, Issue 1, December 2021)
+- [[knowledge/electrical-solar/esv-energy-safety-during-floods]] — Energy safety during floods (Energy Safe Victoria)
+- [[knowledge/electrical-solar/esv-storms-and-energy-safety]] — Storms and energy safety (Energy Safe Victoria)
+- [[knowledge/electrical-solar/frnsw-lithium-ion-battery-fires-warning-2025]] — Spate of lithium-ion fires and NSW Government survey sparks community wake-up call on battery risks (Fire and Rescue NSW, 10 February 2025)
+- [[knowledge/electrical-solar/index]] — Index
+- [[knowledge/electrical-solar/nsw-electrical-safety-home-solar-and-generators]] — Electrical safety in the home: safety switches, solar and generators (NSW Government)
+- [[knowledge/electrical-solar/nsw-energy-solar-battery-extreme-weather-factsheet]] — Protecting solar and battery systems during extreme weather and storms (NSW Government energy factsheet)
+- [[knowledge/electrical-solar/nsw-fair-trading-lithium-ion-battery-safety]] — Lithium-ion battery safety (NSW Government)
+- [[knowledge/electrical-solar/nt-worksafe-carbon-monoxide-portable-generators]] — Carbon monoxide dangers of using portable generators (NT WorkSafe safety alert)
+- [[knowledge/electrical-solar/nt-worksafe-electrical-testing-on-construction-sites]] — Safety inspection and testing of electrical equipment on construction sites (NT WorkSafe bulletin)
+- [[knowledge/electrical-solar/nt-worksafe-flood-damage-solar-battery-alert]] — Electrical safety risks after flood damage (NT WorkSafe safety alert)
+- [[knowledge/electrical-solar/nz-electricity-safety-regulations-2010]] — Electricity (Safety) Regulations 2010 (New Zealand)
+- [[knowledge/electrical-solar/qld-electrical-safety-during-storms]] — Electrical safety during storms (Queensland Electrical Safety Office)
+- [[knowledge/electrical-solar/qld-solar-pv-systems-inspection-and-maintenance]] — Solar PV systems: inspection and maintenance (Queensland Electrical Safety Office)
+- [[knowledge/electrical-solar/safe-work-code-managing-electrical-risks-in-the-workplace]] — Managing Electrical Risks in the Workplace Code of Practice 2015 (Safe Work Australia model code, Commonwealth instrument)
+- [[knowledge/electrical-solar/safework-nsw-guide-to-safe-solar-installation]] — Guide to safe solar panel installation (SafeWork NSW, February 2021)
+- [[knowledge/electrical-solar/standards-as-nzs-3012-and-3760-site-power-and-testing]] — AS/NZS 3012:2019 (construction and demolition sites) and AS/NZS 3760:2022 (in-service testing): catalogue scope
+- [[knowledge/electrical-solar/standards-as-nzs-4777-and-5033-catalogue-scope]] — AS/NZS 4777 (inverter energy systems) and AS/NZS 5033:2021 (PV arrays): catalogue scope
+- [[knowledge/electrical-solar/standards-as-nzs-5139-battery-systems]] — AS/NZS 5139:2019 Safety of battery systems for use with power conversion equipment: catalogue scope
+- [[knowledge/electrical-solar/vero-managing-the-risk-of-solar-panels]] — Managing the Risk of Solar Panels (Vero Insurance risk insight, August 2025)
+- [[knowledge/electrical-solar/wa-building-energy-flood-warning-generators]] — Building and Energy safety warning in flooding aftermath (Western Australia)
+- [[knowledge/electrical-solar/worksafe-nz-electricity-gas-after-natural-event]] — Safety with electricity and gas after a natural event or emergency (WorkSafe New Zealand)
+- [[knowledge/electrical-solar/worksafe-qld-electrical-work-in-declared-disasters]] — Electrical work in declared disasters (WorkSafe Queensland)
+- [[knowledge/electrical-solar/worksafe-qld-testing-and-tagging-electrical-equipment]] — Testing and tagging of electrical equipment (WorkSafe Queensland)
+- [[knowledge/electrical-solar/worksafe-vic-floods-and-other-natural-disasters]] — Floods and other natural disasters (WorkSafe Victoria)
+
+## knowledge/game-design
+- [[knowledge/game-design/_domain]] — Game design domain
+- [[knowledge/game-design/australian-apprenticeships-structure-act]] — What is an Australian Apprenticeship? (ACT Government)
+- [[knowledge/game-design/cognitive-apprenticeship-collins]] — Cognitive Apprenticeship (Collins, Brown and Newman, 1989)
+- [[knowledge/game-design/cpp41419-cert-iv-real-estate-practice]] — CPP41419 Certificate IV in Real Estate Practice (TAFE NSW)
+- [[knowledge/game-design/deliberate-practice-replication-macnamara]] — The role of deliberate practice in expert performance: revisiting Ericsson, Krampe & Tesch-Romer (1993)
+- [[knowledge/game-design/dunlosky-effective-learning-techniques]] — Which Study Strategies Make the Grade? (Dunlosky et al. 2013 review)
+- [[knowledge/game-design/everton-football-manager-scouting-2008]] — Everton to use Football Manager for scouting
+- [[knowledge/game-design/fm-personality-and-hidden-attributes]] — A Guide to Player Personalities in Football Manager
+- [[knowledge/game-design/fm-player-attributes-and-masking]] — Football Manager Player Attributes Explained
+- [[knowledge/game-design/iicrc-asd-course]] — IICRC Applied Structural Drying (ASD) course
+- [[knowledge/game-design/iicrc-certification-catalogue]] — IICRC Certifications and the Water Damage Restoration Technician course
+- [[knowledge/game-design/iicrc-master-track]] — IICRC Master Track designations
+- [[knowledge/game-design/index]] — Index
+- [[knowledge/game-design/kerbaledu-pcgamesn-2014]] — Introducing KerbalEdu, the Kerbal Space Program for schools
+- [[knowledge/game-design/mcgaghie-simulation-deliberate-practice]] — Does simulation-based medical education with deliberate practice yield better results than traditional clinical education?
+- [[knowledge/game-design/nzqcf-levels-nzqa]] — Understanding the New Zealand Qualifications and Credentials Framework
+- [[knowledge/game-design/rw-assessment-mechanics]] — Restoration World assessment mechanics (design proposal)
+- [[knowledge/game-design/rw-attribute-model]] — Restoration World attribute model (design proposal)
+- [[knowledge/game-design/rw-four-year-progression]] — Restoration World four-year progression (design proposal)
+- [[knowledge/game-design/rw-knowledge-to-content-pipeline]] — From vault note to in-game content (design proposal)
+- [[knowledge/game-design/sitzmann-simulation-games-meta-analysis]] — Sitzmann (2011) meta-analysis of computer-based simulation games
+
 ## knowledge/indoor-environmental
 - [[knowledge/indoor-environmental/_domain]] — _Domain
 - [[knowledge/indoor-environmental/aaaai-indoor-allergens]] — Indoor Allergens: Dust Mites, Mold, and Pests
@@ -327,6 +344,59 @@ _581 pages. Auto-generated — do not edit._
 - [[knowledge/indoor-environmental/who-global-air-quality-guidelines-2021]] — WHO Global Air Quality Guidelines: Particulate Matter (PM2.5 and PM10), Ozone, Nitrogen Dioxide, Sulfur Dioxide and Carbon Monoxide
 - [[knowledge/indoor-environmental/who-guidelines-iaq-dampness-mould]] — WHO Guidelines for Indoor Air Quality: Dampness and Mould
 
+## knowledge/insurance-claims
+- [[knowledge/insurance-claims/_domain]] — Insurance and claims: domain scope
+- [[knowledge/insurance-claims/afca-approach-claims-handling-2025]] — The AFCA Approach to general insurance claims handling (July 2025)
+- [[knowledge/insurance-claims/afca-approach-proximate-cause-2022]] — The AFCA Approach to proximate cause of damage (April 2022)
+- [[knowledge/insurance-claims/allianz-wear-and-tear-and-gradual-damage]] — Allianz Australia: Does insurance cover wear and tear? (sudden vs gradual, maintenance, mould)
+- [[knowledge/insurance-claims/ansvar-isr-mark-iv-bi-settlement-and-indemnity-period]] — Ansvar Industrial Special Risks Mark IV: Section 2 business interruption, gross profit and the indemnity period
+- [[knowledge/insurance-claims/ansvar-isr-mark-iv-extensions-and-claim-conditions]] — Ansvar Industrial Special Risks Mark IV: public utilities, prevention of access, mitigation costs and claim conditions
+- [[knowledge/insurance-claims/asic-info-253-claims-handling-afs-licence]] — ASIC INFO 253: claims handling and settling as a licensed financial service
+- [[knowledge/insurance-claims/cgu-business-insurance-pds-business-interruption]] — CGU Business Insurance PDS: Section 2 business interruption (small and medium business)
+- [[knowledge/insurance-claims/cgu-business-insurance-pds-general-and-products-liability]] — CGU Business Insurance PDS: Section 5 general and products liability exclusions that hit contractors
+- [[knowledge/insurance-claims/chu-builder-and-restoration-panel]] — CHU strata insurance: builder and restoration panel
+- [[knowledge/insurance-claims/consumer-action-wear-tear-failure-to-maintain]] — Consumer Action Law Centre factsheet: 'wear and tear' and 'failure to maintain' exclusions
+- [[knowledge/insurance-claims/gicop-2023-scope-and-claims-timeframes]] — General Insurance Code of Practice (2020 Code, October 2023 update): who it covers and claims timeframes
+- [[knowledge/insurance-claims/gicop-2023-service-suppliers-and-repairers]] — General Insurance Code of Practice (2023 update): Service Suppliers, authorised repairers and rectification
+- [[knowledge/insurance-claims/gicop-2023-vulnerability-hardship-and-catastrophes]] — General Insurance Code of Practice (2023 update): customers experiencing vulnerability, financial hardship and catastrophes
+- [[knowledge/insurance-claims/ica-1984-good-faith-and-claims-conduct]] — Insurance Contracts Act 1984 (Cth): utmost good faith, fraud, interest and ASIC enforcement
+- [[knowledge/insurance-claims/ica-1984-insured-acts-average-and-pre-existing-defects]] — Insurance Contracts Act 1984 (Cth): insured's acts (s 54), averaging (s 44), pre-existing defects (s 46), other interests (s 49)
+- [[knowledge/insurance-claims/index]] — Insurance and claims: index
+- [[knowledge/insurance-claims/insurance-contracts-regulations-2017-standard-cover-and-flood]] — Insurance Contracts Regulations 2017: standard cover for home buildings and the standard flood definition
+- [[knowledge/insurance-claims/insurance-council-fact-sheet-claiming-home-insurance]] — Insurance Council of Australia fact sheet 2: A guide to home insurance claims
+- [[knowledge/insurance-claims/moneysmart-home-underinsurance]] — Moneysmart: Underinsurance, what it is and how to avoid it
+- [[knowledge/insurance-claims/nhc-natural-hazards-commission-claims-and-changes]] — Natural Hazards Commission Toka Tu Ake: what changed from EQC and how claims start
+- [[knowledge/insurance-claims/nz-contracts-of-insurance-act-2024]] — Contracts of Insurance Act 2024 (NZ): disclosure, claim payment, late notice and averaging
+- [[knowledge/insurance-claims/nz-fair-insurance-code-2020]] — Fair Insurance Code 2020 (Insurance Council of New Zealand): claims standards
+- [[knowledge/insurance-claims/nz-natural-hazards-insurance-act-2023]] — Natural Hazards Insurance Act 2023 (NZ): building and land cover, caps, excess, claim timing
+- [[knowledge/insurance-claims/qld-body-corporate-insurance-rules]] — Queensland body corporate insurance: compulsory cover, replacement value and who pays the excess (with NSW strata Part 9 outline)
+- [[knowledge/insurance-claims/suncorp-repairs-before-claim-faq]] — Suncorp: Can I do repairs to my home before making a claim?
+
+## knowledge/insurance-claims/suncorp
+- [[knowledge/insurance-claims/suncorp/_domain]] — Suncorp Group: resilient homes and claims documents: domain scope
+- [[knowledge/insurance-claims/suncorp/aami-and-shannons-home-pds-compared-with-suncorp]] — AAMI Home Building PDS and Shannons Home & Contents PDS compared with Suncorp
+- [[knowledge/insurance-claims/suncorp/index]] — Suncorp Group: resilient homes and claims documents: index
+- [[knowledge/insurance-claims/suncorp/qld-household-resilience-program-and-resilient-homes-fund-insurer-interface]] — Queensland Household Resilience Program and Resilient Homes Fund: how they meet insurance claims
+- [[knowledge/insurance-claims/suncorp/suncorp-build-it-back-better]] — Suncorp Build it Back Better (resilience upgrade benefit on a large claim)
+- [[knowledge/insurance-claims/suncorp/suncorp-build-to-last-protecting-the-north-report]] — Build to Last: A Protecting the North initiative (Suncorp with JCU Cyclone Testing Station and Urbis)
+- [[knowledge/insurance-claims/suncorp/suncorp-cyclone-resilience-benefit]] — Suncorp Cyclone Resilience Benefit (premium discount for cyclone upgrades)
+- [[knowledge/insurance-claims/suncorp/suncorp-four-point-plan-and-2025-housing-resilience-paper]] — Suncorp's four-point resilience plan and the November 2025 discussion paper on resilient housing supply
+- [[knowledge/insurance-claims/suncorp/suncorp-fy25-annual-report-natural-hazards-and-resilience]] — Suncorp Group FY25 Annual Report: natural hazards, claims and resilience extracts
+- [[knowledge/insurance-claims/suncorp/suncorp-fy25-climate-related-disclosures]] — Suncorp Group FY25 Climate-related Disclosures Report
+- [[knowledge/insurance-claims/suncorp/suncorp-home-contents-pds-claim-settlement-and-supplier-network]] — Suncorp Home & Contents PDS: making a claim, supplier network settlement, matching and defects
+- [[knowledge/insurance-claims/suncorp/suncorp-home-contents-pds-escape-of-liquid-mould-and-maintenance]] — Suncorp Home & Contents PDS: escape of liquid, gradual damage, mould and maintenance duties
+- [[knowledge/insurance-claims/suncorp/suncorp-home-contents-pds-insured-events]] — Suncorp Home & Contents Insurance PDS: storm, flood, storm surge, fire and the 72-hour wait
+- [[knowledge/insurance-claims/suncorp/suncorp-home-contents-pds-temporary-accommodation-and-rebuild-costs]] — Suncorp Home & Contents PDS: emergency repairs, building regulation costs and temporary accommodation
+- [[knowledge/insurance-claims/suncorp/suncorp-landlord-insurance-pds]] — Suncorp Landlord Insurance PDS (31 January 2025): storm and flood, tenant damage, loss of rent
+- [[knowledge/insurance-claims/suncorp/suncorp-one-house-csiro-burnover-and-nsw-planning-summary]] — One House to save many (CSIRO) and the NSW Planning One House summary
+- [[knowledge/insurance-claims/suncorp/suncorp-one-house-project-fact-sheet]] — Suncorp One House: Project Fact Sheet (SUN0330)
+- [[knowledge/insurance-claims/suncorp/suncorp-protecting-the-north-policy-proposal-2019]] — Suncorp: Protecting the North, an insurance affordability and cyclone resilience policy proposal (February 2019)
+- [[knowledge/insurance-claims/suncorp/suncorp-resilience-road-media-release-2022]] — Suncorp Resilience Road, Rockhampton (media release, 21 April 2022)
+- [[knowledge/insurance-claims/suncorp/suncorp-royal-commission-2020-submission]] — Suncorp submission to the Royal Commission into National Natural Disaster Arrangements (27 April 2020)
+- [[knowledge/insurance-claims/suncorp/suncorp-supplier-code-of-practice]] — Suncorp Supplier Code of Practice (2024)
+- [[knowledge/insurance-claims/suncorp/vero-business-insurance-pds-business-interruption]] — Vero Business Insurance PDS: Business Interruption section
+- [[knowledge/insurance-claims/suncorp/vero-business-insurance-pds-property-damage]] — Vero Business Insurance PDS and Policy Wording (4 June 2024): Property Damage section
+
 ## knowledge/marketing
 - [[knowledge/marketing/_domain]] — _Domain
 - [[knowledge/marketing/a16z-saas-pricing-price-is-right]] — The Price Is Right: And for Early-Stage SaaS Companies, It Needs to Be
@@ -359,6 +429,55 @@ _581 pages. Auto-generated — do not edit._
 - [[knowledge/marketing/smith-1956-market-segmentation]] — Product Differentiation and Market Segmentation as Alternative Marketing Strategies (Wendell R. Smith, 1956)
 - [[knowledge/marketing/vaver-koehler-geo-experiments]] — Measuring Ad Effectiveness Using Geo Experiments
 - [[knowledge/marketing/wharton-introduction-to-marketing-coursera]] — Introduction to Marketing — Wharton (University of Pennsylvania) on Coursera
+
+## knowledge/occupant-welfare
+- [[knowledge/occupant-welfare/_domain]] — _Domain
+- [[knowledge/occupant-welfare/betterhealth-leptospirosis]] — Leptospirosis (Better Health Channel, Victoria)
+- [[knowledge/occupant-welfare/cdc-asthma-clinical-guidance-severe-weather]] — Clinical guidance for asthma, other respiratory conditions and mold allergy after a severe weather event
+- [[knowledge/occupant-welfare/cdc-invasive-mold-infections]] — About invasive mold infections
+- [[knowledge/occupant-welfare/cdc-mold-cleanup-guidelines]] — Mold clean up guidelines and recommendations
+- [[knowledge/occupant-welfare/epa-ozone-generators-air-cleaners]] — Ozone generators that are sold as air cleaners
+- [[knowledge/occupant-welfare/frontiers-avian-toxicoses-review]] — Avian toxicoses: a review
+- [[knowledge/occupant-welfare/health-nz-flooding-advice]] — Flooding: health and clean-up advice (Health New Zealand)
+- [[knowledge/occupant-welfare/index]] — Index
+- [[knowledge/occupant-welfare/melioidosis-queensland-case-series]] — Clinical presentation of melioidosis in Queensland, Australia
+- [[knowledge/occupant-welfare/nac-mould-triggers-asthma-allergies]] — Mould triggers my asthma and allergies
+- [[knowledge/occupant-welfare/nac-voc-asthma]] — Volatile organic compounds and asthma
+- [[knowledge/occupant-welfare/nsw-health-carbon-monoxide]] — Carbon monoxide safety
+- [[knowledge/occupant-welfare/nsw-health-leptospirosis]] — Leptospirosis fact sheet (NSW Health)
+- [[knowledge/occupant-welfare/plos-flooding-mental-health-review]] — The effects of flooding on mental health: outcomes and recommendations from a review of the literature
+- [[knowledge/occupant-welfare/ptfe-fumes-birds-tamu-toxicosis]] — Polytetrafluoroethylene (Teflon) toxicosis
+- [[knowledge/occupant-welfare/redland-sorry-business-protocols]] — Quandamooka protocols and customs: sorry business
+- [[knowledge/occupant-welfare/rspca-nsw-animal-safety-tips]] — Essential tips for animal safety (Ready Pet Go)
+- [[knowledge/occupant-welfare/services-australia-sorry-business]] — Services Australia: sorry business and remote customers
+- [[knowledge/occupant-welfare/wa-health-food-safety-after-floods]] — Food safety after cyclones, floods and other disasters
+- [[knowledge/occupant-welfare/who-dampness-mould-guidelines-2009]] — WHO guidelines for indoor air quality: dampness and mould
+
+## knowledge/plumbing-gas
+- [[knowledge/plumbing-gas/_domain]] — Plumbing and gas: domain scope
+- [[knowledge/plumbing-gas/afca-suncorp-gradual-leak-decision-report]] — Not gradual: insurer liable for leaky pipe damage after exclusion overturned
+- [[knowledge/plumbing-gas/bpc-asnzs-3500-1-2025-water-services]] — Updated plumbing and drainage standards - Part 1: Water services (AS/NZS 3500.1:2025)
+- [[knowledge/plumbing-gas/bpc-asnzs-3500-2-and-3-2025-sanitary-and-stormwater]] — Updated plumbing and drainage standards - Part 2: Sanitary plumbing and drainage, and Part 3: Stormwater (2025 editions)
+- [[knowledge/plumbing-gas/bpc-asnzs-3500-4-2025-heated-water]] — Updated plumbing and drainage standards - Part 4: Heated water services (AS/NZS 3500.4:2025)
+- [[knowledge/plumbing-gas/choice-home-insurance-burst-pipes-and-leaks]] — Home insurance for burst pipes and water leaks (CHOICE)
+- [[knowledge/plumbing-gas/coliban-backflow-prevention]] — Backflow prevention (Coliban Water)
+- [[knowledge/plumbing-gas/elgas-lpg-cylinders-floods-and-cyclones]] — LPG Safety During Cyclones and Flooding
+- [[knowledge/plumbing-gas/esv-energy-safety-during-floods]] — Energy safety during floods
+- [[knowledge/plumbing-gas/esv-standards-alert-asnzs-5601-1-2022]] — Standards Alert: Publication of AS/NZS 5601.1:2022 Gas installations Part 1: General installations
+- [[knowledge/plumbing-gas/ewon-sewer-choke-factsheet]] — EWON Factsheet: Sewer chokes
+- [[knowledge/plumbing-gas/index]] — Plumbing and gas: index
+- [[knowledge/plumbing-gas/nsw-health-staying-healthy-after-floods]] — Staying healthy after a flood (NSW Government)
+- [[knowledge/plumbing-gas/nsw-plumbing-draining-gasfitting-licensing]] — Plumbing, draining and gasfitting work (NSW licensing)
+- [[knowledge/plumbing-gas/nz-building-code-g12-water-supplies]] — New Zealand Building Code Clause G12 Water supplies
+- [[knowledge/plumbing-gas/nz-building-code-g13-foul-water]] — New Zealand Building Code Clause G13 Foul water (Acceptable Solutions and Verification Methods, 2nd edition Amendment 8)
+- [[knowledge/plumbing-gas/nz-pgdb-registration-licensing-notice-2025]] — Plumbers, Gasfitters and Drainlayers Board registration and licensing notice 2025
+- [[knowledge/plumbing-gas/qbcc-water-and-gas-after-floods]] — Using water and gas in flood and cyclonic affected areas
+- [[knowledge/plumbing-gas/sydney-water-leak-detection]] — Leak detection (Sydney Water)
+- [[knowledge/plumbing-gas/vba-practice-note-dr06-boundary-traps]] — Plumbing Practice Note Drainage DR 06: Boundary Traps
+- [[knowledge/plumbing-gas/vic-health-carbon-monoxide-poisoning-advisory]] — Health advisory: Carbon monoxide poisoning
+- [[knowledge/plumbing-gas/wa-gasfitting-licence-and-notice-of-completion]] — Having gasfitting work done? (WA) and gasfitting permit classes
+- [[knowledge/plumbing-gas/wa-technical-note-braided-flexible-hoses]] — Technical Note: Braided flexible hoses (Version 5, May 2026)
+- [[knowledge/plumbing-gas/wagga-pressure-sewerage-owner-manual]] — Pressure Sewerage - Owner's Operational Manual (Wagga Wagga City Council)
 
 ## knowledge/property-durability
 - [[knowledge/property-durability/_domain]] — _Domain
@@ -394,11 +513,73 @@ _581 pages. Auto-generated — do not edit._
 - [[knowledge/property-durability/woodsolutions-durability-guide-as5604]] — Durability Guide (AS 5604 Timber Natural Durability Ratings)
 - [[knowledge/property-durability/wufi-hygrothermal-analysis-condensation-risk]] — WUFI: Hygrothermal Analysis for Moisture Transport and Condensation Risk in Building Envelopes
 
+## knowledge/property-durability/insulation
+- [[knowledge/property-durability/insulation/_domain]] — _Domain
+- [[knowledge/property-durability/insulation/abcb-condensation-in-buildings-handbook-2019]] — Condensation in Buildings Handbook (ABCB, 2019)
+- [[knowledge/property-durability/insulation/act-loose-fill-asbestos-awareness-and-safety]] — Mr Fluffy loose-fill asbestos insulation: awareness, safety and the Affected Residential Premises Register (ACT)
+- [[knowledge/property-durability/insulation/airah-sw131-walk-in-coldroom-enclosures]] — Walk-in coldroom enclosures (AIRAH HVAC&R Skills Workshop SW131)
+- [[knowledge/property-durability/insulation/alberta-health-cleaning-the-house-after-a-flood]] — Cleaning the House After a Flood (Alberta Health Services, wet insulation guidance)
+- [[knowledge/property-durability/insulation/amba-polyurethane-insulation-and-fire-safety]] — Polyurethane insulation and fire safety (Australian Modern Building Alliance, Information Sheet 10)
+- [[knowledge/property-durability/insulation/gib-assessing-and-remediating-water-damaged-plasterboard-nz]] — Assessing and remediating water damage to plasterboard linings (GIB, NZ)
+- [[knowledge/property-durability/insulation/index]] — Index
+- [[knowledge/property-durability/insulation/ipca-code-of-practice-insulated-sandwich-panels]] — Insulated Panel Council Australasia Code of Practice (insulated sandwich panels and EPS-FR panels)
+- [[knowledge/property-durability/insulation/lbnl-restoring-homes-after-wildfires-2026]] — Restoring Homes After Wildfires: interviews with practitioners (Berkeley Lab, 2026): smoke-exposed insulation
+- [[knowledge/property-durability/insulation/ncc-2022-housing-provisions-part-13-2-building-fabric]] — NCC 2022 Housing Provisions Part 13.2 Building fabric (insulation installation and R-values)
+- [[knowledge/property-durability/insulation/nsw-health-rodent-borne-disease-and-cleanup]] — Staying healthy during a mouse plague (NSW Health): rodent-borne disease and cleanup, applied to roof spaces
+- [[knowledge/property-durability/insulation/nsw-legislative-council-inquiry-loose-fill-asbestos-insulation]] — NSW Legislative Council inquiry: loose-fill asbestos insulation (number and location of affected NSW homes)
+- [[knowledge/property-durability/insulation/nsw-loose-fill-asbestos-insulation-register-and-program]] — NSW loose-fill asbestos insulation: register, testing and the Loose-fill Asbestos Program
+- [[knowledge/property-durability/insulation/nz-building-code-h1-energy-efficiency]] — NZ Building Code clause H1 Energy efficiency (H1/AS1 and H1/VM1)
+- [[knowledge/property-durability/insulation/nz-healthy-homes-insulation-standard]] — Healthy homes insulation standard (NZ rental properties)
+- [[knowledge/property-durability/insulation/qbcc-contractors-guide-rebuilding-after-flood-2020]] — A Contractor's Guide to Rebuilding After a Flood (QBCC, May 2020)
+- [[knowledge/property-durability/insulation/royal-commission-home-insulation-program-report-2014]] — Report of the Royal Commission into the Home Insulation Program (2014)
+- [[knowledge/property-durability/insulation/rsa-composite-panels-risk-control-guide]] — Composite Panels: risk control guide (RSA Insurance Group)
+- [[knowledge/property-durability/insulation/safe-work-australia-safe-work-on-roofs-information-sheet]] — Safe Work on Roofs: Information Sheet (Safe Work Australia)
+- [[knowledge/property-durability/insulation/safework-sa-working-in-ceiling-spaces-and-companion-guidance]] — Working in ceiling spaces (SafeWork SA, with WorkSafe Queensland, WorkSafe WA and WorkSafe ACT companion guidance)
+- [[knowledge/property-durability/insulation/senate-eca-committee-energy-efficient-homes-package-chapter-4]] — Senate inquiry into the Energy Efficient Homes Package (ceiling insulation), Chapter 4: safety of installed insulation
+- [[knowledge/property-durability/insulation/sustainability-victoria-insulation-materials-and-weatherboard-cottage]] — Sustainability Victoria: home insulation materials and renovating a weatherboard cottage
+- [[knowledge/property-durability/insulation/vba-eps-wall-systems-industry-update]] — Victorian Building Authority industry update: EPS wall systems and EPS concrete fire risk
+- [[knowledge/property-durability/insulation/wa-building-and-energy-ceiling-collapse-warning-signs]] — Spontaneous ceiling collapse and ceiling stress warning signs (WA Building and Energy)
+- [[knowledge/property-durability/insulation/worksafe-qld-safety-alert-2009-ceiling-insulation]] — WorkSafe Queensland safety alert: installing ceiling insulation and your health and safety (2009, updated 2010)
+- [[knowledge/property-durability/insulation/yourhome-insulation-types-and-installation]] — YourHome: Insulation (types, walls, installation, cavity fill)
+
+## knowledge/property-management
+- [[knowledge/property-management/_domain]] — Property management domain
+- [[knowledge/property-management/as-1851-2012-routine-service-fire-protection]] — AS 1851-2012: routine service of fire protection systems and equipment (catalogue listing)
+- [[knowledge/property-management/cpp41419-certificate-iv-real-estate-practice]] — CPP41419 Certificate IV in Real Estate Practice (REIT course page)
+- [[knowledge/property-management/index]] — Property management index
+- [[knowledge/property-management/nsw-getting-repairs-done]] — NSW: getting repairs done on a rental property
+- [[knowledge/property-management/nsw-minimum-notice-periods-for-access]] — NSW: minimum notice periods for access to rental property
+- [[knowledge/property-management/nsw-mould-in-a-rental-property]] — NSW: mould in a rental property
+- [[knowledge/property-management/nsw-ncat-tenancy-orders-repairs-and-uninhabitable]] — NCAT: tenancy orders for repairs, rent reduction and destroyed premises
+- [[knowledge/property-management/nsw-real-estate-agent-licence]] — NSW: real estate agent licence classes and pathways
+- [[knowledge/property-management/nsw-retail-leases-damage-and-rent-relief]] — NSW: retail and commercial leasing rights after damage or a natural disaster
+- [[knowledge/property-management/nsw-strata-repairs-and-maintenance]] — NSW: strata repairs and maintenance (owners corporation vs lot owner)
+- [[knowledge/property-management/nz-healthy-homes-compliance-dates]] — New Zealand: healthy homes standards compliance deadlines (2020 notice)
+- [[knowledge/property-management/nz-healthy-homes-overview]] — New Zealand: about the healthy homes standards
+- [[knowledge/property-management/nz-landlord-access]] — New Zealand: landlord access to a rental (repairs, inspections, entry)
+- [[knowledge/property-management/nz-moisture-ingress-and-drainage-standard]] — New Zealand: moisture ingress and drainage standard
+- [[knowledge/property-management/nz-mould-and-dampness]] — New Zealand: mould and dampness (landlord and tenant duties)
+- [[knowledge/property-management/nz-natural-disaster-damaged-rentals]] — New Zealand: what to do after a natural disaster (rentals)
+- [[knowledge/property-management/nz-tenancy-tribunal]] — New Zealand: the Tenancy Tribunal
+- [[knowledge/property-management/nz-unit-titles-act-2010]] — New Zealand: Unit Titles Act 2010 (body corporate repair, insurance and owner duties)
+- [[knowledge/property-management/qcat-residential-tenancy-disputes]] — QCAT: residential tenancy disputes and repair orders
+- [[knowledge/property-management/qld-body-corporate-building-format-plan-maintenance]] — Queensland: body corporate maintenance in building format and building units plan schemes
+- [[knowledge/property-management/qld-entry-to-the-property]] — Queensland: entry to the property
+- [[knowledge/property-management/qld-repair-guidelines-tenants]] — Queensland: repair guidelines for tenants, emergency and routine repairs
+- [[knowledge/property-management/vcat-retail-and-commercial-leases]] — VCAT: retail and commercial lease disputes
+- [[knowledge/property-management/vic-oc-insurance-requirements]] — Victoria: owners corporation insurance
+- [[knowledge/property-management/vic-oc-maintaining-common-property]] — Victoria: maintaining and improving common property in an owners corporation
+- [[knowledge/property-management/vic-pm-repairs-and-maintenance]] — Victoria: information for property managers on repairs and maintenance
+- [[knowledge/property-management/vic-rental-minimum-standards-checklist]] — Victoria: rental properties minimum standards checklist
+- [[knowledge/property-management/vic-rental-provider-entry-rights]] — Victoria: when a rental provider can enter a property
+- [[knowledge/property-management/vic-renting-destroyed-or-unfit-disaster-advice]] — Victoria: renting when the property is destroyed or unfit to live in
+- [[knowledge/property-management/vic-temporary-accommodation-during-repairs]] — Victoria: temporary accommodation during repairs
+- [[knowledge/property-management/vic-urgent-repairs-and-timeframes]] — Victoria: repairs in rental properties, urgent repairs and timeframes
+- [[knowledge/property-management/vic-vsbc-retail-repairs-and-damage]] — Victoria: retail lease repairs, damage and rent abatement
+
 ## knowledge/remediation-restoration
 - [[knowledge/remediation-restoration/_domain]] — _Domain
-- [[knowledge/remediation-restoration/ai-restoration-scope-of-works-source-intake-2026-07-18]] — AI Restoration Scope of Works Source Intake 2026-07-18
 - [[knowledge/remediation-restoration/index]] — Index
-- [[knowledge/remediation-restoration/professional-carpet-cleaning-youtube-research-2026-07-16]] — Professional Carpet Cleaning YouTube Research 2026-07-16
 
 ## knowledge/remediation-restoration/biohazard
 - [[knowledge/remediation-restoration/biohazard/cdc-c-diff-infection-prevention-guidance]] — CDC — Clinical Guidance for C. diff Infection Prevention in Acute Care Facilities
@@ -472,6 +653,27 @@ _581 pages. Auto-generated — do not edit._
 - [[knowledge/remediation-restoration/mould/vesper-ermi-qpcr-us-homes-2020]] — The Environmental Relative Moldiness Index Reveals Changes in Mold Contamination in United States Homes Over Time
 - [[knowledge/remediation-restoration/mould/who-guidelines-indoor-air-quality-dampness-mould]] — WHO Guidelines for Indoor Air Quality: Dampness and Mould
 
+## knowledge/remediation-restoration/standards
+- [[knowledge/remediation-restoration/standards/_domain]] — _Domain
+- [[knowledge/remediation-restoration/standards/iicrc-s500-administration-documentation-and-lccc-clause-map]] — ANSI/IICRC S500:2021 clause map: administration, documentation, risk and LCCC (chapters 9 and 11)
+- [[knowledge/remediation-restoration/standards/iicrc-s500-contents-hvac-and-large-loss-clause-map]] — ANSI/IICRC S500:2021 clause map: HVAC, contents and large or catastrophic projects (chapters 13 to 15)
+- [[knowledge/remediation-restoration/standards/iicrc-s500-drying-science-and-equipment-clause-map]] — ANSI/IICRC S500:2021 clause map: building science, psychrometry, equipment and drying systems
+- [[knowledge/remediation-restoration/standards/iicrc-s500-inspection-category-and-class-clause-map]] — ANSI/IICRC S500:2021 clause map: inspection, preliminary determination, Category and Class (chapter 10)
+- [[knowledge/remediation-restoration/standards/iicrc-s500-materials-and-assemblies-clause-map]] — ANSI/IICRC S500:2021 clause map: materials and assemblies (chapter 16, Appendices A and C)
+- [[knowledge/remediation-restoration/standards/iicrc-s500-principles-and-definitions-clause-map]] — ANSI/IICRC S500:2021 clause map: principles and definitions
+- [[knowledge/remediation-restoration/standards/iicrc-s500-safety-health-and-antimicrobials-clause-map]] — ANSI/IICRC S500:2021 clause map: health effects, antimicrobials, safety and health
+- [[knowledge/remediation-restoration/standards/iicrc-s500-structural-restoration-procedures-clause-map]] — ANSI/IICRC S500:2021 clause map: structural restoration procedures (chapter 12)
+- [[knowledge/remediation-restoration/standards/iicrc-s520-hvac-contents-verification-and-iep-clause-map]] — ANSI/IICRC S520:2024 clause map: HVAC, contents, verification and the IEP (chapters 10 to 13)
+- [[knowledge/remediation-restoration/standards/iicrc-s520-principles-chemicals-and-building-science-clause-map]] — ANSI/IICRC S520:2024 clause map: principles, chemicals and coatings, building science (chapters 1 to 3)
+- [[knowledge/remediation-restoration/standards/iicrc-s520-qualifications-administration-and-inspection-clause-map]] — ANSI/IICRC S520:2024 clause map: qualifications, administration, inspection and LCCC (chapters 4 to 8)
+- [[knowledge/remediation-restoration/standards/iicrc-s520-structural-remediation-containment-and-work-procedures-clause-map]] — ANSI/IICRC S520:2024 clause map: structural remediation, containment and work procedures (chapter 9)
+- [[knowledge/remediation-restoration/standards/iicrc-s540-trauma-and-crime-scene-clause-map]] — ANSI/IICRC S540:2023 clause map: trauma and crime scene cleanup, recognition and safe response
+- [[knowledge/remediation-restoration/standards/iicrc-s700-assessment-administration-and-equipment-clause-map]] — ANSI/IICRC S700:2025 clause map: qualifications, administration, fire and smoke damage assessment, equipment (chapters 1 to 4)
+- [[knowledge/remediation-restoration/standards/iicrc-s700-hvac-odour-contents-and-evaluation-clause-map]] — ANSI/IICRC S700:2025 clause map: HVAC, odour management, contents, evaluation and LCCC (chapters 7 to 11)
+- [[knowledge/remediation-restoration/standards/iicrc-s700-mitigation-and-source-removal-clause-map]] — ANSI/IICRC S700:2025 clause map: fire mitigation and source removal (chapters 5 and 6)
+- [[knowledge/remediation-restoration/standards/iicrc-s900-clandestine-drug-lab-clause-map]] — ANSI/IICRC S900:2025 clause map: clandestine drug lab remediation, recognition and safe response
+- [[knowledge/remediation-restoration/standards/index]] — Index
+
 ## knowledge/remediation-restoration/training-images
 - [[knowledge/remediation-restoration/training-images/index]] — Index
 
@@ -493,46 +695,21 @@ _581 pages. Auto-generated — do not edit._
 ## knowledge/remediation-restoration/training-images/synthex-restoration-images/assets-real-cleaning-restoration-jobs
 - [[knowledge/remediation-restoration/training-images/synthex-restoration-images/assets-real-cleaning-restoration-jobs/index]] — Index
 
-## knowledge/remediation-restoration/training-images/synthex-restoration-images/batches/2026-07-24-water-damage-carpet-upholstery
-- [[knowledge/remediation-restoration/training-images/synthex-restoration-images/batches/2026-07-24-water-damage-carpet-upholstery/index]] — Index
-
-## knowledge/remediation-restoration/training-images/synthex-restoration-images/batches/2026-07-24-water-damage-carpet-upholstery/approved-internal-training-jpeg
-- [[knowledge/remediation-restoration/training-images/synthex-restoration-images/batches/2026-07-24-water-damage-carpet-upholstery/approved-internal-training-jpeg/index]] — Index
-
 ## knowledge/remediation-restoration/training-images/synthex-restoration-images/manifests
-- [[knowledge/remediation-restoration/training-images/synthex-restoration-images/manifests/2026-07-13-iphone-actual-real-cleaning-restoration-jobs]] — 2026 07 13 Iphone Actual Real Cleaning Restoration Jobs
-- [[knowledge/remediation-restoration/training-images/synthex-restoration-images/manifests/2026-07-13-iphone-batch-02-candidates]] — 2026 07 13 Iphone Batch 02 Candidates
-- [[knowledge/remediation-restoration/training-images/synthex-restoration-images/manifests/2026-07-13-iphone-batch-03-candidates]] — 2026 07 13 Iphone Batch 03 Candidates
-- [[knowledge/remediation-restoration/training-images/synthex-restoration-images/manifests/2026-07-13-iphone-batch-04-candidates]] — 2026 07 13 Iphone Batch 04 Candidates
-- [[knowledge/remediation-restoration/training-images/synthex-restoration-images/manifests/2026-07-13-iphone-batch-05-candidates]] — 2026 07 13 Iphone Batch 05 Candidates
-- [[knowledge/remediation-restoration/training-images/synthex-restoration-images/manifests/2026-07-13-iphone-batch-06-candidates]] — 2026 07 13 Iphone Batch 06 Candidates
-- [[knowledge/remediation-restoration/training-images/synthex-restoration-images/manifests/2026-07-13-iphone-batch-07-candidates]] — 2026 07 13 Iphone Batch 07 Candidates
-- [[knowledge/remediation-restoration/training-images/synthex-restoration-images/manifests/2026-07-13-iphone-batch-08-candidates]] — 2026 07 13 Iphone Batch 08 Candidates
-- [[knowledge/remediation-restoration/training-images/synthex-restoration-images/manifests/2026-07-13-iphone-batch-09-candidates]] — 2026 07 13 Iphone Batch 09 Candidates
-- [[knowledge/remediation-restoration/training-images/synthex-restoration-images/manifests/2026-07-13-iphone-batch-10-candidates]] — 2026 07 13 Iphone Batch 10 Candidates
-- [[knowledge/remediation-restoration/training-images/synthex-restoration-images/manifests/2026-07-13-iphone-batch-11-candidates]] — 2026 07 13 Iphone Batch 11 Candidates
-- [[knowledge/remediation-restoration/training-images/synthex-restoration-images/manifests/2026-07-13-iphone-batch-12-candidates]] — 2026 07 13 Iphone Batch 12 Candidates
-- [[knowledge/remediation-restoration/training-images/synthex-restoration-images/manifests/2026-07-13-iphone-privacy-pii-removal-pass]] — 2026 07 13 Iphone Privacy Pii Removal Pass
 - [[knowledge/remediation-restoration/training-images/synthex-restoration-images/manifests/2026-07-13-iphone-recent-240-candidates]] — 2026 07 13 Iphone Recent 240 Candidates
-- [[knowledge/remediation-restoration/training-images/synthex-restoration-images/manifests/2026-07-13-iphone-training-corpus-production-readiness]] — 2026 07 13 Iphone Training Corpus Production Readiness
-- [[knowledge/remediation-restoration/training-images/synthex-restoration-images/manifests/2026-07-24-water-damage-carpet-upholstery-batch-card]] — 2026 07 24 Water Damage Carpet Upholstery Batch Card
 - [[knowledge/remediation-restoration/training-images/synthex-restoration-images/manifests/index]] — Index
 
 ## knowledge/remediation-restoration/training-images/synthex-restoration-images/training-pack-v1-approved-pii-clean
-- [[knowledge/remediation-restoration/training-images/synthex-restoration-images/training-pack-v1-approved-pii-clean/README]] — Readme
-- [[knowledge/remediation-restoration/training-images/synthex-restoration-images/training-pack-v1-approved-pii-clean/dataset_card]] — Dataset_Card
 - [[knowledge/remediation-restoration/training-images/synthex-restoration-images/training-pack-v1-approved-pii-clean/index]] — Index
 
 ## knowledge/remediation-restoration/training-images/synthex-restoration-images/training-pack-v1-approved-pii-clean/qa-sample-v1
 - [[knowledge/remediation-restoration/training-images/synthex-restoration-images/training-pack-v1-approved-pii-clean/qa-sample-v1/index]] — Index
-- [[knowledge/remediation-restoration/training-images/synthex-restoration-images/training-pack-v1-approved-pii-clean/qa-sample-v1/qa_visual_findings]] — Qa_Visual_Findings
 
 ## knowledge/remediation-restoration/training-images/synthex-restoration-images/training-pack-v1-approved-pii-clean/qa-sample-v1/thumbs
 - [[knowledge/remediation-restoration/training-images/synthex-restoration-images/training-pack-v1-approved-pii-clean/qa-sample-v1/thumbs/index]] — Index
 
 ## knowledge/remediation-restoration/training-images/synthex-restoration-images/training-pack-v1-approved-pii-clean/splits-v1
 - [[knowledge/remediation-restoration/training-images/synthex-restoration-images/training-pack-v1-approved-pii-clean/splits-v1/index]] — Index
-- [[knowledge/remediation-restoration/training-images/synthex-restoration-images/training-pack-v1-approved-pii-clean/splits-v1/split_summary]] — Split_Summary
 
 ## knowledge/remediation-restoration/water-damage
 - [[knowledge/remediation-restoration/water-damage/astm-d4442-moisture-content-wood]] — ASTM D4442: Standard Test Methods for Direct Moisture Content Measurement of Wood and Wood-Based Materials
@@ -551,9 +728,6 @@ _581 pages. Auto-generated — do not edit._
 - [[knowledge/remediation-restoration/water-damage/nwfa-moisture-and-wood-a100]] — Moisture and Wood - Technical Publication A100
 - [[knowledge/remediation-restoration/water-damage/ria-go-with-the-air-flow]] — Go with the (Air) Flow
 - [[knowledge/remediation-restoration/water-damage/usda-fpl-wood-handbook-moisture-relations]] — Wood Handbook: Wood as an Engineering Material — Chapter 4, Moisture Relations and Physical Properties of Wood
-
-## knowledge/research-methods
-- [[knowledge/research-methods/university-wiki-source-expansion-2026-07-16]] — University and Wiki Source Expansion 2026-07-16
 
 ## knowledge/selling
 - [[knowledge/selling/_domain]] — _Domain
@@ -604,6 +778,48 @@ _581 pages. Auto-generated — do not edit._
 - [[knowledge/threads/thread-ventilation-and-iaq]] — Ventilation & Indoor Air Quality
 - [[knowledge/threads/thread-worker-protection-ppe]] — Worker protection & PPE across hazards
 
+## knowledge/training-recognition
+- [[knowledge/training-recognition/_domain]] — Training recognition domain
+- [[knowledge/training-recognition/aindt-jasanz-accredited-ndt-person-certification]] — AINDT: a JASANZ-accredited person-certification scheme (non-destructive testing)
+- [[knowledge/training-recognition/asqa-2025-standards-in-effect]] — ASQA: 2025 Standards for RTOs in effect
+- [[knowledge/training-recognition/asqa-accredited-courses-overview]] — ASQA: what is an accredited course
+- [[knowledge/training-recognition/asqa-assessment-practice-guide]] — ASQA practice guide: assessment (Standards 1.3 to 1.5)
+- [[knowledge/training-recognition/asqa-online-training-assessment]] — ASQA: online training and assessment
+- [[knowledge/training-recognition/asqa-rpl-credit-transfer-practice-guide]] — ASQA practice guide: RPL and credit transfer (Standards 1.6 and 1.7)
+- [[knowledge/training-recognition/asqa-training-packages]] — ASQA: training packages
+- [[knowledge/training-recognition/buildskills-australia-council]] — BuildSkills Australia: the council for CPP and CPC
+- [[knowledge/training-recognition/carsi-public-site-related-party]] — CARSI public site: online restoration training (related party)
+- [[knowledge/training-recognition/cpccde3028-3029-asbestos-removal-units]] — CPCCDE3028 and CPCCDE3029 asbestos removal units
+- [[knowledge/training-recognition/cpccm2012-work-safely-at-heights]] — CPCCCM2012 Work safely at heights
+- [[knowledge/training-recognition/cpp30321-cert-iii-cleaning-operations]] — CPP30321 Certificate III in Cleaning Operations
+- [[knowledge/training-recognition/cpp40421-cert-iv-cleaning-specialty-restoration]] — CPP40421 Certificate IV in Cleaning (Specialty Cleaning and Restoration)
+- [[knowledge/training-recognition/cppclo4104-restore-water-damaged-structures]] — CPPCLO4104 Restore water-damaged structures and contents
+- [[knowledge/training-recognition/cppclo4107-remediate-mould-contaminated-structures]] — CPPCLO4107 Remediate mould contaminated structures and contents
+- [[knowledge/training-recognition/cppclo4108-restore-fire-smoke-affected-structures]] — CPPCLO4108 Restore fire and smoke-affected structures and contents
+- [[knowledge/training-recognition/cppclo4109-trauma-and-crime-scene-cleaning]] — CPPCLO4109 Clean and decontaminate trauma and crime scene sites
+- [[knowledge/training-recognition/cqu-vr-assessment-rto-principles-paper]] — How VR can support RTO assessment under the principles of assessment (work in progress)
+- [[knowledge/training-recognition/dewr-jobs-and-skills-councils]] — DEWR: Jobs and Skills Councils
+- [[knowledge/training-recognition/education-microcredentials-pilot]] — Microcredentials Pilot in Higher Education (Australia)
+- [[knowledge/training-recognition/hltaid011-provide-first-aid]] — HLTAID011 Provide First Aid
+- [[knowledge/training-recognition/iaf-certification-of-persons-brochure]] — IAF: accredited certification for persons, ISO/IEC 17024 explained
+- [[knowledge/training-recognition/iicrc-faq-certification-and-cec-rules]] — IICRC FAQs: exams, renewal, continuing education and certified firms
+- [[knowledge/training-recognition/index]] — Training recognition index
+- [[knowledge/training-recognition/iso-guidance-certification-person-schemes]] — ISO: how to develop schemes for the certification of persons
+- [[knowledge/training-recognition/iso-iec-17024-2026-scope]] — ISO/IEC 17024:2026 certification of persons: scope
+- [[knowledge/training-recognition/jasanz-what-is-accreditation]] — JASANZ: what is accreditation
+- [[knowledge/training-recognition/msmper205-enter-confined-space]] — MSMPER205 Enter confined space
+- [[knowledge/training-recognition/nata-accreditation-scope]] — NATA accreditation: what it accredits
+- [[knowledge/training-recognition/nata-news-who-is-jasanz]] — NATA industry news: who is JASANZ
+- [[knowledge/training-recognition/national-microcredentials-framework-2021]] — National Microcredentials Framework (Australia)
+- [[knowledge/training-recognition/nrpg-public-site-related-party]] — NRPG public site: contractor network claims (related party)
+- [[knowledge/training-recognition/nz-vet-redesign-industry-skills-boards]] — New Zealand vocational education redesign: Industry Skills Boards and polytechnics
+- [[knowledge/training-recognition/nzqa-microcredential-register-ended]] — NZQA register of micro-credential equivalency (service ended)
+- [[knowledge/training-recognition/nzqa-rpl-credit-recognition-guidelines]] — NZQA guidelines: recognising and awarding learning for credit (RPL and CRT)
+- [[knowledge/training-recognition/ria-restoration-industry-certifications]] — Restoration Industry Association: advanced pillar designations
+- [[knowledge/training-recognition/tga-cpc-package-and-white-card-units]] — CPC Construction, Plumbing and Services package and the white card unit
+- [[knowledge/training-recognition/tga-cpp-property-services-package]] — CPP Property Services Training Package: release status
+- [[knowledge/training-recognition/uow-vr-mine-rescue-training-evaluation]] — VR safety training evaluation in NSW coal mine rescue brigades
+
 ## knowledge/video-editing
 - [[knowledge/video-editing/_domain]] — _Domain
 - [[knowledge/video-editing/animatediff-2307-04725]] — AnimateDiff: Animate Your Personalized Text-to-Image Diffusion Models without Specific Tuning
@@ -622,13 +838,40 @@ _581 pages. Auto-generated — do not edit._
 - [[knowledge/video-editing/nuke-rotoscoping-actionvfx-hogan]] — Introduction To Nuke Compositing — Chapter 03: Rotoscoping Workflow with Machine Learning
 - [[knowledge/video-editing/object-based-audio-rendering-surrey]] — Object-Based Audio Rendering
 - [[knowledge/video-editing/us-copyright-office-ai-part2-copyrightability]] — Copyright and Artificial Intelligence, Part 2: Copyrightability
-- [[knowledge/video-editing/viral-video-production-youtube-research-2026-07-16]] — Viral Video Production YouTube Research 2026-07-16
 - [[knowledge/video-editing/walter-murch-ica-masterclass-art-of-edit]] — Frames of Representation: The Art of the Edit — A Masterclass with Walter Murch
+
+## knowledge/whs-chemicals
+- [[knowledge/whs-chemicals/_domain]] — WHS and chemicals domain
+- [[knowledge/whs-chemicals/adg-code-transport-of-dangerous-goods-in-vehicles]] — Carrying chemicals in a work van: ADG Code placard loads, limited quantities and small consignments
+- [[knowledge/whs-chemicals/code-of-practice-confined-spaces]] — Confined spaces (Code of Practice)
+- [[knowledge/whs-chemicals/code-of-practice-construction-work]] — Construction work (Code of Practice)
+- [[knowledge/whs-chemicals/code-of-practice-first-aid-in-the-workplace]] — First aid in the workplace (Code of Practice 2015)
+- [[knowledge/whs-chemicals/code-of-practice-hazardous-manual-tasks]] — Hazardous manual tasks (Code of Practice)
+- [[knowledge/whs-chemicals/code-of-practice-how-to-manage-and-control-asbestos]] — How to manage and control asbestos in the workplace (Code of Practice)
+- [[knowledge/whs-chemicals/code-of-practice-how-to-safely-remove-asbestos]] — How to safely remove asbestos (Code of Practice)
+- [[knowledge/whs-chemicals/code-of-practice-labelling-workplace-hazardous-chemicals]] — Labelling of workplace hazardous chemicals (Code of Practice)
+- [[knowledge/whs-chemicals/code-of-practice-managing-noise-and-preventing-hearing-loss]] — Managing noise and preventing hearing loss at work (Code of Practice)
+- [[knowledge/whs-chemicals/code-of-practice-managing-psychosocial-hazards-at-work]] — Managing psychosocial hazards at work (Code of Practice)
+- [[knowledge/whs-chemicals/code-of-practice-managing-risks-hazardous-chemicals]] — Managing risks of hazardous chemicals in the workplace (Code of Practice)
+- [[knowledge/whs-chemicals/code-of-practice-managing-the-risk-of-falls]] — Managing the risk of falls at workplaces (Code of Practice)
+- [[knowledge/whs-chemicals/code-of-practice-managing-the-work-environment-and-facilities]] — Managing the work environment and facilities (Code of Practice): heat, ventilation, water, toilets
+- [[knowledge/whs-chemicals/code-of-practice-preparation-of-safety-data-sheets]] — Preparation of safety data sheets for hazardous chemicals (Code of Practice)
+- [[knowledge/whs-chemicals/index]] — WHS and chemicals index
+- [[knowledge/whs-chemicals/nz-hazardous-substances-regulations-2017]] — NZ Health and Safety at Work (Hazardous Substances) Regulations 2017: WorkSafe interpretive guide
+- [[knowledge/whs-chemicals/nz-health-and-safety-at-work-act-2015]] — Health and Safety at Work Act 2015 (NZ): PCBU duties, officers, offences and notification
+- [[knowledge/whs-chemicals/respirator-standards-as-nzs-1715-and-1716]] — Respirator selection and filters: AS/NZS 1715:2009 and AS/NZS 1716
+- [[knowledge/whs-chemicals/tga-and-apvma-regulation-of-disinfectants-and-biocides]] — Who regulates disinfectants, sanitisers and mould treatments: TGA claims rules and the APVMA's role
+- [[knowledge/whs-chemicals/vic-ohs-act-2004-general-duties]] — Victoria's OHS Act 2004: general duties (employers, not PCBUs)
+- [[knowledge/whs-chemicals/wa-whs-act-2020-commencement-differences]] — Western Australia's Work Health and Safety Act 2020: commencement and WA differences
+- [[knowledge/whs-chemicals/whs-act-2011-consultation-and-incident-notification]] — Work Health and Safety Act 2011 (Qld): consultation and notifiable incidents
+- [[knowledge/whs-chemicals/whs-act-2011-duties-offences]] — Work Health and Safety Act 2011 (Qld): duties, reasonably practicable, due diligence and offences
+- [[knowledge/whs-chemicals/whs-regulation-hazardous-chemicals-duties]] — WHS Regulation 2011 (Qld) Chapter 7: hazardous chemicals duties (GHS 7, SDS, labels, register, health monitoring)
+- [[knowledge/whs-chemicals/whs-regulation-licences-tickets-and-permits]] — WHS Regulation 2011 (Qld): licences, tickets, SWMS and permits a restorer needs
+- [[knowledge/whs-chemicals/whs-regulation-risk-controls-and-ppe-duties]] — WHS Regulation 2011 (Qld): risk management, hierarchy of controls, PPE, exposure standards
 
 ## plaud
 - [[plaud/2026-06-19-06-20-consultation-gavin-watts-diy-home-loan-strategy-superannuation-growth-and-etf-investment-plan]] — 2026 06 19 06 20 Consultation Gavin Watts Diy Home Loan Strategy Superannuation Growth And Etf Investment Plan
 - [[plaud/2026-06-20-06-20-the-itr-button-a-referral-based-financial-ecosystem]] — 2026 06 20 06 20 The Itr Button A Referral Based Financial Ecosystem
-- [[plaud/2026-08-07-duncan-conversation-fitter-twenty-itr-button-and-partner-strategy]] — 2026-08-07 Duncan conversation — Fitter Twenty, ITR Button and partner strategy
 - [[plaud/_index]] — _Index
 - [[plaud/index]] — Index
 
@@ -642,6 +885,8 @@ _581 pages. Auto-generated — do not edit._
 - [[sources/catalog-2026-06b]] — Catalog 2026 06B
 - [[sources/catalog-2026-07]] — Catalog 2026 07
 - [[sources/catalog-2026-07b]] — Catalog 2026 07B
+- [[sources/catalog-2026-07c]] — Catalog 2026 07C
+- [[sources/catalog-2026-07d]] — Catalog 2026 07D
 - [[sources/catalog-manual-ai-tooling]] — Catalog Manual Ai Tooling
 - [[sources/catalog-manual-completed]] — Catalog Manual Completed
 - [[sources/catalog-manual-repo-snapshots]] — Catalog Manual Repo Snapshots
@@ -649,22 +894,38 @@ _581 pages. Auto-generated — do not edit._
 - [[sources/hermes-use-cases-ai-abs-2026-07-24]] — Hermes Powerful Agent Use Cases — desktop app, wake_agent, no_agent, company 2nd brain (AI Abs)
 - [[sources/hermes-use-cases-alex-finn-2026-07-24]] — Hermes Agent — 7 Mind-Blowing Use Cases for Entrepreneurs (Alex Finn)
 - [[sources/index]] — Index
+- [[sources/ingest-classifier-quality-2026-07-18]] — Ingest Classifier Quality 2026 07 18
 - [[sources/signals-ai-tooling-2026-07-04]] — Signals Ai Tooling 2026 07 04
 - [[sources/signals-ai-tooling-2026-07-09]] — Signals Ai Tooling 2026 07 09
+- [[sources/signals-ai-tooling-2026-07-18]] — Signals Ai Tooling 2026 07 18
+- [[sources/signals-ai-tooling-2026-08-15]] — Signals Ai Tooling 2026 08 15
 - [[sources/signals-carsi-2026-07-04]] — Signals Carsi 2026 07 04
 - [[sources/signals-carsi-2026-07-09]] — Signals Carsi 2026 07 09
+- [[sources/signals-carsi-2026-07-18]] — Signals Carsi 2026 07 18
 - [[sources/signals-ccw-2026-07-04]] — Signals Ccw 2026 07 04
 - [[sources/signals-restoreassist-2026-07-04]] — Signals Restoreassist 2026 07 04
 - [[sources/signals-restoreassist-2026-07-09]] — Signals Restoreassist 2026 07 09
+- [[sources/signals-restoreassist-2026-07-18]] — Signals Restoreassist 2026 07 18
 - [[sources/signals-seo-marketing-2026-07-04]] — Signals Seo Marketing 2026 07 04
 - [[sources/signals-synthex-2026-07-04]] — Signals Synthex 2026 07 04
 - [[sources/signals-synthex-seo-2026-07-09]] — Signals Synthex Seo 2026 07 09
+- [[sources/signals-synthex-seo-2026-07-18]] — Signals Synthex Seo 2026 07 18
 - [[sources/signals-unite-group-2026-07-04]] — Signals Unite Group 2026 07 04
 - [[sources/signals-unite-group-2026-07-09]] — Signals Unite Group 2026 07 09
+- [[sources/signals-unite-group-ccw-2026-07-18]] — Signals Unite Group Ccw 2026 07 18
+- [[sources/unite-group-prospectus-2026-08-10]] — Unite Group Prospectus 2026 08 10
 - [[sources/youtube-intelligence-2026-07-16]] — YouTube Intelligence Ingest 2026-07-16
 - [[sources/youtube-intelligence-2026-07-17]] — YouTube Intelligence Ingest 2026-07-17
 - [[sources/youtube-intelligence-2026-07-18]] — YouTube Intelligence Ingest 2026-07-18
 - [[sources/youtube-intelligence-2026-07-19]] — YouTube Intelligence Ingest 2026-07-19
 
-## strategy
-- [[strategy/pathway-to-success-four-project-execution-system-25-july-2026]] — Pathway to Success — Four-Project Execution System — 25 July 2026
+## synthex-intelligence
+- [[synthex-intelligence/index]] — Index
+- [[synthex-intelligence/synthex-intel-00-hub]] — Synthex intelligence: hub
+- [[synthex-intelligence/synthex-intel-01-synthex-as-built]] — Synthex as built (22/10/2026)
+- [[synthex-intelligence/synthex-intel-02-agency-groups]] — Agency holding groups, reverse-engineered
+- [[synthex-intelligence/synthex-intel-03-ai-marketing-platforms]] — AI marketing platform landscape
+- [[synthex-intelligence/synthex-intel-04-automation-stacks]] — Automation and agent stacks
+- [[synthex-intelligence/synthex-intel-05-llm-vendor-docs-2026-10]] — LLM vendor developer docs, October 2026
+- [[synthex-intelligence/synthex-intel-06-trends-and-signals]] — AI marketing trends and signals
+- [[synthex-intelligence/synthex-intel-07-advantages-and-proposals]] — Synthex: advantages of an autonomous agency, and proposals
