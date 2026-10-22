@@ -1,13 +1,16 @@
 ---
 type: index
 name: Wiki/screenshots
-description: OKF index — 0 concepts, 0 subfolders
+description: OKF index — 0 concepts, 1 subfolders
 okf_version: "0.1"
-updated: 2026-07-18
+updated: 2026-10-23
 ---
 
 <!-- okf:generated -->
 # Wiki/screenshots — index
 
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
+
+## Subfolders
+- [[ai-service-ideas/index]]
 

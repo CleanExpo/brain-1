@@ -1,9 +1,9 @@
 ---
 type: index
 name: Wiki/authority-intelligence
-description: OKF index — 18 concepts, 7 subfolders
+description: OKF index — 20 concepts, 7 subfolders
 okf_version: "0.1"
-updated: 2026-07-18
+updated: 2026-10-23
 ---
 
 <!-- okf:generated -->
@@ -28,9 +28,8 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[deep-context-recovery-pack-2026-06-09]] — Deep Context Recovery Pack — Industry World Hub / Learning Intelligence OS
 - [[deep-self-learning-agent-operating-model-2026-06-09]] — Deep Self-Learning Agent Operating Model — Authority Intelligence OS
 - [[ecosystem-operating-plan-2026-06-09]] — Ecosystem Operating Plan — Unite-Group CRM → Synthex → Authority Engines
+- [[industry-future-watchlist-and-capability-map-2026]] — Industry Future Watchlist and Capability Map — 2026
 - [[industry-world-hub-master-architecture-2026-06-09]] — Industry World Hub Master Architecture — Trade World + Learning Intelligence OS + Sector Replication
-- [[industry-future-watchlist-and-capability-map-2026]] — Industry future watchlist, capability map and Linear actions
-- [[restoreassist-market-signal-radar]] — RestoreAssist market-signal radar for buyer, standards and product shifts
 - [[institutional-authority-benchmark-map-2026-06-09]] — Institutional Authority Benchmark Map — Media, Wikipedia, Churches, Awards and Professional Bodies
 - [[margot-industry-knowledge-desk-standard]] — Margot Industry Knowledge Desk Standard
 - [[minimax-max-plan-agent-routing-2026-06-09]] — MiniMax Max Plan Agent Routing Architecture — Reduce High-Model Token Waste
@@ -38,6 +37,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[model-stack-doctrine-indydevdan-2026-06-30]] — Model-Stack Doctrine — IndyDevDan (distilled + cross-checked)
 - [[nexus-authority-intelligence-wrapper-4-stage-build-2026-06-09]] — Nexus Authority Intelligence Wrapper — 4-Stage Implementation Build
 - [[nexus-authority-intelligence-wrapper-implementation-2026-06-09]] — Nexus Authority Intelligence Wrapper — Implementation Architecture
+- [[restoreassist-market-signal-radar]] — RestoreAssist Market Signal Radar
 - [[senior-agent-council-operating-protocol]] — Senior Agent Council Operating Protocol — Authority Engines
 - [[smb-trades-owner-target-profile-2026-06-09]] — Target Profile — Small to Medium Trade Business Owners
 - [[unite-group-institution-category-engine-2026-06-09]] — Unite-Group Institution + Category Engine — Manufactured Professional Organisation Across Sectors

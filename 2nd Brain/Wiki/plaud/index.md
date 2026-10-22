@@ -1,9 +1,9 @@
 ---
 type: index
 name: Wiki/plaud
-description: OKF index — 21 concepts, 0 subfolders
+description: OKF index — 23 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-18
+updated: 2026-10-23
 ---
 
 <!-- okf:generated -->
@@ -32,5 +32,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-06-14-06-15-bridging-the-gap-from-prompt-following-to-autonomous-ai-development-with-a-unified-multi-agent-platform]] — 06-15 Bridging the Gap from Prompt-Following to Autonomous AI Development with a Unified Multi-Agent Platform
 - [[2026-06-19-06-20-consultation-gavin-watts-diy-home-loan-strategy-superannuation-growth-and-etf-investment-plan]] — 06-20 Consultation: Gavin Watts - DIY Home Loan Strategy, Superannuation Growth, and ETF Investment Plan
 - [[2026-06-20-06-20-the-itr-button-a-referral-based-financial-ecosystem]] — 06-20 The ITR Button: A Referral-Based Financial Ecosystem
+- [[2026-07-11-07-11-hands-free-ar-smart-glasses-for-guided-field-documentation-and-audit-ready-reports]] — 07-11 Hands-Free AR Smart Glasses for Guided Field Documentation and Audit-Ready Reports
+- [[2026-07-17-07-17-strategy-note-developing-a-wow-factor-mortgage-calculator-for-lead-generation]] — 07-17 Strategy Note: Developing a "Wow Factor" Mortgage Calculator for Lead Generation
 - [[_index]] — Plaud Recordings
 
