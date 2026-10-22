@@ -180,3 +180,14 @@ Full report on the Mini: `RestoreAssist/evidence/jev-20261022/REPORT.md`. Measur
 - **Corrections to "Next: Jev harness" above.**
   - The harness now exists: `tests/eval/jev/` plus the project skill `jev-harness` and agents `jev-generator`, `jev-runner` and `jev-triage`.
   - Model triage (TypeSafe Jev) is DISABLED until its spend is approved. Proposed ceiling: US$5/day.
+- **Update, J6 photos family** (commit 73c0fc2; 33,252 tests across six families, 34/34 planted faults caught).
+  - With a stand-in photo store, all 45 claims went through these steps:
+    - photo and floor-plan upload;
+    - submit;
+    - automatic category and class, correct on every claim;
+    - estimate approval;
+    - the invoice from the claim, with correct GST;
+    - the claim report PDF, with the photo in it.
+  - New faults:
+    - The NIR report PDF leaves the photos out.
+    - The NIR report is refused once the claim is invoiced.
