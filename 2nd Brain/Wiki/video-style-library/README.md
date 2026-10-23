@@ -74,7 +74,7 @@ Picked for Disaster Recovery, NRPG, RestoreAssist and CARSI restoration courses:
 - Drafted by Claude Opus 5.5 in four parallel forks (16 categories). Critic: Codex CLI 0.163.0 on the ChatGPT subscription (config model gpt-6.1-sol, reports itself as GPT-6), read-only.
 - Round 1 Codex verdicts: ok 209, vague 165, impossible 162, rule 48, copy 38, slop 36, dup 16.
 - Round 2 Codex verdicts: ok 431, vague 134, impossible 82, rule 29, slop 21, dup 18, copy 11.
-- What Codex changed most: wrong ffmpeg options (xfade names and offsets, zoompan expressions, sidechaincompress without asplit), wrong Blender and Remotion API details, entries too close to cinetic, AI-invented people as heroes, dark openers, missing equipment-fidelity checks. Per-category before/after examples are in the build scratchpad, not here.
+- What Codex changed most: wrong ffmpeg options (xfade names and offsets, zoompan expressions, sidechaincompress without asplit), wrong Blender and Remotion API details, entries too close to cinetic, AI-invented people as heroes, dark openers, missing equipment-fidelity checks. Per-category round counts and before/after examples are in `critique/<category>.changes.md`; the cross-category duplicate pass is `critique/global.round3.json`.
 - Round 3: Codex cross-category duplicate pass over all 727 entries; 51 groups, 67 entries dropped, leaving 660.
 - Not yet proven: fixes applied after round 2 were not re-reviewed, and no recipe has been rendered as a test. Treat each recipe as a starting point: render once and check before using it in a client film.
 
