@@ -56,6 +56,10 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 - [[linear-evidence-audit-2026-07-02]] — The honest-board system: 928 unevidenced "Done" claims labelled across 10 projects w/ 8 burn-down ledgers; daily two-rule gate (no Done without merge evidence, no 14-day zombie In-Progress); 761 branches deleted across 6 repos; calibration traps (unverified ≠ false, pre-April commits carry no ids); classifier keystroke boundary + staged-script pattern
 - [[estate-pr-merge-standard-2026-07-13]] — Approved estate PR-merge standard: required-review removed estate-wide (CleanExpo = User account, single-account org can never satisfy it), strict=false + auto-merge/update-branch/delete-on-merge across 9 repos, Dependabot auto-merge on green, scoped gh-pr-merge agent rule (never --admin); classifier facts (live named directive per change, --auto silent no-op, verify content not state)
 - [[ccw]] — Carpet Cleaners Warehouse; first paying client; SLA critical
+- [[tradehall-booth-catalogue]] — Trade Hall exhibitor catalogue 2026-10-23: CCW 1,739 products, CARSI 79 courses, NRPG, RestoreAssist, Disaster Recovery, Synthex, BRII, IAQ Magazine, podcast; sourced, dated, site conflicts F1-F10 (lives in the agent wiki, symlinked here)
+- [[tradehall-growth-strategy]] — Trade Hall council verdict 2026-10-23: Australian niche first, services before booth fees, commission last; open questions Q1-Q9 (agent wiki, symlinked)
+- [[tradehall-industry-calendar]] — Trade Hall industry calendar: 92 confirmed events, 8 countries, adjacent trades; rules and gaps (agent wiki, symlinked)
+- [[tradehall-exhibitor-prospects]] — 68 exhibitor prospects from magazine and expo sponsors, business contact pages only (agent wiki, symlinked)
 - [[4plan-designer]] — Conceptual home interior design / renovation app; not yet a portfolio business
 
 ## System

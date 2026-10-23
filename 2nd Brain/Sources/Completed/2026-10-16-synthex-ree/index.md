@@ -1,13 +1,13 @@
 ---
 type: index
-name: 2026-10-16-synthex-ree
+name: Sources/Completed/2026-10-16-synthex-ree
 description: OKF index — 18 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-10-16
+updated: 2026-10-23
 ---
 
 <!-- okf:generated -->
-# 2026-10-16-synthex-ree — index
+# Sources/Completed/2026-10-16-synthex-ree — index
 
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 

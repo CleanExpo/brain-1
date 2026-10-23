@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sketches
-description: OKF index — 8 concepts, 0 subfolders
+description: OKF index — 17 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-18
+updated: 2026-10-23
 ---
 
 <!-- okf:generated -->
@@ -20,5 +20,13 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[08-prove-it-gate]] — Sketch 08 — Prove-It Gate (Cap 5, RA-7014)
 - [[09-mission-control-live-fleet]] — Sketch 09 — Mission Control Live Fleet (Cap 3, RA-7012)
 - [[12-control-panel-shell]] — Fat-marker sketch — Control Panel shell (UNI-2339 implement path)
-- [[13-nexus-mission-control]] — Fat-marker sketch — Nexus Mission Control: founder-decision queue with receipts (rev 3, grill-closed)
+- [[13-nexus-mission-control]] — Fat-marker sketch — Nexus Mission Control (rev 3, grill-closed)
+- [[ai-course-carpet-cleaners-1day]] — Sketch — 1-Day AI Course for Australian Trade Business Owners (Ways to Grow Using AI)
+- [[carsi-course-rebuild-credentials-features]] — CARSI Course Rebuild — Own Credentials + Full Learning Feature Set
+- [[durable-agent-harness-2026-10-14]] — Durable Agent Harness — fat-marker sketch
+- [[heygen-render-failure-recovery]] — HeyGen Render Failure — Recovery Runbook
+- [[overnight-quick-wins-2026-08-22]] — Quick-Win Money Map — Overnight Builds ($0 in, $$$ out)
+- [[ra-first-paying-clients-2026-10-11]] — RestoreAssist — from "not working" to first paying clients (fat marker)
+- [[synthex-aeo-6-pack-2026-08-23]] — Synthex AEO 6-Pack — Content Briefs
+- [[synthex-intel-refresh-2026-10-22]] — Synthex intelligence refresh: keep the knowledge current without bloating the system
 
