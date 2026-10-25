@@ -313,6 +313,7 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 ## AI / LLM
 - [[knowledge/ai-llm/3blue1brown-but-what-is-a-gpt]] — But What Is a GPT? Visual Intro to Transformers (Deep Learning, Chapter 5) · 3Blue1Brown (Grant Sanderson) (B2)
 - [[knowledge/ai-llm/anthropic-building-effective-agents]] — Building Effective AI Agents · Anthropic (B2)
+- [[knowledge/ai-llm/anthropic-claude-5-5-family-launch]] — Claude 5.5 Family Launch: Opus 5.5, Sonnet 5.5 & Haiku 5.5 — Cheaper Tiers, Thinking Can No Longer Be Disabled · Anthropic (A2)
 - [[knowledge/ai-llm/anthropic-claude-fable-5-1-mythos-5-1-launch]] — Claude Fable 5.1 & Mythos 5.1: Quartered Cache-Read Pricing, Mid-Conversation Effort & Thinking Controls · Anthropic (A2)
 - [[knowledge/ai-llm/anthropic-claude-opus-5-launch]] — Claude Opus 5 Launch: 1M-Context Default, Thinking-On-By-Default, Effort Ladder to `max` · Anthropic (A2)
 - [[knowledge/ai-llm/anthropic-claude-platform-aug-2026-watermarking-pricing]] — Anthropic Aug 2026: Claude Text Watermarking (SynthID-Text), Sonnet 5 Pricing Made Permanent, Workspace-ID Header · Anthropic (A2)
@@ -329,6 +330,7 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 - [[knowledge/ai-llm/google-gemini-3-5-transcribe-launch]] — Gemini 3.5 Transcribe: Google's Dedicated Speech-to-Text Model Pair · Google DeepMind (B2)
 - [[knowledge/ai-llm/google-gemini-3-6-flash-family-launch]] — Gemini 3.6 Flash, 3.5 Flash-Lite & 3.5 Flash Cyber: Token-Efficient Flash Tier for Agentic Workloads · Google DeepMind (A2)
 - [[knowledge/ai-llm/google-gemini-3-7-flash-launch]] — Gemini 3.7 Flash Launch: Faster Coding/Agentic Benchmarks, Default Agentic Video, Halved Introductory Price · Google DeepMind (A2)
+- [[knowledge/ai-llm/google-gemini-4-argon-launch]] — Gemini 4 Argon: Google's First New Flagship Since Gemini 3, Plus Gemini 3.8 Flash GA · Google DeepMind (B2)
 - [[knowledge/ai-llm/gpt-3-language-models-are-few-shot-learners]] — Language Models are Few-Shot Learners (GPT-3) · OpenAI (A1)
 - [[knowledge/ai-llm/gptq-post-training-quantization]] — GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers · IST Austria / ETH Zurich (A1)
 - [[knowledge/ai-llm/graphrag-microsoft-local-to-global]] — From Local to Global: A Graph RAG Approach to Query-Focused Summarization (GraphRAG) · Microsoft Research (arXiv) (A2)
@@ -347,6 +349,7 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 - [[knowledge/ai-llm/openai-gpt-5-6-cyber-daybreak-launch]] — GPT-5.6-Cyber & Daybreak: OpenAI's Gated Dual-Use Cybersecurity Model · OpenAI (A2)
 - [[knowledge/ai-llm/openai-gpt-5-6-launch]] — GPT-5.6 Launch: Sol/Terra/Luna Family, Programmatic Tool Calling & Multi-Agent Orchestration · OpenAI (A2)
 - [[knowledge/ai-llm/openai-gpt-6-astra-launch]] — GPT-6 Astra: OpenAI's First Model to Cross the Preparedness Framework's Critical Cybersecurity Threshold · OpenAI (B2)
+- [[knowledge/ai-llm/openai-gpt-6-sol-luna-launch]] — GPT-6 Sol & Luna: Mid-Tier and Low-Cost Siblings Join the GPT-6 Astra Family · OpenAI (B2)
 - [[knowledge/ai-llm/openai-gpt-transcribe-live-transcribe-launch]] — GPT Transcribe & GPT Live Transcribe: OpenAI's Whisper Successors · OpenAI (A2)
 - [[knowledge/ai-llm/qlora-efficient-finetuning-quantized-llms]] — QLoRA: Efficient Finetuning of Quantized LLMs · University of Washington (A1)
 - [[knowledge/ai-llm/rag-survey-gao-2023]] — Retrieval-Augmented Generation for Large Language Models: A Survey · arXiv (Fudan University / Shanghai Research Institute for Intelligent Autonomous Systems) (A2)
@@ -404,6 +407,7 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 
 ## Agent Engineering & Automation
 - [[knowledge/agent-engineering/ai-safety-via-debate-irving]] — AI Safety via Debate · OpenAI (A2)
+- [[knowledge/agent-engineering/anthropic-api-version-2026-10-21-sdk-v2]] — Anthropic API Version 2026-10-21: Sampling Params Removed, SDK Majors Bump, MIT → Apache 2.0 · Anthropic (A2)
 - [[knowledge/agent-engineering/anthropic-introducing-mcp]] — Introducing the Model Context Protocol · Anthropic (A1)
 - [[knowledge/agent-engineering/anthropic-managed-agents-budgets-advisor-data-residency-aug-2026]] — Claude Managed Agents: Session Budgets, Advisor Pattern, Data Residency & GitHub-Sourced Skills · Anthropic (A2)
 - [[knowledge/agent-engineering/anthropic-tool-use-ga-browser-tool-python-sdk-v1-aug-2026]] — Claude API: Computer/Browser Use Tools Reach GA, Files/Skills APIs Exit Beta, Python SDK v1.0 · Anthropic (A2)
