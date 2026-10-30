@@ -36,6 +36,7 @@ Restoration World library (wave 1, 22/10/2026). Notes here also carry `apprentic
 - `occupant-welfare/` — health conditions, vulnerable people, pets and plants
 - `game-design/` — Football Manager depth, apprenticeship models, learning science
 - `property-durability/insulation/` — insulated and uninsulated buildings in restoration
+- `engineering-physics/` — video lectures and courses on building physics, engineering science and building engineering, each linked to the game model or decision it grounds
 - `training-recognition/` — how the game's training could be recognised: training packages and units, RTOs and RPL, micro-credentials, NATA, JAS-ANZ and ISO/IEC 17024, industry bodies
 - `game-development/` — building the game: strategy and sim design, progression, assessment, graphics, Godot engine, UX and accessibility, production and business, AI and procedural content
 - `trade-events/` — the CleanExpo247 market: exhibition industry, virtual trade platforms, regulation and CPD, cleaning and restoration shows, business models
