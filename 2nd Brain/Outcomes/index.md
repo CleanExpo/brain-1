@@ -75,4 +75,3 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-10-22-ai-service-ideas-catalogue]] — AI service ideas catalogue — first intake (22/10/2026)
 - [[daily_ops_template]] — Daily ops — YYYY-MM-DD
 - [[weekly_scorecard]] — Weekly scorecard — Week YYYY-WW
-

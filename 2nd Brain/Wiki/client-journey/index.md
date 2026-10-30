@@ -34,4 +34,3 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[cj-x3-orchestration-exceptions]] — CJ-X3 — Orchestration, state and exceptions
 - [[cj-x4-privacy-consent-cost]] — CJ-X4 — Privacy, consent and cost control
 - [[client-journey-map]] — Client journey map — from first contact to delivered work
-

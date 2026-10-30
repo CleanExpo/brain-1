@@ -10,4 +10,3 @@ updated: 2026-10-23
 # Wiki/screenshots/ai-service-ideas — index
 
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
-

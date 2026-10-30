@@ -86,4 +86,3 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[github-synthex-docs-README]] — synthex — docs/README.md
 - [[github-synthex-tech-stack]] — synthex Tech Stack
 - [[you need to try Paperclip RIGHT NOW!]] — you need to try Paperclip RIGHT NOW!: Try Flare for free: https://ntck.co/flareI gave my AI agents a company with Paperclip. Paperclip is an open-source app for managing a team of AI agents, with shared goals, assigned tasks, budgets,
-

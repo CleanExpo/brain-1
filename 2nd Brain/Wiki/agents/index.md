@@ -13,4 +13,3 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 
 ## Concepts
 - [[hermes-agent-skills]] — Hermes Agent Skills — the ten ranked, and what we take from them
-

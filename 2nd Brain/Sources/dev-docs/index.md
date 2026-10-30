@@ -13,4 +13,3 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 
 ## Subfolders
 - [[2026-10-21-restoreassist-stack/index]]
-

@@ -13,4 +13,3 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 
 ## Concepts
 - [[2026-08-17-techjacks-10-best-hermes-agent-skills]] — 10 Best Hermes Agent Skills
-

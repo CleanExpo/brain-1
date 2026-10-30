@@ -69,4 +69,3 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[sfc-v1-google-oauth-gsc-ga4-verification-2026-10-22]] — Google OAuth verification for Search Console and GA4 read-only scopes
 - [[sfc-v1-pagespeed-insights-quota-2026-10-22]] — PageSpeed Insights API: key, quota and terms
 - [[sfc-v1-signup-flashcard-ui-patterns-2026-10-22]] — Sign-up, instant-review and taste-card UI patterns from real products
-

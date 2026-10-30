@@ -14,4 +14,3 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 ## Concepts
 - [[2026-09-03-phase-0-ground-truth-appendix-agents]] — Phase 0 ground truth — agent appendix (evidence for every claim on the founder page)
 - [[2026-09-03-phase-0-ground-truth]] — Synthex — where the campaign machine actually stands
-
