@@ -54,3 +54,6 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[graph-engineering-community-coinage]] — Graph engineering and fleet engineering are community coinages, not Anthropic terms
 - [[meta-astryx-design-system]] — Astryx — Meta's agent-first open source design system
 - [[nous-hermes-agent]] — Hermes Agent — Nous Research's self-improving open-source agent harness
+- [[anthropic-platform-oct-2026-usage-cost-api-fast-mode-deprecation]] — Anthropic Platform, Late Oct 2026: 128MB Request Limit, Usage & Cost Analytics API Beta, Opus 4.8 Fast Mode Deprecated
+- [[openai-agents-api-oct-2026-delegation-context-compaction-time-awareness]] — OpenAI Agents/Responses API, Oct 25–31 2026: Delegation Controls, Context Compaction, Session Review, Time Awareness
+- [[google-gemini-api-oct-2026-store-param-video-understanding-live-context]] — Gemini API SDK, Oct 21–29 2026: Default Request Storage for New Paid Projects, Video Understanding, Live In-Session Context Updates

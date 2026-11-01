@@ -61,3 +61,4 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[vllm-pagedattention-llm-serving]] — Efficient Memory Management for Large Language Model Serving with PagedAttention
 - [[anthropic-prompting-claude-fable-5]] — Prompting Claude Fable 5 — migration guidance
 - [[openai-gpt-5-6-sol]] — GPT-5.6 Sol / Terra / Luna and official prompting guidance
+- [[openai-gpt-6-1-terra-launch]] — GPT-6.1 Terra: OpenAI Ships a Terra Tier for GPT-6 After All
