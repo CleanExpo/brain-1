@@ -1,0 +1,160 @@
+# Small business advantages for unpaid debts and tax: Disaster Recovery group
+
+Prepared 03/11/2026 for Phill. **This is research, not tax or legal advice.** A registered tax agent should apply each item to the books before it goes on a return or a BAS. A lawyer or insolvency practitioner should handle anything involving receivers or restructuring.
+
+Every point cites the official text held in this law library (`manifest.json` holds each file's SHA-256). "Checked" means I read the provision in the downloaded official copy this session.
+
+## The situation it's built for
+
+- **Disaster Recovery Qld Pty Ltd** had 46 unpaid invoices, $207,530.88 due, in the ATO app's copy of Xero. That copy was last refreshed 10/02/2026, so payments since then aren't in it.
+- **CARSI** had 7 unpaid invoices, $24,125.90, last refreshed 30/08/2026.
+- Two builders are in receivership. The rest of the money is owed on private jobs.
+- The trading entities are companies (Pty Ltd).
+
+## Ratings
+
+| Rating | Meaning |
+|---|---|
+| **Safe** | The law and the ATO's own published view support it directly. The work is getting the paperwork right. |
+| **Arguable** | Supported, but it depends on facts the ATO may test. Needs contemporaneous evidence. |
+| **Line-adjacent** | Legitimate, but heavily scrutinised. Only with a registered agent's sign-off. |
+
+## 1. Income tax deduction for bad debts (Safe)
+
+- **The law:**
+  - ITAA 1997 s25-35 allows the deduction for bad debts (checked).
+  - For companies, s165-120 and s165-123 add a condition: the company must keep the same owners, or pass the business continuity test, from when the debt arose to when it's written off (checked).
+- **The ATO's view, TR 92/18:**
+  - **Para 4 (the key point for the receiverships):** when a receiver, liquidator or trustee tells a creditor how much it expects to pay, the rest of the debt is accepted as bad from the date of that advice.
+  - **Para 3:** a debt is bad when a genuine commercial decision is made that it won't be recovered. It can't merely be doubtful.
+  - **Para 5:** the debt must be written off in the same income year as the deduction is claimed. A written record of the write-off is enough.
+  - **Para 6:** the debt must already have been counted as income. That's true if the books run on accruals (invoices counted when issued). It's not true on a cash basis.
+  - **Para 13:** part of a debt can be written off.
+  - **Para 12:** anything recovered later becomes income again.
+- **Action:**
+  - Write to each receiver asking for their written estimate of the return to unsecured creditors.
+  - When it arrives, write off the shortfall in the books, with a dated minute or journal and the receiver's letter attached.
+  - For private-job debts, record the recovery steps taken and the date you decided each debt is bad.
+- **Deadline:** to claim in 2026-27, the write-off must happen by **30/06/2027**.
+
+## 2. Getting the GST back on unpaid invoices (Safe)
+
+- **The law:**
+  - GST Act s21-5 allows a decreasing adjustment for bad debts.
+  - s21-15 covers the reverse case, bad debts on things you bought (both checked).
+- **The ATO's view, GSTR 2000/2:**
+  - **Para 13 and para 32:** you get a decreasing adjustment if the debt is written off **or** has been overdue for 12 months or more. Either one is enough.
+  - You must also have made a taxable supply, already counted the GST in a BAS period, and not been paid.
+  - **Para 16:** claim it in the BAS period when the debt is written off, or when you become aware it's 12 months overdue.
+  - **Para 17:** if you recover the money later, you owe the GST back in that period.
+  - **Para 28:** "written off" needs a written record. Claiming the adjustment on a BAS doesn't count as writing it off.
+- **Size:** about 1/11 of the GST-inclusive amounts. On $207,530.88 that's roughly $18,866 if every invoice qualifies. That's an estimate, not a calculation from the ledger.
+- **Action:** once fresh Xero data is in, list each unpaid invoice's due date. Anything 12+ months overdue qualifies now, even without a write-off. Claim the adjustments on the next BAS.
+- **Catch:** this only works if the business reports GST on an accruals basis. On a cash basis the GST was never paid to the ATO in the first place, so there's nothing to get back.
+
+## 3. Waiving the ATO's interest because a major debtor collapsed (Arguable)
+
+- **The law:** Taxation Administration Act s8AAG lets the Commissioner remit the general interest charge (checked).
+- **The ATO's view, PS LA 2011/12:**
+  - **Para 14:** you must show that an event beyond your control affected your ability to pay, and that you'd have paid on time without it.
+  - **Para 15:** names "an unforeseen collapse of a major debtor of the client" as such an event.
+  - **Para 18:** the ATO also looks at what reasonable steps you took, such as selling assets or seeking finance.
+- **Action:** if any company owes the ATO interest that built up after the builders failed, apply for remission. Attach the receivership notices, the debt ledger and the timeline. **Supporting evidence:** the claim-delay timeline format we already use for insurers.
+
+## 4. Director penalties: the trap to avoid (risk, not a benefit)
+
+- **The law:** Taxation Administration Act Schedule 1, Division 269 (checked).
+  - Directors become personally liable for unpaid PAYG withholding, super guarantee charge and GST.
+  - **s269-30:** the penalty is remitted if, within **21 days** of the director penalty notice, the debt is paid, an administrator or restructuring practitioner is appointed, or the company is wound up.
+  - **s269-30, table item 1:** for PAYG withholding that wasn't reported to the ATO within **3 months** of its due date, appointing an administrator or restructuring practitioner, or winding up, no longer remits the penalty. Only paying it does. That's called a "lockdown" notice.
+- **The ATO's view:**
+  - PS LA 2011/18 covers how the ATO enforces this.
+  - Its small business restructuring page says a restructure doesn't remit a director penalty that wasn't remitted within the 21 days.
+- **Action:** keep every BAS and PAYG report **lodged on time**, even when you can't pay. Lodging keeps the 21-day escape route open. Not lodging closes it.
+
+## 5. Small business restructuring (Line-adjacent: lawyer or restructuring practitioner only)
+
+- **The law:** Corporations Act Part 5.3B, with s453B on appointing a restructuring practitioner (checked).
+- **The ATO's view (ATO small business restructuring page, updated 27/03/2026):**
+  - The ATO supports a plan that pays creditors more than a winding up would.
+  - Before the plan goes out, all lodgments must be up to date and employee entitlements paid, or the company must be "substantially compliant".
+  - The page lists the supporting information the ATO needs.
+- **When it fits:** only if a company can't pay its own debts and wants to keep trading. Third-party sources say total liabilities must be under $1 million [UNCONFIRMED: check the Corporations Regulations]. **This is an option to know about. Nothing so far says it's needed.**
+
+## 6. Company tax rate check: 25%, not 30% (Safe)
+
+- **The ATO's view:**
+  - LCR 2019/5: a company is a "base rate entity", taxed at the lower rate, if its turnover is under $50 million and no more than 80% of its income is passive.
+  - TR 2019/1 explains when a company is carrying on a business.
+- **Action:** ask the agent to confirm each trading company was taxed at 25% for 2024-25 and 2025-26. If 30% was applied, amend the return.
+
+## 7. $20,000 instant asset write-off, now permanent (Safe)
+
+- **The law:** ITAA 1997 s328-180, assets costing less than $20,000 (checked).
+- **The ATO's view** (newsroom, updated 04/09/2026):
+  - Permanent from 1 July 2026, for turnover under $10 million.
+  - The $20,000 limit applies **per asset**.
+  - Improvements to existing assets qualify too.
+  - You can re-enter simplified depreciation until **30/06/2027** without the usual 5-year lock-out.
+  - A small business pool balance under $20,000 can be written off at year end.
+- **Action:** restoration equipment (dehumidifiers, air movers, moisture meters, vehicle fit-outs) bought this year under $20,000 each can be deducted in full this year. Time purchases you need anyway before 30/06/2027.
+
+## 8. Small business income tax offset: doesn't apply to your companies (correction)
+
+- **The law:** ITAA 1997 s328-355 (checked). The offset is available **only to individuals**: sole traders, or people receiving a share of income from a partnership or trust.
+- **What that means:** the Pty Ltd companies get nothing from it. It applies only to income you earn personally as a sole trader or through a partnership or trust distribution, and only below $5 million turnover.
+
+## 9. R&D tax incentive for the software (Line-adjacent)
+
+- **The law:** ITAA 1997 Division 355, with s355-100 setting the entitlement to the offset (checked).
+- **Possibly in scope:** genuine experimental development in RestoreAssist, the ATO app or the claim-delay engine.
+- **Catch:** the ATO and the government department that runs registration both scrutinise software claims hard. Ordinary development and software built for your own internal use generally don't qualify.
+- **Process:**
+  - Activities must be registered with the government (AusIndustry) within 10 months of year end. Industry Research and Development Act 1986 s27D (checked) sets the limit at 10 months after the end of the income year, unless the Board allows longer. For 2025-26, which ended 30/06/2026, that's **30/04/2027**.
+  - Use a specialist adviser. Keep contemporaneous records: hypotheses, experiments, results.
+
+## 10. Division 7A: a check, not a benefit (risk)
+
+- **The law:** ITAA 1936 Division 7A (held).
+- **The ATO's view:** TD 2022/11 covers trust distributions that are owed to a company but not paid out. It replaces TR 2010/3 and PS LA 2010/4, which are withdrawn.
+- **The risk:** money a company lends to you or your family, or trust distributions owed to a company and left unpaid, can be taxed as unfranked dividends. That happens unless there's a complying loan agreement with minimum yearly repayments.
+- **Action:** ask the agent for the Division 7A loan balances and repayment schedule.
+
+## 11. Getting the money back from the debtors themselves
+
+- **Builders in receivership:**
+  - A receiver acts for the secured lender, not for you.
+  - Unsecured creditors are usually paid only if the company goes into liquidation. There you lodge a proof of debt; provable debts are covered by Corporations Act s553 (checked).
+  - Either way, the receiver's written estimate is what triggers the bad-debt deduction in section 1.
+- **Queensland project trusts** (Building Industry Fairness (Security of Payment) Act 2017):
+  - **s12 and s14:** a project trust is required only where the builder's head contract is $10 million or more (private work) or $1 million or more (State work). When one exists, money held for subcontractors is held on trust. Insurance repair jobs are unlikely to meet that threshold. Check any large project.
+  - The same Act's payment claim and adjudication process may help on private jobs [UNCONFIRMED: whether it applies to residential homeowner contracts. Lawyer to confirm].
+- **QBCC Act 1991:** QBCC licensing and the consequences for directors of a failed building company. Useful context for the receiverships.
+
+## What's needed next, in order
+
+1. Fresh Xero data: the ATO app reconnect. Code fix UNI-3198 is in review.
+2. Receivers' written estimates for the two builders.
+3. A registered tax agent to apply sections 1, 2, 3, 6 and 7 to the books before 30/06/2027.
+
+## Sources (all held here unless noted)
+
+- **Acts (Federal Register of Legislation, CC BY 4.0):**
+  - ITAA 1997, compilation 268 (01/10/2026)
+  - ITAA 1936, compilation 193 (01/10/2026)
+  - GST Act 1999, compilation 96 (01/01/2026)
+  - Taxation Administration Act 1953, compilation 227 (01/10/2026)
+  - Corporations Act 2001, compilation 149 (19/09/2026)
+  - Industry Research and Development Act 1986, compilation 34 (21/02/2025)
+- **Queensland Acts (CC BY 4.0):**
+  - Building Industry Fairness (Security of Payment) Act 2017 (current as at 28/04/2026)
+  - QBCC Act 1991
+  - Payroll Tax Act 1971
+- **ATO documents** (the ATO's copyright notice allows reuse without implying endorsement):
+  - TR 92/18
+  - GSTR 2000/2
+  - PS LA 2011/12, 2011/14 and 2011/18
+  - TR 2019/1
+  - LCR 2019/5
+  - TD 2022/11
+  - ATO pages on concessions, the $20,000 write-off, small business restructuring, and what's new for 2026 company returns
