@@ -7,7 +7,7 @@ Unchanged official copies of the laws the Unite-Group businesses work under, kep
 ## Rules for this folder
 
 1. **Primary sources only.** Every file comes from the government publisher's own website, unchanged, with its SHA-256 fingerprint recorded in [`manifest.json`](manifest.json).
-2. **Licensed copies only.** A document is stored here only when its publisher's licence allows copies. Both sources so far are **CC BY 4.0** (Federal Register of Legislation, Queensland Legislation). Attribution:
+2. **Licensed copies only.** A document is stored here only when its publisher's licence allows copies, read from the document itself where it states its own licence. Stored sources are **CC BY 4.0** (Federal Register of Legislation, Queensland Legislation, and Safe Work Australia where the PDF says so). Attribution:
    - *Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au.*
    - *Sourced from the Queensland Legislation website at 3 November 2026. For the latest information on Queensland Government legislation please go to https://www.legislation.qld.gov.au.*
 3. **Paid or copyrighted standards are never stored** (IICRC S500/S520, AS/NZS, the paid NCC volumes). Record the reference and our own summary in `Wiki/knowledge/`, never the text.
@@ -29,6 +29,7 @@ Unchanged official copies of the laws the Unite-Group businesses work under, kep
 | Evidence Act 1977 (Qld) | AU-QLD | Current as at 29 October 2026 | [evidence-act-1977-qld.pdf](au-qld/evidence-act-1977-qld.pdf) | [official](https://www.legislation.qld.gov.au/view/html/inforce/current/act-1977-047) | Queensland is not a uniform Evidence Act state; RestoreAssist is Queensland-based. |
 | Work Health and Safety Act 2011 (Qld) | AU-QLD | Current as at 3 August 2026 | [work-health-and-safety-act-2011-qld.pdf](au-qld/work-health-and-safety-act-2011-qld.pdf) | [official](https://www.legislation.qld.gov.au/view/html/inforce/current/act-2011-018) | WHS primary duty for Queensland restoration work. |
 | Work Health and Safety Regulation 2011 (Qld) | AU-QLD | Current as at 29 March 2026 | [work-health-and-safety-regulation-2011-qld.pdf](au-qld/work-health-and-safety-regulation-2011-qld.pdf) | [official](https://www.legislation.qld.gov.au/view/html/inforce/current/sl-2011-0240) | Queensland asbestos, silica and hazardous chemical rules. |
+| Model Code of Practice: How to manage work health and safety risks (Safe Work Australia) | AU-MODEL | November 2024 | [model-code-how-to-manage-whs-risks-nov-2024.pdf](au-model-whs/model-code-how-to-manage-whs-risks-nov-2024.pdf) | [official](https://www.safeworkaustralia.gov.au/doc/model-code-practice-how-manage-work-health-and-safety-risks) | The risk-management method every other WHS code builds on. A model code only binds once a jurisdiction approves it. CC BY 4.0, © Commonwealth of Australia. |
 
 ## Not held yet, and why
 
@@ -36,7 +37,8 @@ Unchanged official copies of the laws the Unite-Group businesses work under, kep
 |---|---|---|
 | Evidence Act 1906 (WA) | The WA legislation site doesn't state a reuse licence on the pages checked 03/11/2026 | Confirm the licence with the WA Parliamentary Counsel's Office, then add |
 | NSW, Victorian, SA, Tasmanian, ACT and NT Evidence and WHS Acts | Not fetched yet. The NSW site blocks automated access | Fetch from sites that allow it, or by hand |
-| Safe Work Australia model Codes of Practice (asbestos removal, managing asbestos, hazardous chemicals, silica) | The site couldn't be reached from the cloud workspace | Download through Phill's Mac, check the licence, then add |
+| Safe Work Australia model Codes: How to safely remove asbestos; How to manage and control asbestos; Managing the risks of hazardous chemicals | Fetched 03/11/2026 via Phill's Mac and fingerprinted (see `referenced_not_stored` in `manifest.json`), but each PDF is licensed **CC BY-NC 4.0 (non-commercial only)** | Founder or lawyer decision on whether internal business use is allowed. Until then: links and fingerprints only |
+| Safe Work Australia silica and other model codes | Not fetched yet | Fetch via the Mac, read each PDF's own licence, then add or reference |
 | General Insurance Code of Practice (ICA) | The licence wasn't checked. Summaries are already in `Wiki/knowledge/insurance-claims/gicop-2023-*` | Check the ICA terms. Store a copy only if they allow it |
 | ASIC RG 271 (internal dispute resolution), ASIC INFO 253 | INFO 253 is summarised in `Wiki/knowledge/insurance-claims/asic-info-253-claims-handling-afs-licence.md` | Check ASIC's licence, then add the PDFs |
 | Corporations Act 2001 (Cth), claims-handling provisions | Not fetched (7 volumes) | Add if a claims-handling question needs the text itself |

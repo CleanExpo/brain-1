@@ -250,6 +250,54 @@
    "licence": "CC BY 4.0",
    "licence_source": "https://www.legislation.qld.gov.au/copyright",
    "attribution": "Sourced from the Queensland Legislation website at 3 November 2026. For the latest information on Queensland Government legislation please go to https://www.legislation.qld.gov.au."
+  },
+  {
+   "id": "swa-model-code-manage-whs-risks-2024",
+   "title": "Model Code of Practice: How to manage work health and safety risks (Safe Work Australia)",
+   "jurisdiction": "AU-MODEL",
+   "version": "November 2024 (file dated 2024-11)",
+   "official_page": "https://www.safeworkaustralia.gov.au/doc/model-code-practice-how-manage-work-health-and-safety-risks",
+   "downloaded_from": [
+    "https://www.safeworkaustralia.gov.au/sites/default/files/2024-11/model_code_of_practice-how_to_manage_work_health_and_safety_risks-nov24.pdf"
+   ],
+   "files": [
+    {
+     "file": "au-model-whs/model-code-how-to-manage-whs-risks-nov-2024.pdf",
+     "sha256": "7a0d0937d7eb98e3019bccc9ae9c04beba185c449d91a8d4364139203ea5f9a1",
+     "bytes": 800134
+    }
+   ],
+   "why_we_hold_it": "The risk-management method every other WHS code builds on; basis for RestoreAssist hazard and SWMS gates. A model code only binds once a jurisdiction approves it.",
+   "licence": "CC BY 4.0 (stated inside the PDF)",
+   "licence_source": "PDF imprint page; site terms https://www.safeworkaustralia.gov.au/copyright",
+   "attribution": "\u00a9 Commonwealth of Australia. Model Code of Practice: How to manage work health and safety risks (November 2024), Safe Work Australia, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Unchanged copy, downloaded 3 November 2026.",
+   "retrieved_via": "Phill's Mac (the site is unreachable from the cloud workspace)"
+  }
+ ],
+ "referenced_not_stored": [
+  {
+   "title": "Model Code of Practice: How to safely remove asbestos",
+   "official_page": "https://www.safeworkaustralia.gov.au/doc/model-code-practice-how-safely-remove-asbestos",
+   "pdf": "https://www.safeworkaustralia.gov.au/sites/default/files/2020-07/model_code_of_practice_how_to_safely_remove_asbestos.pdf",
+   "sha256_seen_2026_11_03": "690e80b4c25f4d1c76c9ce2f0d8ca474f24d2aa4d8608baa3341884b6fb9764f",
+   "licence": "CC BY-NC 4.0 (non-commercial only, stated inside the PDF)",
+   "why_not_stored": "Non-commercial licence: a copy held and used by a for-profit business (including to ground RestoreAssist) is a grey area. Founder or lawyer decision needed."
+  },
+  {
+   "title": "Model Code of Practice: How to manage and control asbestos in the workplace",
+   "official_page": "https://www.safeworkaustralia.gov.au/doc/model-code-practice-how-manage-and-control-asbestos-workplace",
+   "pdf": "https://www.safeworkaustralia.gov.au/sites/default/files/2020-07/model_code_of_practice_how_to_manage_and_control_asbestos_in_the_workplace.pdf",
+   "sha256_seen_2026_11_03": "8632479dd67059c4ea715f21d2755bc78d1f401ece00eac18d0d3e3bb6633e64",
+   "licence": "CC BY-NC 4.0 (non-commercial only, stated inside the PDF)",
+   "why_not_stored": "Non-commercial licence: a copy held and used by a for-profit business (including to ground RestoreAssist) is a grey area. Founder or lawyer decision needed."
+  },
+  {
+   "title": "Model Code of Practice: Managing the risks of hazardous chemicals in the workplace",
+   "official_page": "https://www.safeworkaustralia.gov.au/doc/model-code-practice-managing-risks-hazardous-chemicals-workplace",
+   "pdf": "https://www.safeworkaustralia.gov.au/sites/default/files/2023-06/model_code_of_practice_managing_the_risks_of_hazardous_chemicals_in_the_workplace.pdf",
+   "sha256_seen_2026_11_03": "c326fcff0a2f0d617e2b0f16d60ba54ab8f3709ed9659d2c9758b17fad45a6bf",
+   "licence": "CC BY-NC 4.0 (non-commercial only, stated inside the PDF)",
+   "why_not_stored": "Non-commercial licence: a copy held and used by a for-profit business (including to ground RestoreAssist) is a grey area. Founder or lawyer decision needed."
   }
  ]
 }
