@@ -1,0 +1,255 @@
+{
+ "retrieved": "2026-11-03",
+ "note": "Every file here is an unchanged official copy. sha256 is of the file as downloaded.",
+ "documents": [
+  {
+   "id": "C2004A04858",
+   "title": "Evidence Act 1995 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 35, 10 June 2025",
+   "official_page": "https://www.legislation.gov.au/C2004A04858/latest/downloads",
+   "downloaded_from": [
+    "https://www.legislation.gov.au/C2004A04858/2025-06-10/2025-06-10/text/original/pdf"
+   ],
+   "files": [
+    {
+     "file": "au-cth/evidence-act-1995-cth.pdf",
+     "sha256": "1ffa525b27db12e527f8a9a019bfb5b0503bebbd100a65b443a840662fbf05af",
+     "bytes": 762714
+    }
+   ],
+   "why_we_hold_it": "Business records (s69), device presumptions (s146-147), proof of documents (s48), expert opinion (s79). Drives RestoreAssist evidence design.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "C2004A03712",
+   "title": "Privacy Act 1988 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 104, 4 June 2026",
+   "official_page": "https://www.legislation.gov.au/C2004A03712/latest/downloads",
+   "downloaded_from": [
+    "https://www.legislation.gov.au/C2004A03712/2026-06-04/2026-06-04/text/original/pdf"
+   ],
+   "files": [
+    {
+     "file": "au-cth/privacy-act-1988-cth.pdf",
+     "sha256": "443e895f1e1536763af78e4553d469b0857a84553ca0c011ed796a623f954e38",
+     "bytes": 1920725
+    }
+   ],
+   "why_we_hold_it": "Australian Privacy Principles for policyholder personal information in claim files.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "C2004A01214",
+   "title": "Spam Act 2003 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 10, 10 March 2016",
+   "official_page": "https://www.legislation.gov.au/C2004A01214/latest/downloads",
+   "downloaded_from": [
+    "https://www.legislation.gov.au/C2004A01214/2016-03-10/2016-03-10/text/original/pdf"
+   ],
+   "files": [
+    {
+     "file": "au-cth/spam-act-2003-cth.pdf",
+     "sha256": "a58a1a0ef7fc2d65fdf945f84a1feed03cbc3d2353c148a59f2311d732604ff1",
+     "bytes": 1027376
+    }
+   ],
+   "why_we_hold_it": "Consent and unsubscribe rules for the NRPG email outreach.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "C2004A02944",
+   "title": "Insurance Contracts Act 1984 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 33, 8 October 2026",
+   "official_page": "https://www.legislation.gov.au/C2004A02944/latest/downloads",
+   "downloaded_from": [
+    "https://www.legislation.gov.au/C2004A02944/2026-10-08/2026-10-08/text/original/pdf"
+   ],
+   "files": [
+    {
+     "file": "au-cth/insurance-contracts-act-1984-cth.pdf",
+     "sha256": "b5824ac22e11863f69228aaf60d82b2bd4874697fdeb2574d8e7519683169df7",
+     "bytes": 794124
+    }
+   ],
+   "why_we_hold_it": "Utmost good faith and claims conduct between insurer and insured.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "F2017L01658",
+   "title": "Insurance Contracts Regulations 2017 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 3, 8 October 2026",
+   "official_page": "https://www.legislation.gov.au/F2017L01658/latest/downloads",
+   "downloaded_from": [
+    "https://www.legislation.gov.au/F2017L01658/2026-10-08/2026-10-08/text/original/pdf"
+   ],
+   "files": [
+    {
+     "file": "au-cth/insurance-contracts-regulations-2017-cth.pdf",
+     "sha256": "4cd3cfa243aa2a817a4c9d27ecb813d405e1ab3cd2d4a3be69e185fc54f63889",
+     "bytes": 756888
+    }
+   ],
+   "why_we_hold_it": "Standard cover, including flood definition.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "C2011A00137",
+   "title": "Work Health and Safety Act 2011 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 16, 1 July 2024",
+   "official_page": "https://www.legislation.gov.au/C2011A00137/latest/downloads",
+   "downloaded_from": [
+    "https://www.legislation.gov.au/C2011A00137/2024-07-01/2024-07-01/text/original/pdf"
+   ],
+   "files": [
+    {
+     "file": "au-cth/work-health-and-safety-act-2011-cth.pdf",
+     "sha256": "cce286199bdce2acdcb034d08c4ad6236783c19b6ddf233464e9d25a5ec4e7d4",
+     "bytes": 931053
+    }
+   ],
+   "why_we_hold_it": "Primary duty of care for restoration businesses (Commonwealth jurisdiction).",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "F2011L02664",
+   "title": "Work Health and Safety Regulations 2011 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 28, 25 March 2025",
+   "official_page": "https://www.legislation.gov.au/F2011L02664/latest/downloads",
+   "downloaded_from": [
+    "https://www.legislation.gov.au/F2011L02664/2025-03-25/2025-03-25/text/original/pdf"
+   ],
+   "files": [
+    {
+     "file": "au-cth/work-health-and-safety-regulations-2011-cth.pdf",
+     "sha256": "a5c7a56dd829c74bd6dd6786c211c63ac0f9b5f513f0e80cdf904edfac91e82f",
+     "bytes": 1827620
+    }
+   ],
+   "why_we_hold_it": "Asbestos, hazardous chemicals, silica (Commonwealth jurisdiction).",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "C2004A00109",
+   "title": "Competition and Consumer Act 2010 (Cth), incl. Sch 2 Australian Consumer Law",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 167, 16 September 2026",
+   "official_page": "https://www.legislation.gov.au/C2004A00109/latest/downloads",
+   "downloaded_from": [
+    "https://www.legislation.gov.au/C2004A00109/2026-09-16/2026-09-16/text/original/pdf/1",
+    "https://www.legislation.gov.au/C2004A00109/2026-09-16/2026-09-16/text/original/pdf/2",
+    "https://www.legislation.gov.au/C2004A00109/2026-09-16/2026-09-16/text/original/pdf/3",
+    "https://www.legislation.gov.au/C2004A00109/2026-09-16/2026-09-16/text/original/pdf/4"
+   ],
+   "files": [
+    {
+     "file": "au-cth/competition-and-consumer-act-2010-cth-vol1.pdf",
+     "sha256": "87e2f9b7ed511b704a7d7d56e3ea96990bdba72dd38870553ac6bfcf5bf69af7",
+     "bytes": 2231029
+    },
+    {
+     "file": "au-cth/competition-and-consumer-act-2010-cth-vol2.pdf",
+     "sha256": "aed94c8abeb604136fdbc0446f4cf8c592030994af0bb31c692b33ca87efbb96",
+     "bytes": 2215375
+    },
+    {
+     "file": "au-cth/competition-and-consumer-act-2010-cth-vol3.pdf",
+     "sha256": "114b3f333418b65b6d91ad9010e9c3157c4d23b3bace2da415f13398ed6e7dee",
+     "bytes": 2370336
+    },
+    {
+     "file": "au-cth/competition-and-consumer-act-2010-cth-vol4.pdf",
+     "sha256": "f9c20a584170876838bd3393d8ea40518325e38c67e9b353a0dd5345c6440820",
+     "bytes": 2521554
+    }
+   ],
+   "why_we_hold_it": "Misleading conduct and consumer guarantees for restoration services and marketing claims.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "act-1977-047",
+   "title": "Evidence Act 1977 (Qld)",
+   "jurisdiction": "AU-QLD",
+   "version": "Current as at 29 October 2026",
+   "official_page": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-1977-047",
+   "downloaded_from": [
+    "https://www.legislation.qld.gov.au/view/pdf/inforce/current/act-1977-047"
+   ],
+   "files": [
+    {
+     "file": "au-qld/evidence-act-1977-qld.pdf",
+     "sha256": "1cdb156d556237ed633887fdba59b7f0605236b71b2208742a9e2bb49c06e11c",
+     "bytes": 2567644
+    }
+   ],
+   "why_we_hold_it": "Queensland is not a uniform Evidence Act state; RestoreAssist is Queensland-based.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.qld.gov.au/copyright",
+   "attribution": "Sourced from the Queensland Legislation website at 3 November 2026. For the latest information on Queensland Government legislation please go to https://www.legislation.qld.gov.au."
+  },
+  {
+   "id": "act-2011-018",
+   "title": "Work Health and Safety Act 2011 (Qld)",
+   "jurisdiction": "AU-QLD",
+   "version": "Current as at 3 August 2026",
+   "official_page": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2011-018",
+   "downloaded_from": [
+    "https://www.legislation.qld.gov.au/view/pdf/inforce/current/act-2011-018"
+   ],
+   "files": [
+    {
+     "file": "au-qld/work-health-and-safety-act-2011-qld.pdf",
+     "sha256": "0ac3b1a4a5d248891fedfabdfa37056df0392bc31567dd7199cfc6d5c009dfba",
+     "bytes": 2401428
+    }
+   ],
+   "why_we_hold_it": "WHS primary duty for Queensland restoration work.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.qld.gov.au/copyright",
+   "attribution": "Sourced from the Queensland Legislation website at 3 November 2026. For the latest information on Queensland Government legislation please go to https://www.legislation.qld.gov.au."
+  },
+  {
+   "id": "sl-2011-0240",
+   "title": "Work Health and Safety Regulation 2011 (Qld)",
+   "jurisdiction": "AU-QLD",
+   "version": "Current as at 29 March 2026",
+   "official_page": "https://www.legislation.qld.gov.au/view/html/inforce/current/sl-2011-0240",
+   "downloaded_from": [
+    "https://www.legislation.qld.gov.au/view/pdf/inforce/current/sl-2011-0240"
+   ],
+   "files": [
+    {
+     "file": "au-qld/work-health-and-safety-regulation-2011-qld.pdf",
+     "sha256": "3e6c1d86a31d168b6ad75eff8f7a301e3ed0777d7460ecf36483e6d80c99b6d0",
+     "bytes": 5514551
+    }
+   ],
+   "why_we_hold_it": "Queensland asbestos, silica and hazardous chemical rules.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.qld.gov.au/copyright",
+   "attribution": "Sourced from the Queensland Legislation website at 3 November 2026. For the latest information on Queensland Government legislation please go to https://www.legislation.qld.gov.au."
+  }
+ ]
+}
