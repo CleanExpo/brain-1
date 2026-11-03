@@ -979,6 +979,25 @@
    "licence": "CC BY 4.0",
    "licence_source": "https://www.legislation.gov.au/terms-of-use",
    "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "C2006A00072",
+   "title": "Fuel Tax Act 2006 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 28, 2 April 2026",
+   "official_page": "https://www.legislation.gov.au/C2006A00072/latest/downloads",
+   "files": [
+    {
+     "file": "au-cth/fuel-tax-act-2006.pdf",
+     "sha256": "5239dfbf709b4eb2bd0bd7d35843d7d1c51da5dd1fc695df6057ea2185ceaad9",
+     "bytes": 518443,
+     "downloaded_from": "https://www.legislation.gov.au/C2006A00072/2026-04-02/2026-04-02/text/original/pdf"
+    }
+   ],
+   "why_we_hold_it": "Fuel tax credits: s41-5 entitlement (GST-registered), s47-5 four-year time limit.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
   }
  ],
  "referenced_not_stored": [

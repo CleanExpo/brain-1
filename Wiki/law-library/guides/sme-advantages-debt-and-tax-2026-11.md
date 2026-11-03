@@ -135,6 +135,34 @@ Every point cites the official text held in this law library (`manifest.json` ho
     - Whether a job paid by an insurer falls outside the Act under s61(2)(a)'s exclusion for "a contract of insurance under which a recognised financial institution undertakes ... to provide an indemnity" depends on who the contract was actually with. Lawyer to confirm per job.
 - **QBCC Act 1991:** QBCC licensing and the consequences for directors of a failed building company. Useful context for the receiverships.
 
+## 12. More advantages found with abliteration.ai, each checked against the official text
+
+On Phill's order (03/11/2026) the same situation was put to abliteration.ai (model `abliterated-model-large-v2`, reasoning off, cost about 0.17 credits). No names, figures or client details were sent. Its answer is advisory only. **Only the items below survived checking** against the official copies held here.
+
+| Advantage | Law (checked) | Why it matters to you | Rating |
+|---|---|---|---|
+| **Report GST on a cash basis** | GST Act s29-40: a small business entity may choose it | GST is paid only when the customer pays, so a builder collapse no longer leaves you out of pocket for GST you already paid. It applies from the tax period you choose; ask the agent about the switch-over. Note: the bad-debt GST refund in section 2 only works for invoices reported on accruals. | Safe |
+| **Statutory demand** on a solvent company that owes you | Corporations Act s459E; Corporations Regulations reg 5.4.01AAA: minimum debt **$4,000** | The company has 21 days to pay or apply to set it aside, or it's presumed insolvent. **Not for genuinely disputed debts**, and pointless against companies already in receivership. Lawyer to serve. | Arguable |
+| **Insolvency safe harbour** for your own directors | Corporations Act s588GA | Protects directors from insolvent-trading liability while they pursue a course of action reasonably likely to lead to a better outcome than administration or liquidation. Conditions are strict, including keeping tax lodgments up to date. Adviser needed. | Line-adjacent |
+| **Vary PAYG instalments down** | TAA Sch 1 s45-205 | If this year's profit will be lower because of the bad debts, lower the quarterly instalments now. Under-varying by too much attracts interest. | Arguable |
+| **Penalty remission** (late lodgment and similar) | TAA Sch 1 s298-20 | The Commissioner may remit penalties. Ask alongside the interest-charge remission in section 3. | Arguable |
+| **Super deduction timing** | ITAA 1997 s290-60 | Employer contributions are deductible in the year they're **paid**, so pay before 30 June to claim this year. | Safe |
+| **Small business restructure roll-over** | ITAA 1997 Subdiv 328-G (s328-430) | Move business assets between your entities without income tax or CGT, if ultimate economic ownership doesn't change. Relevant if you reorganise companies after this. | Arguable |
+| **Fuel tax credits** | Fuel Tax Act 2006 s41-5 (registered for GST); s47-5: claim within **4 years** | Fuel for generators, plant and off-road equipment, and for heavy vehicles, earns a credit on the BAS. Commonly missed, and claimable 4 years back. | Safe |
+| **Queensland payroll tax** | Payroll Tax Act 1971 (Qld) s29: annual deduction based on **$1.3 million** | Payrolls under that amount effectively pay none. Group with related companies when you count. Check if wages are near it. | Safe |
+
+**Gave a wrong or unsupported answer; corrected or not used:**
+- Cited GST "s29-20" for bad debts. The bad-debt rule is s21-5 (section 2); s29-20 only says which BAS period an adjustment goes in.
+- Cited GST "s29-11" for cash accounting. No such section; it's s29-40.
+- Cited "ss 607A–607V" for small business restructuring. No such sections; it's Part 5.3B (s453B).
+- Cited "PS LA 2011/20" for interest remission. It's PS LA 2011/12 (section 3).
+- Called PS LA 2011/18 "deferral of payment". It's about enforcement measures.
+- Cited "TAA s45-128" for PAYG variation. No such section; it's s45-205.
+- Said voluntary administration avoids a lockdown director penalty. s269-30 says only payment does.
+- Suggested lodging a proof of debt with a receiver. Proofs of debt are lodged in a liquidation (s553); receivers act for the secured lender.
+- Called Queensland retention trusts a general protection. They only exist under project-trust contracts, which carry the same big-contract threshold (BIF Act s32 and s33).
+- Several items it marked "unsure" itself (revenue ruling numbers, Duties Act sections, car limit) weren't used.
+
 ## What's needed next, in order
 
 1. Fresh Xero data: the ATO app reconnect. Code fix UNI-3198 is in review.
@@ -152,6 +180,7 @@ Every point cites the official text held in this law library (`manifest.json` ho
   - Industry Research and Development Act 1986, compilation 34 (21/02/2025)
   - Income Tax Rates Act 1986, compilation 66 (01/07/2026)
   - Corporations Regulations 2001 (01/09/2026 compilation)
+  - Fuel Tax Act 2006, compilation 28
 - **Queensland Acts (CC BY 4.0):**
   - Building Industry Fairness (Security of Payment) Act 2017 (current as at 28/04/2026)
   - QBCC Act 1991
