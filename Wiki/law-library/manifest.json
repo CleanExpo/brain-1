@@ -905,6 +905,80 @@
    "licence": "CC BY 4.0",
    "licence_source": "https://www.legislation.gov.au/terms-of-use",
    "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "C2004A03348",
+   "title": "Income Tax Rates Act 1986 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 66, compilation date 1 July 2026",
+   "official_page": "https://www.legislation.gov.au/C2004A03348/latest/downloads",
+   "files": [
+    {
+     "file": "au-cth/income-tax-rates-act-1986.pdf",
+     "sha256": "b0ea079c23bbe7a518eca4aae31fa903b3222d01ec6cbf69ffb2fce75ae5755c",
+     "bytes": 602465,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A03348/2026-07-01/2026-07-01/text/original/pdf"
+    }
+   ],
+   "why_we_hold_it": "Company rate: s23(2) 25% for a base rate entity, else 30%; s23AA definition (turnover under $50m, passive income 80% or less).",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "F2001B00274",
+   "title": "Corporations Regulations 2001 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 214, compilation date 1 September 2026",
+   "official_page": "https://www.legislation.gov.au/F2001B00274/latest/downloads",
+   "files": [
+    {
+     "file": "au-cth/corporations-regulations-2001-vol01.pdf",
+     "sha256": "819c6f6572744386bcb6010e8508e5d5b76316fe4381942b62dcfac553462476",
+     "bytes": 1173285,
+     "downloaded_from": "https://www.legislation.gov.au/F2001B00274/2026-09-01/2026-09-01/text/original/pdf/1"
+    },
+    {
+     "file": "au-cth/corporations-regulations-2001-vol02.pdf",
+     "sha256": "ed54613e8a5da5eba997514a547612c9e442e97f38a7da51ce06a177ef8f2efe",
+     "bytes": 1137311,
+     "downloaded_from": "https://www.legislation.gov.au/F2001B00274/2026-09-01/2026-09-01/text/original/pdf/2"
+    },
+    {
+     "file": "au-cth/corporations-regulations-2001-vol03.pdf",
+     "sha256": "59695c45b20e3675e247af5a3f4132c3e49d15355aca4ec36dabb71d3f0a80c4",
+     "bytes": 1733322,
+     "downloaded_from": "https://www.legislation.gov.au/F2001B00274/2026-09-01/2026-09-01/text/original/pdf/3"
+    },
+    {
+     "file": "au-cth/corporations-regulations-2001-vol04.pdf",
+     "sha256": "e67f7e0adf411d887be84249d3df6b2136c547b7b342b74f4ed15359b75d9a99",
+     "bytes": 1198224,
+     "downloaded_from": "https://www.legislation.gov.au/F2001B00274/2026-09-01/2026-09-01/text/original/pdf/4"
+    },
+    {
+     "file": "au-cth/corporations-regulations-2001-vol05.pdf",
+     "sha256": "1684d17d7ce76f9b886465620f57498b97d6d9cc6f8ec1b65623f55b71b0ebdc",
+     "bytes": 5105446,
+     "downloaded_from": "https://www.legislation.gov.au/F2001B00274/2026-09-01/2026-09-01/text/original/pdf/5"
+    },
+    {
+     "file": "au-cth/corporations-regulations-2001-vol06.pdf",
+     "sha256": "b4de9c1350656c0f0844d2a79baf3435e63c1d0710e49a8c26e49c1b3c24b790",
+     "bytes": 983950,
+     "downloaded_from": "https://www.legislation.gov.au/F2001B00274/2026-09-01/2026-09-01/text/original/pdf/6"
+    },
+    {
+     "file": "au-cth/corporations-regulations-2001-vol07.pdf",
+     "sha256": "de55f8c26b54645b35340a6802ef25795a7ebd440f112196862eead521c6f0fd",
+     "bytes": 794776,
+     "downloaded_from": "https://www.legislation.gov.au/F2001B00274/2026-09-01/2026-09-01/text/original/pdf/7"
+    }
+   ],
+   "why_we_hold_it": "Small business restructuring eligibility: reg 5.3B.03 (liabilities no more than $1 million; 7-year look-backs).",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
   }
  ],
  "referenced_not_stored": [

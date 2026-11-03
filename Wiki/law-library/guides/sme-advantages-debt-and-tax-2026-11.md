@@ -79,10 +79,11 @@ Every point cites the official text held in this law library (`manifest.json` ho
   - The ATO supports a plan that pays creditors more than a winding up would.
   - Before the plan goes out, all lodgments must be up to date and employee entitlements paid, or the company must be "substantially compliant".
   - The page lists the supporting information the ATO needs.
-- **When it fits:** only if a company can't pay its own debts and wants to keep trading. Third-party sources say total liabilities must be under $1 million [UNCONFIRMED: check the Corporations Regulations]. **This is an option to know about. Nothing so far says it's needed.**
+- **When it fits:** only if a company can't pay its own debts and wants to keep trading. Corporations Regulations 2001 reg 5.3B.03(1) (checked) caps eligibility at total liabilities for admissible debts and claims of **no more than $1 million** on the day the restructuring begins. Reg 5.3B.03(2) and (3) add 7-year look-back periods on prior restructuring or simplified liquidation. **This is an option to know about. Nothing so far says it's needed.**
 
 ## 6. Company tax rate check: 25%, not 30% (Safe)
 
+- **The law:** Income Tax Rates Act 1986 s23(2) (checked) taxes a base rate entity at **25%**, otherwise 30%. s23AA defines it: no more than 80% base rate entity passive income, and aggregated turnover under **$50 million**.
 - **The ATO's view:**
   - LCR 2019/5: a company is a "base rate entity", taxed at the lower rate, if its turnover is under $50 million and no more than 80% of its income is passive.
   - TR 2019/1 explains when a company is carrying on a business.
@@ -128,7 +129,10 @@ Every point cites the official text held in this law library (`manifest.json` ho
   - Either way, the receiver's written estimate is what triggers the bad-debt deduction in section 1.
 - **Queensland project trusts** (Building Industry Fairness (Security of Payment) Act 2017):
   - **s12 and s14:** a project trust is required only where the builder's head contract is $10 million or more (private work) or $1 million or more (State work). When one exists, money held for subcontractors is held on trust. Insurance repair jobs are unlikely to meet that threshold. Check any large project.
-  - The same Act's payment claim and adjudication process may help on private jobs [UNCONFIRMED: whether it applies to residential homeowner contracts. Lawyer to confirm].
+  - **Payment claims and adjudication (BIF Act Chapter 3):** s61(2)(b) (checked) says the chapter does **not** apply to a contract for domestic building work where a resident owner is a party and the work is on the home they live in or intend to live in. So:
+    - **Homeowner jobs** (you contracted directly with the person living there): no statutory payment claim. Recover through demand, then the Queensland Civil and Administrative Tribunal or the courts.
+    - **Jobs contracted through a builder, a landlord, an investor or a business:** the payment claim process can apply.
+    - Whether a job paid by an insurer falls outside the Act under s61(2)(a)'s exclusion for "a contract of insurance under which a recognised financial institution undertakes ... to provide an indemnity" depends on who the contract was actually with. Lawyer to confirm per job.
 - **QBCC Act 1991:** QBCC licensing and the consequences for directors of a failed building company. Useful context for the receiverships.
 
 ## What's needed next, in order
@@ -146,6 +150,8 @@ Every point cites the official text held in this law library (`manifest.json` ho
   - Taxation Administration Act 1953, compilation 227 (01/10/2026)
   - Corporations Act 2001, compilation 149 (19/09/2026)
   - Industry Research and Development Act 1986, compilation 34 (21/02/2025)
+  - Income Tax Rates Act 1986, compilation 66 (01/07/2026)
+  - Corporations Regulations 2001 (01/09/2026 compilation)
 - **Queensland Acts (CC BY 4.0):**
   - Building Industry Fairness (Security of Payment) Act 2017 (current as at 28/04/2026)
   - QBCC Act 1991
