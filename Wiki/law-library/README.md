@@ -35,6 +35,8 @@ Unchanged official copies of the laws the Unite-Group businesses work under, kep
 
 Collected for the Disaster Recovery group's unpaid-debt and tax work. **Start with the guide:** [guides/sme-advantages-debt-and-tax-2026-11.md](guides/sme-advantages-debt-and-tax-2026-11.md). It maps each advantage to the exact section and ATO paragraph, and rates it Safe, Arguable or Line-adjacent.
 
+**Deep review of Disaster Recovery Qld's books (03/11/2026):** [guides/ato-deep-review-drq-2026-11.md](guides/ato-deep-review-drq-2026-11.md). Money to claim back, exposures to fix before the ATO finds them, R&D scope, and the time limits that decide what's still claimable.
+
 - **ATO documents** are licensed under the ATO copyright notice: *"You are free to copy, adapt, modify, transmit and distribute this material as you wish (but not in any way that suggests the ATO or the Commonwealth endorses you or any of your services or products)."* (https://www.ato.gov.au/about-ato/using-our-website/copyright-notice). Attribution: © Australian Taxation Office for the Commonwealth of Australia.
 - **How the ATO pages were fetched:** ato.gov.au refuses requests from cloud data centres, so they were downloaded from Phill's own Mac on its normal home connection, one page at a time with a 2-second pause. That's how any visitor downloads a public page; no login or protection was bypassed.
 - **What's stored:** each ATO page as downloaded (`.html`) plus our plain-text extract (`.txt`) for searching.
