@@ -1,0 +1,73 @@
+{
+  "schema": "unite-group.crm.synthex_routing_draft.v1",
+  "never_publish": true,
+  "status": "awaiting_phill_yes",
+  "created_at_aest": "2026-11-07T06:15:00+10:00",
+  "date": "2026-11-07",
+  "product": {
+    "name": "Mitigation Invoice Check Pack",
+    "slug": "mitigation-invoice-check-pack",
+    "price_aud_incl_gst": 45,
+    "optional_member_price_aud": 29,
+    "optional_bundle_with_drying_proof_pack_aud": 79,
+    "optional_bundle_with_claim_lock_pack_aud": 69,
+    "optional_bundle_all_three_aud": 99,
+    "grounds": ["disaster-recovery", "carsi", "nrpg", "unite-group", "restoreassist"],
+    "one_liner": "Check the days before you pay.",
+    "cta_keyword": "CHECK",
+    "files_path": "/workspace/painpoint/out-2026-11-07/"
+  },
+  "problem": {
+    "chosen": "Mitigation invoice / equipment-day / labour-hour distrust (homeowner + restorer reconciliation)",
+    "not_chosen": [
+      "Insurer soft-yes→denial (already shipped 2026-11-06 Claim Acceptance Lock Pack)",
+      "Emergency overscope / fear-pressure (partially addressed by Day-0; candidate later)",
+      "Drying proof field logs (already shipped 2026-11-05)",
+      "Contractor leads/marketing (thin authentic signal this run)"
+    ]
+  },
+  "posts": [
+    {
+      "id": "li-1",
+      "channel": "linkedin",
+      "audience": "homeowners_and_restorers",
+      "cta": "comment CHECK",
+      "status": "draft_only",
+      "source_file": "posts.md#post-1"
+    },
+    {
+      "id": "li-x-2",
+      "channel": "linkedin_or_x",
+      "audience": "restoration_contractors",
+      "cta": "comment CHECK",
+      "status": "draft_only",
+      "source_file": "posts.md#post-2"
+    },
+    {
+      "id": "fb-li-3",
+      "channel": "facebook_or_linkedin",
+      "audience": "disaster_recovery_homeowners_au",
+      "cta": "comment CHECK",
+      "status": "draft_only",
+      "source_file": "posts.md#post-3"
+    }
+  ],
+  "marketing_gates": {
+    "gate1_words": "PASS",
+    "gate1_visual": "PASS_brief_only",
+    "gate1_sound": "FAIL_missing_asset",
+    "gate2_audience": "PASS_type_C_community_signal",
+    "gate3_engagement": "FAIL_no_own_history"
+  },
+  "routing": {
+    "destination": "synthex",
+    "action_if_phill_yes": "create_draft_campaign_only_still_no_auto_publish",
+    "action_now": "none"
+  },
+  "ops_board_log_line": "Pain-engine day 3 (2026-11-07): researched invoice/denial/overscope; chose Mitigation Invoice Check Pack (equipment-day distrust); A$45 drafts in /workspace/painpoint/out-2026-11-07/; CRM→Synthex payload drafted only (never_publish); G3 FAIL until real post measured; awaiting Phill yes.",
+  "notes": [
+    "Do not call Resend, Slack, LinkedIn, X, or Synthex publish APIs.",
+    "brain-1 PR not opened by this agent; parent owns that if needed.",
+    "Day-2 flagged this theme as strong #2; day-3 reconfirmed with fresh Arctic Shift latest-100 + ID reads."
+  ]
+}
