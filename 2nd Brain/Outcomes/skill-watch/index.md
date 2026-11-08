@@ -1,7 +1,7 @@
 ---
 type: index
 name: Outcomes/skill-watch
-description: OKF index — 52 concepts, 0 subfolders
+description: OKF index — 53 concepts, 0 subfolders
 okf_version: "0.1"
 updated: 2026-11-09
 ---
@@ -64,4 +64,5 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-11-06-skill-watch]] — Skill watch — 2026-11-06
 - [[2026-11-07-skill-watch]] — Skill watch — 2026-11-07
 - [[2026-11-08-skill-watch]] — Skill watch — 2026-11-08
+- [[2026-11-09-skill-watch]] — Skill watch — 2026-11-09
 
