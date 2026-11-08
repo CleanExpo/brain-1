@@ -13,7 +13,8 @@ Usage:
   python3 post_ingest.py --status        # print the last run's status JSON
 
 Outcome is one of PASS, FAIL or UNAVAILABLE per stage, written to
-~/.local/state/brain1-post-ingest/status.json. Never force-pushes, never stages
+~/.local/state/brain1-post-ingest/status.json (publish runs only; --seek writes
+seek-status.json, so --status always shows the last publish). Never force-pushes, never stages
 anything except index.md files the indexer rewrote, never prints a credential.
 Exit codes: 0 all stages PASS; 1 a stage FAILED; 2 a stage was UNAVAILABLE
 (e.g. no credential, another run holds the lock); 3 merge conflict (aborted, BLOCKED).
@@ -50,7 +51,10 @@ def git(*args: str, check: bool = False) -> subprocess.CompletedProcess:
 def write_status(status: dict) -> None:
     STATE.mkdir(parents=True, exist_ok=True)
     status["finished_at"] = time.strftime("%Y-%m-%dT%H:%M:%S%z")
-    (STATE / "status.json").write_text(json.dumps(status, indent=2), encoding="utf-8")
+    # A seek run never overwrites the publish record: status.json (what --status prints)
+    # always describes the last publish run, so its PASS means index+push+corpus passed.
+    name = "seek-status.json" if status.get("mode") == "seek" else "status.json"
+    (STATE / name).write_text(json.dumps(status, indent=2), encoding="utf-8")
 
 
 def ahead_behind() -> tuple[int, int]:
