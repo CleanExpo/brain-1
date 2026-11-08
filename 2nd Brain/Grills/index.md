@@ -3,7 +3,7 @@ type: index
 name: Grills
 description: OKF index — 12 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-10-21
+updated: 2026-10-23
 ---
 
 <!-- okf:generated -->
@@ -24,6 +24,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[16-harness-guardrail-audit]] — Grill transcript — harness-guardrail-audit
 - [[18-owners-corner]] — Grill transcript — owners-corner
 - [[19-owner-led-groups]] — Grill transcript — owner-led groups (Owners Corner)
+- [[ra-first-paying-clients-2026-10-12]] — Grill transcript — RestoreAssist: first paying clients
 
 - [[21-founder-waiting-items]] — Grill transcript — founder waiting items (03/11: DR one home, UNI-3146, daily 6pm batch)
 - [[22-founder-batch-2026-11-04]] — Grill transcript — founder batch 04/11 (10 items: bot row grant, heartbeat token one home, PDO #965, Cursor PRs, Gmail sign-in)

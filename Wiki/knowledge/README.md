@@ -23,7 +23,24 @@ Harvard, Oxford, Adelaide, Monash…), papers, studies, standards, whitepapers, 
 - `property-durability/` — building science, materials, failure modes
 - `cleaning-chemistry/` — surfactants, pH, solvents, oxidation, TACT
 - `indoor-environmental/` — IEQ, mould science, air quality, IICRC S520 science
-- `remediation-restoration/` — `water-damage/` `fire-smoke/` `mould/` `biohazard/` `crime-scene-trauma/`
+- `remediation-restoration/` — `water-damage/` `fire-smoke/` `mould/` `biohazard/` `crime-scene-trauma/` `standards/`
+
+Restoration World library (wave 1, 22/10/2026). Notes here also carry `apprentice_year` (1-4), `jurisdiction` and
+`game` facets and an `## In the game` section; `scripts/check_library.py` checks them. See
+[[08-rw-knowledge-pipeline]] and [[09-rw-apprenticeship-4-years]].
+- `electrical-solar/` — solar PV, batteries, electrical safety after water and fire
+- `plumbing-gas/` — plumbing and gas as causes and hazards, licensed-trade boundaries
+- `whs-chemicals/` — WHS law, codes of practice, chemical handling, PPE (AU and NZ)
+- `insurance-claims/` — domestic and commercial insurance, business interruption, the claim chain
+- `property-management/` — residential tenancy, strata, commercial leasing and facilities
+- `occupant-welfare/` — health conditions, vulnerable people, pets and plants
+- `game-design/` — Football Manager depth, apprenticeship models, learning science
+- `property-durability/insulation/` — insulated and uninsulated buildings in restoration
+- `engineering-physics/` — video lectures and courses on building physics, engineering science and building engineering, each linked to the game model or decision it grounds
+- `training-recognition/` — how the game's training could be recognised: training packages and units, RTOs and RPL, micro-credentials, NATA, JAS-ANZ and ISO/IEC 17024, industry bodies
+- `game-development/` — building the game: strategy and sim design, progression, assessment, graphics, Godot engine, UX and accessibility, production and business, AI and procedural content
+- `trade-events/` — the CleanExpo247 market: exhibition industry, virtual trade platforms, regulation and CPD, cleaning and restoration shows, business models
+- `digital-collectibles/` — NFTs and in-game collectibles: how they work and what they cost, what happened in games and brands, and what app stores and Australian law say
 
 ## The unit: one page per source
 Every ingested source becomes one markdown page following [`_TEMPLATE.md`](_TEMPLATE.md):

@@ -1,0 +1,1029 @@
+{
+ "retrieved": "2026-11-03",
+ "note": "Every file here is an unchanged official copy. sha256 is of the file as downloaded.",
+ "documents": [
+  {
+   "id": "C2004A04858",
+   "title": "Evidence Act 1995 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 35, 10 June 2025",
+   "official_page": "https://www.legislation.gov.au/C2004A04858/latest/downloads",
+   "downloaded_from": [
+    "https://www.legislation.gov.au/C2004A04858/2025-06-10/2025-06-10/text/original/pdf"
+   ],
+   "files": [
+    {
+     "file": "au-cth/evidence-act-1995-cth.pdf",
+     "sha256": "1ffa525b27db12e527f8a9a019bfb5b0503bebbd100a65b443a840662fbf05af",
+     "bytes": 762714
+    }
+   ],
+   "why_we_hold_it": "Business records (s69), device presumptions (s146-147), proof of documents (s48), expert opinion (s79). Drives RestoreAssist evidence design.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "C2004A03712",
+   "title": "Privacy Act 1988 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 104, 4 June 2026",
+   "official_page": "https://www.legislation.gov.au/C2004A03712/latest/downloads",
+   "downloaded_from": [
+    "https://www.legislation.gov.au/C2004A03712/2026-06-04/2026-06-04/text/original/pdf"
+   ],
+   "files": [
+    {
+     "file": "au-cth/privacy-act-1988-cth.pdf",
+     "sha256": "443e895f1e1536763af78e4553d469b0857a84553ca0c011ed796a623f954e38",
+     "bytes": 1920725
+    }
+   ],
+   "why_we_hold_it": "Australian Privacy Principles for policyholder personal information in claim files.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "C2004A01214",
+   "title": "Spam Act 2003 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 10, 10 March 2016",
+   "official_page": "https://www.legislation.gov.au/C2004A01214/latest/downloads",
+   "downloaded_from": [
+    "https://www.legislation.gov.au/C2004A01214/2016-03-10/2016-03-10/text/original/pdf"
+   ],
+   "files": [
+    {
+     "file": "au-cth/spam-act-2003-cth.pdf",
+     "sha256": "a58a1a0ef7fc2d65fdf945f84a1feed03cbc3d2353c148a59f2311d732604ff1",
+     "bytes": 1027376
+    }
+   ],
+   "why_we_hold_it": "Consent and unsubscribe rules for the NRPG email outreach.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "C2004A02944",
+   "title": "Insurance Contracts Act 1984 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 33, 8 October 2026",
+   "official_page": "https://www.legislation.gov.au/C2004A02944/latest/downloads",
+   "downloaded_from": [
+    "https://www.legislation.gov.au/C2004A02944/2026-10-08/2026-10-08/text/original/pdf"
+   ],
+   "files": [
+    {
+     "file": "au-cth/insurance-contracts-act-1984-cth.pdf",
+     "sha256": "b5824ac22e11863f69228aaf60d82b2bd4874697fdeb2574d8e7519683169df7",
+     "bytes": 794124
+    }
+   ],
+   "why_we_hold_it": "Utmost good faith and claims conduct between insurer and insured.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "F2017L01658",
+   "title": "Insurance Contracts Regulations 2017 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 3, 8 October 2026",
+   "official_page": "https://www.legislation.gov.au/F2017L01658/latest/downloads",
+   "downloaded_from": [
+    "https://www.legislation.gov.au/F2017L01658/2026-10-08/2026-10-08/text/original/pdf"
+   ],
+   "files": [
+    {
+     "file": "au-cth/insurance-contracts-regulations-2017-cth.pdf",
+     "sha256": "4cd3cfa243aa2a817a4c9d27ecb813d405e1ab3cd2d4a3be69e185fc54f63889",
+     "bytes": 756888
+    }
+   ],
+   "why_we_hold_it": "Standard cover, including flood definition.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "C2011A00137",
+   "title": "Work Health and Safety Act 2011 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 16, 1 July 2024",
+   "official_page": "https://www.legislation.gov.au/C2011A00137/latest/downloads",
+   "downloaded_from": [
+    "https://www.legislation.gov.au/C2011A00137/2024-07-01/2024-07-01/text/original/pdf"
+   ],
+   "files": [
+    {
+     "file": "au-cth/work-health-and-safety-act-2011-cth.pdf",
+     "sha256": "cce286199bdce2acdcb034d08c4ad6236783c19b6ddf233464e9d25a5ec4e7d4",
+     "bytes": 931053
+    }
+   ],
+   "why_we_hold_it": "Primary duty of care for restoration businesses (Commonwealth jurisdiction).",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "F2011L02664",
+   "title": "Work Health and Safety Regulations 2011 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 28, 25 March 2025",
+   "official_page": "https://www.legislation.gov.au/F2011L02664/latest/downloads",
+   "downloaded_from": [
+    "https://www.legislation.gov.au/F2011L02664/2025-03-25/2025-03-25/text/original/pdf"
+   ],
+   "files": [
+    {
+     "file": "au-cth/work-health-and-safety-regulations-2011-cth.pdf",
+     "sha256": "a5c7a56dd829c74bd6dd6786c211c63ac0f9b5f513f0e80cdf904edfac91e82f",
+     "bytes": 1827620
+    }
+   ],
+   "why_we_hold_it": "Asbestos, hazardous chemicals, silica (Commonwealth jurisdiction).",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "C2004A00109",
+   "title": "Competition and Consumer Act 2010 (Cth), incl. Sch 2 Australian Consumer Law",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 167, 16 September 2026",
+   "official_page": "https://www.legislation.gov.au/C2004A00109/latest/downloads",
+   "downloaded_from": [
+    "https://www.legislation.gov.au/C2004A00109/2026-09-16/2026-09-16/text/original/pdf/1",
+    "https://www.legislation.gov.au/C2004A00109/2026-09-16/2026-09-16/text/original/pdf/2",
+    "https://www.legislation.gov.au/C2004A00109/2026-09-16/2026-09-16/text/original/pdf/3",
+    "https://www.legislation.gov.au/C2004A00109/2026-09-16/2026-09-16/text/original/pdf/4"
+   ],
+   "files": [
+    {
+     "file": "au-cth/competition-and-consumer-act-2010-cth-vol1.pdf",
+     "sha256": "87e2f9b7ed511b704a7d7d56e3ea96990bdba72dd38870553ac6bfcf5bf69af7",
+     "bytes": 2231029
+    },
+    {
+     "file": "au-cth/competition-and-consumer-act-2010-cth-vol2.pdf",
+     "sha256": "aed94c8abeb604136fdbc0446f4cf8c592030994af0bb31c692b33ca87efbb96",
+     "bytes": 2215375
+    },
+    {
+     "file": "au-cth/competition-and-consumer-act-2010-cth-vol3.pdf",
+     "sha256": "114b3f333418b65b6d91ad9010e9c3157c4d23b3bace2da415f13398ed6e7dee",
+     "bytes": 2370336
+    },
+    {
+     "file": "au-cth/competition-and-consumer-act-2010-cth-vol4.pdf",
+     "sha256": "f9c20a584170876838bd3393d8ea40518325e38c67e9b353a0dd5345c6440820",
+     "bytes": 2521554
+    }
+   ],
+   "why_we_hold_it": "Misleading conduct and consumer guarantees for restoration services and marketing claims.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "act-1977-047",
+   "title": "Evidence Act 1977 (Qld)",
+   "jurisdiction": "AU-QLD",
+   "version": "Current as at 29 October 2026",
+   "official_page": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-1977-047",
+   "downloaded_from": [
+    "https://www.legislation.qld.gov.au/view/pdf/inforce/current/act-1977-047"
+   ],
+   "files": [
+    {
+     "file": "au-qld/evidence-act-1977-qld.pdf",
+     "sha256": "1cdb156d556237ed633887fdba59b7f0605236b71b2208742a9e2bb49c06e11c",
+     "bytes": 2567644
+    }
+   ],
+   "why_we_hold_it": "Queensland is not a uniform Evidence Act state; RestoreAssist is Queensland-based.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.qld.gov.au/copyright",
+   "attribution": "Sourced from the Queensland Legislation website at 3 November 2026. For the latest information on Queensland Government legislation please go to https://www.legislation.qld.gov.au."
+  },
+  {
+   "id": "act-2011-018",
+   "title": "Work Health and Safety Act 2011 (Qld)",
+   "jurisdiction": "AU-QLD",
+   "version": "Current as at 3 August 2026",
+   "official_page": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2011-018",
+   "downloaded_from": [
+    "https://www.legislation.qld.gov.au/view/pdf/inforce/current/act-2011-018"
+   ],
+   "files": [
+    {
+     "file": "au-qld/work-health-and-safety-act-2011-qld.pdf",
+     "sha256": "0ac3b1a4a5d248891fedfabdfa37056df0392bc31567dd7199cfc6d5c009dfba",
+     "bytes": 2401428
+    }
+   ],
+   "why_we_hold_it": "WHS primary duty for Queensland restoration work.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.qld.gov.au/copyright",
+   "attribution": "Sourced from the Queensland Legislation website at 3 November 2026. For the latest information on Queensland Government legislation please go to https://www.legislation.qld.gov.au."
+  },
+  {
+   "id": "sl-2011-0240",
+   "title": "Work Health and Safety Regulation 2011 (Qld)",
+   "jurisdiction": "AU-QLD",
+   "version": "Current as at 29 March 2026",
+   "official_page": "https://www.legislation.qld.gov.au/view/html/inforce/current/sl-2011-0240",
+   "downloaded_from": [
+    "https://www.legislation.qld.gov.au/view/pdf/inforce/current/sl-2011-0240"
+   ],
+   "files": [
+    {
+     "file": "au-qld/work-health-and-safety-regulation-2011-qld.pdf",
+     "sha256": "3e6c1d86a31d168b6ad75eff8f7a301e3ed0777d7460ecf36483e6d80c99b6d0",
+     "bytes": 5514551
+    }
+   ],
+   "why_we_hold_it": "Queensland asbestos, silica and hazardous chemical rules.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.qld.gov.au/copyright",
+   "attribution": "Sourced from the Queensland Legislation website at 3 November 2026. For the latest information on Queensland Government legislation please go to https://www.legislation.qld.gov.au."
+  },
+  {
+   "id": "swa-model-code-manage-whs-risks-2024",
+   "title": "Model Code of Practice: How to manage work health and safety risks (Safe Work Australia)",
+   "jurisdiction": "AU-MODEL",
+   "version": "November 2024 (file dated 2024-11)",
+   "official_page": "https://www.safeworkaustralia.gov.au/doc/model-code-practice-how-manage-work-health-and-safety-risks",
+   "downloaded_from": [
+    "https://www.safeworkaustralia.gov.au/sites/default/files/2024-11/model_code_of_practice-how_to_manage_work_health_and_safety_risks-nov24.pdf"
+   ],
+   "files": [
+    {
+     "file": "au-model-whs/model-code-how-to-manage-whs-risks-nov-2024.pdf",
+     "sha256": "7a0d0937d7eb98e3019bccc9ae9c04beba185c449d91a8d4364139203ea5f9a1",
+     "bytes": 800134
+    }
+   ],
+   "why_we_hold_it": "The risk-management method every other WHS code builds on; basis for RestoreAssist hazard and SWMS gates. A model code only binds once a jurisdiction approves it.",
+   "licence": "CC BY 4.0 (stated inside the PDF)",
+   "licence_source": "PDF imprint page; site terms https://www.safeworkaustralia.gov.au/copyright",
+   "attribution": "© Commonwealth of Australia. Model Code of Practice: How to manage work health and safety risks (November 2024), Safe Work Australia, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Unchanged copy, downloaded 3 November 2026.",
+   "retrieved_via": "Phill's Mac (the site is unreachable from the cloud workspace)"
+  },
+  {
+   "id": "C2004A05138",
+   "title": "Income Tax Assessment Act 1997 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 268, compilation date 1 October 2026",
+   "official_page": "https://www.legislation.gov.au/C2004A05138/latest/downloads",
+   "files": [
+    {
+     "file": "au-cth/income-tax-assessment-act-1997-vol01.pdf",
+     "sha256": "f70b4670fe5fd51c61731280e4093f6212db7a25ec710a6e913f6db0bd7c9f94",
+     "bytes": 2143348,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A05138/2026-10-01/2026-10-01/text/original/pdf/1"
+    },
+    {
+     "file": "au-cth/income-tax-assessment-act-1997-vol02.pdf",
+     "sha256": "22cb9e5197d444dc4ba6de0b91d883a1afdc28ff9398d86f237b42dcee67c899",
+     "bytes": 2195509,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A05138/2026-10-01/2026-10-01/text/original/pdf/2"
+    },
+    {
+     "file": "au-cth/income-tax-assessment-act-1997-vol03.pdf",
+     "sha256": "bfe3b818d67a5751094cc5101d59692363797a72e29d164c7cde8677d738d874",
+     "bytes": 2749964,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A05138/2026-10-01/2026-10-01/text/original/pdf/3"
+    },
+    {
+     "file": "au-cth/income-tax-assessment-act-1997-vol04.pdf",
+     "sha256": "891d1001d01130737fcc968e7a60340a9a3f42928bb0f6018017e3e2741763ed",
+     "bytes": 2802497,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A05138/2026-10-01/2026-10-01/text/original/pdf/4"
+    },
+    {
+     "file": "au-cth/income-tax-assessment-act-1997-vol05.pdf",
+     "sha256": "6bc3761d1c208ddfccbd53ccac129b81b187057258538c2691fa3939795c9af1",
+     "bytes": 2727003,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A05138/2026-10-01/2026-10-01/text/original/pdf/5"
+    },
+    {
+     "file": "au-cth/income-tax-assessment-act-1997-vol06.pdf",
+     "sha256": "66958a1bf85b16b1d3dbf45086bcf67eba1702e22430bce03cbef7e67c32d883",
+     "bytes": 2064652,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A05138/2026-10-01/2026-10-01/text/original/pdf/6"
+    },
+    {
+     "file": "au-cth/income-tax-assessment-act-1997-vol07.pdf",
+     "sha256": "166e41ecce62b16830390a6a25abc77e754998d38ffbd5b784172e40e826635e",
+     "bytes": 2782252,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A05138/2026-10-01/2026-10-01/text/original/pdf/7"
+    },
+    {
+     "file": "au-cth/income-tax-assessment-act-1997-vol08.pdf",
+     "sha256": "7d1b5f8d49a5fd80ee55b39716042562106f809e5b49384ef03a1fda6e6aa12a",
+     "bytes": 2407019,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A05138/2026-10-01/2026-10-01/text/original/pdf/8"
+    },
+    {
+     "file": "au-cth/income-tax-assessment-act-1997-vol09.pdf",
+     "sha256": "8da1801d178df6fd73c86f001b4c533c8002479797a0cfc50e39e71c58088cff",
+     "bytes": 3039060,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A05138/2026-10-01/2026-10-01/text/original/pdf/9"
+    },
+    {
+     "file": "au-cth/income-tax-assessment-act-1997-vol10.pdf",
+     "sha256": "bf684d708e16123cd754312cd91932f47150fbbf45f5cb74546bd3704f49f729",
+     "bytes": 1577477,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A05138/2026-10-01/2026-10-01/text/original/pdf/10"
+    },
+    {
+     "file": "au-cth/income-tax-assessment-act-1997-vol11.pdf",
+     "sha256": "35104243fa1d6a895fb10cb89e27c48165adb0c1806eb85a3f903031e390924b",
+     "bytes": 768117,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A05138/2026-10-01/2026-10-01/text/original/pdf/11"
+    },
+    {
+     "file": "au-cth/income-tax-assessment-act-1997-vol12.pdf",
+     "sha256": "470c9209d6c9beeb684e8d08befd26f66beada87ad47d94c72190d4c6ab4cf16",
+     "bytes": 1982202,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A05138/2026-10-01/2026-10-01/text/original/pdf/12"
+    }
+   ],
+   "why_we_hold_it": "Bad debts s25-35; company bad debts s165-120/165-123 (same-owner/business test); small business entity s328-110; $20,000 instant asset write-off s328-180; small business income tax offset s328-355 (individuals only); small business CGT concessions Div 152; R&D tax offset Div 355.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "C1936A00027",
+   "title": "Income Tax Assessment Act 1936 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 193, compilation date 1 October 2026",
+   "official_page": "https://www.legislation.gov.au/C1936A00027/latest/downloads",
+   "files": [
+    {
+     "file": "au-cth/income-tax-assessment-act-1936-vol01.pdf",
+     "sha256": "f7a1b0784f466abe5870d2cc041b2763b23a0fa2c35b9bb6cb4daae9f1b8c24a",
+     "bytes": 1252179,
+     "downloaded_from": "https://www.legislation.gov.au/C1936A00027/2026-10-01/2026-10-01/text/original/pdf/1"
+    },
+    {
+     "file": "au-cth/income-tax-assessment-act-1936-vol02.pdf",
+     "sha256": "1b47d666be0801ed3348710b9050a6348b409ac8eaa4830d3f03d81d81d7c17f",
+     "bytes": 1571937,
+     "downloaded_from": "https://www.legislation.gov.au/C1936A00027/2026-10-01/2026-10-01/text/original/pdf/2"
+    },
+    {
+     "file": "au-cth/income-tax-assessment-act-1936-vol03.pdf",
+     "sha256": "559b91fd8cf8a77f270539a4016a297f6cc027b6cd787f5a71c5c9401f014458",
+     "bytes": 1445744,
+     "downloaded_from": "https://www.legislation.gov.au/C1936A00027/2026-10-01/2026-10-01/text/original/pdf/3"
+    },
+    {
+     "file": "au-cth/income-tax-assessment-act-1936-vol04.pdf",
+     "sha256": "865db374395146853aa487f35cedbb5289609f9d41e61554842dec5f0d5d39c4",
+     "bytes": 1055878,
+     "downloaded_from": "https://www.legislation.gov.au/C1936A00027/2026-10-01/2026-10-01/text/original/pdf/4"
+    },
+    {
+     "file": "au-cth/income-tax-assessment-act-1936-vol05.pdf",
+     "sha256": "5e33e82b327d57d5671faa0f2c565c436c5ca05817883658b199f8e1192d5b49",
+     "bytes": 1159720,
+     "downloaded_from": "https://www.legislation.gov.au/C1936A00027/2026-10-01/2026-10-01/text/original/pdf/5"
+    },
+    {
+     "file": "au-cth/income-tax-assessment-act-1936-vol06.pdf",
+     "sha256": "cc275661cdd2e4ebaf79be418d1b12a26274a93760b38cbcf3a6942dc136a20f",
+     "bytes": 2118651,
+     "downloaded_from": "https://www.legislation.gov.au/C1936A00027/2026-10-01/2026-10-01/text/original/pdf/6"
+    },
+    {
+     "file": "au-cth/income-tax-assessment-act-1936-vol07.pdf",
+     "sha256": "88982097d435fe72af44c17c2f0a588d10b2b91d1cb5c59a84c3354061746fab",
+     "bytes": 516884,
+     "downloaded_from": "https://www.legislation.gov.au/C1936A00027/2026-10-01/2026-10-01/text/original/pdf/7"
+    }
+   ],
+   "why_we_hold_it": "Division 7A (private company loans and payments to shareholders), trust rules; still referenced by TD 2022/11.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "C2004A00446",
+   "title": "A New Tax System (Goods and Services Tax) Act 1999 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 96, compilation date 1 January 2026",
+   "official_page": "https://www.legislation.gov.au/C2004A00446/latest/downloads",
+   "files": [
+    {
+     "file": "au-cth/gst-act-1999-vol01.pdf",
+     "sha256": "ca5511a8acd9b4ac78773e8d5781e97e889e0ad8a050671de3faaf6eb6bab583",
+     "bytes": 1711836,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A00446/2026-01-01/2026-01-01/text/original/pdf/1"
+    },
+    {
+     "file": "au-cth/gst-act-1999-vol02.pdf",
+     "sha256": "b3ebd25254717f074fd26effd7541cda3a988d529d0d4d39309af96f648e6fab",
+     "bytes": 1193470,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A00446/2026-01-01/2026-01-01/text/original/pdf/2"
+    }
+   ],
+   "why_we_hold_it": "Bad debt GST adjustments: s21-5 (decreasing adjustment, written off or overdue 12 months), s21-15; see GSTR 2000/2.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "C1953A00001",
+   "title": "Taxation Administration Act 1953 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 227, compilation date 1 October 2026",
+   "official_page": "https://www.legislation.gov.au/C1953A00001/latest/downloads",
+   "files": [
+    {
+     "file": "au-cth/taxation-administration-act-1953-vol01.pdf",
+     "sha256": "64faac8be8bdc7a525d8c5313bb3d589f54889635097dbdb8200eeb3f92714c9",
+     "bytes": 1980026,
+     "downloaded_from": "https://www.legislation.gov.au/C1953A00001/2026-10-01/2026-10-01/text/original/pdf/1"
+    },
+    {
+     "file": "au-cth/taxation-administration-act-1953-vol02.pdf",
+     "sha256": "388a1e444adc89caea63cd0d147aa57b4efd28494307d92617abb0b6f0ff0054",
+     "bytes": 2482658,
+     "downloaded_from": "https://www.legislation.gov.au/C1953A00001/2026-10-01/2026-10-01/text/original/pdf/2"
+    },
+    {
+     "file": "au-cth/taxation-administration-act-1953-vol03.pdf",
+     "sha256": "e23be6281aab4a0d37eb6d144034880d3dc3af2f05b448f33cf0421fdd81944e",
+     "bytes": 1671657,
+     "downloaded_from": "https://www.legislation.gov.au/C1953A00001/2026-10-01/2026-10-01/text/original/pdf/3"
+    },
+    {
+     "file": "au-cth/taxation-administration-act-1953-vol04.pdf",
+     "sha256": "fc89b732cc17d38e30529cb1156be0c05cc72384618adef4585e735cde1a7835",
+     "bytes": 1123387,
+     "downloaded_from": "https://www.legislation.gov.au/C1953A00001/2026-10-01/2026-10-01/text/original/pdf/4"
+    }
+   ],
+   "why_we_hold_it": "Remission of general interest charge s8AAG; director penalties Div 269 (s269-15); payment arrangements and debt recovery.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "C2004A00818",
+   "title": "Corporations Act 2001 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 149, compilation date 19 September 2026",
+   "official_page": "https://www.legislation.gov.au/C2004A00818/latest/downloads",
+   "files": [
+    {
+     "file": "au-cth/corporations-act-2001-vol01.pdf",
+     "sha256": "96ea8e7d3517907a0590e760241dd9e8e64dc20f5137a08f1fc7666895908ccd",
+     "bytes": 2569160,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A00818/2026-09-19/2026-09-19/text/original/pdf/1"
+    },
+    {
+     "file": "au-cth/corporations-act-2001-vol02.pdf",
+     "sha256": "89c3cb90d1dc2cb6132aaf998a1c96cc1a29720febf1b24b0cf1263bee7d2035",
+     "bytes": 3168715,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A00818/2026-09-19/2026-09-19/text/original/pdf/2"
+    },
+    {
+     "file": "au-cth/corporations-act-2001-vol03.pdf",
+     "sha256": "4238445d73ae6e4e130ea8f3abe7d7c5d12f5c21ba7770b9bb5e3782af19f388",
+     "bytes": 2098378,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A00818/2026-09-19/2026-09-19/text/original/pdf/3"
+    },
+    {
+     "file": "au-cth/corporations-act-2001-vol04.pdf",
+     "sha256": "71d51cb2df9d7e0f59798180ebb25562a9d07397cddbb2a643618fa8c0527998",
+     "bytes": 3502047,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A00818/2026-09-19/2026-09-19/text/original/pdf/4"
+    },
+    {
+     "file": "au-cth/corporations-act-2001-vol05.pdf",
+     "sha256": "63ddf06ef5ff1b9be80979ae129cd37fc9f4e7d023004fddce54d2938bdf633b",
+     "bytes": 2929461,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A00818/2026-09-19/2026-09-19/text/original/pdf/5"
+    },
+    {
+     "file": "au-cth/corporations-act-2001-vol06.pdf",
+     "sha256": "2d0cc0837b74b55db462b4b67dd036e56d98ffcc37e1ee577210c172aa227532",
+     "bytes": 2780057,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A00818/2026-09-19/2026-09-19/text/original/pdf/6"
+    },
+    {
+     "file": "au-cth/corporations-act-2001-vol07.pdf",
+     "sha256": "4eb33cb7ae50cb2f9cda38e2cd76e32e73cc99cd826799c9f512b22a22e7d033",
+     "bytes": 2325657,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A00818/2026-09-19/2026-09-19/text/original/pdf/7"
+    }
+   ],
+   "why_we_hold_it": "Small business restructuring Part 5.3B (s453B restructuring practitioner); provable debts in winding up s553; receivership Part 5.2.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "act-2017-043",
+   "title": "Building Industry Fairness (Security of Payment) Act 2017 (Qld)",
+   "jurisdiction": "AU-QLD",
+   "version": "Current as at 28 April 2026",
+   "official_page": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2017-043",
+   "files": [
+    {
+     "file": "au-qld/building-industry-fairness-security-of-payment-act-2017.pdf",
+     "sha256": "29d2320b34ed52130c1e6706952efbaf77afdf758b9b0613440c109243f2355e",
+     "bytes": 1752350,
+     "downloaded_from": "https://www.legislation.qld.gov.au/view/pdf/inforce/current/act-2017-043"
+    }
+   ],
+   "why_we_hold_it": "Payment claims and adjudication; project trusts (s12, s14: private head contracts $10m+, State $1m+) and retention trusts.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.qld.gov.au/",
+   "attribution": "© State of Queensland. Sourced from Queensland Legislation at 3 November 2026."
+  },
+  {
+   "id": "act-1991-098",
+   "title": "Queensland Building and Construction Commission Act 1991 (Qld)",
+   "jurisdiction": "AU-QLD",
+   "version": "Current as at 1 February 2026",
+   "official_page": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-1991-098",
+   "files": [
+    {
+     "file": "au-qld/qbcc-act-1991.pdf",
+     "sha256": "c91480f5bcc2bb15be6c7d416c175e4727fe0f98beed2330843280d56c4fdea0",
+     "bytes": 3228586,
+     "downloaded_from": "https://www.legislation.qld.gov.au/view/pdf/inforce/current/act-1991-098"
+    }
+   ],
+   "why_we_hold_it": "QBCC licensing, minimum financial requirements, excluded individuals after a builder company fails.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.qld.gov.au/",
+   "attribution": "© State of Queensland. Sourced from Queensland Legislation at 3 November 2026."
+  },
+  {
+   "id": "act-1971-037",
+   "title": "Payroll Tax Act 1971 (Qld)",
+   "jurisdiction": "AU-QLD",
+   "version": "Current as at 22 October 2026",
+   "official_page": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-1971-037",
+   "files": [
+    {
+     "file": "au-qld/payroll-tax-act-1971.pdf",
+     "sha256": "a967670c30ef4328158d802ae98d35a0be6f1e7324197a91b3077dd0b5d4a1c0",
+     "bytes": 1936536,
+     "downloaded_from": "https://www.legislation.qld.gov.au/view/pdf/inforce/current/act-1971-037"
+    }
+   ],
+   "why_we_hold_it": "Payroll tax thresholds, deductions and grouping for SME employers.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.qld.gov.au/",
+   "attribution": "© State of Queensland. Sourced from Queensland Legislation at 3 November 2026."
+  },
+  {
+   "id": "TR-92-18",
+   "title": "TR 92/18 Income tax: bad debts",
+   "jurisdiction": "AU-ATO",
+   "version": "as published 3 November 2026",
+   "official_page": "https://www.ato.gov.au/law/view/document?docid=TXR/TR9218/NAT/ATO/00001",
+   "files": [
+    {
+     "file": "au-ato/tr-92-18.html",
+     "sha256": "8cadc34ed9973ca7a5aec11a73d90c9d23bc9da6050c2202b64dc4b0ae9a4707",
+     "bytes": 172854,
+     "note": "as downloaded"
+    },
+    {
+     "file": "au-ato/tr-92-18.txt",
+     "sha256": "9718f6c6c19c4fb6fdc977e35b80a0aca7c3fb0a6cc36bdbda984e6e26e901db",
+     "bytes": 47928,
+     "note": "plain-text extract of the html, made by us"
+    }
+   ],
+   "why_we_hold_it": "Para 4: receiver/liquidator advice of expected payment makes the remainder bad when given; para 5: must be written off in the year; para 6: must have been included in assessable income.",
+   "licence": "ATO copyright notice: free to copy, adapt, modify, transmit and distribute, without suggesting ATO or Commonwealth endorsement",
+   "licence_source": "https://www.ato.gov.au/about-ato/using-our-website/copyright-notice",
+   "attribution": "© Australian Taxation Office for the Commonwealth of Australia. Retrieved 3 November 2026 from a normal home connection; the ATO site refuses cloud servers."
+  },
+  {
+   "id": "GSTR-2000-2",
+   "title": "GSTR 2000/2 Goods and Services Tax: adjustments for bad debts",
+   "jurisdiction": "AU-ATO",
+   "version": "as published 3 November 2026",
+   "official_page": "https://www.ato.gov.au/law/view/document?docid=GST/GSTR20002/NAT/ATO/00001",
+   "files": [
+    {
+     "file": "au-ato/gstr-2000-2.html",
+     "sha256": "cdca11fb9db5e47887903ac86a86ff5055f67492cfc3adc4502816cbebdc85f8",
+     "bytes": 205859,
+     "note": "as downloaded"
+    },
+    {
+     "file": "au-ato/gstr-2000-2.txt",
+     "sha256": "158c49bf55d4ce2bd84ce6a2562053d217eddfbba64a4bef694bc66be0732f70",
+     "bytes": 46102,
+     "note": "plain-text extract of the html, made by us"
+    }
+   ],
+   "why_we_hold_it": "Decreasing adjustment when written off OR overdue 12 months+ (para 13, 32); increasing adjustment on recovery; written record of write-off (para 28).",
+   "licence": "ATO copyright notice: free to copy, adapt, modify, transmit and distribute, without suggesting ATO or Commonwealth endorsement",
+   "licence_source": "https://www.ato.gov.au/about-ato/using-our-website/copyright-notice",
+   "attribution": "© Australian Taxation Office for the Commonwealth of Australia. Retrieved 3 November 2026 from a normal home connection; the ATO site refuses cloud servers."
+  },
+  {
+   "id": "PSLA-2011-12",
+   "title": "PS LA 2011/12 Remission of general interest charge",
+   "jurisdiction": "AU-ATO",
+   "version": "as published 3 November 2026",
+   "official_page": "https://www.ato.gov.au/law/view/document?docid=PSR/PS201112/NAT/ATO/00001",
+   "files": [
+    {
+     "file": "au-ato/psla-2011-12.html",
+     "sha256": "55f954234d75706c83600e3ab1751d8800d3ee4e107e34197460204689cf425b",
+     "bytes": 184310,
+     "note": "as downloaded"
+    },
+    {
+     "file": "au-ato/psla-2011-12.txt",
+     "sha256": "0e19c9da45c90b6cc4f54630a1ea2d81b6e1bb031f4bceebf21befbb0d869637",
+     "bytes": 35535,
+     "note": "plain-text extract of the html, made by us"
+    }
+   ],
+   "why_we_hold_it": "Para 15: unforeseen collapse of a major debtor is a circumstance beyond the client's control that can justify GIC remission.",
+   "licence": "ATO copyright notice: free to copy, adapt, modify, transmit and distribute, without suggesting ATO or Commonwealth endorsement",
+   "licence_source": "https://www.ato.gov.au/about-ato/using-our-website/copyright-notice",
+   "attribution": "© Australian Taxation Office for the Commonwealth of Australia. Retrieved 3 November 2026 from a normal home connection; the ATO site refuses cloud servers."
+  },
+  {
+   "id": "PSLA-2011-14",
+   "title": "PS LA 2011/14 General debt collection powers and principles",
+   "jurisdiction": "AU-ATO",
+   "version": "as published 3 November 2026",
+   "official_page": "https://www.ato.gov.au/law/view/document?docid=PSR/PS201114/NAT/ATO/00001",
+   "files": [
+    {
+     "file": "au-ato/psla-2011-14.html",
+     "sha256": "331902d0443d5c227b3b6f024e1d0d192b0479d5d314e8b315c077eb4b965b00",
+     "bytes": 216100,
+     "note": "as downloaded"
+    },
+    {
+     "file": "au-ato/psla-2011-14.txt",
+     "sha256": "18e85d3b99db36451e09d729554107f9c8ba9a86faeb60feee397c3b98e23b13",
+     "bytes": 66131,
+     "note": "plain-text extract of the html, made by us"
+    }
+   ],
+   "why_we_hold_it": "Payment arrangements and how the ATO approaches tax debts.",
+   "licence": "ATO copyright notice: free to copy, adapt, modify, transmit and distribute, without suggesting ATO or Commonwealth endorsement",
+   "licence_source": "https://www.ato.gov.au/about-ato/using-our-website/copyright-notice",
+   "attribution": "© Australian Taxation Office for the Commonwealth of Australia. Retrieved 3 November 2026 from a normal home connection; the ATO site refuses cloud servers."
+  },
+  {
+   "id": "PSLA-2011-18",
+   "title": "PS LA 2011/18 Enforcement measures used for the collection and recovery of tax-related liabilities and other amounts",
+   "jurisdiction": "AU-ATO",
+   "version": "as published 3 November 2026",
+   "official_page": "https://www.ato.gov.au/law/view/document?docid=PSR/PS201118/NAT/ATO/00001",
+   "files": [
+    {
+     "file": "au-ato/psla-2011-18.html",
+     "sha256": "07f2d98c7ef7f7ebd2b97a3ecaa4f4623c5b5fc71912e4c142ae45b934b82291",
+     "bytes": 360061,
+     "note": "as downloaded"
+    },
+    {
+     "file": "au-ato/psla-2011-18.txt",
+     "sha256": "1ce02a361d8673ec3268cf0c08a29304136247c96db126f81972460ad6043372",
+     "bytes": 138940,
+     "note": "plain-text extract of the html, made by us"
+    }
+   ],
+   "why_we_hold_it": "Director penalty notices, garnishee notices and other enforcement.",
+   "licence": "ATO copyright notice: free to copy, adapt, modify, transmit and distribute, without suggesting ATO or Commonwealth endorsement",
+   "licence_source": "https://www.ato.gov.au/about-ato/using-our-website/copyright-notice",
+   "attribution": "© Australian Taxation Office for the Commonwealth of Australia. Retrieved 3 November 2026 from a normal home connection; the ATO site refuses cloud servers."
+  },
+  {
+   "id": "TR-2019-1",
+   "title": "TR 2019/1 Income tax: when does a company carry on a business?",
+   "jurisdiction": "AU-ATO",
+   "version": "as published 3 November 2026",
+   "official_page": "https://www.ato.gov.au/law/view/document?docid=TXR/TR20191/NAT/ATO/00001",
+   "files": [
+    {
+     "file": "au-ato/tr-2019-1.html",
+     "sha256": "493606e3ba55cdbafa0a6cd29a05d8eeb987647784aa2582e91947ae9b80e1b1",
+     "bytes": 237502,
+     "note": "as downloaded"
+    },
+    {
+     "file": "au-ato/tr-2019-1.txt",
+     "sha256": "95710423d1aec3e1a8dbd2507e5b313df78afa5dee92345db2b04865ee91a290",
+     "bytes": 53574,
+     "note": "plain-text extract of the html, made by us"
+    }
+   ],
+   "why_we_hold_it": "Base rate entity test (25% company rate).",
+   "licence": "ATO copyright notice: free to copy, adapt, modify, transmit and distribute, without suggesting ATO or Commonwealth endorsement",
+   "licence_source": "https://www.ato.gov.au/about-ato/using-our-website/copyright-notice",
+   "attribution": "© Australian Taxation Office for the Commonwealth of Australia. Retrieved 3 November 2026 from a normal home connection; the ATO site refuses cloud servers."
+  },
+  {
+   "id": "LCR-2019-5",
+   "title": "LCR 2019/5 Base rate entities and base rate entity passive income",
+   "jurisdiction": "AU-ATO",
+   "version": "as published 3 November 2026",
+   "official_page": "https://www.ato.gov.au/law/view/document?docid=COG/LCR20195/NAT/ATO/00001",
+   "files": [
+    {
+     "file": "au-ato/lcr-2019-5.html",
+     "sha256": "3dfe3613bdcb2ceb6c693a704c66739636f835609c5c6e255a94d565015bf39d",
+     "bytes": 204218,
+     "note": "as downloaded"
+    },
+    {
+     "file": "au-ato/lcr-2019-5.txt",
+     "sha256": "80e377083d2e056f27ff8533cfd5b7c7b59a70a0ee6b2424969f2a9c6a767854",
+     "bytes": 40484,
+     "note": "plain-text extract of the html, made by us"
+    }
+   ],
+   "why_we_hold_it": "Base rate entity: turnover under $50m and passive income 80% or less.",
+   "licence": "ATO copyright notice: free to copy, adapt, modify, transmit and distribute, without suggesting ATO or Commonwealth endorsement",
+   "licence_source": "https://www.ato.gov.au/about-ato/using-our-website/copyright-notice",
+   "attribution": "© Australian Taxation Office for the Commonwealth of Australia. Retrieved 3 November 2026 from a normal home connection; the ATO site refuses cloud servers."
+  },
+  {
+   "id": "TD-2022-11",
+   "title": "TD 2022/11 Division 7A: unpaid present entitlements as financial accommodation",
+   "jurisdiction": "AU-ATO",
+   "version": "as published 3 November 2026",
+   "official_page": "https://www.ato.gov.au/law/view/document?docid=TXD/TD202211/NAT/ATO/00001",
+   "files": [
+    {
+     "file": "au-ato/td-2022-11.html",
+     "sha256": "f572683075df1562b9340669aa4417d4d50158f28fada6003540607084cbd37e",
+     "bytes": 235422,
+     "note": "as downloaded"
+    },
+    {
+     "file": "au-ato/td-2022-11.txt",
+     "sha256": "d3b8aabfeb7dc0000c5dde410d8b7d41aedeaea1afb8205cd14db74f73dd06f7",
+     "bytes": 66732,
+     "note": "plain-text extract of the html, made by us"
+    }
+   ],
+   "why_we_hold_it": "Trust distributions owed to a company and Div 7A; TR 2010/3 and PS LA 2010/4 withdrawn.",
+   "licence": "ATO copyright notice: free to copy, adapt, modify, transmit and distribute, without suggesting ATO or Commonwealth endorsement",
+   "licence_source": "https://www.ato.gov.au/about-ato/using-our-website/copyright-notice",
+   "attribution": "© Australian Taxation Office for the Commonwealth of Australia. Retrieved 3 November 2026 from a normal home connection; the ATO site refuses cloud servers."
+  },
+  {
+   "id": "page-sbe-concessions",
+   "title": "ATO: Concessions for eligible businesses (last updated 20 May 2025)",
+   "jurisdiction": "AU-ATO",
+   "version": "as published 3 November 2026",
+   "official_page": "https://www.ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/incentives-and-concessions/concessions",
+   "files": [
+    {
+     "file": "au-ato/page-sbe-concessions.html",
+     "sha256": "021f9f56787dac0f461957661751d4479d77ed154e5d9da4e5e3f2bb24eb5eb7",
+     "bytes": 297978,
+     "note": "as downloaded"
+    },
+    {
+     "file": "au-ato/page-sbe-concessions.txt",
+     "sha256": "2b0d3bb9838a88dd4d0e9b78cc6d9eab1852df773594796a9d8311c5d11a109d",
+     "bytes": 2990,
+     "note": "plain-text extract of the html, made by us"
+    }
+   ],
+   "why_we_hold_it": "Turnover thresholds: $2m CGT concessions, $5m income tax offset, $10m restructure roll-over.",
+   "licence": "ATO copyright notice: free to copy, adapt, modify, transmit and distribute, without suggesting ATO or Commonwealth endorsement",
+   "licence_source": "https://www.ato.gov.au/about-ato/using-our-website/copyright-notice",
+   "attribution": "© Australian Taxation Office for the Commonwealth of Australia. Retrieved 3 November 2026 from a normal home connection; the ATO site refuses cloud servers."
+  },
+  {
+   "id": "page-iawo-20000-permanent",
+   "title": "ATO: $20,000 instant asset write-off here to stay (last updated 4 September 2026)",
+   "jurisdiction": "AU-ATO",
+   "version": "as published 3 November 2026",
+   "official_page": "https://www.ato.gov.au/businesses-and-organisations/small-business-newsroom/20000-instant-asset-writeoff-iawo-here-to-stay",
+   "files": [
+    {
+     "file": "au-ato/page-iawo-20000-permanent.html",
+     "sha256": "54e690434fcd02695195c5dc5f592c670ed7e5bd3720f77d0fa623b62ba8e442",
+     "bytes": 289126,
+     "note": "as downloaded"
+    },
+    {
+     "file": "au-ato/page-iawo-20000-permanent.txt",
+     "sha256": "3df8b0b5c45456ae8cab1bd9a47312f1e545da6cf5936b36a728e420c446c468",
+     "bytes": 2647,
+     "note": "plain-text extract of the html, made by us"
+    }
+   ],
+   "why_we_hold_it": "IAWO permanent from 1 July 2026; re-enter simplified depreciation until 30 June 2027; pool balances under $20,000 written off.",
+   "licence": "ATO copyright notice: free to copy, adapt, modify, transmit and distribute, without suggesting ATO or Commonwealth endorsement",
+   "licence_source": "https://www.ato.gov.au/about-ato/using-our-website/copyright-notice",
+   "attribution": "© Australian Taxation Office for the Commonwealth of Australia. Retrieved 3 November 2026 from a normal home connection; the ATO site refuses cloud servers."
+  },
+  {
+   "id": "page-small-business-restructuring",
+   "title": "ATO: Small business restructuring (last updated 27 March 2026)",
+   "jurisdiction": "AU-ATO",
+   "version": "as published 3 November 2026",
+   "official_page": "https://www.ato.gov.au/tax-and-super-professionals/for-tax-professionals/your-practice/insolvency-practitioners/insolvency-processes-that-support-small-business/small-business-restructuring",
+   "files": [
+    {
+     "file": "au-ato/page-small-business-restructuring.html",
+     "sha256": "26eb141eca136fd7c21ad0381506fdc2099e18e4082b4cebaf1a82c9ab106cb0",
+     "bytes": 361466,
+     "note": "as downloaded"
+    },
+    {
+     "file": "au-ato/page-small-business-restructuring.txt",
+     "sha256": "d091e512358ded1e731a83e74f8cf8476f0d9cdce451268a44deec280f0c9674",
+     "bytes": 10567,
+     "note": "plain-text extract of the html, made by us"
+    }
+   ],
+   "why_we_hold_it": "When the ATO supports an SBR plan; lodgments and super must be up to date; supporting information list.",
+   "licence": "ATO copyright notice: free to copy, adapt, modify, transmit and distribute, without suggesting ATO or Commonwealth endorsement",
+   "licence_source": "https://www.ato.gov.au/about-ato/using-our-website/copyright-notice",
+   "attribution": "© Australian Taxation Office for the Commonwealth of Australia. Retrieved 3 November 2026 from a normal home connection; the ATO site refuses cloud servers."
+  },
+  {
+   "id": "page-company-return-2026-whats-new",
+   "title": "ATO: Company tax return 2026, what's new",
+   "jurisdiction": "AU-ATO",
+   "version": "as published 3 November 2026",
+   "official_page": "https://www.ato.gov.au/forms-and-instructions/company-tax-return-2026-instructions/whats-new-for-companies",
+   "files": [
+    {
+     "file": "au-ato/page-company-return-2026-whats-new.html",
+     "sha256": "7df08e14a46c9f4719fa1b8ed6757040d86f8b2a1410987f2543ede6689af89a",
+     "bytes": 313208,
+     "note": "as downloaded"
+    },
+    {
+     "file": "au-ato/page-company-return-2026-whats-new.txt",
+     "sha256": "7f3f471fb538c3390fda6e2ec0a38d83b89286aee512e6a0d3eb63e192f05e43",
+     "bytes": 5812,
+     "note": "plain-text extract of the html, made by us"
+    }
+   ],
+   "why_we_hold_it": "Changes for the 2025-26 company return.",
+   "licence": "ATO copyright notice: free to copy, adapt, modify, transmit and distribute, without suggesting ATO or Commonwealth endorsement",
+   "licence_source": "https://www.ato.gov.au/about-ato/using-our-website/copyright-notice",
+   "attribution": "© Australian Taxation Office for the Commonwealth of Australia. Retrieved 3 November 2026 from a normal home connection; the ATO site refuses cloud servers."
+  },
+  {
+   "id": "C2004A03330",
+   "title": "Industry Research and Development Act 1986 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 34, 21 February 2025",
+   "official_page": "https://www.legislation.gov.au/C2004A03330/latest/downloads",
+   "files": [
+    {
+     "file": "au-cth/industry-research-and-development-act-1986.pdf",
+     "sha256": "97399fbde9ec88775edee2f7477e18461d7f760755f7c160956c58f7b33f6924",
+     "bytes": 474653,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A03330/2025-02-21/2025-02-21/text/original/pdf"
+    }
+   ],
+   "why_we_hold_it": "R&D activity registration: s27D, apply within 10 months after the end of the income year.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "C2004A03348",
+   "title": "Income Tax Rates Act 1986 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 66, compilation date 1 July 2026",
+   "official_page": "https://www.legislation.gov.au/C2004A03348/latest/downloads",
+   "files": [
+    {
+     "file": "au-cth/income-tax-rates-act-1986.pdf",
+     "sha256": "b0ea079c23bbe7a518eca4aae31fa903b3222d01ec6cbf69ffb2fce75ae5755c",
+     "bytes": 602465,
+     "downloaded_from": "https://www.legislation.gov.au/C2004A03348/2026-07-01/2026-07-01/text/original/pdf"
+    }
+   ],
+   "why_we_hold_it": "Company rate: s23(2) 25% for a base rate entity, else 30%; s23AA definition (turnover under $50m, passive income 80% or less).",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "F2001B00274",
+   "title": "Corporations Regulations 2001 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 214, compilation date 1 September 2026",
+   "official_page": "https://www.legislation.gov.au/F2001B00274/latest/downloads",
+   "files": [
+    {
+     "file": "au-cth/corporations-regulations-2001-vol01.pdf",
+     "sha256": "819c6f6572744386bcb6010e8508e5d5b76316fe4381942b62dcfac553462476",
+     "bytes": 1173285,
+     "downloaded_from": "https://www.legislation.gov.au/F2001B00274/2026-09-01/2026-09-01/text/original/pdf/1"
+    },
+    {
+     "file": "au-cth/corporations-regulations-2001-vol02.pdf",
+     "sha256": "ed54613e8a5da5eba997514a547612c9e442e97f38a7da51ce06a177ef8f2efe",
+     "bytes": 1137311,
+     "downloaded_from": "https://www.legislation.gov.au/F2001B00274/2026-09-01/2026-09-01/text/original/pdf/2"
+    },
+    {
+     "file": "au-cth/corporations-regulations-2001-vol03.pdf",
+     "sha256": "59695c45b20e3675e247af5a3f4132c3e49d15355aca4ec36dabb71d3f0a80c4",
+     "bytes": 1733322,
+     "downloaded_from": "https://www.legislation.gov.au/F2001B00274/2026-09-01/2026-09-01/text/original/pdf/3"
+    },
+    {
+     "file": "au-cth/corporations-regulations-2001-vol04.pdf",
+     "sha256": "e67f7e0adf411d887be84249d3df6b2136c547b7b342b74f4ed15359b75d9a99",
+     "bytes": 1198224,
+     "downloaded_from": "https://www.legislation.gov.au/F2001B00274/2026-09-01/2026-09-01/text/original/pdf/4"
+    },
+    {
+     "file": "au-cth/corporations-regulations-2001-vol05.pdf",
+     "sha256": "1684d17d7ce76f9b886465620f57498b97d6d9cc6f8ec1b65623f55b71b0ebdc",
+     "bytes": 5105446,
+     "downloaded_from": "https://www.legislation.gov.au/F2001B00274/2026-09-01/2026-09-01/text/original/pdf/5"
+    },
+    {
+     "file": "au-cth/corporations-regulations-2001-vol06.pdf",
+     "sha256": "b4de9c1350656c0f0844d2a79baf3435e63c1d0710e49a8c26e49c1b3c24b790",
+     "bytes": 983950,
+     "downloaded_from": "https://www.legislation.gov.au/F2001B00274/2026-09-01/2026-09-01/text/original/pdf/6"
+    },
+    {
+     "file": "au-cth/corporations-regulations-2001-vol07.pdf",
+     "sha256": "de55f8c26b54645b35340a6802ef25795a7ebd440f112196862eead521c6f0fd",
+     "bytes": 794776,
+     "downloaded_from": "https://www.legislation.gov.au/F2001B00274/2026-09-01/2026-09-01/text/original/pdf/7"
+    }
+   ],
+   "why_we_hold_it": "Small business restructuring eligibility: reg 5.3B.03 (liabilities no more than $1 million; 7-year look-backs).",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  },
+  {
+   "id": "C2006A00072",
+   "title": "Fuel Tax Act 2006 (Cth)",
+   "jurisdiction": "AU-CTH",
+   "version": "Compilation No. 28, 2 April 2026",
+   "official_page": "https://www.legislation.gov.au/C2006A00072/latest/downloads",
+   "files": [
+    {
+     "file": "au-cth/fuel-tax-act-2006.pdf",
+     "sha256": "5239dfbf709b4eb2bd0bd7d35843d7d1c51da5dd1fc695df6057ea2185ceaad9",
+     "bytes": 518443,
+     "downloaded_from": "https://www.legislation.gov.au/C2006A00072/2026-04-02/2026-04-02/text/original/pdf"
+    }
+   ],
+   "why_we_hold_it": "Fuel tax credits: s41-5 entitlement (GST-registered), s47-5 four-year time limit.",
+   "licence": "CC BY 4.0",
+   "licence_source": "https://www.legislation.gov.au/terms-of-use",
+   "attribution": "Sourced from the Federal Register of Legislation at 3 November 2026. For the latest information on Australian Government law please go to https://www.legislation.gov.au."
+  }
+ ],
+ "referenced_not_stored": [
+  {
+   "title": "Model Code of Practice: How to safely remove asbestos",
+   "official_page": "https://www.safeworkaustralia.gov.au/doc/model-code-practice-how-safely-remove-asbestos",
+   "pdf": "https://www.safeworkaustralia.gov.au/sites/default/files/2020-07/model_code_of_practice_how_to_safely_remove_asbestos.pdf",
+   "sha256_seen_2026_11_03": "690e80b4c25f4d1c76c9ce2f0d8ca474f24d2aa4d8608baa3341884b6fb9764f",
+   "licence": "CC BY-NC 4.0 (non-commercial only, stated inside the PDF)",
+   "why_not_stored": "Non-commercial licence: a copy held and used by a for-profit business (including to ground RestoreAssist) is a grey area. Founder or lawyer decision needed."
+  },
+  {
+   "title": "Model Code of Practice: How to manage and control asbestos in the workplace",
+   "official_page": "https://www.safeworkaustralia.gov.au/doc/model-code-practice-how-manage-and-control-asbestos-workplace",
+   "pdf": "https://www.safeworkaustralia.gov.au/sites/default/files/2020-07/model_code_of_practice_how_to_manage_and_control_asbestos_in_the_workplace.pdf",
+   "sha256_seen_2026_11_03": "8632479dd67059c4ea715f21d2755bc78d1f401ece00eac18d0d3e3bb6633e64",
+   "licence": "CC BY-NC 4.0 (non-commercial only, stated inside the PDF)",
+   "why_not_stored": "Non-commercial licence: a copy held and used by a for-profit business (including to ground RestoreAssist) is a grey area. Founder or lawyer decision needed."
+  },
+  {
+   "title": "Model Code of Practice: Managing the risks of hazardous chemicals in the workplace",
+   "official_page": "https://www.safeworkaustralia.gov.au/doc/model-code-practice-managing-risks-hazardous-chemicals-workplace",
+   "pdf": "https://www.safeworkaustralia.gov.au/sites/default/files/2023-06/model_code_of_practice_managing_the_risks_of_hazardous_chemicals_in_the_workplace.pdf",
+   "sha256_seen_2026_11_03": "c326fcff0a2f0d617e2b0f16d60ba54ab8f3709ed9659d2c9758b17fad45a6bf",
+   "licence": "CC BY-NC 4.0 (non-commercial only, stated inside the PDF)",
+   "why_not_stored": "Non-commercial licence: a copy held and used by a for-profit business (including to ground RestoreAssist) is a grey area. Founder or lawyer decision needed."
+  }
+ ]
+}

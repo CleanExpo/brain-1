@@ -7,6 +7,40 @@ created: 2026-07-14
 
 The proven end-to-end pattern for Artlist-STYLE brand videos, born from the founder correction captured in memory [[feedback-artlist-style-footage-first]] ("Remotion videos are not Artlist style videos"). Supersedes card-heavy composites for ALL future brand video work. Worked example + all artifacts: `Synthex/marketing-studio/outputs/ra-shorts-202607/` (V2-FOOTAGE-FIRST-MAP.md is the template).
 
+## Syntax quick reference
+
+### HeyGen
+
+- `create_video_agent(prompt, mode="generate|chat", avatar_id?, voice_id?, style_id?, brand_kit_id?, files?, orientation?, callback_url?, callback_id?, incognito_mode?)`
+- `create_video(type="avatar" | "image", avatar_id?|image?, script?|audio_url?|audio_asset_id?, voice_id?, engine=avatar_iii|avatar_iv|avatar_v?, resolution?, aspect_ratio?, caption?, callback_url?, callback_id?)`
+- `generate_from_template(template_id, variables, scene_ids?, title?, dimension?, caption?, subtitles?, reorder_music?, brand_glossary_id?)`
+- `create_video_translation(video_id, target_languages, mode="speed|precision")`
+- `create_lipsync(video_id, audio_url?|audio_asset_id?, mode="speed|precision")`
+- `create_brand_kit(website_url|assets)`
+- `list_voices` / `design_voice(prompt)` / `create_speech(voice_id, text)`
+- `search_audio_sounds(type="music|sound_effects", query)`
+
+### HyperFrames
+
+- `/hyperframes` → router and capability map
+- `/product-launch-video` → website, product, app, or company promo
+- `/faceless-explainer` → topic/article/notes with invented visuals
+- `/pr-to-video` → GitHub PR to video
+- `/embedded-captions` → captions/subtitles on existing talking-head footage
+- `/talking-head-recut` → designed overlays on existing talking-head footage
+- `/music-to-video` → music-driven beat-synced video
+- `/motion-graphics` → short unnarrated motion-first unit
+- `/slideshow` → navigable presentation/deck
+- `/remotion-to-hyperframes` → port a Remotion composition
+- `/figma` → Figma file/frame/URL to imported motion
+- `/general-video` → fallback for everything else
+
+### Recommended split
+
+- **HeyGen**: presenter, voice, template, translation, lipsync, delivery.
+- **HyperFrames**: composition, motion, overlays, narration timing, scene assembly.
+- **Both**: use HeyGen for the avatar/presenter layer and HyperFrames for the composed output when the job needs a branded finish.
+
 ## The pattern
 
 1. **Map before spend** (nexus-viral Brief Grill): one map file = v2 timelines + new-shot list + declared credit budget + gates. Shots specify what stays CLEAN in the plate (blank screens, empty wall/sky) for later in-world compositing.

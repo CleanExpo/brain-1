@@ -3,7 +3,7 @@ type: index
 name: Sketches
 description: OKF index — 15 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-10-21
+updated: 2026-10-23
 ---
 
 <!-- okf:generated -->
@@ -27,4 +27,12 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[17-system-one-decisions]] — Sketch 17 — "Smart if-statements" for Pi-Dev-Ops (Jev / jevlike)
 - [[18-owners-corner]] — Sketch 18 — Owners Corner (inside CARSI)
 - [[19-owner-led-groups]] — Sketch 19 — Owner-led groups and the availability board (Owners Corner)
+- [[ai-course-carpet-cleaners-1day]] — Sketch — 1-Day AI Course for Australian Trade Business Owners (Ways to Grow Using AI)
+- [[carsi-course-rebuild-credentials-features]] — CARSI Course Rebuild — Own Credentials + Full Learning Feature Set
+- [[durable-agent-harness-2026-10-14]] — Durable Agent Harness — fat-marker sketch
+- [[heygen-render-failure-recovery]] — HeyGen Render Failure — Recovery Runbook
+- [[overnight-quick-wins-2026-08-22]] — Quick-Win Money Map — Overnight Builds ($0 in, $$$ out)
+- [[ra-first-paying-clients-2026-10-11]] — RestoreAssist — from "not working" to first paying clients (fat marker)
+- [[synthex-aeo-6-pack-2026-08-23]] — Synthex AEO 6-Pack — Content Briefs
+- [[synthex-intel-refresh-2026-10-22]] — Synthex intelligence refresh: keep the knowledge current without bloating the system
 

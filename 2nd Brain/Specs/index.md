@@ -3,7 +3,7 @@ type: index
 name: Specs
 description: OKF index — 29 concepts, 2 subfolders
 okf_version: "0.1"
-updated: 2026-10-21
+updated: 2026-10-23
 ---
 
 <!-- okf:generated -->
@@ -14,6 +14,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 ## Subfolders
 - [[nightly-autonomous-run/index]]
 - [[pantheon-forge/index]]
+- [[sfc-v1-website-redesign/index]]
 
 ## Concepts
 - [[ADD_ON_PURPOSE_REGISTER]] — Add-on Purpose Register

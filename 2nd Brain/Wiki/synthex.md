@@ -1,6 +1,6 @@
 ---
 type: wiki
-updated: 2026-07-16
+updated: 2026-10-22
 last_review_by: Margot overnight-prep 2026-06-09
 last_delta: 2026-07-16 — Unite-Hub → Unite-Group Nexus connector rename fully shipped to prod via PR #786 (merge ae1727bd), zero stale Unite-Hub strings live. Version contradiction still unresolved (package.json=2.0.1 vs CHANGELOG=v11.1 vs PROGRESS.md stuck 2026-02-16). 4 RLS leaks OPEN-TRUE. Awaiting [[founder]] call.
 ---
@@ -9,14 +9,14 @@ last_delta: 2026-07-16 — Unite-Hub → Unite-Group Nexus connector rename full
 
 > **Naming (2026-07-16):** Synthex is a *product under* the [[unite-group-nexus-architecture|Unite-Group Nexus]] umbrella — not the umbrella itself. The Unite-Hub→Unite-Group Nexus rename residuals (connector code, `unitehub` service keys, `UniteHubWidget`) were cleared in Synthex PR #786 and deployed to prod 2026-07-16.
 
-Marketing-automation SaaS and AI-powered social media management platform (MIT licensed). Unite-Group product — used internally across the portfolio, sold to external clients (including white-label agency portals), and hosted at synthex.social with over 1,000 active users.
+Marketing-automation and AI social/content platform, hosted at synthex.social. **State (16/10/2026):** Synthex's governance canon (`docs/governance/CLAUDE.md`, reconstructed 15/06/2026) defines it as an **internal Unite Group tool, not a public SaaS**; outside clients are served as a Unite Group **managed service** using Synthex internally. See [[ree-commercial-plan-2026-10]]. Earlier wording here — "sold to external clients (including white-label agency portals)" and "over 1,000 active users" — is **UNVERIFIED** legacy public-SaaS copy, also flagged in Synthex's README. Do not quote it. The [[pathway-to-2b-2026-2028|pathway]] still targets external Synthex revenue: founder decision on SaaS vs managed service ([[ree-contradictions-and-open-decisions-2026-10]]).
 
 **GitHub:** CleanExpo/Synthex  
 **Version:** 2.0.1 (package.json) / v11.1 latest changelog release (2026-03-24)  
 **Production:** https://synthex.social  
 **Primary external client using Synthex:** [[ccw]] — uses Synthex for outbound email, segmentation, and campaign triggers driven by CRM-ERP events.
 
-Synthex automation delivers a 2.2x average engagement boost and 87% time savings.
+**UNVERIFIED (16/10/2026):** the "2.2x average engagement boost and 87% time savings" figures are legacy README marketing copy with no measured source. Do not quote them. Search-intelligence work (REE) lives in [[search-intelligence/ree-reverse-engineer-everything|REE]].
 
 ## Operator Cockpits
 
@@ -25,17 +25,25 @@ Synthex automation delivers a 2.2x average engagement boost and 87% time savings
   and creative ideation. Integration remains adapter-gated until the Chorus
   URL/auth contract is verified.
 
+## Synthex intelligence (22/10/2026)
+
+Research map for building the agency: [[synthex-intel-00-hub]]. It covers Synthex as built ([[synthex-intel-01-synthex-as-built]]), the big agency groups, AI marketing platforms, automation stacks, current LLM vendor docs and trends.
+
 ## Targets
 
-- NRR ≥ 100%
-- Pricing tier discipline (no discounting that compresses margins)
-- Churn root-cause investigation ongoing
+**Founder rule (repeated many times):** Synthex is the internal AI marketing agency for Unite-Group Nexus. It is not a SaaS or a public product. Its targets are functional and reliability targets for Unite Group's own marketing operations. The earlier targets here (retention, pricing tiers and subscription revenue) were wrong framing and have been removed (22/10/2026).
+
+- Approved posts publish on schedule, and a failed publish is visible, never silent ([[synthex-intel-01-synthex-as-built]] found the publish-queue drain is not scheduled on main).
+- Every channel's results are read back. A read that fails shows as unknown, never as zero.
+- Every brand's output passes its approval gate before anything is published or spent.
+- Unite-Group CRM missions reach Synthex and Synthex results flow back to the mission.
+- Every model and API Synthex calls is current, with retired IDs removed on schedule.
 
 ## Agent Coverage
 
-- **CFO bot:** Synthex MRR row in cfo_state.jsonl; NRR tracked per cycle
-- **CMO bot:** prosumer growth campaigns
-- **CS bot:** churn signals, NPS
+- **CFO bot:** Synthex cost to run (model, media and API spend) per brand and per campaign.
+- **CMO bot:** campaigns for Unite Group's own businesses and managed-service clients.
+- **QA bot:** publish failures, read-back gaps and approval-gate bypasses.
 
 ## Core Features
 
@@ -102,7 +110,7 @@ new Synthex Marketing Agency pages so future agents do not re-discover the graph
 ## Board Directives [[log]]
 
 ### 2026-05-16 — Synthex finalisation execution sequence
-**Decision:** Phase 1 measure-first (RLS adversarial baseline + Stripe churn mix + Vercel CFR), then Phase 2/3/4 parallel dispatch via Pi-CEO swarm with merge-gate of adversarial-RLS-≥50% before Phase 3 ships, Phase 6 sign-off gated on vibetest-use top-10 journey pass.
+**Decision (historical record; the "Stripe churn mix" measure is wrong framing for an internal agency, flagged 22/10/2026):** Phase 1 measure-first (RLS adversarial baseline + Stripe churn mix + Vercel CFR), then Phase 2/3/4 parallel dispatch via Pi-CEO swarm with merge-gate of adversarial-RLS-≥50% before Phase 3 ships, Phase 6 sign-off gated on vibetest-use top-10 journey pass.
 **Directive to:** Senior PM (PM-Core) — Phase 1 starts immediately, single-shot Telegram on completion to surface SOC 2 real-or-aspirational ruling.
 **Condition for revisit:** RLS adversarial baseline reveals <5/131 actually-secure tables (P0 — pause everything, security-only sprint).
 
@@ -238,7 +246,7 @@ _Source: `Sources/Completed/github-synthex-*.md` — Tier 2 (vendor's own repo),
 
 ### Synthex — CHANGELOG.md (CleanExpo/Synthex)  ·  _CHANGELOG_
 
-Synthex is a Unite-Group AI-native marketing-automation / content SaaS (repo CleanExpo/Synthex, live at synthex.social) that generates, schedules, and optimises brand content with autonomous AI workflows. The changelog tracks v1.0 (2026-02-17) through v11.1 (2026-03-24), spanning production hardening, an AI workflow engine, a GEO/citation/E-E-A-T optimisation engine, creator monetisation (CRM, affiliate cloaking, link-in-bio), platform integrations, and heavy compliance/accessibility/security sprints. It reached production go-live at v8.0 with live Stripe AUD billing and Vercel deployment on synthex.social. Core architecture is a Next.js app with Prisma (132 tables), Supabase Auth, and a deterministic AI agent orchestrator with confidence-gated human approval.
+Synthex is a Unite-Group AI-native marketing-automation / content SaaS (repo CleanExpo/Synthex, live at synthex.social) that generates, schedules, and optimises brand content with autonomous AI workflows. The changelog tracks v1.0 (2026-02-17) through v11.1 (2026-03-24), spanning production hardening, an AI workflow engine, a GEO/citation/E-E-A-T optimisation engine, creator monetisation (CRM, affiliate cloaking, link-in-bio), platform integrations, and heavy compliance/accessibility/security sprints. It reached production go-live at v8.0 with live Stripe AUD billing and Vercel deployment on synthex.social. (Repo's own wording, captured 2026-06-30. Wrong framing for Synthex's current role as an internal agency; the billing routes are legacy, see [[synthex-intel-01-synthex-as-built]].) Core architecture is a Next.js app with Prisma (132 tables), Supabase Auth, and a deterministic AI agent orchestrator with confidence-gated human approval.
 
 **Stack:**
 - Next.js (App Router) — sitemap route, Edge runtime /api/og dynamic OG images

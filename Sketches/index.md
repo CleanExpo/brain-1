@@ -17,4 +17,6 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[07-nexus-copywriter-activation]] — Sketch 07 — Nexus Copywriter activation
 - [[08-capability-evaluation-harness]] — Sketch 08 — Capability evaluation harness
 - [[09-supabase-mcp-write-gate]] — Sketch — should Supabase MCP write access keep bypassing the review gates?
+- [[08-rw-knowledge-pipeline]] — Sketch 08 — Restoration World knowledge pipeline (discover, store, recall skills and hooks)
+- [[09-rw-apprenticeship-4-years]] — Sketch 09 — Restoration World 4-year apprenticeship (Restorer and Property Manager)
 

@@ -3,7 +3,7 @@ type: index
 name: Outcomes
 description: OKF index — 59 concepts, 10 subfolders
 okf_version: "0.1"
-updated: 2026-10-21
+updated: 2026-10-23
 ---
 
 <!-- okf:generated -->
@@ -14,6 +14,8 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 ## Subfolders
 - [[Outcomes/index]]
 - [[carsi/index]]
+- [[2026-10-16-argon-writing-agent-ready-web/index]]
+- [[2026-10-16-synthex-ree-search-intelligence/index]]
 - [[dr-ai-website-preview-2026-07-13/index]]
 - [[organic-growth/index]]
 - [[research-ingest/index]]
@@ -21,6 +23,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[shipit-control/index]]
 - [[skill-watch/index]]
 - [[synthex-content/index]]
+- [[synthex-first-ship/index]]
 - [[work-discovery/index]]
 
 ## Concepts
@@ -81,6 +84,13 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-09-17-harness-guardrail-grill-closed]] — Outcome — harness guardrail grill closed, pitch drafted (2026-09-17)
 - [[2026-09-17-owners-corner-research]] — Outcome — Owners Corner researched, grilled and pitched (17/09/2026)
 - [[client-programme-oversight-latest]] — Client Programme Oversight — latest receipt
+- [[2026-08-21-senior-harness-market-research]] — Outcome — Senior Harness market research and Horizon Engine
+- [[2026-08-26-linear-cleanup-pass]] — Linear cleanup pass — 2026-08-26
+- [[2026-09-27-jev-skills-ingest-and-ra-test-catalogue]] — Jev + 9-skills ingest, and the RestoreAssist test catalogue — 2026-09-27
+- [[2026-10-15-wool-course-plaud-import]] — Plaud wool-course discussions imported to Wiki
+- [[2026-10-20-codex-paid-tools-readiness]] — Codex and paid tools readiness — 20 October 2026
+- [[2026-10-21-dev-tool-currency-release-gate]] — Dev tool docs currency vs the three release tasks — 21 October 2026
+- [[2026-10-22-ai-service-ideas-catalogue]] — AI service ideas catalogue — first intake (22/10/2026)
 - [[daily_ops_template]] — Daily ops — YYYY-MM-DD
 - [[weekly_scorecard]] — Weekly scorecard — Week YYYY-WW
 - [[2026-10-21-dev-docs-currency-check]] — Dev docs currency outcome 21/10: Telegram resume sender check drift, graphql-core advisory 3.2.12, Railway API errors shape, race fix deadline, retired models sonnet 4.5 list refresh

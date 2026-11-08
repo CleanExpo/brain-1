@@ -101,7 +101,7 @@ Owning-agent IDs are drawn from the live skill catalogue (108 skills, May 2026).
 1. **Annual conference Year 1 scheduled** — late 2026 / early 2027 date. Venue, sponsors, agenda. Coutis as opening keynote. Owner: `marketing-campaign-planner` + new event-ops capacity (likely a hire).
 2. **Annual ANZ industry awards announced** — categories, nomination period, judges, gala dinner at conference. Owner: `marketing-campaign-planner`.
 3. **Publishing platform — owned masthead launched** — separate from IAQ Magazine. Monthly digital magazine, weekly newsletter, podcast back-catalog hub. Owner: `frontend-design` + `marketing-copywriter` + `marketing-seo-researcher`.
-4. **Advocacy positioning established** — first government-affairs submission. Topic: insurer–restorer equity (RIA AGA template), or industry licensing standard. Owner: `marketing-positioning` + [[founder]] direct.
+4. **Advocacy positioning established** — first government-affairs submission. Topic: insurer–restorer equity (own template, built from members' claims data — RIA AGA template retired 19/10/2026, founder: own industry, no RIA reliance), or industry licensing standard. Owner: `marketing-positioning` + [[founder]] direct.
 5. **First insurer panel placement deal** — secure one major AU insurer to recognise NRPG-certified firms in their preferred-supplier panel. Owner: [[founder]] direct + `ceo-board` for pricing/strategy.
 6. **Branding-services offering launched** — packaged via brand-config + remotion-orchestrator pipeline. Owner: `remotion-orchestrator` (entry) + `marketing-orchestrator` (sales).
 

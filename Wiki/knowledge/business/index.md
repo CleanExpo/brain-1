@@ -3,11 +3,11 @@ type: index
 name: Wiki/knowledge/business
 description: OKF index — 35 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-08-12
+updated: 2026-11-01
 ---
 
 <!-- okf:generated -->
-# Wiki/knowledge/business — index
+# business — index
 
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 
@@ -24,10 +24,12 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[damodaran-dcf-valuation-lecture-notes]] — Damodaran Online — Valuation Lecture Notes (Discounted Cash Flow Valuation)
 - [[doerr-measure-what-matters-okrs]] — Measure What Matters: How Google, Bono, and the Gates Foundation Rock the World with OKRs
 - [[doerr-ted-talk-right-goals-okrs]] — Why the Secret to Success Is Setting the Right Goals
+- [[forward-deployed-engineering-2026]] — Forward Deployed Engineering as a 2026 AI career
 - [[grove-high-output-management]] — High Output Management
 - [[hbr-porter-five-competitive-forces]] — The Five Competitive Forces That Shape Strategy
 - [[helmer-7-powers]] — 7 Powers: The Foundations of Business Strategy
 - [[insurance-market-and-safety-compliance-source-intake-2026-07-17]] — Insurance Market and Safety Compliance Source Intake 2026-07-17
+- [[hormozi-change-my-mind-win-10000]] — Change My Mind, Win $10,000 — Alex Hormozi
 - [[jobs-to-be-done]] — Know Your Customers' Jobs to Be Done
 - [[lean-startup-build-measure-learn]] — Why the Lean Start-Up Changes Everything
 - [[mit-15401-finance-theory-lo-session1]] — Session 1: Introduction and Course Overview — Finance Theory I

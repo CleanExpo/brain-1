@@ -1,11 +1,17 @@
 ---
 type: wiki
-updated: 2026-07-14
+updated: 2026-10-20
 ---
 
 # Artlist Mastery — Credit-Efficient Production Across 8 Portfolio Brands
 
 Synthesised from Pi-CEO Board 2026-05-15 deliberation (3 parallel agents — CFO+CTO credit-efficiency, CMO+Brand-Guardian channel-fit, Senior PM+Cinematographer workflow). Account substrate: see [[project-artlist-subscription]]. Plan execution: `~/pi-seo-workspace/unite-group/docs/superpowers/plans/2026-05-21-video-hybrid-bd-launch.md`.
+
+## Current developer-access reference — verified 2026-10-20
+
+Use [[paid-creative-tools-developer-access]] for current account, web/MCP/API boundaries and developer links. At 2026-10-20 03:48 UTC, authenticated `get_balance` reported **AI Suite 40K**, **33,775 of 40,000 credits** and monthly renewal on **6 November 2026**; five current `list_models` categories responded: image, video, voice, music and 3D. Evidence: `paid-tools/entitlements-and-model-catalogs.json` under the audit root recorded in that reference. These observations supersede the older Starter/16,500-credit and image/video-only snapshots below; historical planning prices and licence identifiers are not current entitlement proof.
+
+Official MCP documentation, updated 18 October 2026, confirms subscription-credit image/video/voice/music generation, model browsing and music/SFX search: https://help.artlist.io/hc/en-us/articles/38948588333469-Artlist-MCP-Connect-Claude-ChatGPT-and-VS-Code-to-Artlist . The live schema additionally exposes 3D catalog entries. Standalone Enterprise Music API access remains a separate credential/contract route: https://developer.artlist.io/welcome . No generation was submitted for this verification.
 
 ## Locked inputs
 
@@ -27,14 +33,14 @@ Synthesised from Pi-CEO Board 2026-05-15 deliberation (3 parallel agents — CFO
 | **ATIA** | TBD (BrandConfig pending) | — | — | association |
 
 - **Target throughput:** 50 finished videos/week across [[ccw]], Duncan-Perkins (Dimitri/ATO-APP), RestoreAssist, Disaster Recovery, NRPG, [[carsi]], ATIA, Unite-Group.
-- **API surface (verified):** No public Studio / AI Toolkit / image-gen / video-gen API. Only Enterprise Music API ([developer.artlist.io](https://developer.artlist.io/use-cases)) exists — gated by account manager. **Swarm autonomy requires browser-harness against the Studio UI.**
+- **Developer surface (current distinction, 2026-10-20):** The authenticated [Artlist MCP](https://help.artlist.io/hc/en-us/articles/38948588333469-Artlist-MCP-Connect-Claude-ChatGPT-and-VS-Code-to-Artlist) provides AI generation using subscription credits; browser automation is not a prerequisite for those exposed capabilities. The [Enterprise Music API](https://developer.artlist.io/welcome) is a separate service and its credentials are not established by an AI subscription. See [[paid-creative-tools-developer-access]] for the verified snapshot and limits.
 - **2026-05-14 credit reduction:** Artlist cut credit costs **up to 80% across 46 model variants** ([announcement](https://artlist.io/blog/artlist-credits-reduction/)). All numbers below reflect post-reduction tier. Verify each model's price-pill in Studio before sustained use.
 
-## MCP smoke test — verified 2026-07-14
+## Historical MCP smoke test — verified 2026-07-14
 
 Claude Code reaches Artlist through the **claude.ai custom connector** ("claude.ai Artlist", Google SSO phill.mcgurk@gmail.com) — a CLI `claude mcp add` entry holds a SEPARATE OAuth store and stays "Needs authentication" even after the connector is authorized; keep only the connector (duplicate CLI entry removed 2026-07-14). 12 tools incl. generate_image/generate_video/list_models/get_balance. Verified account: **AI Suite 16500, renews monthly on the 6th**. Live price point: **Nano Banana 2 T2I at 512px = 60 credits** (vs 150 at full res) — use 512px for storyboard composition-locks. Test gen ID 019f5ef2-8a98-7657-a483-5a4bb2c94fa3. **Catalog limits (verified 2026-07-14):** list_models exposes ONLY image + video kinds — no standalone music/TTS via MCP (Lyria/Eleven VO in the token-routing table are Studio-UI/stock routes; VO for pipelines goes through the ElevenLabs REST API with the estate service key instead). Kling 2.6 Pro I2V ships "Audio On" variants; catalog carries ElevenLabs Dubbing V2V + Sync Lipsync v2 Pro for talking-head work.
 
-## Plan tiers + upgrade math
+## Historical plan tiers + upgrade math — not current entitlement proof
 
 | Plan | Annual rate | Credits / cycle | $/credit | When |
 |---|---|---|---|---|

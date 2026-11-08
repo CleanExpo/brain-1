@@ -88,3 +88,17 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[youtube-transcript-helper-api-drift-2026-07-17]] — YouTube Transcript Helper API Drift 2026-07-17
 - [[youtube-transcript-helper-repair-spec-2026-07-19]] — YouTube Transcript Helper Repair Spec 2026-07-19
 
+- [[agent-skills-open-standard]] — Agent Skills — the open SKILL.md standard
+- [[ailabs-channel-2026-08-scan]] — AI Labs (@AILABS-393) — channel scan, 30 most recent videos
+- [[anthropic-claude-design]] — Claude Design and /design-sync
+- [[anthropic-cross-session-messaging]] — Cross-session messaging in Claude Code
+- [[anthropic-dynamic-workflows-claude-code]] — Dynamic workflows in Claude Code
+- [[anthropic-loop-engineering-getting-started]] — Loop engineering: Getting started with loops
+- [[block-buzz-agent-workspace]] — Buzz — Block's signed-identity workspace for humans and agents
+- [[google-open-knowledge-format]] — Open Knowledge Format (OKF)
+- [[graph-engineering-community-coinage]] — Graph engineering and fleet engineering are community coinages, not Anthropic terms
+- [[meta-astryx-design-system]] — Astryx — Meta's agent-first open source design system
+- [[nous-hermes-agent]] — Hermes Agent — Nous Research's self-improving open-source agent harness
+- [[anthropic-platform-oct-2026-usage-cost-api-fast-mode-deprecation]] — Anthropic Platform, Late Oct 2026: 128MB Request Limit, Usage & Cost Analytics API Beta, Opus 4.8 Fast Mode Deprecated
+- [[openai-agents-api-oct-2026-delegation-context-compaction-time-awareness]] — OpenAI Agents/Responses API, Oct 25–31 2026: Delegation Controls, Context Compaction, Session Review, Time Awareness
+- [[google-gemini-api-oct-2026-store-param-video-understanding-live-context]] — Gemini API SDK, Oct 21–29 2026: Default Request Storage for New Paid Projects, Video Understanding, Live In-Session Context Updates

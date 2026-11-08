@@ -1,0 +1,59 @@
+# Owner decision 22/10/2026 (Phill): every key gitleaks flagged in the files below is
+# discontinued or a mock value; there is no current exposure. Do not re-raise them.
+# Only these exact files are allowlisted; every other file is scanned with the default rules.
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "owner-confirmed dead or mock keys (22/10/2026)"
+paths = [
+  '''(^|/)\.github/workflows/kd\-sync\.yml$''',
+  '''(^|/)2nd\ Brain/\.obsidian/plugins/obsidian\-local\-rest\-api/data\.json$''',
+  '''(^|/)2nd\ Brain/\.obsidian/plugins/obsidian\-local\-rest\-api/main\.js$''',
+  '''(^|/)2nd\ Brain/Outcomes/shipit\-control/2026\-06\-01\-2111\.md$''',
+  '''(^|/)2nd\ Brain/Outcomes/shipit\-control/2026\-06\-02\-0614\.md$''',
+  '''(^|/)2nd\ Brain/Sources/Completed/CopilotKitOpenTag\ OpenTag\.md$''',
+  '''(^|/)2nd\ Brain/Sources/Completed/HighLevel\ API\ Documentation\ \-\ Developer\ Portal\.md$''',
+  '''(^|/)2nd\ Brain/Wiki/aip\-first\-slice\-schema\.md$''',
+  '''(^|/)2nd\ Brain/Wiki/ops/pi\-dev\-9\-repo\-assistance\-2026\-05\-17\.md$''',
+  '''(^|/)2nd\ Brain/process/sessions/2026\-06\-15\-telegram\-bot\-agent\-ac\.md$''',
+  '''(^|/)2nd\ Brain/process/sessions/2026\-06\-22\-phill\-mac\-c2e3e032\.md$''',
+  '''(^|/)Decisions/_archive/continuous\-work\-queue\-FULL\-backup\-2026\-07\-13\.jsonl$''',
+  '''(^|/)Decisions/_archive/continuous\-work\-queue\-quarantined\-2026\-07\-13\.jsonl$''',
+  '''(^|/)Decisions/continuous\-work\-queue\.jsonl$''',
+  '''(^|/)Decisions/shipit\-control\-queue\.jsonl$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-15\-1932\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-15\-2100\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-15\-2110\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-15\-2142\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-15\-2315\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-15\-2350\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-16\-0120\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-16\-0158\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-16\-1009\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-16\-1130\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-16\-1536\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-22\-1247\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-22\-1558\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-22\-1842\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-22\-2100\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-22\-2143\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-22\-2152\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-22\-2350\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-23\-0013\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-23\-0156\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-23\-0227\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-23\-0401\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-23\-0437\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-23\-0600\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-23\-0614\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-23\-0646\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-23\-0819\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-23\-0854\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-23\-1025\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-23\-1102\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-23\-1230\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-23\-1309\.md$''',
+  '''(^|/)Outcomes/work\-discovery/2026\-06\-23\-1436\.md$''',
+]

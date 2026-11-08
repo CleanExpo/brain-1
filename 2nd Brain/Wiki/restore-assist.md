@@ -9,6 +9,8 @@ last_delta: Production runtime and DB probe verified healthy; May empty-DATABASE
 
 iOS app for the restoration industry. Also available as PWA at restoreassist.app (prod) and restoreassist-sandbox.vercel.app (staging).
 
+See [[authority-intelligence/restoreassist-market-signal-radar]] for the next-layer market watchlist and capability map.
+
 **GitHub:** CleanExpo/RestoreAssist
 **Linear project:** RA-* tickets
 **Target:** TestFlight → App Store; RA-1842 = App Store release ticket
