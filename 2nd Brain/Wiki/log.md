@@ -1,7 +1,9 @@
 ---
 type: log
-updated: 2026-09-13
+updated: 2026-11-09
 ---
+
+2026-11-09 | sop + knowledge catch-up | seek-latest-before-task.md, index.md, _system/post_ingest.py, _system/install-post-ingest-hook.sh | Encoded the shared SOP Seek latest before task (id seek-latest-before-task) and hard-coded the loop ingest -> OKF index -> git publish -> Supabase wiki_pages as a post-commit hook. Reconciled the MacBook vault with GitHub main (merge, no force) and published its unpublished knowledge notes; skipped 8,887 restoration training images, 270 Wiki/analyst test-fixture notes and third-party ad frames.
 
 2026-08-26 | industry-future-watchlist | authority-intelligence/industry-future-watchlist-and-capability-map-2026.md, industry-association-vision-2026.md, index.md | Created a clean forward layer for the industry desk: separated watch-now signals from future capabilities and Linear actions, anchored the page to the industry association / hub / knowledge-desk / NRPG source set, and connected the association vision to the new watchlist page for future routing.
 2026-08-26 | restoreassist-market-signal-radar | authority-intelligence/restoreassist-market-signal-radar.md, restore-assist.md, index.md | Added a product-specific market radar for RestoreAssist, with watchlist signals, future capabilities, and Linear-ready actions focused on workflow control, standards, data moat, and lifecycle close.

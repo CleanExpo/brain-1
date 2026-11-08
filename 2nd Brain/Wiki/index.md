@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-10-22
+updated: 2026-11-09
 ---
 
 # Wiki Index
@@ -9,6 +9,7 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 
 ## Entry Points
 
+- [[seek-latest-before-task]] — SOP `seek-latest-before-task` (hard rule): seek changes published since you last looked before any task; write durable learnings back to .md, corpus and git in the same cycle. Loop: `_system/post_ingest.py`
 - [[second-brain-standard]] — The estate standard for every second brain (ours + Margot per-project): ARMS map, OKF index, deterministic retrieval (brain.js) before the model, prove-it gate
 - [[map-of-content]] — Thesis-shaped narrative arc; the empire's story top-to-bottom
 - [[now]] — What's firing right now: active epics, PRs, Margot jobs, holiday windows
