@@ -1,7 +1,7 @@
 ---
 type: index
 name: Sketches
-description: OKF index — 25 concepts, 0 subfolders
+description: OKF index — 26 concepts, 0 subfolders
 okf_version: "0.1"
 updated: 2026-11-09
 ---
@@ -36,5 +36,6 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[overnight-quick-wins-2026-08-22]] — Quick-Win Money Map — Overnight Builds ($0 in, $$$ out)
 - [[ra-first-paying-clients-2026-10-11]] — RestoreAssist — from "not working" to first paying clients (fat marker)
 - [[synthex-aeo-6-pack-2026-08-23]] — Synthex AEO 6-Pack — Content Briefs
+- [[synthex-design-harness-and-client-chat-2026-10-23]] — Sketch: Synthex design harness + client decisions in chat
 - [[synthex-intel-refresh-2026-10-22]] — Synthex intelligence refresh: keep the knowledge current without bloating the system
 

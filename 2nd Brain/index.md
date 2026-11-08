@@ -1,7 +1,7 @@
 ---
 type: index
 name: 2nd Brain
-description: OKF index — 3 concepts, 17 subfolders
+description: OKF index — 3 concepts, 18 subfolders
 okf_version: "0.1"
 updated: 2026-11-09
 ---
@@ -12,6 +12,7 @@ updated: 2026-11-09
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 
 ## Subfolders
+- [[Briefs/index]]
 - [[Decisions/index]]
 - [[Grills/index]]
 - [[Outcomes/index]]
