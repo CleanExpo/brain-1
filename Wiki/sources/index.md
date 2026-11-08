@@ -1,13 +1,13 @@
 ---
 type: index
-name: Wiki/sources
-description: OKF index — 39 concepts, 0 subfolders
+name: sources
+description: OKF index — 41 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-08-12
+updated: 2026-11-09
 ---
 
 <!-- okf:generated -->
-# Wiki/sources — index
+# sources — index
 
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 
@@ -33,6 +33,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[signals-ai-tooling-2026-07-04]] — Source signals — AI tooling & agent engineering (ingest 2026-07-04)
 - [[signals-ai-tooling-2026-07-09]] — AI tooling & agent-engineering signals — 2026-07-05 → 2026-07-09 ingest
 - [[signals-ai-tooling-2026-07-18]] — AI tooling & agent-engineering signals — 2026-07-08 → 2026-07-18 ingest
+- [[signals-ai-tooling-2026-08-15]] — AI tooling & agent-engineering signals — AI Labs channel ingest, 2026-08-15
 - [[signals-carsi-2026-07-04]] — Source signals — CARSI (ingest 2026-07-04)
 - [[signals-carsi-2026-07-09]] — CARSI source signals — 2026-07-05 → 2026-07-09 ingest
 - [[signals-carsi-2026-07-18]] — CARSI source signals — 2026-07-08 → 2026-07-18 ingest
@@ -47,6 +48,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[signals-unite-group-2026-07-04]] — Source signals — Unite-Group portfolio (ingest 2026-07-04)
 - [[signals-unite-group-2026-07-09]] — Portfolio-wide macro/regulatory signals — 2026-07-05 → 2026-07-09 ingest
 - [[signals-unite-group-ccw-2026-07-18]] — Unite-Group portfolio + CCW source signals — 2026-07-08 → 2026-07-18 ingest
+- [[unite-group-prospectus-2026-08-10]] — Unite-Group Go-to-Market Prospectus — 10 prospects + 3 channels per product
 - [[youtube-intelligence-2026-07-16]] — YouTube Intelligence Ingest 2026-07-16
 - [[youtube-intelligence-2026-07-17]] — YouTube Intelligence Ingest 2026-07-17
 - [[youtube-intelligence-2026-07-18]] — YouTube Intelligence Ingest 2026-07-18

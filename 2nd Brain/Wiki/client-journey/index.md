@@ -3,7 +3,7 @@ type: index
 name: Wiki/client-journey
 description: OKF index — 19 concepts, 1 subfolders
 okf_version: "0.1"
-updated: 2026-10-23
+updated: 2026-11-09
 ---
 
 <!-- okf:generated -->
@@ -34,3 +34,4 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[cj-x3-orchestration-exceptions]] — CJ-X3 — Orchestration, state and exceptions
 - [[cj-x4-privacy-consent-cost]] — CJ-X4 — Privacy, consent and cost control
 - [[client-journey-map]] — Client journey map — from first contact to delivered work
+

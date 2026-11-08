@@ -3,7 +3,7 @@ type: index
 name: Sources/dev-docs/2026-10-21-restoreassist-stack
 description: OKF index — 5 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-10-23
+updated: 2026-11-09
 ---
 
 <!-- okf:generated -->
@@ -17,3 +17,4 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[data-auth]] — RestoreAssist data and auth stack — latest versions, advisories and tenant isolation (21/10/2026)
 - [[framework]] — RestoreAssist framework stack — latest versions, advisories and gaps (21/10/2026)
 - [[payments-mobile]] — RestoreAssist payments and mobile stack — Stripe Connect Express, Stripe SDKs, Capacitor/Apple, Xero (21/10/2026)
+

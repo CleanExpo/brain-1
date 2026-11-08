@@ -1,13 +1,13 @@
 ---
 type: index
-name: Wiki/knowledge/ai-llm
-description: OKF index — 51 concepts, 0 subfolders
+name: knowledge/ai-llm
+description: OKF index — 63 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-08-12
+updated: 2026-11-09
 ---
 
 <!-- okf:generated -->
-# Wiki/knowledge/ai-llm — index
+# knowledge/ai-llm — index
 
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 
@@ -15,10 +15,14 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[3blue1brown-but-what-is-a-gpt]] — But What Is a GPT? Visual Intro to Transformers (Deep Learning, Chapter 5)
 - [[_domain]] — AI / LLM — domain overview
 - [[anthropic-building-effective-agents]] — Building Effective AI Agents
+- [[anthropic-claude-5-5-family-launch]] — Claude 5.5 Family Launch: Opus 5.5, Sonnet 5.5 & Haiku 5.5 — Cheaper Tiers, Thinking Can No Longer Be Disabled
+- [[anthropic-claude-fable-5-1-mythos-5-1-launch]] — Claude Fable 5.1 & Mythos 5.1: Quartered Cache-Read Pricing, Mid-Conversation Effort & Thinking Controls
 - [[anthropic-claude-opus-5-launch]] — Claude Opus 5 Launch: 1M-Context Default, Thinking-On-By-Default, Effort Ladder to `max`
+- [[anthropic-claude-platform-aug-2026-watermarking-pricing]] — Anthropic Aug 2026: Claude Text Watermarking (SynthID-Text), Sonnet 5 Pricing Made Permanent, Workspace-ID Header
 - [[anthropic-claude-tool-use-documentation]] — Tool Use with Claude (Function Calling / Structured Tool Use)
 - [[anthropic-model-context-protocol-announcement]] — Introducing the Model Context Protocol
 - [[anthropic-prompt-engineering-overview]] — Prompt Engineering Overview (Claude Platform Documentation)
+- [[anthropic-prompting-claude-fable-5]] — Prompting Claude Fable 5 — migration guidance
 - [[attention-is-all-you-need]] — Attention Is All You Need
 - [[bert-pretraining-deep-bidirectional-transformers]] — BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding
 - [[chain-of-thought-prompting]] — Chain-of-Thought Prompting Elicits Reasoning in Large Language Models
@@ -26,7 +30,10 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[direct-preference-optimization-dpo]] — Direct Preference Optimization: Your Language Model is Secretly a Reward Model
 - [[flan-instruction-tuning-zero-shot]] — Finetuned Language Models Are Zero-Shot Learners (FLAN / Instruction Tuning)
 - [[flashattention-io-aware-exact-attention]] — FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness
+- [[google-gemini-3-5-transcribe-launch]] — Gemini 3.5 Transcribe: Google's Dedicated Speech-to-Text Model Pair
 - [[google-gemini-3-6-flash-family-launch]] — Gemini 3.6 Flash, 3.5 Flash-Lite & 3.5 Flash Cyber: Token-Efficient Flash Tier for Agentic Workloads
+- [[google-gemini-3-7-flash-launch]] — Gemini 3.7 Flash Launch: Faster Coding/Agentic Benchmarks, Default Agentic Video, Halved Introductory Price
+- [[google-gemini-4-argon-launch]] — Gemini 4 Argon: Google's First New Flagship Since Gemini 3, Plus Gemini 3.8 Flash GA
 - [[gpt-3-language-models-are-few-shot-learners]] — Language Models are Few-Shot Learners (GPT-3)
 - [[gptq-post-training-quantization]] — GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers
 - [[graphrag-microsoft-local-to-global]] — From Local to Global: A Graph RAG Approach to Query-Focused Summarization (GraphRAG)
@@ -42,7 +49,12 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[mamba-selective-state-spaces]] — Mamba: Linear-Time Sequence Modeling with Selective State Spaces
 - [[mit-6s191-rnn-transformers-attention]] — MIT 6.S191: Recurrent Neural Networks, Transformers, and Attention
 - [[mixtral-of-experts-moe]] — Mixtral of Experts
+- [[openai-gpt-5-6-cyber-daybreak-launch]] — GPT-5.6-Cyber & Daybreak: OpenAI's Gated Dual-Use Cybersecurity Model
 - [[openai-gpt-5-6-launch]] — GPT-5.6 Launch: Sol/Terra/Luna Family, Programmatic Tool Calling & Multi-Agent Orchestration
+- [[openai-gpt-5-6-sol]] — GPT-5.6 Sol / Terra / Luna and official prompting guidance
+- [[openai-gpt-6-1-terra-launch]] — GPT-6.1 Terra: OpenAI Ships a Terra Tier for GPT-6 After All
+- [[openai-gpt-6-astra-launch]] — GPT-6 Astra: OpenAI's First Model to Cross the Preparedness Framework's Critical Cybersecurity Threshold
+- [[openai-gpt-6-sol-luna-launch]] — GPT-6 Sol & Luna: Mid-Tier and Low-Cost Siblings Join the GPT-6 Astra Family
 - [[openai-gpt-transcribe-live-transcribe-launch]] — GPT Transcribe & GPT Live Transcribe: OpenAI's Whisper Successors
 - [[qlora-efficient-finetuning-quantized-llms]] — QLoRA: Efficient Finetuning of Quantized LLMs
 - [[rag-survey-gao-2023]] — Retrieval-Augmented Generation for Large Language Models: A Survey
@@ -64,6 +76,3 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[vllm-pagedattention-llm-serving]] — Efficient Memory Management for Large Language Model Serving with PagedAttention
 - [[youtube-history-ai-agent-signals-2026-07-16]] — YouTube History AI Agent Signals 2026-07-16
 
-- [[anthropic-prompting-claude-fable-5]] — Prompting Claude Fable 5 — migration guidance
-- [[openai-gpt-5-6-sol]] — GPT-5.6 Sol / Terra / Luna and official prompting guidance
-- [[openai-gpt-6-1-terra-launch]] — GPT-6.1 Terra: OpenAI Ships a Terra Tier for GPT-6 After All

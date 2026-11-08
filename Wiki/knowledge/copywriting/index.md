@@ -1,13 +1,13 @@
 ---
 type: index
-name: Wiki/knowledge/copywriting
+name: knowledge/copywriting
 description: OKF index — 16 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-08-12
+updated: 2026-11-09
 ---
 
 <!-- okf:generated -->
-# Wiki/knowledge/copywriting — index
+# knowledge/copywriting — index
 
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 

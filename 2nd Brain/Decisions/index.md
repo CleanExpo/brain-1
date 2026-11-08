@@ -1,9 +1,9 @@
 ---
 type: index
 name: Decisions
-description: OKF index — 10 concepts, 0 subfolders
+description: OKF index — 11 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-10-21
+updated: 2026-11-09
 ---
 
 <!-- okf:generated -->
@@ -18,6 +18,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-09-17-impeccable-upgrade]] — Upgrade the impeccable design skill? (v3.9.1 → v4.3.1)
 - [[2026-09-17-memory-index-compaction]] — Shrink the agents' memory index (MEMORY.md)
 - [[2026-09-17-reticle-auto-trigger]] — Let Reticle run for every agent, without being asked
+- [[2026-10-22-mission-control-consolidation]] — Mission Control consolidation — ratified
 - [[adr-006-retrieval-first-protocol]] — ADR-006: Retrieval-First Protocol for All Product Work
 - [[approvals_queue]] — Approvals queue — Phill ONLY
 - [[risk_register]] — Risk register — Unite-Group Nexus

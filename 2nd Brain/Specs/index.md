@@ -1,9 +1,9 @@
 ---
 type: index
 name: Specs
-description: OKF index — 29 concepts, 2 subfolders
+description: OKF index — 29 concepts, 3 subfolders
 okf_version: "0.1"
-updated: 2026-10-23
+updated: 2026-11-09
 ---
 
 <!-- okf:generated -->

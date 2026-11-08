@@ -1,28 +1,39 @@
 ---
 type: index
-name: Wiki/knowledge/agent-engineering
-description: OKF index — 75 concepts, 0 subfolders
+name: knowledge/agent-engineering
+description: OKF index — 92 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-08-12
+updated: 2026-11-09
 ---
 
 <!-- okf:generated -->
-# Wiki/knowledge/agent-engineering — index
+# knowledge/agent-engineering — index
 
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 
 ## Concepts
 - [[_domain]] — Agent Engineering & Automation — domain overview
+- [[agent-skills-open-standard]] — Agent Skills — the open SKILL.md standard
 - [[agentic-coding-model-routing-watchlist-2026-07-18]] — Agentic Coding Model Routing Watchlist 2026-07-18
 - [[ai-cybersecurity-risk-intake-2026-07-17]] — AI Cybersecurity Risk Intake 2026-07-17
 - [[ai-safety-via-debate-irving]] — AI Safety via Debate
+- [[ailabs-channel-2026-08-scan]] — AI Labs (@AILABS-393) — channel scan, 30 most recent videos
+- [[anthropic-api-version-2026-10-21-sdk-v2]] — Anthropic API Version 2026-10-21: Sampling Params Removed, SDK Majors Bump, MIT → Apache 2.0
+- [[anthropic-claude-design]] — Claude Design and /design-sync
+- [[anthropic-cross-session-messaging]] — Cross-session messaging in Claude Code
+- [[anthropic-dynamic-workflows-claude-code]] — Dynamic workflows in Claude Code
 - [[anthropic-introducing-mcp]] — Introducing the Model Context Protocol
+- [[anthropic-loop-engineering-getting-started]] — Loop engineering: Getting started with loops
 - [[anthropic-managed-agents-budgets-advisor-data-residency-aug-2026]] — Claude Managed Agents: Session Budgets, Advisor Pattern, Data Residency & GitHub-Sourced Skills
+- [[anthropic-platform-oct-2026-usage-cost-api-fast-mode-deprecation]] — Anthropic Platform, Late Oct 2026: 128MB Request Limit, Usage & Cost Analytics API Beta, Opus 4.8 Fast Mode Deprecated
+- [[anthropic-tool-use-ga-browser-tool-python-sdk-v1-aug-2026]] — Claude API: Computer/Browser Use Tools Reach GA, Files/Skills APIs Exit Beta, Python SDK v1.0
 - [[autogen-multi-agent-conversation-arxiv-2308-08155]] — AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation
 - [[barry-zhang-how-we-build-effective-agents-ai-engineer-2025]] — How We Build Effective Agents — Barry Zhang, Anthropic (AI Engineer Summit 2025)
+- [[block-buzz-agent-workspace]] — Buzz — Block's signed-identity workspace for humans and agents
 - [[boris-cherny-corpus]] — Boris Cherny (Creator & Head of Claude Code, Anthropic) — Public Corpus
 - [[cisa-ics-local-assessment-approval-gate-2026-07-18]] — CISA ICS Local Assessment Approval Gate 2026-07-18
 - [[claude-agent-sdk-hooks-lifecycle-docs]] — Intercept and Control Agent Behavior with Hooks — Claude Agent SDK
+- [[claude-code-auto-mode-default-and-agent-sdk-updates-aug-2026]] — Claude Code Aug 2026: Auto Mode Becomes Default, Subagent Forking On By Default, Cross-Session @Mentions, Todo Tools Removed From Default Surface
 - [[daily-brief-freshness-correction-gate-2026-07-18]] — Daily Brief Freshness Correction Gate 2026-07-18
 - [[daily-ops-1password-auth-parked-lane-2026-07-18]] — Daily Ops 1Password Auth Parked Lane 2026-07-18
 - [[deep-learning-book-goodfellow]] — Deep Learning (Goodfellow, Bengio & Courville)
@@ -34,6 +45,9 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[frugalgpt-llm-cascade-routing]] — FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance
 - [[github-actions-running-jobs-in-container]] — Running Jobs in a Container — GitHub Actions Documentation
 - [[github-collector-degraded-evidence-mode-2026-07-18]] — GitHub Collector Degraded Evidence Mode 2026-07-18
+- [[google-gemini-api-oct-2026-store-param-video-understanding-live-context]] — Gemini API SDK, Oct 21–29 2026: Default Request Storage for New Paid Projects, Video Understanding, Live In-Session Context Updates
+- [[google-open-knowledge-format]] — Open Knowledge Format (OKF)
+- [[graph-engineering-community-coinage]] — Graph engineering and fleet engineering are community coinages, not Anthropic terms
 - [[green-pr-human-disposition-gate-2026-07-18]] — Green PR Human Disposition Gate 2026-07-18
 - [[gvisor-sandboxed-container-runtime]] — What is gVisor? (Sandboxed Container Runtime)
 - [[hermes-source-intake-operating-opportunities-for-unite-group-24-07-2026]] — Hermes Source Intake — Operating Opportunities for Unite Group (24/07/2026)
@@ -44,6 +58,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[mcp-2026-07-28-stateless-specification]] — MCP 2026-07-28 Specification: Stateless Core, Auth Hardening, Tasks/Apps Extensions
 - [[mcp-official-specification]] — Model Context Protocol — Official Specification
 - [[mcp-workshop-mahesh-murag-ai-engineer]] — Building Agents with Model Context Protocol — Full Workshop
+- [[meta-astryx-design-system]] — Astryx — Meta's agent-first open source design system
 - [[moa-mixture-of-agents-arxiv-2406-04692]] — Mixture-of-Agents Enhances Large Language Model Capabilities
 - [[mobile-operation-spine-mac-mini-2026-07-28]] — Mobile-operation spine — unite-mac-mini verified state and the vault-divergence blocker (28/07/2026)
 - [[nexus-0535-control-plane-correction-packet-2026-07-19]] — Nexus 05:35 Control Plane Correction Packet 2026-07-19
@@ -55,6 +70,8 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[nexus-top-5-project-gap-research-2026-07-16]] — Nexus Top 5 Project Gap Research 2026-07-16
 - [[nist-ir-7966-ssh-access-management]] — NIST IR 7966: Security of Interactive and Automated Access Management Using Secure Shell (SSH)
 - [[nist-sp-800-218-ssdf]] — NIST SP 800-218: Secure Software Development Framework (SSDF) v1.1
+- [[nous-hermes-agent]] — Hermes Agent — Nous Research's self-improving open-source agent harness
+- [[openai-agents-api-oct-2026-delegation-context-compaction-time-awareness]] — OpenAI Agents/Responses API, Oct 25–31 2026: Delegation Controls, Context Compaction, Session Review, Time Awareness
 - [[openai-agents-sdk-orchestration-docs]] — OpenAI Agents SDK — Multi-Agent Orchestration & Handoffs
 - [[owasp-secrets-management-cheat-sheet]] — OWASP Secrets Management Cheat Sheet
 - [[pi-devops-and-unite-group-vercel-red-status-evidence-2026-07-18]] — Pi-Dev-Ops and Unite-Group Vercel Red Status Evidence 2026-07-18
@@ -88,17 +105,3 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[youtube-transcript-helper-api-drift-2026-07-17]] — YouTube Transcript Helper API Drift 2026-07-17
 - [[youtube-transcript-helper-repair-spec-2026-07-19]] — YouTube Transcript Helper Repair Spec 2026-07-19
 
-- [[agent-skills-open-standard]] — Agent Skills — the open SKILL.md standard
-- [[ailabs-channel-2026-08-scan]] — AI Labs (@AILABS-393) — channel scan, 30 most recent videos
-- [[anthropic-claude-design]] — Claude Design and /design-sync
-- [[anthropic-cross-session-messaging]] — Cross-session messaging in Claude Code
-- [[anthropic-dynamic-workflows-claude-code]] — Dynamic workflows in Claude Code
-- [[anthropic-loop-engineering-getting-started]] — Loop engineering: Getting started with loops
-- [[block-buzz-agent-workspace]] — Buzz — Block's signed-identity workspace for humans and agents
-- [[google-open-knowledge-format]] — Open Knowledge Format (OKF)
-- [[graph-engineering-community-coinage]] — Graph engineering and fleet engineering are community coinages, not Anthropic terms
-- [[meta-astryx-design-system]] — Astryx — Meta's agent-first open source design system
-- [[nous-hermes-agent]] — Hermes Agent — Nous Research's self-improving open-source agent harness
-- [[anthropic-platform-oct-2026-usage-cost-api-fast-mode-deprecation]] — Anthropic Platform, Late Oct 2026: 128MB Request Limit, Usage & Cost Analytics API Beta, Opus 4.8 Fast Mode Deprecated
-- [[openai-agents-api-oct-2026-delegation-context-compaction-time-awareness]] — OpenAI Agents/Responses API, Oct 25–31 2026: Delegation Controls, Context Compaction, Session Review, Time Awareness
-- [[google-gemini-api-oct-2026-store-param-video-understanding-live-context]] — Gemini API SDK, Oct 21–29 2026: Default Request Storage for New Paid Projects, Video Understanding, Live In-Session Context Updates

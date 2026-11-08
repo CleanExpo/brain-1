@@ -1,13 +1,13 @@
 ---
 type: index
-name: Wiki/knowledge/remediation-restoration
-description: OKF index — 3 concepts, 7 subfolders
+name: knowledge/remediation-restoration
+description: OKF index — 3 concepts, 8 subfolders
 okf_version: "0.1"
-updated: 2026-08-12
+updated: 2026-11-09
 ---
 
 <!-- okf:generated -->
-# Wiki/knowledge/remediation-restoration — index
+# knowledge/remediation-restoration — index
 
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 
@@ -17,6 +17,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[fire-smoke/index]]
 - [[hazmat-safety/index]]
 - [[mould/index]]
+- [[standards/index]]
 - [[training-images/index]]
 - [[water-damage/index]]
 

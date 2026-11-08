@@ -1,13 +1,13 @@
 ---
 type: index
-name: Wiki/knowledge/research-methods
+name: knowledge/research-methods
 description: OKF index — 1 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-08-12
+updated: 2026-11-09
 ---
 
 <!-- okf:generated -->
-# Wiki/knowledge/research-methods — index
+# knowledge/research-methods — index
 
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 

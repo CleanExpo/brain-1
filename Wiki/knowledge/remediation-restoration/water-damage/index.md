@@ -1,13 +1,13 @@
 ---
 type: index
-name: Wiki/knowledge/remediation-restoration/water-damage
+name: knowledge/remediation-restoration/water-damage
 description: OKF index — 15 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-08-12
+updated: 2026-11-09
 ---
 
 <!-- okf:generated -->
-# Wiki/knowledge/remediation-restoration/water-damage — index
+# knowledge/remediation-restoration/water-damage — index
 
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 

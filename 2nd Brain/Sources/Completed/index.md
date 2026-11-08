@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sources/Completed
-description: OKF index — 80 concepts, 2 subfolders
+description: OKF index — 85 concepts, 5 subfolders
 okf_version: "0.1"
-updated: 2026-10-23
+updated: 2026-11-09
 ---
 
 <!-- okf:generated -->
@@ -12,10 +12,10 @@ updated: 2026-10-23
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 
 ## Subfolders
-- [[_archives/index]]
 - [[2026-10-16-claude-motion-tutorials/index]]
 - [[2026-10-16-greg-isenberg-gemini-4-argon/index]]
 - [[2026-10-16-synthex-ree/index]]
+- [[_archives/index]]
 - [[deepmind-2026-07-08/index]]
 
 ## Concepts
@@ -104,3 +104,4 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[github-synthex-docs-README]] — synthex — docs/README.md
 - [[github-synthex-tech-stack]] — synthex Tech Stack
 - [[you need to try Paperclip RIGHT NOW!]] — you need to try Paperclip RIGHT NOW!: Try Flare for free: https://ntck.co/flareI gave my AI agents a company with Paperclip. Paperclip is an open-source app for managing a team of AI agents, with shared goals, assigned tasks, budgets,
+

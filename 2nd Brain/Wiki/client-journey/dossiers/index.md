@@ -3,7 +3,7 @@ type: index
 name: Wiki/client-journey/dossiers
 description: OKF index — 17 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-10-23
+updated: 2026-11-09
 ---
 
 <!-- okf:generated -->
@@ -29,3 +29,4 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[cj-x2-client-portal-notifications-dossier]] — CJ-X2 dossier — Client portal and notifications
 - [[cj-x3-orchestration-exceptions-dossier]] — CJ-X3 dossier — Orchestration, state and exceptions
 - [[cj-x4-privacy-consent-cost-dossier]] — CJ-X4 dossier — Privacy, consent and cost control
+

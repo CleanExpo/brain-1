@@ -1,13 +1,13 @@
 ---
 type: index
-name: Wiki/knowledge/remediation-restoration/fire-smoke
+name: knowledge/remediation-restoration/fire-smoke
 description: OKF index — 13 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-08-12
+updated: 2026-11-09
 ---
 
 <!-- okf:generated -->
-# Wiki/knowledge/remediation-restoration/fire-smoke — index
+# knowledge/remediation-restoration/fire-smoke — index
 
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 

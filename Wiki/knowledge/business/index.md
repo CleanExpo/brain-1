@@ -1,13 +1,13 @@
 ---
 type: index
-name: Wiki/knowledge/business
-description: OKF index — 35 concepts, 0 subfolders
+name: knowledge/business
+description: OKF index — 37 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-11-01
+updated: 2026-11-09
 ---
 
 <!-- okf:generated -->
-# business — index
+# knowledge/business — index
 
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 
@@ -28,8 +28,8 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[grove-high-output-management]] — High Output Management
 - [[hbr-porter-five-competitive-forces]] — The Five Competitive Forces That Shape Strategy
 - [[helmer-7-powers]] — 7 Powers: The Foundations of Business Strategy
-- [[insurance-market-and-safety-compliance-source-intake-2026-07-17]] — Insurance Market and Safety Compliance Source Intake 2026-07-17
 - [[hormozi-change-my-mind-win-10000]] — Change My Mind, Win $10,000 — Alex Hormozi
+- [[insurance-market-and-safety-compliance-source-intake-2026-07-17]] — Insurance Market and Safety Compliance Source Intake 2026-07-17
 - [[jobs-to-be-done]] — Know Your Customers' Jobs to Be Done
 - [[lean-startup-build-measure-learn]] — Why the Lean Start-Up Changes Everything
 - [[mit-15401-finance-theory-lo-session1]] — Session 1: Introduction and Course Overview — Finance Theory I

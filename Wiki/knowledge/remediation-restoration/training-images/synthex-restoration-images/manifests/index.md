@@ -1,13 +1,13 @@
 ---
 type: index
-name: Wiki/knowledge/remediation-restoration/training-images/synthex-restoration-images/manifests
-description: OKF index — 15 concepts, 0 subfolders
+name: knowledge/remediation-restoration/training-images/synthex-restoration-images/manifests
+description: OKF index — 16 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-15
+updated: 2026-11-09
 ---
 
 <!-- okf:generated -->
-# Wiki/knowledge/remediation-restoration/training-images/synthex-restoration-images/manifests — index
+# knowledge/remediation-restoration/training-images/synthex-restoration-images/manifests — index
 
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 
@@ -27,7 +27,5 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-07-13-iphone-privacy-pii-removal-pass]] — Privacy/PII removal pass — actual real cleaning/restoration jobs
 - [[2026-07-13-iphone-recent-240-candidates]] — 2026-07-13 iPhone recent-240 job-site/restoration candidates
 - [[2026-07-13-iphone-training-corpus-production-readiness]] — 2026-07-13 iPhone training corpus production readiness
+- [[2026-07-24-water-damage-carpet-upholstery-batch-card]] — 2026-07-24 water-damage, carpet and upholstery media intake
 
-- [[2026-07-24-water-damage-carpet-upholstery-training-intake]] — 2026-07-24 water-damage and carpet/upholstery training intake
-- [2026-07-24 batch card](2026-07-24-water-damage-carpet-upholstery-batch-card.md) — 6 internal candidates; 6 phone review/remediation holds; 10 Downloads rights holds.
-- [2026-07-24 batch card](2026-07-24-water-damage-carpet-upholstery-batch-card.md) — 6 internal candidates; 6 phone review/remediation holds; 10 Downloads rights holds.

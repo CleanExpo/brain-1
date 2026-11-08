@@ -1,13 +1,13 @@
 ---
 type: index
-name: Wiki/knowledge/marketing
-description: OKF index — 30 concepts, 0 subfolders
+name: knowledge/marketing
+description: OKF index — 32 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-08-12
+updated: 2026-11-09
 ---
 
 <!-- okf:generated -->
-# Wiki/knowledge/marketing — index
+# knowledge/marketing — index
 
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 
@@ -28,11 +28,13 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[how-brands-grow-ehrenberg-bass]] — How Brands Grow: What Marketers Don't Know (Byron Sharp / Ehrenberg-Bass Institute)
 - [[hubspot-academy-inbound-marketing-certification]] — Inbound Marketing Certification — HubSpot Academy
 - [[kahneman-thinking-fast-and-slow]] — Thinking, Fast and Slow
+- [[kerner-office-ai-concierge-bob-leadgrab]] — AI concierge for small businesses: Bob (intrycks.com / leadgrab.ai) on The Kerner Office
 - [[kohavi-trustworthy-online-controlled-experiments]] — Trustworthy Online Controlled Experiments: Five Puzzling Outcomes Explained
 - [[linkedin-b2b-institute-95-5-rule]] — The 95-5 Rule (LinkedIn B2B Institute)
 - [[long-and-short-of-it-binet-field]] — The Long and the Short of It: Balancing Short and Long-Term Marketing Strategies (Les Binet & Peter Field)
 - [[mark-ritson-ogilvy-lecture-amplify-2020-bothism]] — The Ogilvy Lecture, Amplify 2020 — Mark Ritson on 'Bothism
 - [[marketmuse-topic-clusters-topical-authority]] — Mastering Topic Clusters: A Comprehensive Guide for Content Strategists
+- [[np-digital-search-everywhere-optimization]] — Search Everywhere Optimization: Google, social and AI as one decision system (Neil Patel / NP Digital)
 - [[openview-inventing-product-led-growth]] — Inventing Product-Led Growth: How PLG Went From an Idea to the Biggest Trend in Software
 - [[positioning-battle-for-your-mind]] — Positioning: The Battle for Your Mind (Al Ries & Jack Trout)
 - [[privacy-sandbox-attribution-reporting-web]] — Attribution Reporting for Web (Privacy Sandbox)

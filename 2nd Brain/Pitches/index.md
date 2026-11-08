@@ -3,7 +3,7 @@ type: index
 name: Pitches
 description: OKF index — 11 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-10-23
+updated: 2026-11-09
 ---
 
 <!-- okf:generated -->
@@ -12,7 +12,7 @@ updated: 2026-10-23
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 
 ## Concepts
-- [[01-card-order-backend]] — Pitch — Card order backend, $249 Ready-made first (Nexus OS build 1, draft 24/10)
+- [[01-card-order-backend]] — Pitch: card order backend, $249 Ready-made first
 - [[02-tmux-agent-T1]] — Pitch — TMUX agent T1 (observer-only)
 - [[03-nexus-autonomous-onboarding-and-growth-os-v1]] — Unite-Group Nexus — Autonomous Onboarding + Client Growth Operating System v1
 - [[07-margot-ccw]] — Pitch — Margot for CCW: voice-live Brisbane pilot (first bet)

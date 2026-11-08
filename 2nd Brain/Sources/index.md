@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sources
-description: OKF index — 10 concepts, 6 subfolders
+description: OKF index — 59 concepts, 7 subfolders
 okf_version: "0.1"
-updated: 2026-10-23
+updated: 2026-11-09
 ---
 
 <!-- okf:generated -->
@@ -23,8 +23,19 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 ## Concepts
 - [[(7) Claude Code SEO Audit Fix Your Whole Website In 1 Prompt (Steal This)]] — (7) Claude Code SEO Audit: Fix Your Whole Website In 1 Prompt (Steal This): Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 - [[10 Open Source Repos BETTER Than Your Paid Subscription]] — 10 Open Source Repos BETTER Than Your Paid Subscription: 📚 FREE CLAUDE & CODEX FOR EVERYONE COURSE: https://www.skool.com/easymachineai🤖 FREE RESOURCES: https://easymachineai.com/links📧 Business Inquiries: eric@easymachineai.comHostinger VPS Setup: ht
+- [[2026-07-20-greg-isenberg-fde-the-1m-year-ai-job-explained-zXysLUTLjw4]] — FDE: The $1M/Year AI Job Explained
+- [[2026-07-24-greg-isenberg-most-valuable-skill-of-2026-managing-ai-agents-vJEy3nP2_C8]] — Most Valuable Skill of 2026: Managing AI Agents
+- [[2026-07-27-greg-isenberg-marketing-agents-are-too-good-now-U2hogriGmEw]] — Marketing Agents Are Too Good Now
+- [[2026-07-28-greg-isenberg-jack-dorsey-s-buzz-clearly-explained-and-how-to-use-it-_jGSgzBkzrY]] — Jack Dorsey's Buzz: Clearly Explained (and how to use it)
+- [[2026-08-03-greg-isenberg-why-graph-engineering-will-10x-your-claude-codex-JWhICz1QR8M]] — Why Graph Engineering will 10x your Claude/Codex
+- [[2026-08-05-greg-isenberg-marketing-agents-masterclass-grow-your-startup-mD7JpNHLT70]] — Marketing Agents Masterclass (GROW your startup)
+- [[2026-08-10-greg-isenberg-cloudflare-will-make-1000-ai-millionaires-MNNfat_QP0E]] — Cloudflare will make 1000+ AI millionaires
+- [[2026-08-12-greg-isenberg-building-an-ai-agent-workforce-in-2027-EzQAgnjTq2k]] — Building an AI Agent Workforce in 2027
 - [[2026-10-08 - research - unite-group-quarterly-swot]] — Unite Group Quarterly SWOT — research capture
 - [[2026-10-21-dev-tool-docs-currency]] — Developer tool docs currency snapshot — 21 October 2026
+- [[2026-10-23-ai-landing-page-generators-paste]] — AI-assisted landing page generators (pasted by Phill, 23/10/2026)
+- [[2026-10-23-ai-website-builders-survey-paste]] — AI website builders, open-source projects and Hugging Face spaces (pasted by Phill, 23/10/2026)
+- [[2026-10-24-ai-marketing-agency-website-master-spec-paste]] — AI Marketing Agency website master specification v0.1 (pasted by Phill, 24/10/2026)
 - [[3 Levels of Claude MEMORY Clearly Explained (& how to setup)]] — 3 Levels of Claude MEMORY Clearly Explained (& how to setup): Claude memory and how to set it up.Free AI Masterclass: https://halfdaythursdays.com/done-by-aiAI Recipe Vault: https://eliotprince.com/ai-recipe-vault Claude has three separate memory spaces,
 - [[5 Skills That Make ChatGPT & Claude Better at Everything]] — 5 Skills That Make ChatGPT & Claude Better at Everything: In this video, Igor shows off his favorite skills and shares them with you so that you can get the same results from your Claude or ChatGPT. Enjoy! :)Links:Want to save time, get more leverage, and
 - [[6 Insane Trending GitHub AI Design Repos You Need to Use]] — 6 Insane Trending GitHub AI Design Repos You Need to Use: AI design tools for Claude Code: a 6-repo AI design tutorial.Thanks Cline for sponsoring this video! Try ClinePass to access open-weight coding models directly in Cline and get 80% off through this l
@@ -54,10 +65,6 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[OpenAI's Monopoly Is Over! Local Intelligence is Finally Here]] — OpenAI's Monopoly Is Over! Local Intelligence is Finally Here: Get lifetime access to my SaaS bundle (for a one-time purchase):👉️ https://simonl.ink/founderstack(Right now - $300 OFF the original price)
 - [[README]] — Sources — inbox
 - [[SOURCE-LIBRARY]] — Source Library
-
-- [[2026-10-23-ai-landing-page-generators-paste]] — AI-assisted landing page generators (pasted by Phill, 23/10/2026; prices UNVERIFIED)
-- [[2026-10-23-ai-website-builders-survey-paste]] — AI website builders, open-source projects and Hugging Face spaces (pasted by Phill, 23/10/2026; all claims UNVERIFIED)
-- [[2026-10-24-ai-marketing-agency-website-master-spec-paste]] — AI Marketing Agency website master specification v0.1 (pasted by Phill, 24/10/2026): light-mode product-led site, one engineered 3D hero, four intelligence dimensions, design discovery with three treatments before build; reference image not attached
 - [[Seu Agente de Código começa cego em toda tarefa (o Graft resolve isso)]] — Seu Agente de Código começa cego em toda tarefa (o Graft resolve isso): Graft é uma ferramenta que cria uma estrutura de grafo no seu projeto e consegue: reduzir tokens, fazer a IA responder mais rápido e garantir entregas melhores!⭐ Conheça a Formação Claude Code: http
 - [[These 5 Claude Code Mods Are Insanely Good]] — These 5 Claude Code Mods Are Insanely Good: Five Claude Code mods that save you, Blast Radius stops destructive commands, Replay Theater shows edits in order, and three more that catch what the built-ins miss.Claude Code shipped mods on Octob
 - [[This Fixes Claude's Biggest Problem (Karpathy's Method)]] — This Fixes Claude's Biggest Problem (Karpathy's Method): Granola is the AI notepad for professionals in back-to-back meetings.Try Granola for Free today! https://go.granola.ai/austin-marcheseIn this video, we solve Claudes biggest problem, it's memory an
@@ -73,3 +80,4 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[sfc-v1-google-oauth-gsc-ga4-verification-2026-10-22]] — Google OAuth verification for Search Console and GA4 read-only scopes
 - [[sfc-v1-pagespeed-insights-quota-2026-10-22]] — PageSpeed Insights API: key, quota and terms
 - [[sfc-v1-signup-flashcard-ui-patterns-2026-10-22]] — Sign-up, instant-review and taste-card UI patterns from real products
+

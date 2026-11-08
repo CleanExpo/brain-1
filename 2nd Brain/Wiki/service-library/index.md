@@ -3,7 +3,7 @@ type: index
 name: Wiki/service-library
 description: OKF index — 18 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-10-23
+updated: 2026-11-09
 ---
 
 <!-- okf:generated -->
@@ -30,3 +30,4 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[sl-14-analytics-attribution]] — SL-14 — Analytics and attribution
 - [[sl-15-reputation-reviews]] — SL-15 — Reputation and reviews
 - [[sl-16-website-design-build]] — SL-16 — Website design and build
+
