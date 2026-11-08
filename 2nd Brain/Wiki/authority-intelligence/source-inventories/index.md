@@ -3,7 +3,7 @@ type: index
 name: Wiki/authority-intelligence/source-inventories
 description: OKF index — 1 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-18
+updated: 2026-10-21
 ---
 
 <!-- okf:generated -->

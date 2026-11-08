@@ -3,7 +3,7 @@ type: index
 name: Wiki/knowledge/remediation-restoration/crime-scene-trauma
 description: OKF index — 11 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-15
+updated: 2026-08-12
 ---
 
 <!-- okf:generated -->

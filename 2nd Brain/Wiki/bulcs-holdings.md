@@ -55,3 +55,31 @@ BLD SCI offers bespoke design and build services for discerning clients.
 
 ## Cross-refs
 [[businesses-overview]] · [[nrpg]] · [[restore-assist]] · [[operational-priorities-q2-2026]]
+
+## Programme oversight baseline — 12/08/2026
+
+**Receipt marker:** `CPO-20260812-IVI-BASELINE`
+
+### Verified current delta
+
+- The Unite-Group Bulcs portal and both audit generators exist in the live repository evidence. A sandbox run of `apps/empire/scripts/generate-bulcs-audit.mjs` produced `/tmp/bulcs-holdings-seo-audit.pdf` (49,449 bytes; SHA-256 `26dde79613c5e18cc796427c636b6377861352f69f17f5f11962ecc9a6f8c0cc`) and a text read-back confirmed `BULCS HOLDINGS SEO REPORT`, `90-Day Action Plan` and `Page 3 of 3`.
+- The interface is technically usable, but the generated report mixes Semrush output with hard-coded benchmarks, traffic assumptions and revenue projections. It is an internal draft, not a validated client deliverable or proof of current Google data.
+- The five-division map remains consistent: Bulcs Holdings, IAQ Ventilation, AeroAir, Moisture Meter Experts and Air Purifier.
+- CARSI and Synthex contain a July 2026 H5/avian-influenza campaign package. This is one shared campaign evidence chain, not two independent Bulcs outcomes. CARSI currently carries a material state contradiction: the H5 course is represented as published while also described as seeded/unpublished pending SME review.
+- The Bulcs portal seed labels the account active/pro, but no signed retainer, payment, current approval, usage or ARR receipt was found. The ratified Wiki status therefore remains **prospect/proposal unproven**, and no Bulcs ARR may be booked from portal labels.
+- The portal page visibly requires a Supabase session, but programme-specific tenant/email isolation was not proven in this cycle. Ivi's public campaign contact details and regulated IAQ/IEP wording also remain authorisation/SME-gated.
+
+### Evidence classification
+
+| Input | Observed | Tier / confidence | Duplicate / contradiction | Permitted use |
+|---|---|---|---|---|
+| `Unite-Group/apps/empire/scripts/generate-bulcs-audit.mjs` + sandbox artifact | 12/08/2026 | Internal primary / 0.93 | Generator output contains assumed values | Internal audit drafting and generator testing only |
+| `CARSI/docs/campaigns/2026-07-04-avian-influenza-readiness-30-day-ecosystem.md` | 12/08/2026 | Internal primary / 0.90 | Shares the Synthex H5 evidence chain; publication-state contradiction | Draft campaign planning pending SME approval |
+| `Synthex/docs/marketing-agency/campaigns/carsi-h5-launch-2026-07-08/evidence-manifest.json` | 12/08/2026 | Internal primary / 0.90 | Supporting evidence, not an independent outcome | Draft/source-grounding only |
+| Bulcs portal and seed migration | 12/08/2026 | Internal primary / 0.88 | `active/pro` conflicts with unproven commercial status | Technical baseline only |
+
+Rights are internal-use. No client contact, personal-contact publication, health claim, deploy or production mutation is authorised by this baseline.
+
+### Next owned move
+
+**CTO + Guardian + Customer Success:** prepare one sandbox-only verification packet that (1) proves Bulcs-specific portal isolation, (2) separates fetched metrics from assumptions in the audit, (3) reconciles H5 course publication/SME state and Ivi contact authorisation, and (4) requests the primary commercial-status receipt through Phill's approval gate. Do not send to Ivi or publish regulated wording.

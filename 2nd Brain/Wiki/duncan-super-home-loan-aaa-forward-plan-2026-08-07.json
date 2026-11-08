@@ -1,0 +1,307 @@
+{
+  "schema_version": "1.0",
+  "project_id": "duncan-perkins-ventures",
+  "goal": "Move The Super Home Loan from discovery to a limited pilot that passes the provisional Advantage, Attribution and Auditability readiness gates.",
+  "generated": "2026-08-07",
+  "horizon": 20,
+  "win_condition": [
+    {
+      "id": "wc1",
+      "statement": "Duncan and the responsible Mortgage House owners ratify the product scope, AAA meaning and approval boundaries.",
+      "check": "human",
+      "probe": "Signed decision record references the frozen requirements version."
+    },
+    {
+      "id": "wc2",
+      "statement": "Borrower calculations are deterministic, explainable and match approved reference scenarios within stated tolerances.",
+      "check": "auto",
+      "probe": "Golden-scenario suite passes with zero out-of-tolerance results."
+    },
+    {
+      "id": "wc3",
+      "statement": "The borrower journey is understandable, mobile-accessible and does not cross the approved advice boundary.",
+      "check": "human",
+      "probe": "Moderated test and compliance copy review pass."
+    },
+    {
+      "id": "wc4",
+      "statement": "Every consented lead is correctly attributed, delivered, observable and protected against duplicate or silent loss.",
+      "check": "auto",
+      "probe": "Signed referral-routing matrix passes 100 percent and exceptions alert."
+    },
+    {
+      "id": "wc5",
+      "statement": "Privacy, security, source freshness, audit replay and rollback controls pass independent review on the frozen candidate.",
+      "check": "auto",
+      "probe": "Review ledger has no unresolved critical or high findings."
+    },
+    {
+      "id": "wc6",
+      "statement": "A limited pilot produces borrower, broker and Mortgage House evidence sufficient for a go, revise or stop decision.",
+      "check": "human",
+      "probe": "Pilot readout reports all quality and commercial learning measures."
+    }
+  ],
+  "moves": [
+    {
+      "id": "m1",
+      "title": "Freeze primary requirements",
+      "deliverable": "Versioned packet containing Duncan's latest email, attachments, Plaud source and explicit supersession map.",
+      "verify": "Packet manifest names every source, date and authority; missing sources are marked missing.",
+      "depends_on": [],
+      "unlocks": ["m2"],
+      "satisfies": ["wc1"],
+      "is_branch_point": false,
+      "branches": [],
+      "linear": {"project_id": "Duncan Perkins Ventures", "team_id": "UNI", "priority": "High"}
+    },
+    {
+      "id": "m2",
+      "title": "Ratify AAA and scope",
+      "deliverable": "Duncan decision record accepting or correcting Advantage, Attribution, Auditability, first-release scope and no-gos.",
+      "verify": "Named approval references the requirements packet and resolves every open scope question.",
+      "depends_on": ["m1"],
+      "unlocks": ["m3", "m4"],
+      "satisfies": ["wc1"],
+      "is_branch_point": true,
+      "branches": [
+        {"decider": "Duncan confirms the three-A definition", "if": "yes", "then": ["m3"], "reconverge": "m4"},
+        {"decider": "Duncan confirms the three-A definition", "if": "no", "then": ["m4"], "reconverge": "m5"}
+      ],
+      "linear": {"project_id": "Duncan Perkins Ventures", "team_id": "UNI", "priority": "High"}
+    },
+    {
+      "id": "m3",
+      "title": "Assign domain accountability",
+      "deliverable": "RACI for product, credit, privacy, tax, financial advice, Mortgage House routing and formula ownership.",
+      "verify": "Every regulated or commercial boundary has one named accountable approver.",
+      "depends_on": ["m2"],
+      "unlocks": ["m5", "m6"],
+      "satisfies": ["wc1", "wc3"],
+      "is_branch_point": false,
+      "branches": [],
+      "linear": {"project_id": "Duncan Perkins Ventures", "team_id": "UNI", "priority": "High"}
+    },
+    {
+      "id": "m4",
+      "title": "Resolve rejected AAA elements",
+      "deliverable": "Revised contract or explicit alternative rating model with no unresolved terminology.",
+      "verify": "Duncan approves the replacement definition before implementation requirements are frozen.",
+      "depends_on": ["m2"],
+      "unlocks": ["m5"],
+      "satisfies": ["wc1"],
+      "is_branch_point": false,
+      "branches": [],
+      "linear": {"project_id": "Duncan Perkins Ventures", "team_id": "UNI", "priority": "High"}
+    },
+    {
+      "id": "m5",
+      "title": "Map borrower journey",
+      "deliverable": "Happy, empty, invalid, error, consent and follow-up journeys from broker embed to result and contact.",
+      "verify": "Journey map contains entry, decision, failure and success states with approved advice boundaries.",
+      "depends_on": ["m3", "m4"],
+      "unlocks": ["m7", "m10", "m16"],
+      "satisfies": ["wc3"],
+      "is_branch_point": false,
+      "branches": [],
+      "linear": {"project_id": "Duncan Perkins Ventures", "team_id": "UNI", "priority": "High"}
+    },
+    {
+      "id": "m6",
+      "title": "Map broker and Mortgage House journey",
+      "deliverable": "End-to-end broker attribution, lead acceptance, response, exception and Mortgage House handoff flow.",
+      "verify": "Every transition names owner, payload, consent basis, SLA and failure owner.",
+      "depends_on": ["m3"],
+      "unlocks": ["m11", "m12", "m13"],
+      "satisfies": ["wc4"],
+      "is_branch_point": false,
+      "branches": [],
+      "linear": {"project_id": "Duncan Perkins Ventures", "team_id": "UNI", "priority": "High"}
+    },
+    {
+      "id": "m7",
+      "title": "Define input contract",
+      "deliverable": "Minimal borrower input schema with validation, units, provenance and PII classification.",
+      "verify": "Every input is used by an approved formula or qualification rule; unnecessary PII is removed.",
+      "depends_on": ["m5"],
+      "unlocks": ["m8", "m15"],
+      "satisfies": ["wc2", "wc5"],
+      "is_branch_point": false,
+      "branches": [],
+      "linear": {"project_id": "Duncan Perkins Ventures", "team_id": "UNI", "priority": "High"}
+    },
+    {
+      "id": "m8",
+      "title": "Approve assumptions register",
+      "deliverable": "Register for rates, fees, tax, investment, superannuation and loan assumptions with sources, owners and expiry.",
+      "verify": "No displayed outcome depends on an ownerless, unsourced, undated or expired assumption.",
+      "depends_on": ["m7"],
+      "unlocks": ["m9", "m10"],
+      "satisfies": ["wc2", "wc5"],
+      "is_branch_point": false,
+      "branches": [],
+      "linear": {"project_id": "Duncan Perkins Ventures", "team_id": "UNI", "priority": "High"}
+    },
+    {
+      "id": "m9",
+      "title": "Build reference calculation specification",
+      "deliverable": "Formula specification and independent reference implementation for all first-release outputs.",
+      "verify": "Domain owners sign the formulas and a second implementation reproduces them.",
+      "depends_on": ["m8"],
+      "unlocks": ["m14", "m16"],
+      "satisfies": ["wc2"],
+      "is_branch_point": false,
+      "branches": [],
+      "linear": {"project_id": "Duncan Perkins Ventures", "team_id": "UNI", "priority": "High"}
+    },
+    {
+      "id": "m10",
+      "title": "Approve result language and advice boundary",
+      "deliverable": "Plain-English result copy, assumptions disclosure, next step and required disclaimers.",
+      "verify": "Credit, tax, financial-services and brand owners issue explicit verdicts.",
+      "depends_on": ["m5", "m8"],
+      "unlocks": ["m16", "m17"],
+      "satisfies": ["wc3", "wc5"],
+      "is_branch_point": true,
+      "branches": [
+        {"decider": "Personalised tax or investment outputs are approved for pilot", "if": "yes", "then": ["m16"], "reconverge": "m17"},
+        {"decider": "Personalised tax or investment outputs are approved for pilot", "if": "no", "then": ["m16"], "reconverge": "m17"}
+      ],
+      "linear": {"project_id": "Duncan Perkins Ventures", "team_id": "UNI", "priority": "High"}
+    },
+    {
+      "id": "m11",
+      "title": "Specify consent and attribution ledger",
+      "deliverable": "Versioned consent, source, broker, session, delivery and status event contract.",
+      "verify": "Privacy owner approves the minimum fields and every accepted lead can be replayed end to end.",
+      "depends_on": ["m6"],
+      "unlocks": ["m12", "m14", "m15"],
+      "satisfies": ["wc4", "wc5"],
+      "is_branch_point": false,
+      "branches": [],
+      "linear": {"project_id": "Duncan Perkins Ventures", "team_id": "UNI", "priority": "High"}
+    },
+    {
+      "id": "m12",
+      "title": "Specify lead delivery and exception control",
+      "deliverable": "Idempotent lead-delivery contract with retries, deduplication, SLA, alerts and assigned exceptions.",
+      "verify": "Synthetic success, duplicate, timeout, downstream rejection and retry scenarios all terminate visibly.",
+      "depends_on": ["m6", "m11"],
+      "unlocks": ["m16", "m19"],
+      "satisfies": ["wc4"],
+      "is_branch_point": false,
+      "branches": [],
+      "linear": {"project_id": "Duncan Perkins Ventures", "team_id": "UNI", "priority": "High"}
+    },
+    {
+      "id": "m13",
+      "title": "Freeze embed and hosting architecture",
+      "deliverable": "Pilot architecture decision for broker embed, hosting, tenant isolation, referral token and migration path.",
+      "verify": "Decision compares the live Base44 baseline and controlled Vercel path and states the pilot choice and exit trigger.",
+      "depends_on": ["m6"],
+      "unlocks": ["m15", "m16"],
+      "satisfies": ["wc4", "wc5"],
+      "is_branch_point": true,
+      "branches": [
+        {"decider": "Existing Base44 prototype satisfies control and portability gates", "if": "yes", "then": ["m16"], "reconverge": "m17"},
+        {"decider": "Existing Base44 prototype satisfies control and portability gates", "if": "no", "then": ["m15"], "reconverge": "m16"}
+      ],
+      "linear": {"project_id": "Duncan Perkins Ventures", "team_id": "UNI", "priority": "Medium"}
+    },
+    {
+      "id": "m14",
+      "title": "Create golden scenario and routing packs",
+      "deliverable": "Signed normal, adverse, boundary, stale-source, duplicate and referral-routing test vectors.",
+      "verify": "The pack independently predicts every calculation and routing outcome before product testing.",
+      "depends_on": ["m9", "m11"],
+      "unlocks": ["m17", "m19"],
+      "satisfies": ["wc2", "wc4", "wc5"],
+      "is_branch_point": false,
+      "branches": [],
+      "linear": {"project_id": "Duncan Perkins Ventures", "team_id": "UNI", "priority": "High"}
+    },
+    {
+      "id": "m15",
+      "title": "Threat, privacy and data-lifecycle review",
+      "deliverable": "Threat model, access model, retention/deletion rules, breach path and data-processing inventory.",
+      "verify": "No unresolved critical/high finding and every data field has purpose, owner and lifecycle.",
+      "depends_on": ["m7", "m11", "m13"],
+      "unlocks": ["m16", "m18"],
+      "satisfies": ["wc5"],
+      "is_branch_point": false,
+      "branches": [],
+      "linear": {"project_id": "Duncan Perkins Ventures", "team_id": "UNI", "priority": "High"}
+    },
+    {
+      "id": "m16",
+      "title": "Build the thin vertical prototype",
+      "deliverable": "One broker embed supports input, result, disclosure, consent, attribution and synthetic lead delivery end to end.",
+      "verify": "Local or sandbox smoke test completes the entire synthetic journey with replayable evidence.",
+      "depends_on": ["m5", "m9", "m10", "m12", "m13", "m15"],
+      "unlocks": ["m17", "m18"],
+      "satisfies": ["wc2", "wc3", "wc4"],
+      "is_branch_point": false,
+      "branches": [],
+      "linear": {"project_id": "Duncan Perkins Ventures", "team_id": "UNI", "priority": "High"}
+    },
+    {
+      "id": "m17",
+      "title": "Run AAA acceptance battery",
+      "deliverable": "Automated calculation, routing, accessibility, mobile, failure and replay report against the frozen candidate.",
+      "verify": "All hard automated gates pass on the exact candidate manifest; failures produce assigned blockers.",
+      "depends_on": ["m10", "m14", "m16"],
+      "unlocks": ["m18", "m19"],
+      "satisfies": ["wc2", "wc3", "wc4", "wc5"],
+      "is_branch_point": false,
+      "branches": [],
+      "linear": {"project_id": "Duncan Perkins Ventures", "team_id": "UNI", "priority": "High"}
+    },
+    {
+      "id": "m18",
+      "title": "Obtain independent domain verdicts",
+      "deliverable": "Frozen-candidate reviews from product, Mortgage House, privacy/security and relevant licensed professionals.",
+      "verify": "Each reviewer returns pass, revise or no-go with objections tied to the candidate hash.",
+      "depends_on": ["m15", "m16", "m17"],
+      "unlocks": ["m19"],
+      "satisfies": ["wc1", "wc3", "wc5"],
+      "is_branch_point": true,
+      "branches": [
+        {"decider": "Any critical or high objection remains", "if": "yes", "then": ["m16"], "reconverge": "m17"},
+        {"decider": "Any critical or high objection remains", "if": "no", "then": ["m19"], "reconverge": "m19"}
+      ],
+      "linear": {"project_id": "Duncan Perkins Ventures", "team_id": "UNI", "priority": "High"}
+    },
+    {
+      "id": "m19",
+      "title": "Run synthetic broker rehearsal",
+      "deliverable": "End-to-end rehearsal with representative broker embeds and synthetic borrower cases, including failures.",
+      "verify": "No calculation variance, attribution error, silent lead loss or unresolved severe finding; teardown succeeds.",
+      "depends_on": ["m12", "m14", "m17", "m18"],
+      "unlocks": ["m20"],
+      "satisfies": ["wc2", "wc3", "wc4", "wc5"],
+      "is_branch_point": false,
+      "branches": [],
+      "linear": {"project_id": "Duncan Perkins Ventures", "team_id": "UNI", "priority": "High"}
+    },
+    {
+      "id": "m20",
+      "title": "Run limited human-approved pilot and decide",
+      "deliverable": "Bounded pilot readout covering comprehension, lead conversion, attribution integrity, broker response and Mortgage House quality.",
+      "verify": "Named decision is go, revise or stop; evidence covers every AAA gate and commercial learning measure.",
+      "depends_on": ["m19"],
+      "unlocks": [],
+      "satisfies": ["wc6"],
+      "is_branch_point": false,
+      "branches": [],
+      "linear": {"project_id": "Duncan Perkins Ventures", "team_id": "UNI", "priority": "High"}
+    }
+  ],
+  "risks": [
+    {"id": "r1", "risk": "The provisional AAA interpretation differs from Duncan's intended meaning.", "response": "Freeze primary material and ratify before implementation authority.", "mitigated_by_move": "m2"},
+    {"id": "r2", "risk": "Illustrative results cross into regulated advice or misleading claims.", "response": "Assign domain owners, constrain scope and require explicit copy/formula verdicts.", "mitigated_by_move": "m10"},
+    {"id": "r3", "risk": "Broker source is lost or leads disappear silently.", "response": "Use an idempotent attribution ledger, exception control and signed routing pack.", "mitigated_by_move": "m12"},
+    {"id": "r4", "risk": "Stale rates or assumptions corrupt outputs.", "response": "Version sources, assign expiry and fail closed when assumptions are stale.", "mitigated_by_move": "m8"},
+    {"id": "r5", "risk": "A fast prototype becomes permanent architecture without privacy or portability controls.", "response": "Make pilot and production architecture decisions separately with explicit exit triggers.", "mitigated_by_move": "m13"},
+    {"id": "r6", "risk": "A green build is mistaken for an authorised launch.", "response": "Keep real data, routing, deployment and external commitments behind explicit human approval.", "mitigated_by_move": "m20"}
+  ]
+}

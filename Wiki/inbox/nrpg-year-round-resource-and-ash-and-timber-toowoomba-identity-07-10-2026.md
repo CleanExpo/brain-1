@@ -1,0 +1,7 @@
+---
+title: NRPG year-round resource and Ash and Timber Toowoomba identity — 07/10/2026
+created: 2026-10-07
+source: capture
+---
+
+Explicit founder direction 07/10/2026 Brisbane: Ash and Timber is from Toowoomba, Queensland. Its four fictional members express different sides of the founder's story. Band charter AT-BAND-CORE v1.4 and character bible v0.3 record this; independent invented histories are superseded. Wider ecosystem should raise capital to sustain a business that gives back in multiple ways and becomes a comprehensive industry resource available 24/7, 365 days, with enough depth for return visits. This is an aspiration and business direction, not a current exclusive market position, fundraising offer or verified staffed support availability. Founder anticipates the cultural scepticism he describes as Tall Poppy Syndrome; use clear purpose, transparency and demonstrated value. Founder-through-band film, song interview booth and sourced industry history are high-priority pre-launch requirements. Concrete first-film script and production brief saved locally in outputs/ash-and-timber/FOUNDER_FILM_PRODUCTION.md, version 0.2. Existing HeyGen founder avatar is completed with accepted consent; existing Higgsfield band reference job is retrievable. No new render, generation-credit spend, publication, canonical Board/SPM change, cloud-harness update or deployment has been performed.

@@ -1,0 +1,47 @@
+{
+  "observed_at": "2026-08-13",
+  "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
+  "selection": "8 newest uploads",
+  "source_records": [
+    {
+      "path": "/Users/phillmcgurk/2nd Brain/2nd Brain/Sources/2026-07-20-greg-isenberg-fde-the-1m-year-ai-job-explained-zXysLUTLjw4.md",
+      "sha256": "67bdbfba91728e6b279745a9d23891bc19dc9bfefcc7dcc52c57466c3bc1d775",
+      "bytes": 64655
+    },
+    {
+      "path": "/Users/phillmcgurk/2nd Brain/2nd Brain/Sources/2026-07-24-greg-isenberg-most-valuable-skill-of-2026-managing-ai-agents-vJEy3nP2_C8.md",
+      "sha256": "84c04ef902f18e7e6c5020648bc532a7eaf823a04159cbe36b7716e4d9fbefd0",
+      "bytes": 57844
+    },
+    {
+      "path": "/Users/phillmcgurk/2nd Brain/2nd Brain/Sources/2026-07-27-greg-isenberg-marketing-agents-are-too-good-now-U2hogriGmEw.md",
+      "sha256": "87d35333cf8a409a8834a0bbeac637e5729fd4aafd86a0c95b60eaa74b86a054",
+      "bytes": 49140
+    },
+    {
+      "path": "/Users/phillmcgurk/2nd Brain/2nd Brain/Sources/2026-07-28-greg-isenberg-jack-dorsey-s-buzz-clearly-explained-and-how-to-use-it-_jGSgzBkzrY.md",
+      "sha256": "54590fd238b68d178f52c4571846692ad771409f1ff3f1dc1c782d7583be3a00",
+      "bytes": 46552
+    },
+    {
+      "path": "/Users/phillmcgurk/2nd Brain/2nd Brain/Sources/2026-08-03-greg-isenberg-why-graph-engineering-will-10x-your-claude-codex-JWhICz1QR8M.md",
+      "sha256": "05379f5035a983ab51213101b806b8418044b029010dc3b7ce2f7c3a26f35a72",
+      "bytes": 35329
+    },
+    {
+      "path": "/Users/phillmcgurk/2nd Brain/2nd Brain/Sources/2026-08-05-greg-isenberg-marketing-agents-masterclass-grow-your-startup-mD7JpNHLT70.md",
+      "sha256": "0ea24e5f1c50ba6f0eff1a21e182c039eba7cc897434178c975a0c1972d44db0",
+      "bytes": 57015
+    },
+    {
+      "path": "/Users/phillmcgurk/2nd Brain/2nd Brain/Sources/2026-08-10-greg-isenberg-cloudflare-will-make-1000-ai-millionaires-MNNfat_QP0E.md",
+      "sha256": "c2d4add8316404089660a961d22468c7f3959bb54be9b20744a121f4de798900",
+      "bytes": 41896
+    },
+    {
+      "path": "/Users/phillmcgurk/2nd Brain/2nd Brain/Sources/2026-08-12-greg-isenberg-building-an-ai-agent-workforce-in-2027-EzQAgnjTq2k.md",
+      "sha256": "a84a630ac4da1514e25f11083ffcb7436d7ad72026c3df656217e9dba158c238",
+      "bytes": 52719
+    }
+  ]
+}

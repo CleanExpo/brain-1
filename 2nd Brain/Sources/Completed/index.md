@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sources/Completed
-description: OKF index — 62 concepts, 1 subfolders
+description: OKF index — 80 concepts, 2 subfolders
 okf_version: "0.1"
-updated: 2026-08-08
+updated: 2026-10-21
 ---
 
 <!-- okf:generated -->
@@ -12,6 +12,7 @@ updated: 2026-08-08
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 
 ## Subfolders
+- [[_archives/index]]
 - [[deepmind-2026-07-08/index]]
 
 ## Concepts
@@ -20,6 +21,23 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[100 hours of Hermes Agent lessons in 19 minutes]] — 100 hours of Hermes Agent lessons in 19 minutes: Take the free Build Your First Agent course!  https://clickhubspot.com/2e5482Here are lessons from using Hermes Agent that will make your AI agent so much better!FULL Hermes Agent bootcamp in the
 - [[2026-07-06-founder-directive-industry-takeover]] — Founder directive — industry takeover thesis (2026-07-06, verbatim)
 - [[2026-07-06-second-brain-arms-principles]] — Second Brain — ARMS framework + 5 build principles
+- [[2026-07-20-greg-isenberg-fde-the-1m-year-ai-job-explained-zXysLUTLjw4]] — FDE: The $1M/Year AI Job Explained
+- [[2026-07-23-nate-herk-steal-my-exact-ai-os-setup-5-simple-tips-Ek1NBfnnTH0]] — Steal My Exact AI OS Setup (5 simple tips)
+- [[2026-07-24-greg-isenberg-most-valuable-skill-of-2026-managing-ai-agents-vJEy3nP2_C8]] — Most Valuable Skill of 2026: Managing AI Agents
+- [[2026-07-27-greg-isenberg-marketing-agents-are-too-good-now-U2hogriGmEw]] — Marketing Agents Are Too Good Now
+- [[2026-07-28-greg-isenberg-jack-dorsey-s-buzz-clearly-explained-and-how-to-use-it-_jGSgzBkzrY]] — Jack Dorsey's Buzz: Clearly Explained (and how to use it)
+- [[2026-08-01-nate-herk-18-months-of-pricing-ai-automations-in-21-mins-Lg5TYWPSg6M]] — 18 Months of Pricing AI Automations in 21 Mins
+- [[2026-08-03-greg-isenberg-why-graph-engineering-will-10x-your-claude-codex-JWhICz1QR8M]] — Why Graph Engineering will 10x your Claude/Codex
+- [[2026-08-04-nate-herk-5000-hours-of-building-ai-in-just-17-minutes-7WZ6XldxX0U]] — 5000 Hours of Building AI in Just 17 Minutes
+- [[2026-08-05-greg-isenberg-marketing-agents-masterclass-grow-your-startup-mD7JpNHLT70]] — Marketing Agents Masterclass (GROW your startup)
+- [[2026-08-10-greg-isenberg-cloudflare-will-make-1000-ai-millionaires-MNNfat_QP0E]] — Cloudflare will make 1000+ AI millionaires
+- [[2026-08-10-nate-herk-build-and-sell-ai-saas-products-2-hour-course-IVx8OSMbTss]] — Build & Sell AI SaaS Products (2 HOUR COURSE)
+- [[2026-08-11-nate-herk-how-to-build-a-one-person-ai-business-using-claude-code-LVAHYV4Xrto]] — How to Build a One Person AI Business (Using Claude Code)
+- [[2026-08-12-greg-isenberg-building-an-ai-agent-workforce-in-2027-EzQAgnjTq2k]] — Building an AI Agent Workforce in 2027
+- [[2026-08-12-nate-herk-grok-bot-is-for-real-what-you-need-to-know-PQBYZQqan2g]] — Grok Bot is For Real. What You Need to Know.
+- [[2026-08-12-nate-herk-i-deleted-all-my-claude-skills-and-claude-got-smarter-XNQBCRcwXV4]] — I Deleted All My Claude Skills... And Claude Got Smarter
+- [[2026-08-13-nate-b-jones-latest-agent-engineering-and-security]] — Nate B Jones — latest agent engineering and security videos
+- [[2026-08-13-nate-herk-recent-ai-automation-videos-manifest]] — Nate Herk recent AI automation videos — manifest
 - [[AI SEO Course for Beginners Complete AEO Tutorial]] — AI SEO Course for Beginners: Complete AEO Tutorial: This complete AEO course teaches you everything you need to get traffic from AI search, from how AI search engines actually work to the exact tactics that get your brand cited, mentioned, and recommen
 - [[AI Websites Are The Current Online Gold Rush (Not AI Agents)]] — AI Websites Are The Current Online Gold Rush (Not AI Agents): 🔥The FREE AI Masterclass On Demand Training - https://nickponte.ai/ai-cashflow-masterclass-eg (Where the prompts from this video are given)🎯 Claim your FREE 30 Day Trial of High Level + Our Bonus
 - [[Agents Building Agents - Alfonso Graziano, Nearform]] — Agents Building Agents - Alfonso Graziano, Nearform: Building an AI agent for a real team is not a prompt problem, it is a systems problem. In this session we walk through a practical, production-minded workflow for building an agent using a coding agen
@@ -52,6 +70,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[How To Rank Fast In Your City]] — How To Rank Fast In Your City: 👉 Join our exclusive AI SEO Mastery group for templates and resources: https://www.skool.com/ai-seo-mastery/In extreme heat and monsoon season, a Phoenix homeowner with water pouring through the ce
 - [[How to Build Your Own Agent Operating System]] — How to Build Your Own Agent Operating System: Get the Agent OS 👉 https://www.skool.com/ai-profit-lab-7462/aboutWant to make money and save time with AI? Join here: https://www.skool.com/ai-profit-lab-7462/aboutVideo notes + links to the tool
 - [[How to Make Viral Videos with Artlist AI Apps (Full Tutorial)]] — How to Make Viral Videos with Artlist AI Apps (Full Tutorial): 🚀 Get Artlist's UNLIMITED Generations Here: https://artlist.io/artlist-70446/?artlist_aid=ai_guy_4070&utm_source=affiliate_p&utm_medium=ai_guy_4070&utm_campaign=ai_guy_4070Artlist AI Apps are the f
+- [[How to have Claude run your company]] — How to have Claude run your company: Link to Resources: https://thenextnewthing.ai/my-resourcesPresented by Zapier: https://zapier.com/Andrew Warner talks with James McAulay about running a $250,000-a-month business with zero employees
 - [[I Asked Claude Fable 5 to Improve llama.cpp.. and It Did]] — I Asked Claude Fable 5 to Improve llama.cpp.. and It Did: Ingested into wiki 2026-07-06; content cleared per founder instruction.
 - [[I Built My Entire Design System in Minutes With Claude Fable 5. Full Tutorial (Claude Code)]] — I Built My Entire Design System in Minutes With Claude Fable 5. Full Tutorial (Claude Code): 🚀 Apply to work with me in the Product Studio and make $5K-50K+ from your app idea: https://go.buildgreatproducts.com🛠️ Learn BuilderOS and build any app in 24 hours @ https://www.skool.com/aiapps
 - [[I shipped sooo much with Fable 5, here's my workflow]] — I shipped sooo much with Fable 5, here's my workflow: In this video, I share with you how I shipped 75 prs using Fable + Loops in just a couple of days.Checkout Framer: https://rasmic.link/framer (Use code MICHAEL1 for a discount)Style UI: http://ras

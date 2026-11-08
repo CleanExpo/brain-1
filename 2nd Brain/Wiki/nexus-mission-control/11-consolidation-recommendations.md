@@ -3,7 +3,7 @@ type: wiki
 name: Consolidation — which duplicate implementation survives (Board ruling)
 description: Board ruling on which duplicate implementation survives consolidation for Mission Control: one mission control, one intake, one decomposer, one task queue, one model router, one review runner, one kill switch, one docs fetcher, the four breaks in order, first falsifying proof
 updated: 2026-10-22
-status: recommended (founder ratifies)
+status: ratified 2026-10-22 (founder: "commit to the consolidation") — see Decisions/2026-10-22-mission-control-consolidation
 ---
 
 # Consolidation: the Board ruling (22/10/2026)

@@ -1,9 +1,9 @@
 ---
 type: index
 name: Wiki/knowledge/remediation-restoration
-description: OKF index — 1 concepts, 7 subfolders
+description: OKF index — 3 concepts, 7 subfolders
 okf_version: "0.1"
-updated: 2026-07-15
+updated: 2026-08-12
 ---
 
 <!-- okf:generated -->
@@ -22,4 +22,6 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 
 ## Concepts
 - [[_domain]] — Remediation & Restoration — domain overview
+- [[ai-restoration-scope-of-works-source-intake-2026-07-18]] — AI Restoration Scope of Works Source Intake 2026-07-18
+- [[professional-carpet-cleaning-youtube-research-2026-07-16]] — Professional Carpet Cleaning YouTube Research 2026-07-16
 

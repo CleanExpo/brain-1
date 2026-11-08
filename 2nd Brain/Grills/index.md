@@ -1,9 +1,9 @@
 ---
 type: index
 name: Grills
-description: OKF index — 6 concepts, 0 subfolders
+description: OKF index — 12 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-18
+updated: 2026-10-21
 ---
 
 <!-- okf:generated -->
@@ -18,5 +18,14 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[08b-prove-it-gate-online-eval]] — Grill transcript — Prove-It gate, online-eval section (Cap 5 slice 4)
 - [[09-mission-control-live-fleet]] — Grill transcript — Mission Control Live Fleet (Cap 3, RA-7012)
 - [[12-control-panel-shell]] — Grill transcript — Control Panel shell (UNI-2339)
-- [[13-nexus-mission-control]] — Grill transcript — Nexus Mission Control: Q1–Q12 resolved (cache/freshness contract, governed scout charter)
+- [[13-nexus-mission-control]] — Grill transcript — nexus-mission-control
+- [[14-lexicon-vocabulary-layer]] — Grill transcript
+- [[15-lookahead]] — Grill transcript
+- [[16-harness-guardrail-audit]] — Grill transcript — harness-guardrail-audit
+- [[18-owners-corner]] — Grill transcript — owners-corner
+- [[19-owner-led-groups]] — Grill transcript — owner-led groups (Owners Corner)
 
+- [[21-founder-waiting-items]] — Grill transcript — founder waiting items (03/11: DR one home, UNI-3146, daily 6pm batch)
+- [[22-founder-batch-2026-11-04]] — Grill transcript — founder batch 04/11 (10 items: bot row grant, heartbeat token one home, PDO #965, Cursor PRs, Gmail sign-in)
+- [[23-founder-batch-2026-11-05]] — Grill transcript — founder batch 05/11 (9 items: one grant for bot row + gates migration, Opportunity Map deadline, Cursor PRs, RA sandbox)
+- [[24-founder-batch-2026-11-06]] — Grill transcript — founder batch 06/11 (8 items: UG bot row + gates grant, RA Zoho migration grant, RA sandbox secrets, CARSI required checks, Cursor PRs)

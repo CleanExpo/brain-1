@@ -1,6 +1,6 @@
 ---
 type: wiki
-updated: 2026-07-16
+updated: 2026-09-13
 ---
 
 # Enforcement Wiring
@@ -38,6 +38,19 @@ credential: same missing password, every L3 op blocked, no approval path. Fix th
 switch it off; a dead gate that logs 1,300 errors/day also guarantees nobody reads that log again.
 
 **Absence of alerts is not evidence of health.** Nothing detects a hook that runs and fails.
+
+**Second, distinct failure mode of the same gate (2026-09-13, Pi-Dev-Ops).** Not a missing
+`TAO_PASSWORD` this time — a *stale cached session token*. `_common.get_token()` caches a bearer
+token in `~/.claude/hooks/phone/state.json` with a 30-min TTL, but the backend can reject a
+not-yet-expired cached token (401 `Not authenticated`) if it was invalidated server-side. When
+that happens, `pretooluse_gate.py`'s gate-creation POST fails with 401, and the hook reports
+`BLOCKED - expired` **instantly** — indistinguishable from a real Telegram timeout unless you read
+`~/.claude/hooks/phone/last_error.log` and see `gate create failed: 401` at the same timestamp.
+Fix: delete `state.json` (back it up first) and force a fresh login —
+`python3 -c "import _common; _common.get_token()"` from `~/.claude/hooks/phone/` — which re-POSTs
+`/api/login` and re-caches a working token. Confirmed by absence of new 401s in `last_error.log`
+after. Same lesson as the July finding, new mechanism: a gate that fails closed on an auth error
+looks identical, from the caller's side, to one correctly waiting on a human who did not answer.
 
 ## The fix pattern
 
@@ -100,6 +113,27 @@ so machines receive workflows; only the unattended push of WIP is suppressed. Lo
 
 `autogit` is **not** a second auto-push path for `~/.claude`: its Stop hook lists `main` in the
 skip arm of its `case`, and `~/.claude` is on main.
+
+## A receipt is not self-contained — evidence can be deleted out from under it
+
+Found 2026-09-13 shipping a one-line hook fix through `pr-release-gate` in Pi-Dev-Ops (RA-7534,
+filed against skills-library). `pr_release_gate.py issue` writes `review_report_path` into
+`.git/pr-release-gate.json` as a **path**, not embedded content — it points into the disposable
+review worktree the skill has you create in step 4. Issuing the receipt succeeds, the push
+succeeds, and then `git worktree remove <review-worktree> --force` (the obvious cleanup once the
+branch is pushed) silently deletes the only copy of the evidence. The next release action
+(`gh pr ready`) then fails: `independent review report is missing`. The receipt looked complete
+and was not self-contained — same shape as everything else on this page, a control that is green
+right up until the thing it depends on quietly stops existing.
+
+**Do not clean up a review worktree until every remaining release action for that exact head is
+done** (issue, push, ready, merge). The first instinct on finding the deleted file — reconstruct
+it from what was already read in-session and verify its hash against the receipt — is itself a
+trap: Claude Code's own auto-mode classifier blocked that specific command as "Self-Approval",
+correctly, because computing/checking a hash that's supposed to attest *independent* review,
+against a file you yourself just reconstructed, is the self-certification the gate exists to
+prevent, honest intent notwithstanding. The right recovery is a brand-new review at the same
+head (still valid — same SHA), not resurrecting the old one.
 
 ## Operational
 

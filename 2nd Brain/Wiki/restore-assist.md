@@ -1,8 +1,8 @@
 ---
 type: wiki
-updated: 2026-06-09
-last_review_by: Margot overnight-prep 2026-06-09
-last_delta: No body change. 13 open questions pending [[founder]] review at line 162 (Apple IAP pass-through, AU state content variants, NRPG content tier). 4 Dependabot PRs (#1215, #1218, #1219, #1227) awaiting batch action.
+updated: 2026-08-13
+last_review_by: Margot continuous knowledge operations 2026-08-13
+last_delta: Production runtime and DB probe verified healthy; May empty-DATABASE_URL statement retained as incident history. Current organic-growth blocker is campaign-to-activation-and-settled-revenue attribution. Receipt UG-WIKI-RA-RUNTIME-20260813.
 ---
 
 # RestoreAssist (RA)
@@ -259,6 +259,8 @@ Vercel `restoreassist-sandbox` prod env had its `DATABASE_URL` blanked out (caus
 Resolution: `~/fix-ra-db.zsh` — one-command recovery script. Takes the password via hidden `read -s`, probes both candidate Supabase projects via the regional pooler (`aws-1-ap-southeast-2.pooler.supabase.com:6543`), URL-encodes the password, writes both `DATABASE_URL` (port 6543 transaction-mode pooler) + `DIRECT_URL` (port 5432 session-mode pooler — `db.{ref}.supabase.co` is IPv6-only and rejected from the Mac mini's IPv4-only LAN), stores in 1P, triggers redeploy. Defaults to sandbox; `~/fix-ra-db.zsh prod` targets production. Active sandbox Supabase: `udooysjajglluvuxkijp` (named "restoreassist-prod-2026" but functionally sandbox).
 
 **Sandbox [[now]] LIVE at `https://restoreassist-sandbox.vercel.app`.** Prod (`restoreassist`) `DATABASE_URL` still empty; needs the prod-Supabase password — separate fix when ready.
+
+> **Current-state correction — verified 13/08/2026 (`UG-WIKI-RA-RUNTIME-20260813`):** The preceding paragraph is retained as May incident history, not current production state. `https://restoreassist.app/api/health` returned HTTP 200 with `status=ok`, database `status=ok` and a 2 ms database probe; GitHub Actions production smoke run `31648329432` also passed on canonical commit `e684d17d4df539949cfa67ae31c08d7fa437d920`. Organic-growth readiness is now constrained by attribution rather than runtime: canonical code records generic signup/first-report activation events but does not preserve Synthex campaign/draft/UTM identity through Stripe settlement. See [[restoreassist-campaign-attribution-gate-latest]]. No production data or configuration was changed in that audit.
 
 ## Current State (2026-05-08)
 

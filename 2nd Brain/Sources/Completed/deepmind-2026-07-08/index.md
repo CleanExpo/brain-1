@@ -3,7 +3,7 @@ type: index
 name: Sources/Completed/deepmind-2026-07-08
 description: OKF index — 29 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-18
+updated: 2026-10-21
 ---
 
 <!-- okf:generated -->

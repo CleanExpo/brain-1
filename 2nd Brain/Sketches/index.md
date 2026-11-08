@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sketches
-description: OKF index — 8 concepts, 0 subfolders
+description: OKF index — 15 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-18
+updated: 2026-10-21
 ---
 
 <!-- okf:generated -->
@@ -20,5 +20,11 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[08-prove-it-gate]] — Sketch 08 — Prove-It Gate (Cap 5, RA-7014)
 - [[09-mission-control-live-fleet]] — Sketch 09 — Mission Control Live Fleet (Cap 3, RA-7012)
 - [[12-control-panel-shell]] — Fat-marker sketch — Control Panel shell (UNI-2339 implement path)
-- [[13-nexus-mission-control]] — Fat-marker sketch — Nexus Mission Control: founder-decision queue with receipts (rev 3, grill-closed)
+- [[13-nexus-mission-control]] — Fat-marker sketch — Nexus Mission Control (rev 3, grill-closed)
+- [[14-lexicon-vocabulary-layer]] — Sketch — the lexicon / vocabulary layer
+- [[15-lookahead]] — Sketch — lookahead
+- [[16-harness-guardrail-audit]] — Sketch 16 — Harness Guardrail Audit (bloat vs load-bearing)
+- [[17-system-one-decisions]] — Sketch 17 — "Smart if-statements" for Pi-Dev-Ops (Jev / jevlike)
+- [[18-owners-corner]] — Sketch 18 — Owners Corner (inside CARSI)
+- [[19-owner-led-groups]] — Sketch 19 — Owner-led groups and the availability board (Owners Corner)
 

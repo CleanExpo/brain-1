@@ -1,9 +1,9 @@
 ---
 type: index
 name: Wiki/knowledge/business
-description: OKF index — 32 concepts, 0 subfolders
+description: OKF index — 35 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-15
+updated: 2026-08-12
 ---
 
 <!-- okf:generated -->
@@ -18,6 +18,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[blue-ocean-strategy]] — Blue Ocean Strategy
 - [[business-model-canvas]] — Business Model Canvas
 - [[cagan-inspired-svpg]] — Inspired: How to Create Tech Products Customers Love (2nd Edition)
+- [[carsi-restoreassist-gulf-attacks-content-intake-2026-07-19]] — CARSI RestoreAssist Gulf Attacks Content Intake 2026-07-19
 - [[carta-cap-table-101-dilution]] — Cap Table 101 (Cap Tables, Dilution, and Fully Diluted Ownership)
 - [[christensen-disruptive-innovation]] — What Is Disruptive Innovation?
 - [[damodaran-dcf-valuation-lecture-notes]] — Damodaran Online — Valuation Lecture Notes (Discounted Cash Flow Valuation)
@@ -26,6 +27,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[grove-high-output-management]] — High Output Management
 - [[hbr-porter-five-competitive-forces]] — The Five Competitive Forces That Shape Strategy
 - [[helmer-7-powers]] — 7 Powers: The Foundations of Business Strategy
+- [[insurance-market-and-safety-compliance-source-intake-2026-07-17]] — Insurance Market and Safety Compliance Source Intake 2026-07-17
 - [[jobs-to-be-done]] — Know Your Customers' Jobs to Be Done
 - [[lean-startup-build-measure-learn]] — Why the Lean Start-Up Changes Everything
 - [[mit-15401-finance-theory-lo-session1]] — Session 1: Introduction and Course Overview — Finance Theory I
@@ -35,6 +37,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[oxford-sbs-christensen-disruptive-innovation]] — Disruptive Innovation (Clarendon Lectures)
 - [[paul-graham-default-alive-or-dead]] — Default Alive or Default Dead?
 - [[porter-five-forces]] — The Five Competitive Forces That Shape Strategy
+- [[restoreassist-insurance-cleaning-research-queue-2026-07-18]] — RestoreAssist Insurance and Cleaning Research Queue 2026-07-18
 - [[rumelt-good-strategy-bad-strategy]] — Good Strategy Bad Strategy: The Difference and Why It Matters
 - [[sec-beginners-guide-financial-statements]] — Beginners' Guide to Financial Statements
 - [[siepr-patrick-collison-remarks]] — Remarks by Patrick Collison at the SIEPR Economic Summit

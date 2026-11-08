@@ -1,9 +1,9 @@
 ---
 type: index
 name: Wiki/knowledge/video-editing
-description: OKF index — 17 concepts, 0 subfolders
+description: OKF index — 18 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-15
+updated: 2026-08-12
 ---
 
 <!-- okf:generated -->
@@ -28,5 +28,6 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[nuke-rotoscoping-actionvfx-hogan]] — Introduction To Nuke Compositing — Chapter 03: Rotoscoping Workflow with Machine Learning
 - [[object-based-audio-rendering-surrey]] — Object-Based Audio Rendering
 - [[us-copyright-office-ai-part2-copyrightability]] — Copyright and Artificial Intelligence, Part 2: Copyrightability
+- [[viral-video-production-youtube-research-2026-07-16]] — Viral Video Production YouTube Research 2026-07-16
 - [[walter-murch-ica-masterclass-art-of-edit]] — Frames of Representation: The Art of the Edit — A Masterclass with Walter Murch
 

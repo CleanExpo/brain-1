@@ -1,9 +1,9 @@
 ---
 type: index
 name: Wiki/knowledge/ai-llm
-description: OKF index — 47 concepts, 0 subfolders
+description: OKF index — 51 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-15
+updated: 2026-08-12
 ---
 
 <!-- okf:generated -->
@@ -15,6 +15,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[3blue1brown-but-what-is-a-gpt]] — But What Is a GPT? Visual Intro to Transformers (Deep Learning, Chapter 5)
 - [[_domain]] — AI / LLM — domain overview
 - [[anthropic-building-effective-agents]] — Building Effective AI Agents
+- [[anthropic-claude-opus-5-launch]] — Claude Opus 5 Launch: 1M-Context Default, Thinking-On-By-Default, Effort Ladder to `max`
 - [[anthropic-claude-tool-use-documentation]] — Tool Use with Claude (Function Calling / Structured Tool Use)
 - [[anthropic-model-context-protocol-announcement]] — Introducing the Model Context Protocol
 - [[anthropic-prompt-engineering-overview]] — Prompt Engineering Overview (Claude Platform Documentation)
@@ -25,6 +26,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[direct-preference-optimization-dpo]] — Direct Preference Optimization: Your Language Model is Secretly a Reward Model
 - [[flan-instruction-tuning-zero-shot]] — Finetuned Language Models Are Zero-Shot Learners (FLAN / Instruction Tuning)
 - [[flashattention-io-aware-exact-attention]] — FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness
+- [[google-gemini-3-6-flash-family-launch]] — Gemini 3.6 Flash, 3.5 Flash-Lite & 3.5 Flash Cyber: Token-Efficient Flash Tier for Agentic Workloads
 - [[gpt-3-language-models-are-few-shot-learners]] — Language Models are Few-Shot Learners (GPT-3)
 - [[gptq-post-training-quantization]] — GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers
 - [[graphrag-microsoft-local-to-global]] — From Local to Global: A Graph RAG Approach to Query-Focused Summarization (GraphRAG)
@@ -41,6 +43,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[mit-6s191-rnn-transformers-attention]] — MIT 6.S191: Recurrent Neural Networks, Transformers, and Attention
 - [[mixtral-of-experts-moe]] — Mixtral of Experts
 - [[openai-gpt-5-6-launch]] — GPT-5.6 Launch: Sol/Terra/Luna Family, Programmatic Tool Calling & Multi-Agent Orchestration
+- [[openai-gpt-transcribe-live-transcribe-launch]] — GPT Transcribe & GPT Live Transcribe: OpenAI's Whisper Successors
 - [[qlora-efficient-finetuning-quantized-llms]] — QLoRA: Efficient Finetuning of Quantized LLMs
 - [[rag-survey-gao-2023]] — Retrieval-Augmented Generation for Large Language Models: A Survey
 - [[ragas-rag-evaluation-framework]] — Ragas: Automated Evaluation of Retrieval Augmented Generation
@@ -59,4 +62,5 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[universal-transferable-adversarial-attacks-llms]] — Universal and Transferable Adversarial Attacks on Aligned Language Models
 - [[vision-transformer-vit-dosovitskiy-2020]] — An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale (Vision Transformer / ViT)
 - [[vllm-pagedattention-llm-serving]] — Efficient Memory Management for Large Language Model Serving with PagedAttention
+- [[youtube-history-ai-agent-signals-2026-07-16]] — YouTube History AI Agent Signals 2026-07-16
 

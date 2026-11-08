@@ -32,6 +32,8 @@ updated: 2026-07-13
 | Apple Watch | Wearable companion UI | [gallery](https://mobbin.com/apps/apple-watch-ios-d5affeb9-ed0e-4c36-8e80-cd08a6bed4ba/effde119-f664-48b0-a60e-979713a7855b/screens) |
 | Zip | Buy now, pay later (fintech checkout) | [gallery](https://mobbin.com/apps/zip-ios-9c5e6faf-b117-4e52-97ca-8ab194e9d489/732a21c0-ee06-4f81-83c8-35f81d4a5903/screens) |
 | Affirm | Buy now, pay later — daylight fintech trust (paper ground, ink text, single indigo accent) | [app page](https://mobbin.com/apps/affirm-ios-133a5e7f-7284-4989-8cf9-4f18999afdc2) — founder pick 2026-07-14, drove the command-deck Daylight theme |
+| Meetup | Meet new people and make friends: groups and events (Social Networking) | [gallery](https://mobbin.com/apps/meetup-ios-9866ea6d-c9b7-49a5-acb6-1b6e8e8c9cbd/f1a4823a-e8cb-43e3-b5de-154b04f6f243/screens). Added 17/09/2026 for CARSI owner-led groups; screens Pro-locked, one event-detail screen visible. |
+| IRL | Groups, chats, events. Flows include requesting to join, group detail and creating an event | [gallery](https://mobbin.com/apps/irl-ios-3ca7860b-617a-4229-aa5f-f45079a04c6c/c2bac538-188c-47e7-8cce-29cb400c0746/screens). Added 17/09/2026; screens Pro-locked, flow names visible. |
 
 Estate relevance: Cleo/Genie for Margot-style AI-assistant surfaces, Zip/Cleo for RestoreAssist billing and fintech-grade trust UI, Etsy/Depop for CCW commerce, Instacart for job/booking flows, Hulu/Tubi for content-library surfaces (CARSI course catalogue).
 

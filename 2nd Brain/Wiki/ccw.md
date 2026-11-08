@@ -128,3 +128,41 @@ The README for CleanExpo/CCW-CRM positions the product as "CCW-Online ERP," an i
 - Capability areas: Sales/CRM (customers, quotes, orders, dashboards), SKU catalogue, inventory/PO/receiving/stock-movements/transfers/reorder, finance/invoicing/reconciliation, service requests/activities/workshop, i18n, ops (deployment, monitoring, backups, DR, secrets, security)
 - Local run: `npm install` then `npm run dev`; env vars in .env.example (separate backend/frontend files where applicable)
 - Docs index at docs/README.md and docs/PRODUCT-OVERVIEW.md; legacy notes in docs/project-root/
+
+## Programme oversight baseline — 12/08/2026
+
+**Receipt marker:** `CPO-20260812-TOBY-BASELINE`
+
+### Verified current delta
+
+- Current technical authority is CCW-CRM `origin/main` commit `7c92c9f5c5dd` (09/08/2026). The local `main` checkout at `b6cb310e52f7` is 236 commits behind and must not be used as current project truth.
+- A detached-worktree run of the current upstream health contract passed 12/12 tests. Read-back artifact: `/tmp/ccw-origin-main-health-report-2026-08-12.txt`; SHA-256 `dc36b7df8ab959e5c476ad3f88268f9ce3058be6092c37f25ddad2c599dfe2e9`. The suite mocks database configuration and `prisma.$queryRaw`, so it proves health-status/error-redaction logic only — not production health or customer usability.
+- Linear `RA-3031` remains High/Backlog and states the intended `api.ccw-erp.com` endpoint does not resolve. A separate static claim says a Vercel app is live; production runtime truth is therefore conflicted and not proven by this cycle.
+- A live, read-only query of `ccw_support_tickets` for `customer_org=ccw` returned zero rows. NPS, FCR, GRR, first-response time, support volume and churn trend are consequently **unestablished**. Zero rows cannot distinguish genuine silence from failed ingestion.
+- Seventeen analyst notes repeat the same approximately 50%-confidence “detractors rose / prior NPS 42” body without a primary receipt. They are duplicate hypotheses and must not drive churn, renewal or acquisition claims.
+- The $33,000 ARR contract remains ratified Wiki memory, but no fresh signed-contract, invoice, payment, renewal, outcome or reference-consent receipt was recovered. A legacy portal seed still says $2,400/year. This is a diligence contradiction; valuation use remains provisional until the primary commercial receipt is linked.
+- Synthex has CCW event mappings and draft content packets, but no approved publication or attributable engagement, lead or revenue outcome was proven. CARSI/association overlap is strategic adjacency only; customer-data-plane sharing remains unconfirmed and isolated by default.
+
+### Evidence classification
+
+| Input | Observed | Tier / confidence | Duplicate / contradiction | Permitted use |
+|---|---|---|---|---|
+| CCW-CRM `origin/main` + detached health test | 12/08/2026 | Internal primary / 0.99 | Local checkout is stale; test is mocked | Internal technical contract evidence only |
+| Live `ccw_support_tickets` aggregate | 12/08/2026 | Internal primary / 0.98 | Contradicts the promised Toby-watch evidence path | Evidence-gap diagnosis; no customer inference |
+| Linear `RA-3031` | 12/08/2026 | Approved tracker / 0.90 | Conflicts with static live-app claim | Runtime blocker tracking |
+| Analyst churn notes | 10/06/2026–12/08/2026 | Internal hypothesis / 0.25 | Seventeen duplicates; no primary receipt | Quarantine from decisions/evaluation/training |
+
+CCW support data is PII-bearing. Any future KPI receipt must be redacted and minimised. No Toby contact, publication, case study, reference use, production change or cross-client data sharing is authorised here.
+
+### Next owned move
+
+**Customer Success + CTO + CFO:** reconcile Toby-watch ingestion versus genuine zero-contact, bind runtime verification to `RA-3031` and current upstream commit, and recover the signed commercial/renewal receipt. Produce one redacted first-client health packet with measurable support, runtime, commercial and reference-consent evidence before CCW is used as an acquirer proof case.
+
+## Organic-growth proof gate — 12/08/2026
+
+**Receipt marker:** `UG-OG-20260812-CCW-PROOF-GATE-V1`
+
+A read-only live check sharpened the existing blocker: `https://ccw-crm-web.vercel.app/` returns HTTP 200 for the marketing surface, but `/api/health` returns HTTP 503 with the database configured and unreachable (`ProbeTimeout`); `https://api.ccw-erp.com/api/health` does not resolve. Current upstream `7c92c9f5c5dd1e3214b0a4cd0d5fc6904af29af9` has green main CI, while staging deployment run `31316629766` fails because the SSH host is empty. The homepage contains an explicitly illustrative outcome quotation, not an attributable CCW testimonial.
+
+**Decision:** CCW remains internal/draft-only as prospect proof until healthy authentication, a corrected current product report, source-bound reference consent and one attributable operational outcome are all verified. The full ICP, funnel hypothesis, metrics, 28-day experiment, stop/scale conditions, owners and evidence URLs are retained at `Outcomes/organic-growth/2026-08-12-ccw-proof-case-revenue-gate.md`. No publication, outreach, production mutation or reference use is authorised by this note.
+

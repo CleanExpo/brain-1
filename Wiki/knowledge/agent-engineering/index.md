@@ -1,9 +1,9 @@
 ---
 type: index
 name: Wiki/knowledge/agent-engineering
-description: OKF index — 28 concepts, 0 subfolders
+description: OKF index — 75 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-07-15
+updated: 2026-08-12
 ---
 
 <!-- okf:generated -->
@@ -13,34 +13,78 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 
 ## Concepts
 - [[_domain]] — Agent Engineering & Automation — domain overview
+- [[agentic-coding-model-routing-watchlist-2026-07-18]] — Agentic Coding Model Routing Watchlist 2026-07-18
+- [[ai-cybersecurity-risk-intake-2026-07-17]] — AI Cybersecurity Risk Intake 2026-07-17
 - [[ai-safety-via-debate-irving]] — AI Safety via Debate
 - [[anthropic-introducing-mcp]] — Introducing the Model Context Protocol
+- [[anthropic-managed-agents-budgets-advisor-data-residency-aug-2026]] — Claude Managed Agents: Session Budgets, Advisor Pattern, Data Residency & GitHub-Sourced Skills
 - [[autogen-multi-agent-conversation-arxiv-2308-08155]] — AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation
 - [[barry-zhang-how-we-build-effective-agents-ai-engineer-2025]] — How We Build Effective Agents — Barry Zhang, Anthropic (AI Engineer Summit 2025)
-- [[boris-cherny-corpus]] — Boris Cherny (creator of Claude Code) — full publication corpus: talks, podcasts, posts, and the operational claims worth acting on
+- [[boris-cherny-corpus]] — Boris Cherny (Creator & Head of Claude Code, Anthropic) — Public Corpus
+- [[cisa-ics-local-assessment-approval-gate-2026-07-18]] — CISA ICS Local Assessment Approval Gate 2026-07-18
 - [[claude-agent-sdk-hooks-lifecycle-docs]] — Intercept and Control Agent Behavior with Hooks — Claude Agent SDK
+- [[daily-brief-freshness-correction-gate-2026-07-18]] — Daily Brief Freshness Correction Gate 2026-07-18
+- [[daily-ops-1password-auth-parked-lane-2026-07-18]] — Daily Ops 1Password Auth Parked Lane 2026-07-18
 - [[deep-learning-book-goodfellow]] — Deep Learning (Goodfellow, Bengio & Courville)
 - [[dev-container-specification]] — Development Container Specification (containers.dev)
 - [[docker-tutorial-beginners-techworld-nana]] — Docker Tutorial for Beginners [FULL COURSE in 3 Hours]
 - [[dorfmeister-dead-code-knip-jsnation-2026]] — Dead Code Shouldn't Exist! How We Removed 28k Lines of Code, One Knip at a Time
-- [[founder-intent-synthesis-2026-07-29]] — What Phill is actually building, derived from 3,432 mined session transcripts rather than a brief
+- [[founder-intent-synthesis-2026-07-29]] — Founder intent synthesis — what Phill is actually building (corpus-derived)
 - [[fowler-technical-debt-bliki]] — bliki: Technical Debt
 - [[frugalgpt-llm-cascade-routing]] — FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance
 - [[github-actions-running-jobs-in-container]] — Running Jobs in a Container — GitHub Actions Documentation
+- [[github-collector-degraded-evidence-mode-2026-07-18]] — GitHub Collector Degraded Evidence Mode 2026-07-18
+- [[green-pr-human-disposition-gate-2026-07-18]] — Green PR Human Disposition Gate 2026-07-18
 - [[gvisor-sandboxed-container-runtime]] — What is gVisor? (Sandboxed Container Runtime)
+- [[hermes-source-intake-operating-opportunities-for-unite-group-24-07-2026]] — Hermes Source Intake — Operating Opportunities for Unite Group (24/07/2026)
 - [[karpathy-gpt-tokenizer-video]] — Let's Build the GPT Tokenizer
 - [[knip-unused-dependencies-dead-code]] — Knip — Find Unused Files, Dependencies and Exports in JavaScript/TypeScript Projects
 - [[llm-evaluators-self-preference-bias]] — LLM Evaluators Recognize and Favor Their Own Generations
+- [[local-workspace-drift-containment-2026-07-18]] — Local Workspace Drift Containment 2026-07-18
+- [[mcp-2026-07-28-stateless-specification]] — MCP 2026-07-28 Specification: Stateless Core, Auth Hardening, Tasks/Apps Extensions
 - [[mcp-official-specification]] — Model Context Protocol — Official Specification
 - [[mcp-workshop-mahesh-murag-ai-engineer]] — Building Agents with Model Context Protocol — Full Workshop
 - [[moa-mixture-of-agents-arxiv-2406-04692]] — Mixture-of-Agents Enhances Large Language Model Capabilities
+- [[mobile-operation-spine-mac-mini-2026-07-28]] — Mobile-operation spine — unite-mac-mini verified state and the vault-divergence blocker (28/07/2026)
+- [[nexus-0535-control-plane-correction-packet-2026-07-19]] — Nexus 05:35 Control Plane Correction Packet 2026-07-19
+- [[nexus-0743-current-work-discovery-gap-refresh-2026-07-19]] — Nexus 07:43 Current Work-Discovery Gap Refresh 2026-07-19
+- [[nexus-0852-youtube-agent-infrastructure-source-intake-2026-07-19]] — Nexus 08:52 YouTube Agent-Infrastructure Source Intake 2026-07-19
+- [[nexus-1059-current-gap-refresh-2026-07-19]] — Nexus 10:59 Current Gap Refresh 2026-07-19
+- [[nexus-1713-source-health-and-quiet-tick-refresh-2026-07-19]] — Nexus 17:13 Source Health and Quiet Tick Refresh 2026-07-19
+- [[nexus-approval-queue-hygiene-2026-07-18]] — Nexus Approval Queue Hygiene 2026-07-18
+- [[nexus-top-5-project-gap-research-2026-07-16]] — Nexus Top 5 Project Gap Research 2026-07-16
 - [[nist-ir-7966-ssh-access-management]] — NIST IR 7966: Security of Interactive and Automated Access Management Using Secure Shell (SSH)
 - [[nist-sp-800-218-ssdf]] — NIST SP 800-218: Secure Software Development Framework (SSDF) v1.1
 - [[openai-agents-sdk-orchestration-docs]] — OpenAI Agents SDK — Multi-Agent Orchestration & Handoffs
 - [[owasp-secrets-management-cheat-sheet]] — OWASP Secrets Management Cheat Sheet
+- [[pi-devops-and-unite-group-vercel-red-status-evidence-2026-07-18]] — Pi-Dev-Ops and Unite-Group Vercel Red Status Evidence 2026-07-18
+- [[pi-devops-combined-red-status-disposition-2026-07-18]] — Pi-Dev-Ops Combined Red Status Disposition 2026-07-18
+- [[pi-devops-linear-evidence-audit-401-2026-07-18]] — Pi-Dev-Ops Linear Evidence Audit 401 Repair Packet 2026-07-18
+- [[pi-devops-pipeline-smoke-clone-auth-failure-2026-07-18]] — Pi-Dev-Ops Pipeline Smoke Clone-Auth Failure 2026-07-18
+- [[pi-devops-pipeline-smoke-e2e-failure-2026-07-18]] — Pi-Dev-Ops Pipeline Smoke E2E Failure 2026-07-18
+- [[pi-devops-pr-597-python-pytest-failure-2026-07-19]] — Pi-Dev-Ops PR 597 Python Pytest Failure 2026-07-19
+- [[pi-devops-sandbox-framework-drift-failure-2026-07-18]] — Pi-Dev-Ops Sandbox Framework Drift Failure 2026-07-18
+- [[production-smoke-observation-handoff-2026-07-18]] — Production Smoke Observation Handoff 2026-07-18
 - [[renovate-automated-dependency-updates]] — Renovate Docs — Automated Dependency Updates
+- [[research-ingest-quiet-source-health-checkpoint-2026-07-18]] — Research Ingest Quiet Source-Health Checkpoint 2026-07-18
+- [[restoreassist-ci-red-gate-playbook-2026-07-17]] — RestoreAssist CI Red-Gate Playbook 2026-07-17
+- [[restoreassist-pilot-canary-tsconfig-regression-2026-07-18]] — RestoreAssist Pilot Canary Tsconfig Regression 2026-07-18
+- [[restoreassist-pr-1974-dirty-gate-disposition-2026-07-18]] — RestoreAssist PR 1974 Dirty Gate Disposition 2026-07-18
+- [[restoreassist-pr-1975-unit-failure-triage-2026-07-17]] — RestoreAssist PR 1975 Unit Failure Triage 2026-07-17
+- [[restoreassist-roomplan-fallback-truthfulness-2026-07-25]] — RestoreAssist RoomPlan fallback truthfulness
+- [[restoreassist-security-red-gate-triage-2026-07-17]] — RestoreAssist Security Red-Gate Triage 2026-07-17
 - [[rfc6749-oauth2-client-credentials]] — RFC 6749: The OAuth 2.0 Authorization Framework — Client Credentials Grant
+- [[second-brain-agent-system-source-intake-2026-07-18]] — Second-Brain Agent System Source Intake 2026-07-18
+- [[shipit-work-discovery-reconciliation-2026-07-17]] — Shipit / Work-Discovery Reconciliation Guard 2026-07-17
+- [[synthex-deploy-waiting-release-gate-2026-07-18]] — Synthex Deploy Waiting Release Gate 2026-07-18
 - [[testcontainers-official-docs]] — Testcontainers — Official Documentation
-- [[varick-agents-vasuman-moza]] — Varick Agents / Vasuman Moza — agent-orchestration practice (85% code / 15% model, checkpointing, escalation rules); perf numbers are unverified vendor marketing
+- [[unite-group-official-docs-material-change-gate-2026-07-19]] — Unite-Group Official Docs Material Change Gate 2026-07-19
+- [[unite-group-official-docs-pr-permission-failure-2026-07-19]] — Unite-Group Official Docs PR Permission Failure 2026-07-19
+- [[unite-group-pr-898-mergeability-recheck-2026-07-18]] — Unite-Group PR 898 Mergeability Recheck 2026-07-18
+- [[unite-group-pr-899-draft-clean-disposition-gate-2026-07-18]] — Unite-Group PR 899 Draft Clean Disposition Gate 2026-07-18
+- [[unite-hub-github-visibility-authority-2026-07-18]] — Unite-Hub GitHub Visibility Authority 2026-07-18
+- [[varick-agents-vasuman-moza]] — Varick Agents & Vasuman Moza — enterprise agent deployment practice
 - [[webpack-tree-shaking-guide]] — Tree Shaking — webpack Guides
+- [[youtube-transcript-helper-api-drift-2026-07-17]] — YouTube Transcript Helper API Drift 2026-07-17
+- [[youtube-transcript-helper-repair-spec-2026-07-19]] — YouTube Transcript Helper Repair Spec 2026-07-19
 

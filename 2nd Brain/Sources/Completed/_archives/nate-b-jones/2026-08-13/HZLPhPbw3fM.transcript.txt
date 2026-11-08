@@ -1,0 +1,635 @@
+[00:00:00] Three engineers at OpenAI shipped an
+[00:00:02] internal product in about a tenth of the
+[00:00:04] time it would have taken by hand.
+[00:00:05] Roughly 1,500 poll requests. It was a
+[00:00:08] codebase over a million lines by the
+[00:00:10] time they were done. Not a line of it
+[00:00:12] was typed by humans. A few days ago, I
+[00:00:14] made a videos arguing that you should
+[00:00:16] effectively keep your agents desk neat
+[00:00:18] and tidy if you wanted it to do useful
+[00:00:20] work. I'm going to continue that in this
+[00:00:23] video, but I'm going to talk about the
+[00:00:24] biggest, boldest things we do with
+[00:00:26] agents today. the long running work we
+[00:00:28] do maybe over multiple agent sessions
+[00:00:30] over 6 hours 8 hours 10 hours more and
+[00:00:33] I'm going to tell you the secret of how
+[00:00:35] good engineers and good builders manage
+[00:00:37] those sessions and how you can too and
+[00:00:40] hint it's not just by keeping your
+[00:00:43] metaphorical desk clean the set of files
+[00:00:45] that you want to get all of this to work
+[00:00:47] for you is over on the substack I'll
+[00:00:49] tell you all about it at the end of the
+[00:00:50] video but before I want to give you why
+[00:00:52] it works and I want to give you the
+[00:00:53] principle so that you understand
+[00:00:55] regardless of how you use agents or
+[00:00:57] whether you work with codeex or claude,
+[00:00:59] how to actually do the work of shaping
+[00:01:02] agent runs and accomplish ambitious
+[00:01:04] projects. Three engineers at OpenAI
+[00:01:06] shipped an internal product in about a
+[00:01:08] tenth of the time it would have taken by
+[00:01:10] hand. Now, that sounds great, but that's
+[00:01:12] not the real story. Yes, it was a big
+[00:01:15] project, roughly 1,500 poll requests. It
+[00:01:18] was a codebase over a million lines by
+[00:01:20] the time they were done. And yes, of
+[00:01:22] course, not a line of it was typed by
+[00:01:24] humans. Now individual codecs run that
+[00:01:27] that team pursued ran for more than 6
+[00:01:30] hours if if not longer at a stretch and
+[00:01:33] as it was running the team had a context
+[00:01:36] problem that anyone who's running agent
+[00:01:38] is going to recognize. A giant
+[00:01:40] instruction file that you give an agent
+[00:01:42] for a run like that will crowd out the
+[00:01:44] task and a huge manual for the project
+[00:01:47] as a whole will turn into, in their
+[00:01:49] words, a graveyard of stale rules. In
+[00:01:52] other words, how do you give the agent
+[00:01:53] direction so you can accomplish a giant
+[00:01:56] giant project without causing that
+[00:02:00] project in its own rules to overwhelm
+[00:02:04] the agent? By the end of this video,
+[00:02:05] you're going to know how to start one of
+[00:02:07] these long projects before you know
+[00:02:08] every step, how to change the direction
+[00:02:10] without restarting, and how to make that
+[00:02:13] correction reach the work the agent
+[00:02:15] hasn't done yet, how to steer it as it
+[00:02:17] goes. More capable agents increase the
+[00:02:20] reach of your judgment. They also
+[00:02:22] increase the cost of leaving an outdated
+[00:02:24] judgment in charge. So this method works
+[00:02:26] across claude across codecs and across
+[00:02:29] ordinary long conversations you have
+[00:02:31] with AI because the current state can
+[00:02:33] live beyond any single session. I think
+[00:02:36] this matters more than the headline
+[00:02:38] context window number because it changes
+[00:02:40] what you can safely put into motion.
+[00:02:42] Open AAI replaced that giant manual I
+[00:02:44] told you about with a very short map.
+[00:02:47] The map pointed codecs toward active
+[00:02:50] execution plans, toward decision logs,
+[00:02:52] toward design documents, toward an
+[00:02:54] architecture map and quality grades for
+[00:02:57] every part of the codebase it was
+[00:02:59] touching. As the product evolved, those
+[00:03:01] materials changed along the way. So,
+[00:03:04] they formed an accurate map of the
+[00:03:05] current state of the execution as the
+[00:03:07] giant codebase rebuild progressed. So,
+[00:03:10] the agent didn't need every old
+[00:03:12] instruction competing for attention. It
+[00:03:14] needed a reliable way to find the best
+[00:03:17] current information for the next piece
+[00:03:19] of work. Anthropic has arrived at a
+[00:03:21] similar practice with Claude. In its
+[00:03:23] work on longunning scientific computing,
+[00:03:26] Claude code uses a progress file as
+[00:03:28] portable memory between sessions. That
+[00:03:31] file records the current state. It
+[00:03:32] records completed work. It records known
+[00:03:34] limitations and failed approaches with
+[00:03:37] the reason they failed. So a new cloud
+[00:03:40] session can read it, pick up the next
+[00:03:42] task, and avoid walking into the same
+[00:03:44] dead end on a giant project. Enthropic
+[00:03:46] uses the same basic pattern in its long
+[00:03:48] running agent coding harness, a progress
+[00:03:51] file, structured handoffs, and version
+[00:03:53] history that let fresh sessions continue
+[00:03:55] that job. These are different companies.
+[00:03:58] They're different systems, but they're
+[00:03:59] responding to the same change. AI is
+[00:04:02] moving from producing an answer to
+[00:04:05] carrying work that develops over hours
+[00:04:08] and days and many many separate runs.
+[00:04:10] Once that happens, context can't remain
+[00:04:13] sort of like a frozen packet from the
+[00:04:15] beginning of the job that you send out
+[00:04:17] in a rocket. It doesn't work that way.
+[00:04:19] It has to change as the work teaches you
+[00:04:21] what the job actually is. The stakes are
+[00:04:24] very high, right? A longunning agent can
+[00:04:27] take a useful direction much, much
+[00:04:29] farther than a chatbot would. It can
+[00:04:31] also take a slightly wrong direction
+[00:04:33] through 6 hours of research and code and
+[00:04:36] analysis and drafts before you realize
+[00:04:38] how far off base you are. So I call this
+[00:04:41] practice progressive context shaping.
+[00:04:43] You begin with a clear brief, sure, but
+[00:04:45] then you change the small set of
+[00:04:47] instructions and decisions that should
+[00:04:49] govern what happens next. As the work
+[00:04:52] continues to produce evidence along the
+[00:04:54] way, that small current state receives
+[00:04:57] priority over everything that happened
+[00:05:00] along the way. Good prompt engineering
+[00:05:02] absolutely still matters. A strong
+[00:05:05] opening prompt should define the result
+[00:05:07] that you want. It should identify the
+[00:05:10] materials the agent can use. It should
+[00:05:12] set the boundaries on what it may do and
+[00:05:14] may not do and give it a very sensible
+[00:05:16] first move to try. If you know what
+[00:05:18] quality looks like, you should say so in
+[00:05:21] the instruction set. If publication or
+[00:05:24] spending or deletion or contact with
+[00:05:26] another person requires approval, that's
+[00:05:27] another thing you should write down and
+[00:05:29] say. The opening prompt gives the agent
+[00:05:31] enough direction to begin useful work
+[00:05:34] and puts those basic guardrails in
+[00:05:36] place. But the opening prompt is written
+[00:05:39] before the work begins. It can only
+[00:05:42] express what you know at that moment. A
+[00:05:45] serious project produces information
+[00:05:47] along the way. The research may weaken
+[00:05:49] your original thesis. The first
+[00:05:51] implementation may expose a dependency
+[00:05:54] that changes how the architecture works.
+[00:05:56] Right? The customer evidence points
+[00:05:58] toward a different use case. Potentially
+[00:06:01] the first 50 results that you get could
+[00:06:03] reveal that your original request will
+[00:06:06] produce a lot of volume and very little
+[00:06:08] value. So maybe this whole thing is not
+[00:06:09] what you wanted it to be. So, at this
+[00:06:12] point, the job is not to defend your
+[00:06:14] original prompt or to sort of push
+[00:06:16] through in a bullheaded way. The job is
+[00:06:19] to change what the agent treats as the
+[00:06:22] current version of the assignment. That
+[00:06:24] is where prompting becomes less like
+[00:06:27] placing an order and more like directing
+[00:06:30] work. I found myself doing this across a
+[00:06:32] wide range of tools. Sometimes I
+[00:06:35] interrupt Claude code while it is
+[00:06:37] steering. I steer codecs after reviewing
+[00:06:40] a result or let a project develop
+[00:06:42] through several turns in claude or chat
+[00:06:44] GPT. I've kept the changing state in a
+[00:06:47] current markdown file, in a plan, in a
+[00:06:50] JSON, in an issue tracker, and in a
+[00:06:52] carefully updated conversation. So, I've
+[00:06:54] tried a bunch of different approaches,
+[00:06:55] right? The specific container here
+[00:06:58] matters much, much less than whether the
+[00:07:00] next action gets an updated state on the
+[00:07:03] run. One of the clearest public examples
+[00:07:06] we have of this comes from ARISE. Its
+[00:07:09] agent, Alex, was asked to summarize
+[00:07:11] multiple traces. During one memorable
+[00:07:13] run, the agent made 27 model calls.
+[00:07:17] Almost all of them went into
+[00:07:18] reorganizing its own to-do list. It kept
+[00:07:22] moving information around without
+[00:07:24] completing the assignment. Sometimes
+[00:07:26] that does sound like AI, right? The
+[00:07:28] original request had been buried under
+[00:07:30] tool output and under intermediate
+[00:07:31] results and the agents own activity and
+[00:07:33] and Arise didn't solve that by adding a
+[00:07:36] more forceful sentence at the top of the
+[00:07:38] prompt. The team decided to solve that
+[00:07:40] by moving the current plan entirely
+[00:07:42] outside the conversation window and
+[00:07:44] storing it on disk. On every model call,
+[00:07:47] the system rebuilt a short plan message
+[00:07:49] from the latest state and placed it in
+[00:07:52] front of the noisy history. The agent
+[00:07:54] could see what was done, what was in
+[00:07:56] progress, what came next. Doesn't that
+[00:07:58] sound nice if you're the agent? Aris's
+[00:08:00] example separates transcript, the
+[00:08:02] transcript of the work so far from
+[00:08:05] current context. That's really
+[00:08:06] important. It's like putting the road
+[00:08:08] safety signs up front. The transcript
+[00:08:11] still held real information, but the
+[00:08:13] maintained plan received much more
+[00:08:15] authority than the pile of events that
+[00:08:17] happened along the way. Arise gave the
+[00:08:20] agent an updated answer to a very
+[00:08:22] practical question.
+[00:08:24] Given everything that has happened, what
+[00:08:26] should I be doing next? What should I be
+[00:08:28] doing now? That is close to how I use
+[00:08:30] current.mmarkdown in a personal
+[00:08:32] workflow. It it's an ordinary file,
+[00:08:34] right? It's not a claud or codeex
+[00:08:36] feature. Anybody can use it and you and
+[00:08:38] the agent just need to agree to keep it
+[00:08:39] current. In claude code,
+[00:08:41] claude.mmarkdown can tell claude to read
+[00:08:44] it at the start of the job and update it
+[00:08:46] after every consequential decision. In
+[00:08:48] codeex, agents.mmarkdown or the task
+[00:08:50] itself can give the same instruction. In
+[00:08:52] a normal chat, you can attach or paste
+[00:08:55] the current state when you begin a new
+[00:08:57] conversation. In an ordinary claude or
+[00:08:58] chat GPT conversation, the same practice
+[00:09:01] takes on a couple of different forms.
+[00:09:03] While the thread is still useful, you
+[00:09:05] can steer it directly. And when a
+[00:09:07] decision s needs to survive, when it
+[00:09:09] needs to transcend the current chat
+[00:09:11] you're in, uh, you just ask for a
+[00:09:13] replacement project brief that reflects
+[00:09:16] the new state and you read it and you
+[00:09:18] correct it and you carry that brief into
+[00:09:19] your next conversation with the old
+[00:09:21] thread becomes history and the brief
+[00:09:23] says what's true today, what's true now.
+[00:09:26] You don't need to preserve every
+[00:09:28] correction this way. You want to save
+[00:09:30] the change only when it affects what
+[00:09:31] you're going for, your your target for
+[00:09:33] this run, your goal, the definition of
+[00:09:35] done. If you would be annoyed when a
+[00:09:38] fresh agent misses the decision that you
+[00:09:41] would want to make, then you should put
+[00:09:43] it in the project state or you should
+[00:09:45] have the agent put it in the project
+[00:09:46] state. On the other hand, if it only
+[00:09:48] helps explain how you got there, it
+[00:09:50] probably doesn't belong in that file. It
+[00:09:53] probably is in just the history and you
+[00:09:54] cannot mess with it a lot. Other coding
+[00:09:56] agents expose project rules or
+[00:09:58] instruction files that can point to the
+[00:10:00] same kind of state while a multi- aent
+[00:10:02] system might use a ticket or a JSON
+[00:10:04] record or a database. OpenAI Symphony
+[00:10:07] system uses a project board to define
+[00:10:09] and track real work. Whether the
+[00:10:12] mechanism is markdown or an issue in
+[00:10:14] linear, the next agent action has to
+[00:10:18] read the updated decision. I learned the
+[00:10:21] value of this in a long codeex project
+[00:10:23] of my own. I was building a benchmark
+[00:10:25] across a really large set of my own
+[00:10:27] work. So the run discovered 339
+[00:10:30] different sources and it generated over
+[00:10:32] a thousand questions and it produced 250
+[00:10:35] verified answers and that was real
+[00:10:37] progress. And then the delegated agent
+[00:10:40] began repeatedly continuing itself
+[00:10:42] during package synchronization. In other
+[00:10:44] words, it was still active but it
+[00:10:46] stopped adding useful value. The
+[00:10:49] original objective had encouraged
+[00:10:51] continuous stress testing and early in
+[00:10:53] the run that instruction helped the
+[00:10:55] agent to kind of keep going. But at some
+[00:10:58] point it became the wrong instruction.
+[00:11:01] The useful next move was no longer to
+[00:11:03] generate more questions or keep the
+[00:11:05] continuation loop alive. It was actually
+[00:11:07] to deepen the evidence behind the most
+[00:11:10] valuable answers we discovered to
+[00:11:12] questions along the way and then to
+[00:11:15] stop. So I stopped the run and I changed
+[00:11:18] the state. The saved record said the
+[00:11:21] project was checkpointed after a retry
+[00:11:23] loop and prohibited resuming the
+[00:11:25] unbounded run. And the next pass would
+[00:11:28] select the 50 highest value answers to
+[00:11:32] those questions, replace generic
+[00:11:34] evidence with evidence specific to each
+[00:11:36] question, validate the package and stop.
+[00:11:39] All completed work remained available
+[00:11:41] under a new direction. That is
+[00:11:43] progressive context shaping in a real
+[00:11:45] project. Because what I found was I was
+[00:11:48] getting stuck because the old
+[00:11:49] instruction was essentially pushing the
+[00:11:52] agent too far in a direction that was
+[00:11:54] unhelpful for ultimately getting my goal
+[00:11:56] accomplished. The next run needed to do
+[00:11:58] different work. So I changed the agent
+[00:12:00] state it would inherit and turned an
+[00:12:02] open-ended generation job into a very
+[00:12:05] bounded job that was supposed to finish
+[00:12:07] up. So then I got 1,000 questions, 250
+[00:12:10] answers and a source map that remained
+[00:12:12] useful. So at the end of it, I actually
+[00:12:15] got the questions and answers that
+[00:12:17] mattered the most to me and I got real
+[00:12:19] value. Anthropic scientific computing
+[00:12:21] example shows the same move at a smaller
+[00:12:25] scale. In one solver project, the
+[00:12:27] progress notes record that an attempted
+[00:12:29] method was too stiff and name the method
+[00:12:31] that replaced it. A new claude session
+[00:12:33] doesn't need to relive the entire failed
+[00:12:35] attempt. It can see the failure and move
+[00:12:37] on. It just needs the consequence.
+[00:12:39] Right? This approach failed for this
+[00:12:40] reason. Use this replacement. Continue
+[00:12:42] from the current state. This is what
+[00:12:44] helpful forgetting can look like for
+[00:12:46] agents. The system doesn't erase the
+[00:12:49] evidence of the old attempt. That the
+[00:12:51] history can remain in a change log
+[00:12:53] somewhere, but the failed method doesn't
+[00:12:56] have the same position as the active
+[00:12:58] plan. the agent carries the lesson
+[00:13:01] forward without carrying every single
+[00:13:03] token that produced the lesson and kind
+[00:13:05] of getting confused along the way. Now,
+[00:13:08] there are four kinds of context worth
+[00:13:10] separating here and I'm going to go
+[00:13:11] through all four. The first is stable
+[00:13:14] instruction. How to work, where to find
+[00:13:17] things, what actions require approval,
+[00:13:20] and what standards should remain in
+[00:13:22] force. Claude might read that from
+[00:13:23] claw.markdown. Codeex might read it from
+[00:13:25] an agents.mmarkdown file. It's a
+[00:13:27] markdown file, right? Another tool might
+[00:13:29] call it project rules. You get the idea.
+[00:13:32] The second is current project state.
+[00:13:34] What the goal means now, which decisions
+[00:13:37] are active, what remains unresolved,
+[00:13:40] what should happen next, and when the
+[00:13:43] agent really needs to stop. This is
+[00:13:46] often changing material and it may live
+[00:13:48] in again a markdown file, a ticket, a
+[00:13:51] structured data, but it's different.
+[00:13:54] It's different from the actions that
+[00:13:57] require approval. It's different from
+[00:13:58] the guardrail stuff. It's really about
+[00:14:01] the condition of the goal. The third is
+[00:14:03] the map. What material exists and where
+[00:14:07] it lives? How does the agent get
+[00:14:08] resources? Research files, design
+[00:14:11] documents, transcripts, prior drafts.
+[00:14:13] The agent doesn't need all of it in
+[00:14:15] front of it right now. It needs a
+[00:14:17] reliable way to find the bit that
+[00:14:19] matters for the next decision. Most
+[00:14:22] people will skip this layer. And
+[00:14:24] skipping it is why they end up just kind
+[00:14:26] of pasting everything in. Have you ever
+[00:14:27] done that? The fourth is history. What
+[00:14:30] happened before, what changed, why a
+[00:14:33] decision was made, and how to recover an
+[00:14:35] earlier version. So, get or a change log
+[00:14:38] or a decision log. Um, transcripts,
+[00:14:41] they're all useful history, and history
+[00:14:43] matters, but we want history to not
+[00:14:45] masquerade as current instructions. So,
+[00:14:47] we keep it as a separate set of data
+[00:14:49] that the agent can access instead.
+[00:14:52] OpenAI used exactly this separation in
+[00:14:55] that millionline project I talked about
+[00:14:57] at the beginning of this video. A short
+[00:14:59] agents.mmarkdown map the repository
+[00:15:02] active execution plans carried progress
+[00:15:04] and decision logs and design and
+[00:15:06] architecture documents held deeper
+[00:15:08] knowledge. The team even ran recurring
+[00:15:11] work to find stale documentation and
+[00:15:13] update it along the way. And so instead
+[00:15:15] of squeezing a million line project into
+[00:15:17] a single prompt, they gave the agent a
+[00:15:20] way to locate current knowledge as the
+[00:15:22] product evolved. It's also what
+[00:15:23] Enthropic did for fresh cloud sessions.
+[00:15:26] An initializer set up the working
+[00:15:28] environment in the progress file. Later
+[00:15:30] sessions read the progress and inspected
+[00:15:32] the version history and selected
+[00:15:34] unfinished work and made incremental
+[00:15:36] change and left an updated state for
+[00:15:39] whoever comes next. That's just good
+[00:15:40] agent hygiene. 4 months later, Enthropic
+[00:15:45] rebuilt that harness. They dropped the
+[00:15:47] sprint scaffolding entirely because the
+[00:15:49] newer model no longer needed the work
+[00:15:51] broken into chunks and they kept the
+[00:15:53] structured handoff between sessions
+[00:15:54] because that still needed to happen. So
+[00:15:57] the scaffolding ended up being
+[00:15:58] disposable as agents evolve, but the
+[00:16:01] current state was not. The handoff is
+[00:16:03] part of the work because a long project
+[00:16:05] no matter how what sort of big agents
+[00:16:07] evolved to be can't depend on one
+[00:16:10] conversation staying alive forever. Now
+[00:16:13] anthropics research across roughly
+[00:16:15] 400,000 claude code sessions makes the
+[00:16:18] human role in all of this much clearer.
+[00:16:20] In a typical session, the prompter, the
+[00:16:22] person in charge, made about 70% of the
+[00:16:24] planning decisions, while Claude made
+[00:16:26] about 80% of the execution decisions.
+[00:16:29] That result is specific to claude code,
+[00:16:31] but I think the division is a useful
+[00:16:33] rule of thumb. The person doesn't have
+[00:16:35] to narrate every file change or command
+[00:16:37] these days. And anyone who uses agents
+[00:16:39] will tell you they they generally don't.
+[00:16:41] Otherwise, why would you do that? The
+[00:16:42] person decides what ought to be built,
+[00:16:44] what the new evidence means, what counts
+[00:16:46] as done. They steer the agent, and the
+[00:16:48] agent handles much of the path between
+[00:16:51] those decisions. Progressive context
+[00:16:53] shaping is how those planning decisions
+[00:16:56] survive between check-ins. If you
+[00:17:00] correct only the draft in front of you,
+[00:17:03] the correction may just stop there. If
+[00:17:06] you change the current project state,
+[00:17:07] the correction can alter the remaining
+[00:17:09] research and the next implementation and
+[00:17:12] the work given to another agent and the
+[00:17:14] task resumed tomorrow. Keeping current
+[00:17:16] agent state becomes more important as
+[00:17:17] people run several agents at once.
+[00:17:19] OpenAI learned this when it discovered
+[00:17:21] its engineers could comfortably manage
+[00:17:23] only three to five codec sessions at
+[00:17:25] once before context switching became
+[00:17:26] painful. People forgot which session was
+[00:17:29] doing what and spent their time moving
+[00:17:30] between terminals. Symphony moved the
+[00:17:33] work into a project board where agents
+[00:17:35] pulled tickets. And I've talked about
+[00:17:37] that before. On some teams, landed pull
+[00:17:39] requests rose 500% during the first 3
+[00:17:42] weeks after Symphony. The operating
+[00:17:44] change is something that we have to kind
+[00:17:46] of wrap our heads around because
+[00:17:48] essentially what it did was instead of
+[00:17:49] holding every session in their head,
+[00:17:52] people use the ticket to carry the
+[00:17:54] deliverable, the status, the latest
+[00:17:55] direction. Does this sound familiar?
+[00:17:57] They're basically carrying current state
+[00:17:59] for the agent much more easily in a
+[00:18:01] ticket board and they can manage many
+[00:18:03] more agents at once and they could
+[00:18:04] change the work where the next agent
+[00:18:06] would find it by just changing the
+[00:18:07] ticket. You can use the same idea
+[00:18:10] without committing to Symphony. You can
+[00:18:11] start with one project whose path is
+[00:18:14] uncertain but whose outcome matters. You
+[00:18:16] can ask the agent for an early result
+[00:18:18] that can teach you something like a
+[00:18:20] research map or maybe a first MVP
+[00:18:22] implementation or something, a diagnosis
+[00:18:24] of the problem, something like that.
+[00:18:27] Don't ask for the entire project in one
+[00:18:29] blind run. If the early work is likely
+[00:18:32] to change your judgment, ask for that
+[00:18:33] checkpoint first. At the start, give the
+[00:18:36] agent four things. the outcome, the
+[00:18:39] relevant source material, the action
+[00:18:42] boundaries, and the first useful
+[00:18:44] checkpoint along the way. That
+[00:18:46] checkpoint should contain work that you
+[00:18:48] can have an opinion about, right? Think
+[00:18:50] about the problem and report back is a
+[00:18:52] very weak thing to ask, right? Instead,
+[00:18:54] say something like, "Compare the
+[00:18:55] sources, identify where they disagree,
+[00:18:58] and propose the first version of the
+[00:19:01] plan that you think would actually
+[00:19:02] satisfy my requirements." That gives you
+[00:19:04] something that you can wrestle with,
+[00:19:06] right? get your teeth into and then
+[00:19:08] create a very small current state record
+[00:19:11] along the way. It doesn't need to be
+[00:19:13] elaborate. It should say what the
+[00:19:15] project is trying to accomplish, which
+[00:19:17] decisions currently govern the work,
+[00:19:19] which questions remain open, and what
+[00:19:23] the agent ought to do next and what
+[00:19:25] condition should make it stop or return
+[00:19:27] to you. You of course also want to add
+[00:19:29] what can the agent do and what can the
+[00:19:31] agent not do without your approval. Now,
+[00:19:34] I call mine current. markdown. It's an
+[00:19:36] ordinary file. It's short enough that I
+[00:19:38] will actually read it and it sits where
+[00:19:40] the agent will look and can read and
+[00:19:42] write to it. And when I do a run like
+[00:19:43] this and I reach that checkpoint, I can
+[00:19:45] review the work and I can locate where I
+[00:19:48] need to change that current markdown
+[00:19:50] file to adjust the next run of the agent
+[00:19:53] so that I keep the agent on track. The
+[00:19:57] evidence may fail to support the claim
+[00:19:59] I'm making. Users might care about a
+[00:20:01] different problem. You can imagine all
+[00:20:02] sorts of progressive discovery along the
+[00:20:04] way. Ultimately, this puts our human
+[00:20:07] decisions above the loop as
+[00:20:09] appropriately in charge of agents when
+[00:20:13] they are doing these big runs. We need
+[00:20:15] to be able to make corrections along the
+[00:20:17] way. So, here's an example of a useful
+[00:20:19] instruction, right? Update the current
+[00:20:21] project state so that this evidence
+[00:20:24] replaces our earlier assumption about
+[00:20:25] the buyer. apply the new decision to the
+[00:20:28] research still open in the
+[00:20:29] implementation plan and then keep going
+[00:20:32] and then preserve this other old
+[00:20:33] assumption in the decision history
+[00:20:35] rather than using it as current
+[00:20:36] guidance. So, I'm actually giving you
+[00:20:38] specific language here, but you get the
+[00:20:40] idea. You don't actually have to go in
+[00:20:42] and manually type into this file. You
+[00:20:44] can talk to your AI and basically say,
+[00:20:46] "We're working on current.Markdown
+[00:20:48] together. Uh, I am reading what you're
+[00:20:51] doing here in this checkpoint. I think
+[00:20:53] it's incorrect in these ways. Update
+[00:20:55] current. markdown in these ways so you
+[00:20:56] don't make this mistake again and then
+[00:20:58] keep going on our larger project. That's
+[00:21:01] the idea. This is the capability I think
+[00:21:04] people miss when they look only at
+[00:21:06] context window size for agents. A larger
+[00:21:09] context window may retain more events
+[00:21:11] technically, but compaction may continue
+[00:21:14] to work after the window fills and
+[00:21:15] memory may end up retrieving something
+[00:21:17] weird from earlier in the session. So
+[00:21:19] those mechanisms can't decide which new
+[00:21:22] fact should change your project. They're
+[00:21:23] not a substitute for your judgment. You
+[00:21:26] You still supply that judgment. There's
+[00:21:28] actually an experiment you can run to
+[00:21:29] see this for yourself. You can run the
+[00:21:31] same agent task multiple times. You run
+[00:21:34] it once just the way you normally would.
+[00:21:37] You run it once with a very focused
+[00:21:39] packet. It has a current.mmarkdown file.
+[00:21:41] It has the evidence rules I talked
+[00:21:42] about, etc. And you run it once with
+[00:21:45] everything you have like max out the
+[00:21:47] context window. Now, a lot of people
+[00:21:49] might think the third one wins, or else
+[00:21:52] they might think that the third one at
+[00:21:55] least allows the agent to have a more
+[00:21:56] complete answer. No. When when when you
+[00:22:00] see what comes out of those runs in
+[00:22:02] almost every case, a focused package of
+[00:22:05] context that allows you to update state
+[00:22:08] as you go, it wins because it allows you
+[00:22:11] to put your judgment into place properly
+[00:22:14] over the course of the run. Dumping a
+[00:22:17] bunch of context is not a substitute for
+[00:22:19] your judgment. Prompting is still there.
+[00:22:21] Reviewing work is still there, but the
+[00:22:24] whole project no longer depends on one
+[00:22:26] perfect prompt at the beginning or one
+[00:22:28] conversation and everyone remembers that
+[00:22:31] conversation equally. Instead, you give
+[00:22:33] the agent enough direction to begin. You
+[00:22:36] learn from what it produces and you
+[00:22:38] change the state that governs what comes
+[00:22:41] next. So maybe take a project that
+[00:22:43] you've put on ice because you can't see
+[00:22:45] every step and you feel like you need to
+[00:22:47] sort of define it in advance to give it
+[00:22:49] to AI and be more bold, right? Look for
+[00:22:52] where you're going. Look for the source
+[00:22:54] material. Look for the boundaries or
+[00:22:56] guardrails for AI and then give the
+[00:22:58] agent a little place to keep the current
+[00:23:00] state. When the work changes your
+[00:23:02] judgment, rewrite that state before the
+[00:23:05] agent keeps going. Now, if you want a
+[00:23:07] starter kit on all of this, I've got
+[00:23:09] you. Uh, I made four ordinary files in a
+[00:23:12] set of prompts. I made a a
+[00:23:14] readme.markdown that explains this
+[00:23:16] method to your agent. I made a
+[00:23:18] current.mmarkdown that holds the state.
+[00:23:20] I made a contextmap.mmarkdown that says
+[00:23:22] what exists and where it lives that your
+[00:23:24] agent can help fill out. Uh, and I made
+[00:23:26] a decisions.mmarkdown that holds what
+[00:23:28] you've already decided on and why over
+[00:23:31] the course of your agent run. None of it
+[00:23:33] is a feature for any particular tool. It
+[00:23:36] works in Claude. It works in codeex. It
+[00:23:38] works in ordinary chat. The link is on
+[00:23:40] my Substack. This is how you get the
+[00:23:43] benefit of a six-hour agent without
+[00:23:46] asking a six-hour old prompt to keep
+[00:23:50] running your project.

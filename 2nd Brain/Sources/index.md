@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sources
-description: OKF index — 10 concepts, 5 subfolders
+description: OKF index — 10 concepts, 6 subfolders
 okf_version: "0.1"
-updated: 2026-08-13
+updated: 2026-10-21
 ---
 
 <!-- okf:generated -->
@@ -15,6 +15,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[Claude-Code-Club/index]]
 - [[Completed/index]]
 - [[_archived-2026-05-15/index]]
+- [[agents/index]]
 - [[authority-intelligence/index]]
 - [[ccw-exec-boardroom-emails/index]]
 
@@ -29,4 +30,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-08-12-greg-isenberg-building-an-ai-agent-workforce-in-2027-EzQAgnjTq2k]] — Building an AI Agent Workforce in 2027
 - [[README]] — Sources — inbox
 - [[SOURCE-LIBRARY]] — Source Library
-- [[agents/2026-08-17-techjacks-10-best-hermes-agent-skills]] — Tech Jacks "10 Best Hermes Agent Skills", captured 17/08/2026 via Exa (WebFetch 403); v0.19.0 figures; ingested to [[hermes-agent-skills]]
+
+- [[2026-10-23-ai-landing-page-generators-paste]] — AI-assisted landing page generators (pasted by Phill, 23/10/2026; prices UNVERIFIED)
+- [[2026-10-23-ai-website-builders-survey-paste]] — AI website builders, open-source projects and Hugging Face spaces (pasted by Phill, 23/10/2026; all claims UNVERIFIED)
+- [[2026-10-24-ai-marketing-agency-website-master-spec-paste]] — AI Marketing Agency website master specification v0.1 (pasted by Phill, 24/10/2026): light-mode product-led site, one engineered 3D hero, four intelligence dimensions, design discovery with three treatments before build; reference image not attached

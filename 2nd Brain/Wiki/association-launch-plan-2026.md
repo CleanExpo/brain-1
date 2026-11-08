@@ -168,3 +168,11 @@ Owning-agent IDs are drawn from the live skill catalogue (108 skills, May 2026).
 - [[wave-roadmap]] — multi-quarter horizon
 - [[now]] — what's firing right [[now]]
 - [[loss-adjusters]] — counterparty for advocacy work
+
+## Board Directives Log
+
+### 2026-10-12 — TradeHall wedge and association pilot
+**Decision:** TradeHall's wedge is a verified ANZ Industry Calendar and Directory on one sourced data spine. First revenue comes from 10 founding supplier booths sold to non-competing suppliers, plus Hall Partner sponsorships. TradeHall runs as the neutral pilot operating system for the ANZ Industry Association, with no membership claims until Phill reactivates it. 3D hall polish stops at vision unit 2c.
+**Directive to:** Agent (calendar and directory build, founding supplier pack drafts); Phill (outreach and deploys).
+**Condition for revisit:** fewer than 3 founding booths paid within 45 days of first outreach.
+**Memo:** /Users/phillmcgurk/TradeHall/work/opportunity/board-memo-2026-10-12.md

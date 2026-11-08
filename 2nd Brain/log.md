@@ -6,3 +6,6 @@
 2026-07-14 | ingest | ccw-sds-catalog-2026-07-14.md | CCW SharePoint SDS library (425 PDFs, 315 current) extracted and cataloged; feeds Margot CCW bot via corpus sync
 2026-07-14 | outcome | Outcomes/2026-07-14-skills-adoption-backlog-pocock-indydevdan.md | CCW SDS ingest done via zip; Margot ping blocked (RA-2989 env debt)
 2026-07-14 | ingest | anthropic-course-ch1..ch4-2026-07-14-ingest.md | full 3h46m Anthropic course distilled from X-video subtitles into 4 chapter pages; pointer follow-up closed
+2026-08-17 | ingest | hermes-pixel-office-2026-08-17-ingest.md | Hermes Pixel Office (Teknium/Nous Research, per source) distilled from founder-supplied YouTube transcript; commercial upsell stripped per founder ruling (build not buy); repo/licence UNCONFIRMED and flagged for verification; no Obsidian source file existed to archive — content arrived as pasted transcript
+2026-10-21 | ingest | Wiki/vendor-docs/ | official-docs scout c6e4fe36f2 (2026-10-17, 36 sources) distilled into 7 vendor digests + deadline index
+2026-10-21 | ingest | Wiki/vendor-docs/synthex-stack.md, claude-code-codex.md | direct official-docs research for Synthex stack and Claude Code/Codex; sanitize-html 2.18.0 DoS and Next.js 16.4.1 security release re-verified by coordinator

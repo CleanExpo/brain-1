@@ -8,6 +8,12 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 
 **385 sources across 12 domains** · seeded 2026-07-12.
 
+## Academy navigation and authoring
+- [[Academy Dashboard]] — Academy operating dashboard
+- [[Academy MOC]] — Academy map of content
+- [[README]] — Academy knowledge-layer operating guide
+- [[_TEMPLATE]] — Canonical Academy page template
+
 ## Remediation & Restoration
 ### water-damage
 - [[knowledge/remediation-restoration/water-damage/astm-d4442-moisture-content-wood]] — ASTM D4442: Standard Test Methods for Direct Moisture Content Measurement of Wood and Wood-Based Materials · ASTM International (A1)

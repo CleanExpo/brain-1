@@ -1,0 +1,7 @@
+---
+title: Dynamic knowledge monitoring and compact specialist retrieval — assessment 12/08/2026
+created: 2026-08-12
+source: capture
+---
+
+Assessment: the canonical Unite Group wiki already has a viable source-to-knowledge pattern: raw source inbox, catalogues, signal syntheses, curated knowledge, and existing YouTube/GitHub intelligence material. The Mac Mini does not currently have a verified live intake/monitoring runner. Recommended operating loop: (1) source scouts collect GitHub releases/repositories, approved YouTube channels, X/list signals, and project evidence into a raw inbox with source URL, timestamp, topic, confidence and dedupe key; (2) local Gemma classifies relevance, risk, owner and cluster without publishing; (3) a specialist evaluator for each cluster produces a compact evidence card; (4) only material, source-attributed candidates enter the canonical wiki inbox; (5) an indexer writes summary cards and links, while detailed source expansion stays on demand; (6) Mission Control displays freshness, queue, exceptions and evidence receipts. Context rule: agents receive only cluster summary, task-specific retrieval results and evidence cards; raw pages and full repositories are expanded only for active work. Guardrails: no automatic external posting, no production changes, no training on sensitive/unapproved material, no canonical overwrite without auditable promotion.

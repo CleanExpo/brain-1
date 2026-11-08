@@ -1,0 +1,109 @@
+{
+  "created": "2026-08-13",
+  "channel": "Greg Isenberg",
+  "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
+  "scope": "latest 8 videos as observed 2026-08-13",
+  "sources": [
+    {
+      "video_id": "zXysLUTLjw4",
+      "published": "2026-07-20",
+      "title": "FDE: The $1M/Year AI Job Explained",
+      "url": "https://www.youtube.com/watch?v=zXysLUTLjw4",
+      "source_file": "2026-07-20-greg-isenberg-fde-the-1m-year-ai-job-explained-zXysLUTLjw4.md",
+      "source_sha256": "335e80493cf75f5795d12fe46a4d9134dafb19a855fefa76f5eebd9894bd667f",
+      "dossier_file": "20260720-zXysLUTLjw4.json",
+      "dossier_sha256": "c3901477b8e8998d94912b5395471366ebc9f5a913adaa6ad20cd17f24948af7",
+      "transcript_characters": 54064,
+      "auditable_comments": 60
+    },
+    {
+      "video_id": "vJEy3nP2_C8",
+      "published": "2026-07-24",
+      "title": "Most Valuable Skill of 2026: Managing AI Agents",
+      "url": "https://www.youtube.com/watch?v=vJEy3nP2_C8",
+      "source_file": "2026-07-24-greg-isenberg-most-valuable-skill-of-2026-managing-ai-agents-vJEy3nP2_C8.md",
+      "source_sha256": "b362120b339577ec0a31d5f0656306c89067fa15bacb5b630f162def6d250260",
+      "dossier_file": "20260724-vJEy3nP2_C8.json",
+      "dossier_sha256": "e54324ef972fbb3feb88af67d51f617e94be8f79f961682efb8143e03c1ee94d",
+      "transcript_characters": 41987,
+      "auditable_comments": 60
+    },
+    {
+      "video_id": "U2hogriGmEw",
+      "published": "2026-07-27",
+      "title": "Marketing Agents Are Too Good Now",
+      "url": "https://www.youtube.com/watch?v=U2hogriGmEw",
+      "source_file": "2026-07-27-greg-isenberg-marketing-agents-are-too-good-now-U2hogriGmEw.md",
+      "source_sha256": "d325aad013b3de85853b3d7458dc19c72bbeb26e6e198cefed8e586c33769261",
+      "dossier_file": "20260727-U2hogriGmEw.json",
+      "dossier_sha256": "e2ee932fc691589a8080dbd8fe2bf6052394f044bb20c88b9ae24c54979627f9",
+      "transcript_characters": 39058,
+      "auditable_comments": 60
+    },
+    {
+      "video_id": "_jGSgzBkzrY",
+      "published": "2026-07-28",
+      "title": "Jack Dorsey's Buzz: Clearly Explained (and how to use it)",
+      "url": "https://www.youtube.com/watch?v=_jGSgzBkzrY",
+      "source_file": "2026-07-28-greg-isenberg-jack-dorsey-s-buzz-clearly-explained-and-how-to-use-it-_jGSgzBkzrY.md",
+      "source_sha256": "2fccad497a58fd212cf9163e990be6b339fd7a1881644b67cfbcb048857d907e",
+      "dossier_file": "20260728-_jGSgzBkzrY.json",
+      "dossier_sha256": "9fc91b6e43db7ba6f01b6ebb321bdb8e138489e551170c570906ad0f908076be",
+      "transcript_characters": 36608,
+      "auditable_comments": 60
+    },
+    {
+      "video_id": "JWhICz1QR8M",
+      "published": "2026-08-03",
+      "title": "Why Graph Engineering will 10x your Claude/Codex",
+      "url": "https://www.youtube.com/watch?v=JWhICz1QR8M",
+      "source_file": "2026-08-03-greg-isenberg-why-graph-engineering-will-10x-your-claude-codex-JWhICz1QR8M.md",
+      "source_sha256": "381ee89e9198fc583ee680621bc1120019584fb90c76034c11903070a4a64578",
+      "dossier_file": "20260803-JWhICz1QR8M.json",
+      "dossier_sha256": "171af5e332d5d3631b888180222151215e6cf22598098d4b20738df2c54d195a",
+      "transcript_characters": 23165,
+      "auditable_comments": 60
+    },
+    {
+      "video_id": "mD7JpNHLT70",
+      "published": "2026-08-05",
+      "title": "Marketing Agents Masterclass (GROW your startup)",
+      "url": "https://www.youtube.com/watch?v=mD7JpNHLT70",
+      "source_file": "2026-08-05-greg-isenberg-marketing-agents-masterclass-grow-your-startup-mD7JpNHLT70.md",
+      "source_sha256": "d1f5ba17ac4c6f3caaf11ce53a9549714726abcff0ed6fce17297b2da03bda22",
+      "dossier_file": "20260805-mD7JpNHLT70.json",
+      "dossier_sha256": "8f43d1d169129cd6fb495cfd31d7b576f83099634330d6e4e1ca9e06aaee6b92",
+      "transcript_characters": 46809,
+      "auditable_comments": 60
+    },
+    {
+      "video_id": "MNNfat_QP0E",
+      "published": "2026-08-10",
+      "title": "Cloudflare will make 1000+ AI millionaires",
+      "url": "https://www.youtube.com/watch?v=MNNfat_QP0E",
+      "source_file": "2026-08-10-greg-isenberg-cloudflare-will-make-1000-ai-millionaires-MNNfat_QP0E.md",
+      "source_sha256": "c9d9d99ec09e7687577b65d334dc159c36f521490745d8a2da9ae83975941ad0",
+      "dossier_file": "20260810-MNNfat_QP0E.json",
+      "dossier_sha256": "444ae21cb1cee34544d8d49816731895278c523b12772f8a434fdc27ee1804d2",
+      "transcript_characters": 31519,
+      "auditable_comments": 60
+    },
+    {
+      "video_id": "EzQAgnjTq2k",
+      "published": "2026-08-12",
+      "title": "Building an AI Agent Workforce in 2027",
+      "url": "https://www.youtube.com/watch?v=EzQAgnjTq2k",
+      "source_file": "2026-08-12-greg-isenberg-building-an-ai-agent-workforce-in-2027-EzQAgnjTq2k.md",
+      "source_sha256": "3dcdd2783479aa1a241b3dd740109ac4d1249aa2b24dec7c928ebb8173bdd532",
+      "dossier_file": "20260812-EzQAgnjTq2k.json",
+      "dossier_sha256": "566b979f6d8c45fdc91acb974148e8079dd7fb08390316e89942abcb6edeaa69",
+      "transcript_characters": 45547,
+      "auditable_comments": 8
+    }
+  ],
+  "totals": {
+    "videos": 8,
+    "transcript_characters": 318757,
+    "auditable_comments": 428
+  }
+}

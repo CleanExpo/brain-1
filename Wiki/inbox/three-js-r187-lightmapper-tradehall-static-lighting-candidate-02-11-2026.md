@@ -1,0 +1,7 @@
+---
+title: Three.js r187 LightMapper — TradeHall static lighting candidate, 02/11/2026
+created: 2026-11-02
+source: capture
+---
+
+UNI-3094. DOCUMENTED static source only, no execution: r187 commit7e89746a687bb88271253698fa108b1dd59825d0 adds LightMapper diffuse irradiance bake from probe/VXGI into uv1 atlas. Potential Hall static-booth lighting/performance improvement is inference, not visual or speed proof. WebGPURenderer addon; static transforms/GI, <=256samples, >=3texel padding; exclude skinned/instanced objects. Avoid double baked/runtime light and AO/exposure. MIT core; asset and bundled dependencies separate; inspected path no paid API. Two half-float targets estimated32MiB at1024²/128MiB at2048² RGBA16F alone, not peak memory. Upstream unit test mocks renderer and checks transforms, not photometric/rendered quality. Proposed one selected-reference booth matched-camera16/64sample1024px trial must review actual frames, seams/labels/materials, GPU memory/frame times, reset/rebake/dispose, fallback; owner10/10 acceptance remains. No install/upgrade/generation authorised. Sources https://github.com/mrdoob/three.js/releases/tag/r187 and https://github.com/mrdoob/three.js/blob/7e89746a687bb88271253698fa108b1dd59825d0/docs/pages/LightMapper.html.md ; source examples/jsm/lighting/LightMapper.js, examples/jsm/utils/unwrapUVs.js, test/unit/addons/lighting/LightMapper.tests.js at same revision.

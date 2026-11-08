@@ -1,0 +1,42 @@
+{
+  "channel": {
+    "title": "AI News & Strategy Daily | Nate B Jones",
+    "channel_id": "UC0C-17n9iuUQPylguM1d-lQ",
+    "channel_url": "https://www.youtube.com/channel/UC0C-17n9iuUQPylguM1d-lQ",
+    "handle_url": "https://www.youtube.com/@NateBJones"
+  },
+  "retrieved": "2026-08-13",
+  "capture_method": "uvx yt-dlp metadata and automatic English captions; normalised timestamped text generated locally",
+  "videos": [
+    {
+      "video_id": "HZLPhPbw3fM",
+      "title": "Three OpenAI Engineers Shipped A Million Lines. Your Ten-Hour Agent Run Starts Here.",
+      "url": "https://www.youtube.com/watch?v=HZLPhPbw3fM",
+      "published": "2026-08-12",
+      "duration_seconds": 1437,
+      "view_count_at_retrieval": 13405,
+      "metadata_sha256": "b2c02416a614fc0ec828900b38e08e7696ddf02db8fa114742b4a714e3c45367",
+      "transcript_sha256": "1b01d34565f93d798b14568bf03622eb5710a5fe898a21bcee4c9e16568d9eeb",
+      "transcript_characters": 31120,
+      "caption_kind": "automatic English"
+    },
+    {
+      "video_id": "FCRT7M30Wtw",
+      "title": "Anthropic's Model Attacked Two Strangers On GitHub. Nobody Asked It To.",
+      "url": "https://www.youtube.com/watch?v=FCRT7M30Wtw",
+      "published": "2026-08-10",
+      "duration_seconds": 1707,
+      "view_count_at_retrieval": 142818,
+      "metadata_sha256": "75a69edb11ece6acc524a443be9a3804c00fc07b4ed8f40e226ac7273f78a300",
+      "transcript_sha256": "38637b17f8287c84de560ff6fd594b143c867abee5367f6fecb5254a2bda33c3",
+      "transcript_characters": 38051,
+      "caption_kind": "automatic English"
+    }
+  ],
+  "limits": [
+    "Auto-generated captions may contain errors.",
+    "View counts are capture-time observations.",
+    "Creator-cited incidents and numbers were not independently verified by this capture.",
+    "Public availability does not establish training rights."
+  ]
+}

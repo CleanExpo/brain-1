@@ -1,9 +1,9 @@
 ---
 type: index
 name: Specs
-description: OKF index — 27 concepts, 2 subfolders
+description: OKF index — 29 concepts, 2 subfolders
 okf_version: "0.1"
-updated: 2026-07-18
+updated: 2026-10-21
 ---
 
 <!-- okf:generated -->
@@ -36,10 +36,10 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[IMPLEMENTATION_ROADMAP]] — Implementation Roadmap
 - [[LOCAL_WORKER_CLUSTER_SPEC]] — Local Worker Cluster Spec
 - [[NEXUS_GAP_AND_PRIORITY_MATRIX]] — Nexus Gap and Priority Matrix (merged)
+- [[NEXUS_MISSION_CONTROL_LINEAR_EPIC]] — Linear epic spec — Nexus Mission Control
+- [[NEXUS_MISSION_CONTROL_M1_M3_SUBSTRATE]] — Substrate design — M1–M3
 - [[NEXUS_REDUCE_FRICTION_PLAN]] — Nexus Reduce Friction Plan
 - [[NEXUS_SINGLE_SOURCE_OF_TRUTH_MODEL]] — Nexus Single Source of Truth Model
-- [[NEXUS_MISSION_CONTROL_LINEAR_EPIC]] — Linear epic spec — Nexus Mission Control: M1–M18 issues, gates B1–B3, DoD ①–⑦ (epic deliberately unopened)
-- [[NEXUS_MISSION_CONTROL_M1_M3_SUBSTRATE]] — Substrate design M1–M3 — source-classifier consolidation, resolver contract, snapshot table shape
 - [[OBSIDIAN_MEMORY_WRITE_RULES]] — Obsidian Memory Write Rules (merged)
 - [[PURPOSE_AND_FRICTION_MAP]] — Purpose and Friction Map (merged)
 - [[SANDBOX_AND_VERIFICATION_SPEC]] — Sandbox and Verification Spec
