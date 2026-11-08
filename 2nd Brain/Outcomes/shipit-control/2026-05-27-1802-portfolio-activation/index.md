@@ -3,7 +3,7 @@ type: index
 name: Outcomes/shipit-control/2026-05-27-1802-portfolio-activation
 description: OKF index — 4 concepts, 7 subfolders
 okf_version: "0.1"
-updated: 2026-07-18
+updated: 2026-10-21
 ---
 
 <!-- okf:generated -->

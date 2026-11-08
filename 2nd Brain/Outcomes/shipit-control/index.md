@@ -3,7 +3,7 @@ type: index
 name: Outcomes/shipit-control
 description: OKF index — 91 concepts, 13 subfolders
 okf_version: "0.1"
-updated: 2026-07-18
+updated: 2026-10-21
 ---
 
 <!-- okf:generated -->

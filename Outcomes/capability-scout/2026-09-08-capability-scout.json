@@ -1,0 +1,520 @@
+{
+  "date": "2026-09-08",
+  "candidate_count": 11,
+  "report_path": "/Users/phillmcgurk/2nd-brain/Outcomes/capability-scout/2026-09-08-capability-scout.md",
+  "source_paths": [
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-08-capability-microsoft-agent-framework.md",
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-08-capability-cline-cline.md",
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-08-capability-withastro-flue.md",
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-08-capability-cxbxmxcx-ai-agent-workflows.md",
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-08-capability-mschwarzmueller-ai-agents-workflows-course.md",
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-08-capability-coleam00-linear-coding-agent-harness.md",
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-08-capability-punkpeye-awesome-mcp-servers.md",
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-08-capability-github-github-mcp-server.md",
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-08-capability-compression-beyond-the-uncompressed-a-two-stage-training-recipe-for-soft-context-compression-in.md",
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-08-capability-embedding-surgery-localized-updates-for-adaptive-ranking-correction-in-dense-retrieval.md",
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-08-capability-shadow-queries-for-private-retrieval-in-vector-databases.md"
+  ],
+  "crm_bridge_path": "/Users/phillmcgurk/2nd-brain/Outcomes/capability-scout/2026-09-08-capability-crm-intake.jsonl",
+  "crm_tasks": [
+    {
+      "title": "Review capability: microsoft/agent-framework",
+      "description": "Review external AI capability: microsoft/agent-framework\n\nSource: https://github.com/microsoft/agent-framework\nSecond brain note: Sources/2026-09-08-capability-microsoft-agent-framework.md\nMatched projects: pi-dev-ops, margot, nrpg-onboarding, oh-my-codex, ccw-crm\nCapability type: agent_runtime\nRelevance score: 100\nMaturity: adoptable\nExpected leverage: high\nImplementation effort: 3-7 days sandbox\nRisk: dependency and security review required\nRecommended action: create sandbox spike and draft skill candidate\nHermes lane: engineering\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "high",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "agent_runtime",
+        "github"
+      ],
+      "obsidian_path": "Sources/2026-09-08-capability-microsoft-agent-framework.md",
+      "source_url": "https://github.com/microsoft/agent-framework",
+      "project_matches": [
+        "pi-dev-ops",
+        "margot",
+        "nrpg-onboarding",
+        "oh-my-codex",
+        "ccw-crm"
+      ],
+      "capability_type": "agent_runtime",
+      "relevance_score": 100,
+      "hermes_lane": "engineering"
+    },
+    {
+      "title": "Review capability: cline/cline",
+      "description": "Review external AI capability: cline/cline\n\nSource: https://github.com/cline/cline\nSecond brain note: Sources/2026-09-08-capability-cline-cline.md\nMatched projects: pi-dev-ops\nCapability type: agent_runtime\nRelevance score: 71\nMaturity: adoptable\nExpected leverage: medium\nImplementation effort: 3-7 days sandbox\nRisk: dependency and security review required\nRecommended action: write Brain-1 synthesis and queue for human review\nHermes lane: engineering\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "medium",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "agent_runtime",
+        "github"
+      ],
+      "obsidian_path": "Sources/2026-09-08-capability-cline-cline.md",
+      "source_url": "https://github.com/cline/cline",
+      "project_matches": [
+        "pi-dev-ops"
+      ],
+      "capability_type": "agent_runtime",
+      "relevance_score": 71,
+      "hermes_lane": "engineering"
+    },
+    {
+      "title": "Review capability: withastro/flue",
+      "description": "Review external AI capability: withastro/flue\n\nSource: https://github.com/withastro/flue\nSecond brain note: Sources/2026-09-08-capability-withastro-flue.md\nMatched projects: pi-dev-ops, nrpg-onboarding\nCapability type: agent_runtime\nRelevance score: 66\nMaturity: adoptable\nExpected leverage: medium\nImplementation effort: 3-7 days sandbox\nRisk: dependency and security review required\nRecommended action: watchlist\nHermes lane: engineering\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "medium",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "agent_runtime",
+        "github"
+      ],
+      "obsidian_path": "Sources/2026-09-08-capability-withastro-flue.md",
+      "source_url": "https://github.com/withastro/flue",
+      "project_matches": [
+        "pi-dev-ops",
+        "nrpg-onboarding"
+      ],
+      "capability_type": "agent_runtime",
+      "relevance_score": 66,
+      "hermes_lane": "engineering"
+    },
+    {
+      "title": "Review capability: cxbxmxcx/AI-Agent-Workflows",
+      "description": "Review external AI capability: cxbxmxcx/AI-Agent-Workflows\n\nSource: https://github.com/cxbxmxcx/AI-Agent-Workflows\nSecond brain note: Sources/2026-09-08-capability-cxbxmxcx-ai-agent-workflows.md\nMatched projects: pi-dev-ops, ccw-crm\nCapability type: agent_runtime\nRelevance score: 63\nMaturity: sandbox\nExpected leverage: medium\nImplementation effort: 3-7 days sandbox\nRisk: immature signal; keep out of production\nRecommended action: watchlist\nHermes lane: engineering\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "medium",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "agent_runtime",
+        "github"
+      ],
+      "obsidian_path": "Sources/2026-09-08-capability-cxbxmxcx-ai-agent-workflows.md",
+      "source_url": "https://github.com/cxbxmxcx/AI-Agent-Workflows",
+      "project_matches": [
+        "pi-dev-ops",
+        "ccw-crm"
+      ],
+      "capability_type": "agent_runtime",
+      "relevance_score": 63,
+      "hermes_lane": "engineering"
+    },
+    {
+      "title": "Review capability: mschwarzmueller/ai-agents-workflows-course",
+      "description": "Review external AI capability: mschwarzmueller/ai-agents-workflows-course\n\nSource: https://github.com/mschwarzmueller/ai-agents-workflows-course\nSecond brain note: Sources/2026-09-08-capability-mschwarzmueller-ai-agents-workflows-course.md\nMatched projects: pi-dev-ops, nrpg-onboarding, ccw-crm, carsi\nCapability type: agent_runtime\nRelevance score: 63\nMaturity: watch\nExpected leverage: medium\nImplementation effort: 3-7 days sandbox\nRisk: immature signal; keep out of production\nRecommended action: watchlist\nHermes lane: engineering\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "medium",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "agent_runtime",
+        "github"
+      ],
+      "obsidian_path": "Sources/2026-09-08-capability-mschwarzmueller-ai-agents-workflows-course.md",
+      "source_url": "https://github.com/mschwarzmueller/ai-agents-workflows-course",
+      "project_matches": [
+        "pi-dev-ops",
+        "nrpg-onboarding",
+        "ccw-crm",
+        "carsi"
+      ],
+      "capability_type": "agent_runtime",
+      "relevance_score": 63,
+      "hermes_lane": "engineering"
+    },
+    {
+      "title": "Review capability: coleam00/Linear-Coding-Agent-Harness",
+      "description": "Review external AI capability: coleam00/Linear-Coding-Agent-Harness\n\nSource: https://github.com/coleam00/Linear-Coding-Agent-Harness\nSecond brain note: Sources/2026-09-08-capability-coleam00-linear-coding-agent-harness.md\nMatched projects: pi-dev-ops\nCapability type: agent_runtime\nRelevance score: 63\nMaturity: sandbox\nExpected leverage: medium\nImplementation effort: 3-7 days sandbox\nRisk: immature signal; keep out of production\nRecommended action: watchlist\nHermes lane: engineering\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "medium",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "agent_runtime",
+        "github"
+      ],
+      "obsidian_path": "Sources/2026-09-08-capability-coleam00-linear-coding-agent-harness.md",
+      "source_url": "https://github.com/coleam00/Linear-Coding-Agent-Harness",
+      "project_matches": [
+        "pi-dev-ops"
+      ],
+      "capability_type": "agent_runtime",
+      "relevance_score": 63,
+      "hermes_lane": "engineering"
+    },
+    {
+      "title": "Review capability: punkpeye/awesome-mcp-servers",
+      "description": "Review external AI capability: punkpeye/awesome-mcp-servers\n\nSource: https://github.com/punkpeye/awesome-mcp-servers\nSecond brain note: Sources/2026-09-08-capability-punkpeye-awesome-mcp-servers.md\nMatched projects: pi-dev-ops\nCapability type: mcp_connector\nRelevance score: 61\nMaturity: adoptable\nExpected leverage: medium\nImplementation effort: 1-3 days spike\nRisk: dependency and security review required\nRecommended action: watchlist\nHermes lane: engineering\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "medium",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "mcp_connector",
+        "github"
+      ],
+      "obsidian_path": "Sources/2026-09-08-capability-punkpeye-awesome-mcp-servers.md",
+      "source_url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "project_matches": [
+        "pi-dev-ops"
+      ],
+      "capability_type": "mcp_connector",
+      "relevance_score": 61,
+      "hermes_lane": "engineering"
+    },
+    {
+      "title": "Review capability: github/github-mcp-server",
+      "description": "Review external AI capability: github/github-mcp-server\n\nSource: https://github.com/github/github-mcp-server\nSecond brain note: Sources/2026-09-08-capability-github-github-mcp-server.md\nMatched projects: pi-dev-ops\nCapability type: mcp_connector\nRelevance score: 61\nMaturity: adoptable\nExpected leverage: medium\nImplementation effort: 1-3 days spike\nRisk: dependency and security review required\nRecommended action: watchlist\nHermes lane: engineering\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "medium",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "mcp_connector",
+        "github"
+      ],
+      "obsidian_path": "Sources/2026-09-08-capability-github-github-mcp-server.md",
+      "source_url": "https://github.com/github/github-mcp-server",
+      "project_matches": [
+        "pi-dev-ops"
+      ],
+      "capability_type": "mcp_connector",
+      "relevance_score": 61,
+      "hermes_lane": "engineering"
+    },
+    {
+      "title": "Review capability: Compression Beyond the Uncompressed: A Two-Stage Training Recipe for Soft Context Compress",
+      "description": "Review external AI capability: Compression Beyond the Uncompressed: A Two-Stage Training Recipe for Soft Context Compression in RAG\n\nSource: https://arxiv.org/abs/2609.05152v1\nSecond brain note: Sources/2026-09-08-capability-compression-beyond-the-uncompressed-a-two-stage-training-recipe-for-soft-context-compression-in.md\nMatched projects: pi-dev-ops, restoreassist, dr-nrpg, nrpg-onboarding, carsi\nCapability type: rag_memory\nRelevance score: 51\nMaturity: research\nExpected leverage: low\nImplementation effort: 1-3 days spike\nRisk: research-only until independently reproduced\nRecommended action: watchlist\nHermes lane: research-ops\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "low",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "rag_memory",
+        "arxiv"
+      ],
+      "obsidian_path": "Sources/2026-09-08-capability-compression-beyond-the-uncompressed-a-two-stage-training-recipe-for-soft-context-compression-in.md",
+      "source_url": "https://arxiv.org/abs/2609.05152v1",
+      "project_matches": [
+        "pi-dev-ops",
+        "restoreassist",
+        "dr-nrpg",
+        "nrpg-onboarding",
+        "carsi"
+      ],
+      "capability_type": "rag_memory",
+      "relevance_score": 51,
+      "hermes_lane": "research-ops"
+    },
+    {
+      "title": "Review capability: Embedding Surgery: Localized Updates for Adaptive Ranking Correction in Dense Retrieval",
+      "description": "Review external AI capability: Embedding Surgery: Localized Updates for Adaptive Ranking Correction in Dense Retrieval\n\nSource: https://arxiv.org/abs/2609.05110v1\nSecond brain note: Sources/2026-09-08-capability-embedding-surgery-localized-updates-for-adaptive-ranking-correction-in-dense-retrieval.md\nMatched projects: pi-dev-ops, restoreassist, disaster-recovery, dr-nrpg\nCapability type: rag_memory\nRelevance score: 51\nMaturity: research\nExpected leverage: low\nImplementation effort: 1-3 days spike\nRisk: research-only until independently reproduced\nRecommended action: watchlist\nHermes lane: research-ops\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "low",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "rag_memory",
+        "arxiv"
+      ],
+      "obsidian_path": "Sources/2026-09-08-capability-embedding-surgery-localized-updates-for-adaptive-ranking-correction-in-dense-retrieval.md",
+      "source_url": "https://arxiv.org/abs/2609.05110v1",
+      "project_matches": [
+        "pi-dev-ops",
+        "restoreassist",
+        "disaster-recovery",
+        "dr-nrpg"
+      ],
+      "capability_type": "rag_memory",
+      "relevance_score": 51,
+      "hermes_lane": "research-ops"
+    },
+    {
+      "title": "Review capability: Shadow Queries for Private Retrieval in Vector Databases",
+      "description": "Review external AI capability: Shadow Queries for Private Retrieval in Vector Databases\n\nSource: https://arxiv.org/abs/2609.04767v1\nSecond brain note: Sources/2026-09-08-capability-shadow-queries-for-private-retrieval-in-vector-databases.md\nMatched projects: pi-dev-ops, restoreassist, dr-nrpg, nrpg-onboarding, carsi\nCapability type: rag_memory\nRelevance score: 51\nMaturity: research\nExpected leverage: low\nImplementation effort: 1-3 days spike\nRisk: research-only until independently reproduced\nRecommended action: watchlist\nHermes lane: research-ops\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "low",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "rag_memory",
+        "arxiv"
+      ],
+      "obsidian_path": "Sources/2026-09-08-capability-shadow-queries-for-private-retrieval-in-vector-databases.md",
+      "source_url": "https://arxiv.org/abs/2609.04767v1",
+      "project_matches": [
+        "pi-dev-ops",
+        "restoreassist",
+        "dr-nrpg",
+        "nrpg-onboarding",
+        "carsi"
+      ],
+      "capability_type": "rag_memory",
+      "relevance_score": 51,
+      "hermes_lane": "research-ops"
+    }
+  ],
+  "operating_bridge": {
+    "obsidian": "knowledge substrate and evidence trail",
+    "unite_group_crm": "human-approved operational queue",
+    "hermes": "research and sandbox execution lane",
+    "join_key": "obsidian_path"
+  },
+  "candidates": [
+    {
+      "title": "microsoft/agent-framework",
+      "source_url": "https://github.com/microsoft/agent-framework",
+      "source_type": "github",
+      "summary": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
+      "project_matches": [
+        "pi-dev-ops",
+        "margot",
+        "nrpg-onboarding",
+        "oh-my-codex",
+        "ccw-crm"
+      ],
+      "capability_type": "agent_runtime",
+      "maturity": "adoptable",
+      "implementation_effort": "3-7 days sandbox",
+      "expected_leverage": "high",
+      "risk": "dependency and security review required",
+      "recommended_action": "create sandbox spike and draft skill candidate",
+      "relevance_score": 100,
+      "discovered_at": "2026-09-08"
+    },
+    {
+      "title": "cline/cline",
+      "source_url": "https://github.com/cline/cline",
+      "source_type": "github",
+      "summary": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+      "project_matches": [
+        "pi-dev-ops"
+      ],
+      "capability_type": "agent_runtime",
+      "maturity": "adoptable",
+      "implementation_effort": "3-7 days sandbox",
+      "expected_leverage": "medium",
+      "risk": "dependency and security review required",
+      "recommended_action": "write Brain-1 synthesis and queue for human review",
+      "relevance_score": 71,
+      "discovered_at": "2026-09-08"
+    },
+    {
+      "title": "withastro/flue",
+      "source_url": "https://github.com/withastro/flue",
+      "source_type": "github",
+      "summary": "The sandbox agent framework.",
+      "project_matches": [
+        "pi-dev-ops",
+        "nrpg-onboarding"
+      ],
+      "capability_type": "agent_runtime",
+      "maturity": "adoptable",
+      "implementation_effort": "3-7 days sandbox",
+      "expected_leverage": "medium",
+      "risk": "dependency and security review required",
+      "recommended_action": "watchlist",
+      "relevance_score": 66,
+      "discovered_at": "2026-09-08"
+    },
+    {
+      "title": "cxbxmxcx/AI-Agent-Workflows",
+      "source_url": "https://github.com/cxbxmxcx/AI-Agent-Workflows",
+      "source_type": "github",
+      "summary": "This repository is for the book - Build a Deep Research Agent from Scratch (working title)",
+      "project_matches": [
+        "pi-dev-ops",
+        "ccw-crm"
+      ],
+      "capability_type": "agent_runtime",
+      "maturity": "sandbox",
+      "implementation_effort": "3-7 days sandbox",
+      "expected_leverage": "medium",
+      "risk": "immature signal; keep out of production",
+      "recommended_action": "watchlist",
+      "relevance_score": 63,
+      "discovered_at": "2026-09-08"
+    },
+    {
+      "title": "mschwarzmueller/ai-agents-workflows-course",
+      "source_url": "https://github.com/mschwarzmueller/ai-agents-workflows-course",
+      "source_type": "github",
+      "summary": "Course resources for my \"AI Agents & Workflows - The Practical Guide\" (https://acad.link/ai-agents) course.",
+      "project_matches": [
+        "pi-dev-ops",
+        "nrpg-onboarding",
+        "ccw-crm",
+        "carsi"
+      ],
+      "capability_type": "agent_runtime",
+      "maturity": "watch",
+      "implementation_effort": "3-7 days sandbox",
+      "expected_leverage": "medium",
+      "risk": "immature signal; keep out of production",
+      "recommended_action": "watchlist",
+      "relevance_score": 63,
+      "discovered_at": "2026-09-08"
+    },
+    {
+      "title": "coleam00/Linear-Coding-Agent-Harness",
+      "source_url": "https://github.com/coleam00/Linear-Coding-Agent-Harness",
+      "source_type": "github",
+      "summary": "Linear Autonomous Coding Agent Harness",
+      "project_matches": [
+        "pi-dev-ops"
+      ],
+      "capability_type": "agent_runtime",
+      "maturity": "sandbox",
+      "implementation_effort": "3-7 days sandbox",
+      "expected_leverage": "medium",
+      "risk": "immature signal; keep out of production",
+      "recommended_action": "watchlist",
+      "relevance_score": 63,
+      "discovered_at": "2026-09-08"
+    },
+    {
+      "title": "punkpeye/awesome-mcp-servers",
+      "source_url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "source_type": "github",
+      "summary": "A collection of MCP servers.",
+      "project_matches": [
+        "pi-dev-ops"
+      ],
+      "capability_type": "mcp_connector",
+      "maturity": "adoptable",
+      "implementation_effort": "1-3 days spike",
+      "expected_leverage": "medium",
+      "risk": "dependency and security review required",
+      "recommended_action": "watchlist",
+      "relevance_score": 61,
+      "discovered_at": "2026-09-08"
+    },
+    {
+      "title": "github/github-mcp-server",
+      "source_url": "https://github.com/github/github-mcp-server",
+      "source_type": "github",
+      "summary": "GitHub's official MCP Server",
+      "project_matches": [
+        "pi-dev-ops"
+      ],
+      "capability_type": "mcp_connector",
+      "maturity": "adoptable",
+      "implementation_effort": "1-3 days spike",
+      "expected_leverage": "medium",
+      "risk": "dependency and security review required",
+      "recommended_action": "watchlist",
+      "relevance_score": 61,
+      "discovered_at": "2026-09-08"
+    },
+    {
+      "title": "Compression Beyond the Uncompressed: A Two-Stage Training Recipe for Soft Context Compression in RAG",
+      "source_url": "https://arxiv.org/abs/2609.05152v1",
+      "source_type": "arxiv",
+      "summary": "Retrieval-Augmented Generation (RAG) enhances language models with external knowledge, but the lengthy retrieved context inflates the input and degrades inference efficiency. Soft context compression encodes each document into a substantially shorter embedding sequence. However, most existing approaches are trained by distilling outputs from uncompressed RAG systems, inherently limiting their performance relative to the original model. To address this limitation, we propose DEX-Comp, a two-stage training recipe: Pure Distillation warm-starts the compression model on the uncompressed RAG's correct responses only, and Hard Exploration then runs reinforcement learning solely on queries the unco",
+      "project_matches": [
+        "pi-dev-ops",
+        "restoreassist",
+        "dr-nrpg",
+        "nrpg-onboarding",
+        "carsi"
+      ],
+      "capability_type": "rag_memory",
+      "maturity": "research",
+      "implementation_effort": "1-3 days spike",
+      "expected_leverage": "low",
+      "risk": "research-only until independently reproduced",
+      "recommended_action": "watchlist",
+      "relevance_score": 51,
+      "discovered_at": "2026-09-08"
+    },
+    {
+      "title": "Embedding Surgery: Localized Updates for Adaptive Ranking Correction in Dense Retrieval",
+      "source_url": "https://arxiv.org/abs/2609.05110v1",
+      "source_type": "arxiv",
+      "summary": "Dense retrieval systems are core components of modern search engines, recommendation platforms, and retrieval-augmented generation pipelines. They encode documents and queries into dense embeddings, enabling efficient semantic search via vector similarity. However, because document embeddings are computed offline and stored in static indexes, these systems struggle to adapt to user feedback or evolving search intent. To address this limitation, we introduce \\emph{embedding surgery}, a lightweight approach for adaptive ranking correction in dense retrieval. The method applies localized, minimal updates to selected document embeddings at query time, guided by editorial feedback, user interacti",
+      "project_matches": [
+        "pi-dev-ops",
+        "restoreassist",
+        "disaster-recovery",
+        "dr-nrpg"
+      ],
+      "capability_type": "rag_memory",
+      "maturity": "research",
+      "implementation_effort": "1-3 days spike",
+      "expected_leverage": "low",
+      "risk": "research-only until independently reproduced",
+      "recommended_action": "watchlist",
+      "relevance_score": 51,
+      "discovered_at": "2026-09-08"
+    },
+    {
+      "title": "Shadow Queries for Private Retrieval in Vector Databases",
+      "source_url": "https://arxiv.org/abs/2609.04767v1",
+      "source_type": "arxiv",
+      "summary": "Large language models (LLMs) increasingly rely on information retrieval (IR) systems, such as Retrieval-Augmented Generation (RAG), to incorporate domain-specific knowledge without costly re-training. These systems often store pre-computed document embeddings in cloud-based vector databases. However, such embeddings are vulnerable to embedding inversion attacks (EIAs), which can reconstruct their underlying text. Existing defenses, such as adding noise or scaling embeddings, often provide limited privacy or significantly reduce retrieval utility. We propose SHAQ (shadow query generation), a semantic-decomposition and embedding-decoupling defense against EIAs. SHAQ is based on the insight tha",
+      "project_matches": [
+        "pi-dev-ops",
+        "restoreassist",
+        "dr-nrpg",
+        "nrpg-onboarding",
+        "carsi"
+      ],
+      "capability_type": "rag_memory",
+      "maturity": "research",
+      "implementation_effort": "1-3 days spike",
+      "expected_leverage": "low",
+      "risk": "research-only until independently reproduced",
+      "recommended_action": "watchlist",
+      "relevance_score": 51,
+      "discovered_at": "2026-09-08"
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 ---
 type: index
 name: Outcomes
-description: OKF index — 41 concepts, 7 subfolders
+description: OKF index — 59 concepts, 10 subfolders
 okf_version: "0.1"
-updated: 2026-08-10
+updated: 2026-10-21
 ---
 
 <!-- okf:generated -->
@@ -13,10 +13,13 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 
 ## Subfolders
 - [[Outcomes/index]]
+- [[carsi/index]]
 - [[dr-ai-website-preview-2026-07-13/index]]
+- [[organic-growth/index]]
 - [[research-ingest/index]]
 - [[reviews/index]]
 - [[shipit-control/index]]
+- [[skill-watch/index]]
 - [[synthex-content/index]]
 - [[work-discovery/index]]
 
@@ -60,10 +63,28 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-07-12-carsi-ai-website]] — CARSI AI Website — v1 prototype shipped (live Artifact)
 - [[2026-07-13-dr-ai-website-pilot]] — DR AI-Website pilot — first slice (2026-07-13)
 - [[2026-07-14-skills-adoption-backlog-pocock-indydevdan]] — Outcome — 2026-07-14 video-library ingest + skills-adoption backlog
-- [[2026-07-27-nexus-mission-control-shaping]] — Outcome — 2026-07-27 Mission Control shaped sketch→grill→pitch→epic spec; 3 code findings; no code authorised
-- [[2026-08-07-duncan-super-home-loan-aaa-definition]] — Outcome — provisional Advantage + Attribution + Auditability contract and validated 20-move plan for UNI-2441; external ratification still required
-- [[2026-07-17-mission-control-phase1-linear-plan]] — Mission Control Phase 1 Linear plan: UNI-2246, UNI-2403–UNI-2415, live three-machine evidence and seven-day proof gate
-- [[2026-07-18-enterprise-activation-programme]] — Phase 34/35 architecture closure and operational handover: provider-independent review queue, CCW-first vertical proof loop, 18-move plan, validation evidence and remaining activation gates
-- [[2026-07-27-performance-audit]] — Outcome — Performance audit ignore-filter patch and index drift cleanup
+- [[2026-07-17-mission-control-phase1-linear-plan]] — Mission Control Phase 1 — Linear plan locked
+- [[2026-07-18-enterprise-activation-programme]] — Enterprise Activation Programme — Phase 34/35 handover
+- [[2026-07-27-nexus-mission-control-shaping]] — Outcome — Nexus Mission Control shaping (2026-07-27)
+- [[2026-07-27-performance-audit]] — Outcome - Performance audit 2026-07-27
+- [[2026-08-07-duncan-super-home-loan-aaa-definition]] — Outcome — Duncan Super Home Loan AAA definition
+- [[2026-08-12-carsi-carpet-cleaning-startup-enquiry-campaign]] — CARSI demand signal: start a carpet cleaning business — 12/08/2026
+- [[2026-08-12-dynamic-wiki-architecture]] — Outcome — Dynamic Wiki architecture and family-bot operating model
+- [[2026-08-12-gemma4-nexus-wiki-direct-write-mandate]] — Gemma 4 Nexus Wiki direct-write mandate
+- [[2026-08-12-portfolio-growth-measurement-and-authority-contracts]] — Portfolio growth measurement and organic authority contracts — 12/08/2026
+- [[2026-08-12-second-brain-index-integrity-repair]] — Second Brain index-integrity repair — 12/08/2026
+- [[2026-08-13-fix-everything-nate-jones-telegram-smoke]] — Fix everything — Nate B Jones, Telegram and Pi-CEO smoke
+- [[2026-08-13-greg-isenberg-system-gap-review]] — Outcome — Greg Isenberg latest videos through to Wiki and owned agents
+- [[2026-08-13-nate-herk-channel-and-portfolio-review]] — Outcome — Nate Herk channel review and portfolio enhancement analysis
+- [[2026-08-13-nexus-carsi-restoreassist-first-publishing-lane]] — Nexus first publishing lane — CARSI sector training + RestoreAssist introduction
+- [[2026-09-17-founder-decision-docs-and-harness-layers]] — Founder decision docs, Reticle Done gate, and the daily skill-watch job (17/09/2026)
+- [[2026-09-17-harness-guardrail-grill-closed]] — Outcome — harness guardrail grill closed, pitch drafted (2026-09-17)
+- [[2026-09-17-owners-corner-research]] — Outcome — Owners Corner researched, grilled and pitched (17/09/2026)
+- [[client-programme-oversight-latest]] — Client Programme Oversight — latest receipt
 - [[daily_ops_template]] — Daily ops — YYYY-MM-DD
 - [[weekly_scorecard]] — Weekly scorecard — Week YYYY-WW
+- [[2026-10-21-dev-docs-currency-check]] — Dev docs currency outcome 21/10: Telegram resume sender check drift, graphql-core advisory 3.2.12, Railway API errors shape, race fix deadline, retired models sonnet 4.5 list refresh
+
+- [[2026-10-24-nexus-os-charter]] — Nexus OS charter v0 written; brief lock built; 1% loop and red team started overnight
+- [[2026-10-24-board-nexus-os-charter]] — Board on Nexus OS charter 24/10 (draft): add money ledger, prediction ledger for Moves-Ahead, build card order path first
+- [[2026-10-24-nexus-landing-page-research]] — Nexus landing page research 24/10: eight wiki pages filed, Website OS charter confirmed by Phill, register workflow and design discovery running, self-audit watched failing first, Next 16.4.2 and sharp 0.35.5 patched at 2bfd888ef; missing GBP page, spec, canvas, decision card; Exa 401 and two secret-shaped transcript values for Phill

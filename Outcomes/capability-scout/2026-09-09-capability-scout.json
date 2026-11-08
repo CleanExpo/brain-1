@@ -1,0 +1,562 @@
+{
+  "date": "2026-09-09",
+  "candidate_count": 12,
+  "report_path": "/Users/phillmcgurk/2nd-brain/Outcomes/capability-scout/2026-09-09-capability-scout.md",
+  "source_paths": [
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-09-capability-microsoft-agent-framework.md",
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-09-capability-cline-cline.md",
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-09-capability-ai-native-orchestration-in-the-6g-continuum-evolving-operator-platforms-with-agentic-ai.md",
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-09-capability-withastro-flue.md",
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-09-capability-cxbxmxcx-ai-agent-workflows.md",
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-09-capability-mschwarzmueller-ai-agents-workflows-course.md",
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-09-capability-coleam00-linear-coding-agent-harness.md",
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-09-capability-punkpeye-awesome-mcp-servers.md",
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-09-capability-github-github-mcp-server.md",
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-09-capability-memsentry-a-framework-for-detecting-persistent-memory-poisoning-in-agentic-ai.md",
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-09-capability-morphoorgaagent-a-foundation-model-based-multi-agent-system-for-autonomous-organoid-analysis.md",
+    "/Users/phillmcgurk/2nd-brain/Sources/2026-09-09-capability-individual-text-corpora-predict-user-specific-knowledge-benchmarks-of-individualized-knowledge-s.md"
+  ],
+  "crm_bridge_path": "/Users/phillmcgurk/2nd-brain/Outcomes/capability-scout/2026-09-09-capability-crm-intake.jsonl",
+  "crm_tasks": [
+    {
+      "title": "Review capability: microsoft/agent-framework",
+      "description": "Review external AI capability: microsoft/agent-framework\n\nSource: https://github.com/microsoft/agent-framework\nSecond brain note: Sources/2026-09-09-capability-microsoft-agent-framework.md\nMatched projects: pi-dev-ops, margot, nrpg-onboarding, oh-my-codex, ccw-crm\nCapability type: agent_runtime\nRelevance score: 100\nMaturity: adoptable\nExpected leverage: high\nImplementation effort: 3-7 days sandbox\nRisk: dependency and security review required\nRecommended action: create sandbox spike and draft skill candidate\nHermes lane: engineering\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "high",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "agent_runtime",
+        "github"
+      ],
+      "obsidian_path": "Sources/2026-09-09-capability-microsoft-agent-framework.md",
+      "source_url": "https://github.com/microsoft/agent-framework",
+      "project_matches": [
+        "pi-dev-ops",
+        "margot",
+        "nrpg-onboarding",
+        "oh-my-codex",
+        "ccw-crm"
+      ],
+      "capability_type": "agent_runtime",
+      "relevance_score": 100,
+      "hermes_lane": "engineering"
+    },
+    {
+      "title": "Review capability: cline/cline",
+      "description": "Review external AI capability: cline/cline\n\nSource: https://github.com/cline/cline\nSecond brain note: Sources/2026-09-09-capability-cline-cline.md\nMatched projects: pi-dev-ops\nCapability type: agent_runtime\nRelevance score: 71\nMaturity: adoptable\nExpected leverage: medium\nImplementation effort: 3-7 days sandbox\nRisk: dependency and security review required\nRecommended action: write Brain-1 synthesis and queue for human review\nHermes lane: engineering\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "medium",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "agent_runtime",
+        "github"
+      ],
+      "obsidian_path": "Sources/2026-09-09-capability-cline-cline.md",
+      "source_url": "https://github.com/cline/cline",
+      "project_matches": [
+        "pi-dev-ops"
+      ],
+      "capability_type": "agent_runtime",
+      "relevance_score": 71,
+      "hermes_lane": "engineering"
+    },
+    {
+      "title": "Review capability: AI-Native Orchestration in the 6G Continuum: Evolving Operator Platforms with Agentic AI",
+      "description": "Review external AI capability: AI-Native Orchestration in the 6G Continuum: Evolving Operator Platforms with Agentic AI\n\nSource: https://arxiv.org/abs/2609.08441v1\nSecond brain note: Sources/2026-09-09-capability-ai-native-orchestration-in-the-6g-continuum-evolving-operator-platforms-with-agentic-ai.md\nMatched projects: pi-dev-ops, restoreassist, dr-nrpg, unite-group, ccw-crm\nCapability type: agent_runtime\nRelevance score: 71\nMaturity: research\nExpected leverage: medium\nImplementation effort: 3-7 days sandbox\nRisk: research-only until independently reproduced\nRecommended action: write Brain-1 synthesis and queue for human review\nHermes lane: engineering\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "medium",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "agent_runtime",
+        "arxiv"
+      ],
+      "obsidian_path": "Sources/2026-09-09-capability-ai-native-orchestration-in-the-6g-continuum-evolving-operator-platforms-with-agentic-ai.md",
+      "source_url": "https://arxiv.org/abs/2609.08441v1",
+      "project_matches": [
+        "pi-dev-ops",
+        "restoreassist",
+        "dr-nrpg",
+        "unite-group",
+        "ccw-crm"
+      ],
+      "capability_type": "agent_runtime",
+      "relevance_score": 71,
+      "hermes_lane": "engineering"
+    },
+    {
+      "title": "Review capability: withastro/flue",
+      "description": "Review external AI capability: withastro/flue\n\nSource: https://github.com/withastro/flue\nSecond brain note: Sources/2026-09-09-capability-withastro-flue.md\nMatched projects: pi-dev-ops, nrpg-onboarding\nCapability type: agent_runtime\nRelevance score: 66\nMaturity: adoptable\nExpected leverage: medium\nImplementation effort: 3-7 days sandbox\nRisk: dependency and security review required\nRecommended action: watchlist\nHermes lane: engineering\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "medium",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "agent_runtime",
+        "github"
+      ],
+      "obsidian_path": "Sources/2026-09-09-capability-withastro-flue.md",
+      "source_url": "https://github.com/withastro/flue",
+      "project_matches": [
+        "pi-dev-ops",
+        "nrpg-onboarding"
+      ],
+      "capability_type": "agent_runtime",
+      "relevance_score": 66,
+      "hermes_lane": "engineering"
+    },
+    {
+      "title": "Review capability: cxbxmxcx/AI-Agent-Workflows",
+      "description": "Review external AI capability: cxbxmxcx/AI-Agent-Workflows\n\nSource: https://github.com/cxbxmxcx/AI-Agent-Workflows\nSecond brain note: Sources/2026-09-09-capability-cxbxmxcx-ai-agent-workflows.md\nMatched projects: pi-dev-ops, ccw-crm\nCapability type: agent_runtime\nRelevance score: 63\nMaturity: sandbox\nExpected leverage: medium\nImplementation effort: 3-7 days sandbox\nRisk: immature signal; keep out of production\nRecommended action: watchlist\nHermes lane: engineering\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "medium",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "agent_runtime",
+        "github"
+      ],
+      "obsidian_path": "Sources/2026-09-09-capability-cxbxmxcx-ai-agent-workflows.md",
+      "source_url": "https://github.com/cxbxmxcx/AI-Agent-Workflows",
+      "project_matches": [
+        "pi-dev-ops",
+        "ccw-crm"
+      ],
+      "capability_type": "agent_runtime",
+      "relevance_score": 63,
+      "hermes_lane": "engineering"
+    },
+    {
+      "title": "Review capability: mschwarzmueller/ai-agents-workflows-course",
+      "description": "Review external AI capability: mschwarzmueller/ai-agents-workflows-course\n\nSource: https://github.com/mschwarzmueller/ai-agents-workflows-course\nSecond brain note: Sources/2026-09-09-capability-mschwarzmueller-ai-agents-workflows-course.md\nMatched projects: pi-dev-ops, nrpg-onboarding, ccw-crm, carsi\nCapability type: agent_runtime\nRelevance score: 63\nMaturity: watch\nExpected leverage: medium\nImplementation effort: 3-7 days sandbox\nRisk: immature signal; keep out of production\nRecommended action: watchlist\nHermes lane: engineering\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "medium",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "agent_runtime",
+        "github"
+      ],
+      "obsidian_path": "Sources/2026-09-09-capability-mschwarzmueller-ai-agents-workflows-course.md",
+      "source_url": "https://github.com/mschwarzmueller/ai-agents-workflows-course",
+      "project_matches": [
+        "pi-dev-ops",
+        "nrpg-onboarding",
+        "ccw-crm",
+        "carsi"
+      ],
+      "capability_type": "agent_runtime",
+      "relevance_score": 63,
+      "hermes_lane": "engineering"
+    },
+    {
+      "title": "Review capability: coleam00/Linear-Coding-Agent-Harness",
+      "description": "Review external AI capability: coleam00/Linear-Coding-Agent-Harness\n\nSource: https://github.com/coleam00/Linear-Coding-Agent-Harness\nSecond brain note: Sources/2026-09-09-capability-coleam00-linear-coding-agent-harness.md\nMatched projects: pi-dev-ops\nCapability type: agent_runtime\nRelevance score: 63\nMaturity: sandbox\nExpected leverage: medium\nImplementation effort: 3-7 days sandbox\nRisk: immature signal; keep out of production\nRecommended action: watchlist\nHermes lane: engineering\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "medium",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "agent_runtime",
+        "github"
+      ],
+      "obsidian_path": "Sources/2026-09-09-capability-coleam00-linear-coding-agent-harness.md",
+      "source_url": "https://github.com/coleam00/Linear-Coding-Agent-Harness",
+      "project_matches": [
+        "pi-dev-ops"
+      ],
+      "capability_type": "agent_runtime",
+      "relevance_score": 63,
+      "hermes_lane": "engineering"
+    },
+    {
+      "title": "Review capability: punkpeye/awesome-mcp-servers",
+      "description": "Review external AI capability: punkpeye/awesome-mcp-servers\n\nSource: https://github.com/punkpeye/awesome-mcp-servers\nSecond brain note: Sources/2026-09-09-capability-punkpeye-awesome-mcp-servers.md\nMatched projects: pi-dev-ops\nCapability type: mcp_connector\nRelevance score: 61\nMaturity: adoptable\nExpected leverage: medium\nImplementation effort: 1-3 days spike\nRisk: dependency and security review required\nRecommended action: watchlist\nHermes lane: engineering\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "medium",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "mcp_connector",
+        "github"
+      ],
+      "obsidian_path": "Sources/2026-09-09-capability-punkpeye-awesome-mcp-servers.md",
+      "source_url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "project_matches": [
+        "pi-dev-ops"
+      ],
+      "capability_type": "mcp_connector",
+      "relevance_score": 61,
+      "hermes_lane": "engineering"
+    },
+    {
+      "title": "Review capability: github/github-mcp-server",
+      "description": "Review external AI capability: github/github-mcp-server\n\nSource: https://github.com/github/github-mcp-server\nSecond brain note: Sources/2026-09-09-capability-github-github-mcp-server.md\nMatched projects: pi-dev-ops\nCapability type: mcp_connector\nRelevance score: 61\nMaturity: adoptable\nExpected leverage: medium\nImplementation effort: 1-3 days spike\nRisk: dependency and security review required\nRecommended action: watchlist\nHermes lane: engineering\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "medium",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "mcp_connector",
+        "github"
+      ],
+      "obsidian_path": "Sources/2026-09-09-capability-github-github-mcp-server.md",
+      "source_url": "https://github.com/github/github-mcp-server",
+      "project_matches": [
+        "pi-dev-ops"
+      ],
+      "capability_type": "mcp_connector",
+      "relevance_score": 61,
+      "hermes_lane": "engineering"
+    },
+    {
+      "title": "Review capability: MemSentry: A Framework for Detecting Persistent Memory Poisoning in Agentic AI",
+      "description": "Review external AI capability: MemSentry: A Framework for Detecting Persistent Memory Poisoning in Agentic AI\n\nSource: https://arxiv.org/abs/2609.08747v1\nSecond brain note: Sources/2026-09-09-capability-memsentry-a-framework-for-detecting-persistent-memory-poisoning-in-agentic-ai.md\nMatched projects: pi-dev-ops, disaster-recovery, nrpg-onboarding, synthex\nCapability type: agent_runtime\nRelevance score: 51\nMaturity: research\nExpected leverage: low\nImplementation effort: 3-7 days sandbox\nRisk: research-only until independently reproduced\nRecommended action: watchlist\nHermes lane: engineering\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "low",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "agent_runtime",
+        "arxiv"
+      ],
+      "obsidian_path": "Sources/2026-09-09-capability-memsentry-a-framework-for-detecting-persistent-memory-poisoning-in-agentic-ai.md",
+      "source_url": "https://arxiv.org/abs/2609.08747v1",
+      "project_matches": [
+        "pi-dev-ops",
+        "disaster-recovery",
+        "nrpg-onboarding",
+        "synthex"
+      ],
+      "capability_type": "agent_runtime",
+      "relevance_score": 51,
+      "hermes_lane": "engineering"
+    },
+    {
+      "title": "Review capability: MorphoOrgaAgent: A Foundation-Model-Based Multi-Agent System for Autonomous Organoid Analy",
+      "description": "Review external AI capability: MorphoOrgaAgent: A Foundation-Model-Based Multi-Agent System for Autonomous Organoid Analysis\n\nSource: https://arxiv.org/abs/2609.08696v1\nSecond brain note: Sources/2026-09-09-capability-morphoorgaagent-a-foundation-model-based-multi-agent-system-for-autonomous-organoid-analysis.md\nMatched projects: pi-dev-ops, nrpg-onboarding\nCapability type: agent_runtime\nRelevance score: 51\nMaturity: research\nExpected leverage: low\nImplementation effort: 3-7 days sandbox\nRisk: research-only until independently reproduced\nRecommended action: watchlist\nHermes lane: engineering\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "low",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "agent_runtime",
+        "arxiv"
+      ],
+      "obsidian_path": "Sources/2026-09-09-capability-morphoorgaagent-a-foundation-model-based-multi-agent-system-for-autonomous-organoid-analysis.md",
+      "source_url": "https://arxiv.org/abs/2609.08696v1",
+      "project_matches": [
+        "pi-dev-ops",
+        "nrpg-onboarding"
+      ],
+      "capability_type": "agent_runtime",
+      "relevance_score": 51,
+      "hermes_lane": "engineering"
+    },
+    {
+      "title": "Review capability: Individual Text Corpora Predict User-Specific Knowledge: Benchmarks of Individualized Know",
+      "description": "Review external AI capability: Individual Text Corpora Predict User-Specific Knowledge: Benchmarks of Individualized Knowledge Simulation\n\nSource: https://arxiv.org/abs/2609.08532v1\nSecond brain note: Sources/2026-09-09-capability-individual-text-corpora-predict-user-specific-knowledge-benchmarks-of-individualized-knowledge-s.md\nMatched projects: pi-dev-ops, dr-nrpg, nrpg-onboarding, carsi\nCapability type: rag_memory\nRelevance score: 46\nMaturity: research\nExpected leverage: low\nImplementation effort: 1-3 days spike\nRisk: research-only until independently reproduced\nRecommended action: ignore unless repeated by future scans\nHermes lane: research-ops\n\nSafety gates:\n- This is an intake proposal, not permission to install or ship.\n- CRM remains the operational source of truth once a human approves the task.\n- Obsidian remains the knowledge source and evidence trail.\n- Hermes may prepare research or sandbox plans, but production changes need human approval.",
+      "status": "blocked",
+      "priority": "low",
+      "assignee_name": "Phill approval",
+      "tags": [
+        "capability-scout",
+        "approval-required",
+        "unite-crm",
+        "second-brain",
+        "hermes-intake",
+        "rag_memory",
+        "arxiv"
+      ],
+      "obsidian_path": "Sources/2026-09-09-capability-individual-text-corpora-predict-user-specific-knowledge-benchmarks-of-individualized-knowledge-s.md",
+      "source_url": "https://arxiv.org/abs/2609.08532v1",
+      "project_matches": [
+        "pi-dev-ops",
+        "dr-nrpg",
+        "nrpg-onboarding",
+        "carsi"
+      ],
+      "capability_type": "rag_memory",
+      "relevance_score": 46,
+      "hermes_lane": "research-ops"
+    }
+  ],
+  "operating_bridge": {
+    "obsidian": "knowledge substrate and evidence trail",
+    "unite_group_crm": "human-approved operational queue",
+    "hermes": "research and sandbox execution lane",
+    "join_key": "obsidian_path"
+  },
+  "candidates": [
+    {
+      "title": "microsoft/agent-framework",
+      "source_url": "https://github.com/microsoft/agent-framework",
+      "source_type": "github",
+      "summary": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
+      "project_matches": [
+        "pi-dev-ops",
+        "margot",
+        "nrpg-onboarding",
+        "oh-my-codex",
+        "ccw-crm"
+      ],
+      "capability_type": "agent_runtime",
+      "maturity": "adoptable",
+      "implementation_effort": "3-7 days sandbox",
+      "expected_leverage": "high",
+      "risk": "dependency and security review required",
+      "recommended_action": "create sandbox spike and draft skill candidate",
+      "relevance_score": 100,
+      "discovered_at": "2026-09-09"
+    },
+    {
+      "title": "cline/cline",
+      "source_url": "https://github.com/cline/cline",
+      "source_type": "github",
+      "summary": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+      "project_matches": [
+        "pi-dev-ops"
+      ],
+      "capability_type": "agent_runtime",
+      "maturity": "adoptable",
+      "implementation_effort": "3-7 days sandbox",
+      "expected_leverage": "medium",
+      "risk": "dependency and security review required",
+      "recommended_action": "write Brain-1 synthesis and queue for human review",
+      "relevance_score": 71,
+      "discovered_at": "2026-09-09"
+    },
+    {
+      "title": "AI-Native Orchestration in the 6G Continuum: Evolving Operator Platforms with Agentic AI",
+      "source_url": "https://arxiv.org/abs/2609.08441v1",
+      "source_type": "arxiv",
+      "summary": "As Sixth-Generation (6G) networks evolve towards a seamless Cloud-Edge-Internet of Things (IoT) continuum, autonomous orchestration across distributed compute and network domains becomes critical. Future 6G services will span multiple administrative and operator domains, making federation essential for ubiquitous, ultra-low-latency service continuity beyond individual footprints. This complexity demands AI-native mechanisms supporting intent-driven automation and closed-loop management. While the GSMA Operator Platform (OP) provides the architectural blueprint for multi-operator federation and network capability exposure, and the ETSI Software Development Group OpenOP (SDG OOP) offers a prim",
+      "project_matches": [
+        "pi-dev-ops",
+        "restoreassist",
+        "dr-nrpg",
+        "unite-group",
+        "ccw-crm"
+      ],
+      "capability_type": "agent_runtime",
+      "maturity": "research",
+      "implementation_effort": "3-7 days sandbox",
+      "expected_leverage": "medium",
+      "risk": "research-only until independently reproduced",
+      "recommended_action": "write Brain-1 synthesis and queue for human review",
+      "relevance_score": 71,
+      "discovered_at": "2026-09-09"
+    },
+    {
+      "title": "withastro/flue",
+      "source_url": "https://github.com/withastro/flue",
+      "source_type": "github",
+      "summary": "The sandbox agent framework.",
+      "project_matches": [
+        "pi-dev-ops",
+        "nrpg-onboarding"
+      ],
+      "capability_type": "agent_runtime",
+      "maturity": "adoptable",
+      "implementation_effort": "3-7 days sandbox",
+      "expected_leverage": "medium",
+      "risk": "dependency and security review required",
+      "recommended_action": "watchlist",
+      "relevance_score": 66,
+      "discovered_at": "2026-09-09"
+    },
+    {
+      "title": "cxbxmxcx/AI-Agent-Workflows",
+      "source_url": "https://github.com/cxbxmxcx/AI-Agent-Workflows",
+      "source_type": "github",
+      "summary": "This repository is for the book - Build a Deep Research Agent from Scratch (working title)",
+      "project_matches": [
+        "pi-dev-ops",
+        "ccw-crm"
+      ],
+      "capability_type": "agent_runtime",
+      "maturity": "sandbox",
+      "implementation_effort": "3-7 days sandbox",
+      "expected_leverage": "medium",
+      "risk": "immature signal; keep out of production",
+      "recommended_action": "watchlist",
+      "relevance_score": 63,
+      "discovered_at": "2026-09-09"
+    },
+    {
+      "title": "mschwarzmueller/ai-agents-workflows-course",
+      "source_url": "https://github.com/mschwarzmueller/ai-agents-workflows-course",
+      "source_type": "github",
+      "summary": "Course resources for my \"AI Agents & Workflows - The Practical Guide\" (https://acad.link/ai-agents) course.",
+      "project_matches": [
+        "pi-dev-ops",
+        "nrpg-onboarding",
+        "ccw-crm",
+        "carsi"
+      ],
+      "capability_type": "agent_runtime",
+      "maturity": "watch",
+      "implementation_effort": "3-7 days sandbox",
+      "expected_leverage": "medium",
+      "risk": "immature signal; keep out of production",
+      "recommended_action": "watchlist",
+      "relevance_score": 63,
+      "discovered_at": "2026-09-09"
+    },
+    {
+      "title": "coleam00/Linear-Coding-Agent-Harness",
+      "source_url": "https://github.com/coleam00/Linear-Coding-Agent-Harness",
+      "source_type": "github",
+      "summary": "Linear Autonomous Coding Agent Harness",
+      "project_matches": [
+        "pi-dev-ops"
+      ],
+      "capability_type": "agent_runtime",
+      "maturity": "sandbox",
+      "implementation_effort": "3-7 days sandbox",
+      "expected_leverage": "medium",
+      "risk": "immature signal; keep out of production",
+      "recommended_action": "watchlist",
+      "relevance_score": 63,
+      "discovered_at": "2026-09-09"
+    },
+    {
+      "title": "punkpeye/awesome-mcp-servers",
+      "source_url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "source_type": "github",
+      "summary": "A collection of MCP servers.",
+      "project_matches": [
+        "pi-dev-ops"
+      ],
+      "capability_type": "mcp_connector",
+      "maturity": "adoptable",
+      "implementation_effort": "1-3 days spike",
+      "expected_leverage": "medium",
+      "risk": "dependency and security review required",
+      "recommended_action": "watchlist",
+      "relevance_score": 61,
+      "discovered_at": "2026-09-09"
+    },
+    {
+      "title": "github/github-mcp-server",
+      "source_url": "https://github.com/github/github-mcp-server",
+      "source_type": "github",
+      "summary": "GitHub's official MCP Server",
+      "project_matches": [
+        "pi-dev-ops"
+      ],
+      "capability_type": "mcp_connector",
+      "maturity": "adoptable",
+      "implementation_effort": "1-3 days spike",
+      "expected_leverage": "medium",
+      "risk": "dependency and security review required",
+      "recommended_action": "watchlist",
+      "relevance_score": 61,
+      "discovered_at": "2026-09-09"
+    },
+    {
+      "title": "MemSentry: A Framework for Detecting Persistent Memory Poisoning in Agentic AI",
+      "source_url": "https://arxiv.org/abs/2609.08747v1",
+      "source_type": "arxiv",
+      "summary": "Agentic AI systems with persistent memory introduce a distinct attack surface known as memory poisoning, in which adversarially crafted content is stored in long-term memory and subsequently influences future agent behavior. Such attacks can suppress security alerts, facilitate privilege escalation, alter trust relationships, or override security policies without modifying the underlying model weights or system prompts. To address this threat, we present MemSentry, a formal, configuration-driven framework that intercepts proposed persistent-memory writes and produces deterministic Accept, Review, or Quarantine decisions. MemSentry evaluates each write by jointly considering source trust, sem",
+      "project_matches": [
+        "pi-dev-ops",
+        "disaster-recovery",
+        "nrpg-onboarding",
+        "synthex"
+      ],
+      "capability_type": "agent_runtime",
+      "maturity": "research",
+      "implementation_effort": "3-7 days sandbox",
+      "expected_leverage": "low",
+      "risk": "research-only until independently reproduced",
+      "recommended_action": "watchlist",
+      "relevance_score": 51,
+      "discovered_at": "2026-09-09"
+    },
+    {
+      "title": "MorphoOrgaAgent: A Foundation-Model-Based Multi-Agent System for Autonomous Organoid Analysis",
+      "source_url": "https://arxiv.org/abs/2609.08696v1",
+      "source_type": "arxiv",
+      "summary": "Organoids are three-dimensional tissue models whose morphology provides important insights into tumor development, disease progression, and drug testing. Extracting these morphological features relies heavily on manual segmentation, which is time-consuming and labor-intensive. Furthermore, performing quantitative statistical analysis typically requires custom coding skills and a mathematical background, presenting a major barrier for experimental biologists. To address these challenges, we introduce MorphoOrgaAgent, a multi-agent framework that achieves zero-shot organoid segmentation, automated data analysis, and report generation based on natural language input. The framework consists main",
+      "project_matches": [
+        "pi-dev-ops",
+        "nrpg-onboarding"
+      ],
+      "capability_type": "agent_runtime",
+      "maturity": "research",
+      "implementation_effort": "3-7 days sandbox",
+      "expected_leverage": "low",
+      "risk": "research-only until independently reproduced",
+      "recommended_action": "watchlist",
+      "relevance_score": 51,
+      "discovered_at": "2026-09-09"
+    },
+    {
+      "title": "Individual Text Corpora Predict User-Specific Knowledge: Benchmarks of Individualized Knowledge Simulation",
+      "source_url": "https://arxiv.org/abs/2609.08532v1",
+      "source_type": "arxiv",
+      "summary": "This study examines whether individual text corpora (ICs) from search histories can be used to simulate individual knowledge. We collected ICs from 316 adults, who answered 36 multiple-choice knowledge items, and compared several large language models (LLMs) on this task, of which only Qwen3-1.7B proved viable. After task-specific fine-tuning via Low-Rank Adaptation (LoRA), Qwen3-1.7B outperformed both participants and a representative German norm sample on publicly available items. On non-public questions, however, the LLM performed worse than our participants, suggesting possible training data contamination for the public questions. When integrating ICs into retrieval-augmented generation",
+      "project_matches": [
+        "pi-dev-ops",
+        "dr-nrpg",
+        "nrpg-onboarding",
+        "carsi"
+      ],
+      "capability_type": "rag_memory",
+      "maturity": "research",
+      "implementation_effort": "1-3 days spike",
+      "expected_leverage": "low",
+      "risk": "research-only until independently reproduced",
+      "recommended_action": "ignore unless repeated by future scans",
+      "relevance_score": 46,
+      "discovered_at": "2026-09-09"
+    }
+  ]
+}

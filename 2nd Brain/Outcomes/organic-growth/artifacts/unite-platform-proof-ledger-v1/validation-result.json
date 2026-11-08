@@ -1,0 +1,66 @@
+{
+  "marker": "UG-SBX-20260814-NEXUS-PROOF-LEDGER-V1",
+  "cases": 7,
+  "passed": 7,
+  "failed": 0,
+  "current_external_claim_status": "blocked",
+  "current_complete_records": 0,
+  "results": [
+    {
+      "case_id": "complete-synthetic-control",
+      "expected_contract_valid": true,
+      "actual_contract_valid": true,
+      "expected_external_use": false,
+      "actual_external_use": false,
+      "passed": true
+    },
+    {
+      "case_id": "expired-runtime-receipt",
+      "expected_contract_valid": false,
+      "actual_contract_valid": false,
+      "expected_external_use": false,
+      "actual_external_use": false,
+      "passed": true
+    },
+    {
+      "case_id": "future-dated-runtime-receipt",
+      "expected_contract_valid": false,
+      "actual_contract_valid": false,
+      "expected_external_use": false,
+      "actual_external_use": false,
+      "passed": true
+    },
+    {
+      "case_id": "degraded-runtime",
+      "expected_contract_valid": false,
+      "actual_contract_valid": false,
+      "expected_external_use": false,
+      "actual_external_use": false,
+      "passed": true
+    },
+    {
+      "case_id": "personal-channel-identity",
+      "expected_contract_valid": false,
+      "actual_contract_valid": false,
+      "expected_external_use": false,
+      "actual_external_use": false,
+      "passed": true
+    },
+    {
+      "case_id": "mock-revenue",
+      "expected_contract_valid": false,
+      "actual_contract_valid": false,
+      "expected_external_use": false,
+      "actual_external_use": false,
+      "passed": true
+    },
+    {
+      "case_id": "missing-reference-consent",
+      "expected_contract_valid": false,
+      "actual_contract_valid": false,
+      "expected_external_use": false,
+      "actual_external_use": false,
+      "passed": true
+    }
+  ]
+}

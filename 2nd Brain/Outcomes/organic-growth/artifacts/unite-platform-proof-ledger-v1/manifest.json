@@ -1,0 +1,156 @@
+{
+  "packet_version": "1.0.0",
+  "marker": "UG-SBX-20260814-NEXUS-PROOF-LEDGER-V1",
+  "project": "Unite-Group Nexus",
+  "created_at": "2026-08-14T10:28:00+10:00",
+  "purpose": "Fail-closed sandbox contract for acquisition-grade platform proof. Synthetic fixtures only; no production, customer, credential or financial records.",
+  "policy": {
+    "runtime_receipt_max_age_ms": 600000,
+    "runtime_receipt_future_skew_ms": 30000,
+    "required_currency": "AUD",
+    "required_channel_identity": "owned_company",
+    "external_use_requires_real_evidence": true
+  },
+  "current_observed_state": {
+    "repository_commit": "804eb8a4c265412f9792ecbf3a1ce8ca225e2de0",
+    "repository_commit_observed_at": "2026-08-14T10:28:00+10:00",
+    "runtime_receipt_freshness_control": {
+      "max_age_ms": 600000,
+      "future_skew_ms": 30000,
+      "source": "apps/workspace/src/server/tool-artifacts-store.ts",
+      "ci_run": "https://github.com/CleanExpo/Unite-Group/actions/runs/31756431965",
+      "deployment_id": "5898189835",
+      "deployment_status": "success"
+    },
+    "production_health": {
+      "url": "https://unite-group.in/api/health",
+      "http_status": 503,
+      "status": "degraded",
+      "supabase": "error",
+      "observed_at": "2026-08-14T10:30:50+10:00",
+      "response_sha256": "00800cb3a0696f5b119e44acb66ed0cc9c7464a0594109a9dd6004a417106018"
+    },
+    "complete_acquisition_grade_records_recovered": 0,
+    "external_claim_status": "blocked"
+  },
+  "contract_fields": [
+    "proof_id",
+    "business_key",
+    "claim_type",
+    "claim_text",
+    "source_ref",
+    "source_sha256",
+    "runtime.http_status",
+    "runtime.health",
+    "runtime.receipt_age_ms",
+    "runtime.receipt_future_skew_ms",
+    "campaign.campaign_id",
+    "campaign.draft_id",
+    "campaign.asset_id",
+    "campaign.channel_identity",
+    "campaign.platform_receipt",
+    "activation.event",
+    "activation.observed",
+    "activation.source_ref",
+    "customer_outcome.metric",
+    "customer_outcome.value",
+    "customer_outcome.method",
+    "customer_outcome.source_ref",
+    "revenue.currency",
+    "revenue.net_settled_amount",
+    "revenue.settlement_ref",
+    "revenue.is_mock",
+    "rights.status",
+    "rights.allowed_use",
+    "rights.source_ref",
+    "approval.status",
+    "approval.approver_ref"
+  ],
+  "fixtures": [
+    {
+      "case_id": "complete-synthetic-control",
+      "synthetic": true,
+      "expected_contract_valid": true,
+      "expected_external_use": false,
+      "record": {
+        "proof_id": "synthetic-proof-001",
+        "business_key": "synthetic-owned-product",
+        "claim_type": "revenue",
+        "claim_text": "Synthetic contract-control record; not a business claim.",
+        "source_ref": "sandbox://synthetic-proof-001",
+        "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "runtime": {"http_status": 200, "health": "healthy", "receipt_age_ms": 300000, "receipt_future_skew_ms": 0},
+        "campaign": {"campaign_id": "SYNTHETIC-CAMPAIGN", "draft_id": "SYN-001", "asset_id": "SYN-ASSET-001", "channel_identity": "owned_company", "platform_receipt": "sandbox://platform-receipt-001"},
+        "activation": {"event": "first_value", "observed": true, "source_ref": "sandbox://activation-001"},
+        "customer_outcome": {"metric": "synthetic_value_event", "value": 1, "method": "deterministic sandbox fixture", "source_ref": "sandbox://outcome-001"},
+        "revenue": {"currency": "AUD", "net_settled_amount": 100, "settlement_ref": "sandbox://settlement-001", "is_mock": false},
+        "rights": {"status": "approved", "allowed_use": "sandbox contract testing only", "source_ref": "sandbox://consent-001"},
+        "approval": {"status": "approved", "approver_ref": "sandbox://approver-001"}
+      }
+    },
+    {
+      "case_id": "expired-runtime-receipt",
+      "synthetic": true,
+      "expected_contract_valid": false,
+      "expected_external_use": false,
+      "mutates": "runtime.receipt_age_ms",
+      "record_from": "complete-synthetic-control",
+      "override": {"runtime": {"receipt_age_ms": 600001}}
+    },
+    {
+      "case_id": "future-dated-runtime-receipt",
+      "synthetic": true,
+      "expected_contract_valid": false,
+      "expected_external_use": false,
+      "mutates": "runtime.receipt_future_skew_ms",
+      "record_from": "complete-synthetic-control",
+      "override": {"runtime": {"receipt_future_skew_ms": 30001}}
+    },
+    {
+      "case_id": "degraded-runtime",
+      "synthetic": true,
+      "expected_contract_valid": false,
+      "expected_external_use": false,
+      "mutates": "runtime.health",
+      "record_from": "complete-synthetic-control",
+      "override": {"runtime": {"http_status": 503, "health": "degraded"}}
+    },
+    {
+      "case_id": "personal-channel-identity",
+      "synthetic": true,
+      "expected_contract_valid": false,
+      "expected_external_use": false,
+      "mutates": "campaign.channel_identity",
+      "record_from": "complete-synthetic-control",
+      "override": {"campaign": {"channel_identity": "personal_member"}}
+    },
+    {
+      "case_id": "mock-revenue",
+      "synthetic": true,
+      "expected_contract_valid": false,
+      "expected_external_use": false,
+      "mutates": "revenue.is_mock",
+      "record_from": "complete-synthetic-control",
+      "override": {"revenue": {"is_mock": true}}
+    },
+    {
+      "case_id": "missing-reference-consent",
+      "synthetic": true,
+      "expected_contract_valid": false,
+      "expected_external_use": false,
+      "mutates": "rights.status",
+      "record_from": "complete-synthetic-control",
+      "override": {"rights": {"status": "missing", "allowed_use": "", "source_ref": ""}}
+    }
+  ],
+  "guardrails": {
+    "production_mutation": false,
+    "database_access": false,
+    "credential_access": false,
+    "customer_contact": false,
+    "publishing": false,
+    "queue_rows": false,
+    "personal_linkedin_fallback": false,
+    "external_claim_authorised": false
+  }
+}

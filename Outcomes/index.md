@@ -1,9 +1,9 @@
 ---
 type: index
 name: Outcomes
-description: OKF index — 48 concepts, 7 subfolders
+description: OKF index — 52 concepts, 9 subfolders
 okf_version: "0.1"
-updated: 2026-07-15
+updated: 2026-08-12
 ---
 
 <!-- okf:generated -->
@@ -12,6 +12,7 @@ updated: 2026-07-15
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 
 ## Subfolders
+- [[approvals/index]]
 - [[capability-scout/index]]
 - [[compound-development-loop/index]]
 - [[idea-expansion/index]]
@@ -19,6 +20,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[research-ingest/index]]
 - [[shipit-control/index]]
 - [[work-discovery/index]]
+- [[youtube-wiki-ingest/index]]
 
 ## Concepts
 - [[2026-06-10-nexus-daily-brief]] — Nexus Daily Operating Brief — 2026-06-10
@@ -61,6 +63,10 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-07-13-nexus-daily-brief]] — Nexus Daily Operating Brief — July 13, 2026
 - [[2026-07-14-nexus-daily-brief]] — Nexus Daily Operating Brief — 2026-07-14
 - [[2026-07-15-nexus-daily-brief]] — Nexus Daily Operating Brief
+- [[2026-07-16-nexus-daily-brief]] — Nexus Daily Operating Brief
+- [[2026-07-17-nexus-daily-brief]] — Nexus Daily Operating Brief
+- [[2026-07-18-nexus-daily-brief]] — Nexus Daily Operating Brief — 2026-07-18
+- [[2026-07-19-nexus-daily-brief]] — Nexus Daily Operating Brief
 - [[hermes-dashboard-wrapper-cron-cleanup-2026-06-10-1440]] — Hermes Dashboard Wrapper + Cron Cleanup — 2026-06-10 14:40
 - [[hermes-delegation-provider-routing-cost-plan-2026-06-10-1700]] — Hermes Delegation Provider Routing + Cost Plan — 2026-06-10 17:00 AEST
 - [[hermes-desktop-agentic-upgrade-2026-06-10-1730]] — Hermes Desktop Agentic Upgrade Outcome — 2026-06-10 17:30
