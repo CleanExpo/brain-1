@@ -1,9 +1,9 @@
 ---
 type: index
 name: knowledge/agent-engineering
-description: OKF index — 92 concepts, 0 subfolders
+description: OKF index — 95 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-11-09
+updated: 2026-11-08
 ---
 
 <!-- okf:generated -->
@@ -25,6 +25,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[anthropic-introducing-mcp]] — Introducing the Model Context Protocol
 - [[anthropic-loop-engineering-getting-started]] — Loop engineering: Getting started with loops
 - [[anthropic-managed-agents-budgets-advisor-data-residency-aug-2026]] — Claude Managed Agents: Session Budgets, Advisor Pattern, Data Residency & GitHub-Sourced Skills
+- [[anthropic-message-threads-nov-2026]] — Anthropic Message Threads (Beta): Server-Side Conversation State for the Messages API
 - [[anthropic-platform-oct-2026-usage-cost-api-fast-mode-deprecation]] — Anthropic Platform, Late Oct 2026: 128MB Request Limit, Usage & Cost Analytics API Beta, Opus 4.8 Fast Mode Deprecated
 - [[anthropic-tool-use-ga-browser-tool-python-sdk-v1-aug-2026]] — Claude API: Computer/Browser Use Tools Reach GA, Files/Skills APIs Exit Beta, Python SDK v1.0
 - [[autogen-multi-agent-conversation-arxiv-2308-08155]] — AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation
@@ -46,6 +47,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[github-actions-running-jobs-in-container]] — Running Jobs in a Container — GitHub Actions Documentation
 - [[github-collector-degraded-evidence-mode-2026-07-18]] — GitHub Collector Degraded Evidence Mode 2026-07-18
 - [[google-gemini-api-oct-2026-store-param-video-understanding-live-context]] — Gemini API SDK, Oct 21–29 2026: Default Request Storage for New Paid Projects, Video Understanding, Live In-Session Context Updates
+- [[google-genai-sdk-v3-nov-2026-breaking-changes]] — Google python-genai SDK v3.0.0 (Nov 6 2026): Default API Version Switches to v1, httpx2 Becomes Default HTTP Client
 - [[google-open-knowledge-format]] — Open Knowledge Format (OKF)
 - [[graph-engineering-community-coinage]] — Graph engineering and fleet engineering are community coinages, not Anthropic terms
 - [[green-pr-human-disposition-gate-2026-07-18]] — Green PR Human Disposition Gate 2026-07-18
@@ -71,6 +73,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[nist-ir-7966-ssh-access-management]] — NIST IR 7966: Security of Interactive and Automated Access Management Using Secure Shell (SSH)
 - [[nist-sp-800-218-ssdf]] — NIST SP 800-218: Secure Software Development Framework (SSDF) v1.1
 - [[nous-hermes-agent]] — Hermes Agent — Nous Research's self-improving open-source agent harness
+- [[openai-agents-api-nov-2026-residency-caching-identity-delegation]] — OpenAI Agents/Responses API, Nov 1–5 2026: Data Residency, 12-Hour Response Caching, Workload-Identity Federation, Live Response Delegation
 - [[openai-agents-api-oct-2026-delegation-context-compaction-time-awareness]] — OpenAI Agents/Responses API, Oct 25–31 2026: Delegation Controls, Context Compaction, Session Review, Time Awareness
 - [[openai-agents-sdk-orchestration-docs]] — OpenAI Agents SDK — Multi-Agent Orchestration & Handoffs
 - [[owasp-secrets-management-cheat-sheet]] — OWASP Secrets Management Cheat Sheet
