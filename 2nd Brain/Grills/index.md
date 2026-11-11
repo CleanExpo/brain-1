@@ -33,3 +33,4 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[25-founder-batch-2026-11-09]] — Grill transcript: founder batch 09/11/2026
 - [[ra-first-paying-clients-2026-10-12]] — Grill transcript — RestoreAssist: first paying clients
 
+- [[14-pdo-goal-analyze-async]] - Pi-Dev-Ops goal analysis submit-then-poll (card M-PDO-GOAL-ANALYZE-ASYNC), resolved 2026-11-08 (Q1-Q9)

@@ -1,0 +1,25 @@
+# 04 One-click client setup (design only, no code)
+
+## What the client sees and does
+1. Right after paying or signing up, one email or message with one secure link.
+2. The link opens one page: details prefilled from checkout (name, business, email, phone) to confirm; logo upload; one-tap sign-ins to connect Google Business Profile, calendar and email domain.
+3. Press Finish. Done.
+
+## What the system does in the background
+Provisions automatically: CRM workspace, card build job (factory slot file), website job (if plan includes it), review-request agent, watchers for their site and card, and their place in the overnight queue. Each item posts a status line the client can see on the same page.
+
+## How it maps to Phill
+Phill did each of these by hand across many sessions (Stripe sign-in, GitHub, Google profiles, logo, links). Evidence: /Volumes/Mini Mini 2T Storage/session-handoffs/card-paying-client-system-2026-10-25.md (steps 3-4: no post-payment step, intake MISSING); GO-LIVE-CARD-AND-SITE.md W20 (Google Business Profiles set up one by one).
+
+## Exists today vs missing
+- EXISTS: Stripe checkout collects email, name, business, address, phone; crm_leads table; factory recipe slots; Google Workspace mail.
+- MISSING: webhook dispatch after payment, the link and page, upload, OAuth connections, provisioning jobs, per-client watchers and queue, email sending (Mailtrap key).
+
+## Security notes
+- Signed link, single client, expires (suggest 72 hours), single use for submit; resend on request.
+- No passwords collected, ever. Accounts connect by the provider's own sign-in (OAuth) with least scopes; tokens stored server-side encrypted, revocable.
+- Upload checked for type and size; collect only what the card and site need.
+- Nothing goes public until the client and Phill approve the proof.
+
+## Proof check
+Stripe TEST payment -> one email with link -> page prefilled -> logo upload + one test connection -> all six provisioning items show done with real records; expired link refused.

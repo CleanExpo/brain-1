@@ -73,6 +73,20 @@ CCW is the first business with full Pi-CEO observability + priority surfacing:
 
 See [[pi-ceo-architecture]] §"CCW First-Client Treatment" for the full data path.
 
+## Case study and testimonial framework — internal review (2026-10-26)
+
+Task `t_169689d6`: [Framework/template in task workspace](file:///Volumes/Storage%20Unit/Development/CCW-CRM/worktrees/t_169689d6/docs/ccw-case-study-testimonial-framework.md). Repository-relative path: `docs/ccw-case-study-testimonial-framework.md` on branch `ccw-crm/t_169689d6-ccw-produce-case-study-and-testimonial-f` (local, uncommitted draft).
+
+Includes a one-page template, evidence/metric collection sheet, conditional John Coutis testimonial options, two-minute video outline and acquirer Q&A. **Template only — not approved final copy. No outreach, recording, publication or buyer distribution authorised.** Next gate: Phill reviews framework and authorises the evidence/consent collection route; exact final content needs separate approval.
+
+Evidence cautions for this framework: task “ARR 3k/yr” conflicts with this wiki's $33,000/yr; executed SaaS agreement/current billing still require reconciliation. SOW v1.2 expressly concerns a separate marketing retainer, has a six-month initial term and is marked pending signature, so it is not proof of the twelve-month SaaS agreement. No fresh billing or usage audit was performed for this template. Historic NPS snapshot/proxy signals and empty or broken telemetry cannot establish formal NPS or zero churn threats. John's documented association-spokesman role and paused kickoff do not establish authority or consent to testify about CCW product outcomes. Confirm permissions first; do not synthesise his voice. Earlier audit labels below remain historical source assertions, not newly verified findings.
+
+## Initial case study draft — evidence-bounded review (task t_161a6d30)
+
+[One-page initial draft](file:///Volumes/Storage%20Unit/Development/CCW-CRM/worktrees/t_161a6d30/docs/ccw-initial-case-study-draft.md) · [Evidence/testimonial review pack and three-minute interview outline](file:///Volumes/Storage%20Unit/Development/CCW-CRM/worktrees/t_161a6d30/docs/ccw-initial-case-study-review-pack.md). Local, uncommitted files on branch `ccw-crm/t_161a6d30-ccw-initial-case-study-draft-testimonial`; not a published or permanent web link.
+
+**DRAFT — UNVERIFIED.** Three source-backed value pillars describe documented scope and recorded delivery decisions only, not verified client outcomes. Actual workflow/result evidence and client sign-off remain pending. No approved client quotation is available. Revenue/signing-date contradictions are recorded in the review pack, not silently reconciled; historic NPS, zero-churn and unsupported Lane3 marketing metrics are excluded. Complements, not replaces, sibling framework `t_169689d6` above. No outreach, recording, publication or buyer distribution performed or authorised.
+
 ## Exit Thesis Evidence Package (audited 2026-09-01 — 16th independent run)
 
 **Latest evidence package:** [[ccw-exit-narrative-evidence-package-2026-09-01]] — NPS, churn-threat audit, and case study one-pager for board review (task t_343d724b, branch `ccw-crm/t_343d724b-ccw-exit-narrative-evidence-package-nps`)
@@ -162,6 +176,12 @@ The README for CleanExpo/CCW-CRM positions the product as "CCW-Online ERP," an i
 - Local run: `npm install` then `npm run dev`; env vars in .env.example (separate backend/frontend files where applicable)
 - Docs index at docs/README.md and docs/PRODUCT-OVERVIEW.md; legacy notes in docs/project-root/
 
+## Board Directives Log
+
+### 28/10/2026 — Overnight Test-to-Break: catalogue, first target, model lanes
+- Decision: catalogue approved with amendments (274 rebuilt base cases + 10 ERP cases from an independent Codex review = 284). First run = CCW-CRM, fresh clone of origin/main, static stages only, as a runner shakedown on the Claude lane. Full three-vendor triad (Claude Max, ChatGPT Pro Codex, Grok via Cursor Ultra) waits until Cursor on-demand spend is confirmed off.
+- Dissent: Contrarian and Codex wanted a smaller repo first; overruled because no smaller repo has stock, GST or invoices.
+- Memo: ops/project-sweep/kit/BOARD-2026-10-28.md (Mac mini 2T SSD). Kit commit 38176871.
 ## Programme oversight baseline — 12/08/2026
 
 **Receipt marker:** `CPO-20260812-TOBY-BASELINE`

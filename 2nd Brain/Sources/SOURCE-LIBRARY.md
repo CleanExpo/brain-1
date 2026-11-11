@@ -92,3 +92,11 @@ Governance read-back for both: `Wiki/knowledge/agent-engineering/hermes-source-i
 - [Australian agency website design and redesign: published prices, inclusions and onboarding](sfc-v1-au-agency-redesign-pricing-onboarding-2026-10-22.md) — tier-2 — sfc-v1-market — captured 2026-10-22
 - [Privacy Act, Spam Act and Australian Consumer Law obligations for the website-redesign sign-up flow](sfc-v1-au-privacy-spam-acl-obligations-2026-10-22.md) — tier-1 — sfc-v1-compliance — captured 2026-10-22
 - [Sign-up, instant-review and taste-card UI patterns from real products](sfc-v1-signup-flashcard-ui-patterns-2026-10-22.md) — tier-2 — sfc-v1-onboarding-ux — captured 2026-10-22
+- [ATO and business.gov.au: tax invoice and invoice requirements](ra-docreq-ato-tax-invoices-2026-10-23.md) — tier-1 — ra-docreq-tax-invoice — captured 2026-10-23
+- [ACL: services guarantees, proof of transaction and warranty text](ra-docreq-acl-consumer-guarantees-warranty-text-2026-10-23.md) — tier-1 — ra-docreq-consumer-law — captured 2026-10-23
+- [ACL: unsolicited consumer agreements, cooling-off, emergency repair contract](ra-docreq-acl-unsolicited-consumer-agreements-2026-10-23.md) — tier-1 — ra-docreq-consumer-law — captured 2026-10-23
+- [Unfair contract terms (ACL s23-25, s224) and late-fee penalty doctrine](ra-docreq-acl-unfair-contract-terms-penalties-2026-10-23.md) — tier-1 — ra-docreq-consumer-law — captured 2026-10-23
+- [Electronic Transactions Act 1999 s10: electronic signatures](ra-docreq-electronic-transactions-act-signatures-2026-10-23.md) — tier-1 — ra-docreq-authority — captured 2026-10-23
+- [OAIC APP 5 collection notice and small business exemption](ra-docreq-privacy-app5-collection-notice-2026-10-23.md) — tier-1 — ra-docreq-privacy — captured 2026-10-23
+- [Model WHS Regulations: SWMS and pre-2004 asbestos assumption](ra-docreq-whs-swms-asbestos-model-regs-2026-10-23.md) — tier-1 — ra-docreq-safety — captured 2026-10-23
+- [State home building thresholds, licensing and licence-number display](ra-docreq-state-home-building-licensing-2026-10-23.md) — tier-1 — ra-docreq-state-licensing — captured 2026-10-23

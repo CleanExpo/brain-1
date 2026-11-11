@@ -1,0 +1,50 @@
+{
+ "generated": "2026-10-26",
+ "rows": [
+  {
+   "week": "2026-W36",
+   "memory": 21,
+   "reverts": 0
+  },
+  {
+   "week": "2026-W37",
+   "memory": 13,
+   "reverts": 0
+  },
+  {
+   "week": "2026-W38",
+   "memory": 2,
+   "reverts": 0
+  },
+  {
+   "week": "2026-W39",
+   "memory": 6,
+   "reverts": 0
+  },
+  {
+   "week": "2026-W40",
+   "memory": 0,
+   "reverts": 0
+  },
+  {
+   "week": "2026-W41",
+   "memory": 0,
+   "reverts": 0
+  },
+  {
+   "week": "2026-W42",
+   "memory": 2,
+   "reverts": 0
+  },
+  {
+   "week": "2026-W43",
+   "memory": 1,
+   "reverts": 0
+  },
+  {
+   "week": "2026-W44",
+   "memory": 0,
+   "reverts": 0
+  }
+ ]
+}

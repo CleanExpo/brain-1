@@ -27,6 +27,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[work-discovery/index]]
 
 ## Concepts
+- [[2026-10-26-proof-loop-spec]] — Proof Loop spec (replace the false-positive system): spec-only outcome, gate PASS, awaits Phill 3 yes/no
 - [[2026-05-26-nexus-daily-brief]] — Nexus Daily Operating Brief — 2026-05-26
 - [[2026-05-27-nexus-daily-brief]] — Nexus Daily Operating Brief — 2026-05-27
 - [[2026-05-28-nexus-daily-brief]] — Unite-Group Nexus Daily Operating Brief — 2026-05-28
@@ -99,4 +100,8 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[client-programme-oversight-latest]] — Client Programme Oversight — latest receipt
 - [[daily_ops_template]] — Daily ops — YYYY-MM-DD
 - [[weekly_scorecard]] — Weekly scorecard — Week YYYY-WW
+- [[2026-10-22-ai-service-ideas-catalogue]] — AI service ideas catalogue first intake: 31 Next New Thing episodes, 171-video channel catalog, GitHub/HF/X tools radar; YouTube history and Discord not reached; not committed
+- [[2026-10-20-codex-paid-tools-readiness]] — Codex paid tools readiness evidence snapshot: native hooks/editor authentication, 03:48 creative credits, permanent branded Remotion route, four Claude identities/current capacity, two Cursor desktops, remaining review and storage gates
+- [[2026-10-15-wool-course-plaud-import]] — Six Plaud wool-course discussions imported with complete available transcripts, source provenance and coverage caveats
+- [[2026-10-23-ra-document-requirements]] — RestoreAssist AU document requirements (10 notes + checklist JSON under Wiki/knowledge/restoreassist-documents) and read-only audit of origin/main d34ea862; not legal advice; not committed
 

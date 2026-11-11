@@ -104,6 +104,8 @@ To maximize exit value, the company must transition from being a successful prod
 
 ## CCW First-Client Evidence (Operational Priority #1)
 
+**Evidence-bounded case-study draft (t_4f3e8cc3):** [[ccw-case-study-t_4f3e8cc3]] — one-pager JSON, 60-second review script and Remotion-ready storyboard. Internal draft only; CCW outcome evidence, exact testimonial and channel approval remain pending. Historical audit labels below do not constitute fresh verification. Synthex delivery and Slack notification have not been performed.
+
 **Evidence package:** `docs/ccw-exit-thesis-nps-churn-one-pager-2026-09-01.md` (CCW-CRM repo, branch `ccw-crm/t_adfe3b4c-ccw-exit-thesis-nps-and-churn-threat-evi`)
 **Full NPS summary:** [[ccw-nps-summary-2026-09-01]]
 **CCW wiki page:** [[ccw]] (Exit Thesis Evidence Package section)

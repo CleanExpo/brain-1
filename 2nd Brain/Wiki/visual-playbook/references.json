@@ -1,0 +1,1126 @@
+{
+ "meta": {
+  "name": "Unite-Group Visual Playbook references",
+  "created": "2026-10-26",
+  "count": 30,
+  "note": "Breakdowns are observed estimates from public pages and still frames, not frame-by-frame measurements. Stills are for internal study only; never re-publish.",
+  "tag_axes": [
+   "moods",
+   "techniques",
+   "tools",
+   "industry"
+  ]
+ },
+ "entries": [
+  {
+   "slug": "apple-airpods",
+   "title": "AirPods Pro 3 film",
+   "brand": "Apple",
+   "url": "https://www.youtube.com/watch?v=EMmKs8vMKhU",
+   "kind": "brand-film",
+   "industry": "consumer-tech",
+   "moods": [
+    "clean",
+    "playful",
+    "premium"
+   ],
+   "techniques": [
+    "product-hero",
+    "macro",
+    "sound-sync",
+    "white-void"
+   ],
+   "hook": "Product floats on pure white; first sound is a crisp click that matches the case opening.",
+   "cuts": "Medium: about 1 cut every 1-2 s, quicker in the music drops.",
+   "camera": "Slow macro orbits and push-ins on the product; no handheld.",
+   "palette": "White and soft grey with one bright accent colour.",
+   "type": "One short headline in Apple's own sans, centred, lots of space.",
+   "sound": "Upbeat pop track; every cut and product motion lands on a beat or a click SFX.",
+   "story": "Show product, show one feature, show one feeling, end on logo.",
+   "cta": "Product name plus 'available now' style end frame.",
+   "why": "Nothing competes with the product, so the eye has one place to go. Sound and picture move together, which feels satisfying.",
+   "steal": "Our card on a white void, NFC 'click' SFX on every tap.",
+   "tools": [
+    "artlist",
+    "blender"
+   ],
+   "stills": [
+    "stills/apple-airpods-hq1.jpg",
+    "stills/apple-airpods-hq2.jpg",
+    "stills/apple-airpods-hq3.jpg",
+    "stills/apple-airpods-hqdefault.jpg"
+   ]
+  },
+  {
+   "slug": "apple-iphone16pro",
+   "title": "Introducing iPhone 16 Pro",
+   "brand": "Apple",
+   "url": "https://www.youtube.com/watch?v=n6pqGoXWZzo",
+   "kind": "launch-film",
+   "industry": "consumer-tech",
+   "moods": [
+    "premium",
+    "cinematic",
+    "dark"
+   ],
+   "techniques": [
+    "exploded-view",
+    "material-macro",
+    "feature-stack"
+   ],
+   "hook": "Titanium edge catches light in extreme close-up before you know what it is.",
+   "cuts": "Starts slow (2-3 s shots), speeds up as features stack.",
+   "camera": "Motion-control macro slides along edges; 3D renders of parts separating.",
+   "palette": "Near-black with metal tones; colour only from the screen.",
+   "type": "Big bold feature words, one per shot.",
+   "sound": "Deep bass hits on each new feature; music builds over the film.",
+   "story": "Mystery close-up, reveal, feature 1-2-3, hero shot, logo.",
+   "cta": "Pre-order date and price frame.",
+   "why": "Close-ups create a curiosity gap (what is it?), then each feature pays off a small reward.",
+   "steal": "Blender exploded view of our card: chip, antenna, layers, then snap back together.",
+   "tools": [
+    "artlist",
+    "blender"
+   ],
+   "stills": [
+    "stills/apple-iphone16pro-hq1.jpg",
+    "stills/apple-iphone16pro-hq2.jpg",
+    "stills/apple-iphone16pro-hq3.jpg",
+    "stills/apple-iphone16pro-hqdefault.jpg"
+   ]
+  },
+  {
+   "slug": "tesla-cybertruck",
+   "title": "Cybertruck",
+   "brand": "Tesla",
+   "url": "https://www.youtube.com/watch?v=DsonSEllPmU",
+   "kind": "brand-film",
+   "industry": "automotive",
+   "moods": [
+    "bold",
+    "raw",
+    "futuristic"
+   ],
+   "techniques": [
+    "silhouette-reveal",
+    "scale",
+    "wide-landscape"
+   ],
+   "hook": "A shape that looks nothing like a normal truck, in silhouette, kicks up dust.",
+   "cuts": "Slow: long held shots of 3-5 s.",
+   "camera": "Wide tracking shots and low angles that make it huge.",
+   "palette": "Burnt orange desert, steel grey, black sky.",
+   "type": "Almost no text; one word mark at the end.",
+   "sound": "Heavy, sparse score; engine is silent so wind and tyre sound do the work.",
+   "story": "Reveal, show it doing hard things, logo.",
+   "cta": "Logo and order link.",
+   "why": "Pattern interrupt: the shape itself breaks what your brain expects a truck to look like.",
+   "steal": "Show our card in a shape or material people do not expect (metal, glass).",
+   "tools": [
+    "artlist"
+   ],
+   "stills": [
+    "stills/tesla-cybertruck-hq1.jpg",
+    "stills/tesla-cybertruck-hq2.jpg",
+    "stills/tesla-cybertruck-hq3.jpg",
+    "stills/tesla-cybertruck-hqdefault.jpg"
+   ]
+  },
+  {
+   "slug": "rolex-watchmaking",
+   "title": "What makes a Rolex a Rolex?",
+   "brand": "Rolex",
+   "url": "https://www.youtube.com/watch?v=Xzi9uoAA6ek",
+   "kind": "craft-film",
+   "industry": "luxury",
+   "moods": [
+    "calm",
+    "premium",
+    "trust"
+   ],
+   "techniques": [
+    "macro-craft",
+    "hands",
+    "slow-reveal"
+   ],
+   "hook": "Extreme macro of a dial with a slow light sweep.",
+   "cuts": "Slow: 2-4 s shots, calm and even.",
+   "camera": "Macro slides, rack focus, hands at work.",
+   "palette": "Deep green, gold, black. Very few colours.",
+   "type": "Elegant serif and small caps, few words.",
+   "sound": "Gentle orchestral bed; tiny mechanical ticks synced to picture.",
+   "story": "Craft, testing, people, promise.",
+   "cta": "Brand mark only.",
+   "why": "Slow pace signals care and quality. Hands and details build trust (proof of work).",
+   "steal": "A 'how your card is made' film: macro of printing, NFC chip being placed, quality check.",
+   "tools": [
+    "artlist",
+    "blender"
+   ],
+   "stills": [
+    "stills/rolex-watchmaking-hq1.jpg",
+    "stills/rolex-watchmaking-hq2.jpg",
+    "stills/rolex-watchmaking-hq3.jpg",
+    "stills/rolex-watchmaking-hqdefault.jpg"
+   ]
+  },
+  {
+   "slug": "samsung-s24",
+   "title": "Galaxy S24 Ultra introduction",
+   "brand": "Samsung",
+   "url": "https://www.youtube.com/watch?v=kr6EmgFaEew",
+   "kind": "launch-film",
+   "industry": "consumer-tech",
+   "moods": [
+    "energetic",
+    "bright",
+    "tech"
+   ],
+   "techniques": [
+    "ui-demo",
+    "feature-stack",
+    "3d-product"
+   ],
+   "hook": "Phone spins in 3D as the AI feature lights up on screen.",
+   "cuts": "Fast: about 1 cut a second in feature parts.",
+   "camera": "3D product spins, screen fly-ins, real-life use shots.",
+   "palette": "Titanium grey with violet AI glow.",
+   "type": "Bold sans, features named in big type.",
+   "sound": "Electronic track around 120 BPM, whoosh on each screen fly-in.",
+   "story": "Hook, 4-5 feature demos, hero spin, end card.",
+   "cta": "'Pre-order now' plus offer.",
+   "why": "Each feature is shown being used, not just told. Demos are proof.",
+   "steal": "Show a real tap on a phone and the website opening, 1 s each.",
+   "tools": [
+    "artlist",
+    "blender"
+   ],
+   "stills": [
+    "stills/samsung-s24-hq1.jpg",
+    "stills/samsung-s24-hq2.jpg",
+    "stills/samsung-s24-hq3.jpg",
+    "stills/samsung-s24-hqdefault.jpg"
+   ]
+  },
+  {
+   "slug": "nike-dream-crazy",
+   "title": "Dream Crazy",
+   "brand": "Nike",
+   "url": "https://www.youtube.com/watch?v=WW2yKSt2C_A",
+   "kind": "brand-film",
+   "industry": "sport",
+   "moods": [
+    "inspiring",
+    "emotional",
+    "bold"
+   ],
+   "techniques": [
+    "voiceover-montage",
+    "real-people",
+    "escalation"
+   ],
+   "hook": "A calm voice asks a challenging question over a striking real athlete shot.",
+   "cuts": "Starts medium, speeds up as the stories stack, ends on a hold.",
+   "camera": "Mostly real footage; mix of handheld and steady.",
+   "palette": "Natural colours, high contrast.",
+   "type": "Short white lines in Nike's bold type; mostly voice-led.",
+   "sound": "Piano and strings swell; the voice carries the rhythm.",
+   "story": "One idea (dream bigger), many proof stories getting bigger each time, payoff line.",
+   "cta": "'Just do it.'",
+   "why": "Escalation: every story tops the last, so you keep watching for the next. Ends on a strong peak (peak-end rule).",
+   "steal": "Customer stories that escalate: 1 tradie, then 10, then a whole team using the card.",
+   "tools": [
+    "artlist"
+   ],
+   "stills": [
+    "stills/nike-dream-crazy-hq1.jpg",
+    "stills/nike-dream-crazy-hq2.jpg",
+    "stills/nike-dream-crazy-hq3.jpg",
+    "stills/nike-dream-crazy-hqdefault.jpg"
+   ]
+  },
+  {
+   "slug": "nike-winning",
+   "title": "Winning Isn't for Everyone",
+   "brand": "Nike",
+   "url": "https://www.youtube.com/watch?v=_Ra6wkIoJp0",
+   "kind": "social-cut",
+   "industry": "sport",
+   "moods": [
+    "intense",
+    "dark",
+    "bold"
+   ],
+   "techniques": [
+    "voiceover",
+    "close-up-face",
+    "short-form"
+   ],
+   "hook": "Tight close-up of an athlete's face and a blunt first line.",
+   "cuts": "Fast: 30 s with many quick cuts.",
+   "camera": "Close-ups, slow motion, sweat detail.",
+   "palette": "Dark, moody, high contrast.",
+   "type": "Bold title cards, few words.",
+   "sound": "Low drones and impacts on cuts.",
+   "story": "Challenge, struggle, result.",
+   "cta": "Brand line.",
+   "why": "Faces and eye contact grab attention fast. A blunt statement is a pattern interrupt.",
+   "steal": "Margot looks straight down the lens and says one bold line in the first second.",
+   "tools": [
+    "artlist",
+    "elevenlabs",
+    "heygen"
+   ],
+   "stills": [
+    "stills/nike-winning-hq1.jpg",
+    "stills/nike-winning-hq2.jpg",
+    "stills/nike-winning-hq3.jpg",
+    "stills/nike-winning-hqdefault.jpg"
+   ]
+  },
+  {
+   "slug": "spotify-wrapped",
+   "title": "Wrapped 2025 artist reveal",
+   "brand": "Spotify",
+   "url": "https://www.youtube.com/watch?v=YlxlsQVLw3E",
+   "kind": "campaign",
+   "industry": "music/app",
+   "moods": [
+    "playful",
+    "bright",
+    "personal"
+   ],
+   "techniques": [
+    "personal-data",
+    "kinetic-type",
+    "bold-colour"
+   ],
+   "hook": "Huge bright shapes and your own data promised up front.",
+   "cuts": "Fast: about 2 cuts a second in the graphics.",
+   "camera": "Flat graphics that bounce and slide in time to music.",
+   "palette": "Clashing neon colours, big blocks.",
+   "type": "Huge, chunky type that moves with the beat.",
+   "sound": "Pop track; every graphic lands on the beat.",
+   "story": "Tease, reveal stat after stat, share moment.",
+   "cta": "'Share your Wrapped.'",
+   "why": "Personal data is a reward you want to see (variable reward), and it is built to be shared, so people come back each year.",
+   "steal": "A 'your card stats' reel: scans this month, top suburb, best day.",
+   "tools": [
+    "ai-edit",
+    "artlist"
+   ],
+   "stills": [
+    "stills/spotify-wrapped-hq1.jpg",
+    "stills/spotify-wrapped-hq2.jpg",
+    "stills/spotify-wrapped-hq3.jpg",
+    "stills/spotify-wrapped-hqdefault.jpg"
+   ]
+  },
+  {
+   "slug": "duolingo-push",
+   "title": "Introducing Duolingo Push",
+   "brand": "Duolingo",
+   "url": "https://www.youtube.com/watch?v=8wc83qX6oNM",
+   "kind": "comedy-ad",
+   "industry": "app/education",
+   "moods": [
+    "funny",
+    "bright",
+    "surprising"
+   ],
+   "techniques": [
+    "mascot",
+    "parody",
+    "deadpan"
+   ],
+   "hook": "The giant green owl mascot in a serious real-world scene.",
+   "cuts": "Medium, comedic timing with pauses.",
+   "camera": "Normal sitcom-style coverage, played straight.",
+   "palette": "Duolingo green everywhere.",
+   "type": "Simple rounded sans.",
+   "sound": "Played straight with comedic stings.",
+   "story": "Fake serious product launch, absurd payoff.",
+   "cta": "Download prompt.",
+   "why": "Surprise and humour break the scroll. A strong mascot is memorable and people share it.",
+   "steal": "Margot as a friendly mascot-style guide in odd places (a cafe, a building site).",
+   "tools": [
+    "artlist",
+    "elevenlabs",
+    "heygen"
+   ],
+   "stills": [
+    "stills/duolingo-push-hq1.jpg",
+    "stills/duolingo-push-hq2.jpg",
+    "stills/duolingo-push-hq3.jpg",
+    "stills/duolingo-push-hqdefault.jpg"
+   ]
+  },
+  {
+   "slug": "linear-intro",
+   "title": "Intro to Linear",
+   "brand": "Linear",
+   "url": "https://www.youtube.com/watch?v=9Q5BoiIFBiY",
+   "kind": "saas-demo",
+   "industry": "saas",
+   "moods": [
+    "calm",
+    "premium",
+    "clean"
+   ],
+   "techniques": [
+    "ui-closeup",
+    "dark-mode",
+    "smooth-motion"
+   ],
+   "hook": "Clean product screen gliding in with soft light.",
+   "cuts": "Slow to medium: 2-3 s per UI moment.",
+   "camera": "Smooth zooms into real UI, no fake camera shake.",
+   "palette": "Dark grey with soft violet gradients.",
+   "type": "Thin modern sans, lots of space.",
+   "sound": "Soft ambient music; tiny UI clicks.",
+   "story": "Problem, product tour, promise.",
+   "cta": "Sign-up link.",
+   "why": "Calm and precise looks expensive and trustworthy. Real UI is proof.",
+   "steal": "Show the real website builder screens with smooth zooms, not mock-ups.",
+   "tools": [
+    "artlist"
+   ],
+   "stills": [
+    "stills/linear-intro-hq1.jpg",
+    "stills/linear-intro-hq2.jpg",
+    "stills/linear-intro-hq3.jpg",
+    "stills/linear-intro-hqdefault.jpg"
+   ]
+  },
+  {
+   "slug": "notion-ai",
+   "title": "Introducing the new Notion AI",
+   "brand": "Notion",
+   "url": "https://www.youtube.com/watch?v=S92KX8-Hmlc",
+   "kind": "saas-launch",
+   "industry": "saas",
+   "moods": [
+    "friendly",
+    "clean",
+    "playful"
+   ],
+   "techniques": [
+    "illustration",
+    "ui-demo",
+    "short"
+   ],
+   "hook": "Black-and-white doodle face plus 'Meet the new Notion AI' in the first frame.",
+   "cuts": "Medium-fast, about 1 cut a second.",
+   "camera": "Flat screen recordings with gentle zooms.",
+   "palette": "White, black, a little colour.",
+   "type": "Big friendly headlines, one word highlighted.",
+   "sound": "Light upbeat track, typing sounds.",
+   "story": "Name it, show 3 jobs it does, invite.",
+   "cta": "Try it.",
+   "why": "A clear promise in frame one. Simple, hand-drawn style feels human.",
+   "steal": "Open with one plain promise: 'Your business card that builds your website.'",
+   "tools": [
+    "artlist"
+   ],
+   "stills": [
+    "stills/notion-ai-hq1.jpg",
+    "stills/notion-ai-hq2.jpg",
+    "stills/notion-ai-hq3.jpg",
+    "stills/notion-ai-hqdefault.jpg"
+   ]
+  },
+  {
+   "slug": "stripe-sessions",
+   "title": "Stripe Sessions 2024",
+   "brand": "Stripe",
+   "url": "https://www.youtube.com/watch?v=KH0_HM6e66w",
+   "kind": "event-opener",
+   "industry": "fintech/saas",
+   "moods": [
+    "premium",
+    "energetic",
+    "tech"
+   ],
+   "techniques": [
+    "gradient",
+    "stage",
+    "numbers"
+   ],
+   "hook": "Bright gradient and big numbers on a stage.",
+   "cuts": "Medium.",
+   "camera": "Stage wides, close-ups on speakers, motion graphics.",
+   "palette": "Purple and blue gradients.",
+   "type": "Clean geometric sans.",
+   "sound": "Building electronic track.",
+   "story": "Scale, people, what's new.",
+   "cta": "Join or watch.",
+   "why": "Big real numbers create authority (social proof).",
+   "steal": "Show real counts: 'X cards tapped this week' (only real numbers).",
+   "tools": [
+    "artlist"
+   ],
+   "stills": [
+    "stills/stripe-sessions-hq1.jpg",
+    "stills/stripe-sessions-hq2.jpg",
+    "stills/stripe-sessions-hq3.jpg",
+    "stills/stripe-sessions-hqdefault.jpg"
+   ]
+  },
+  {
+   "slug": "arc-browser",
+   "title": "Arc 1.0: Everything or nothing",
+   "brand": "The Browser Company",
+   "url": "https://www.youtube.com/watch?v=n5Vwrj1gEWs",
+   "kind": "saas-launch",
+   "industry": "software",
+   "moods": [
+    "quirky",
+    "bold",
+    "retro"
+   ],
+   "techniques": [
+    "archival-footage",
+    "humour",
+    "short"
+   ],
+   "hook": "Old black-and-white footage of a man in odd goggles, then a modern title.",
+   "cuts": "Fast: 34 s total.",
+   "camera": "Archive clips cut against bright UI.",
+   "palette": "Black and white plus bright pastel.",
+   "type": "Playful bold type.",
+   "sound": "Retro music with modern hits.",
+   "story": "Old way vs new way, then the product.",
+   "cta": "Download.",
+   "why": "Old-versus-new contrast makes the new feel exciting. Humour lowers guard.",
+   "steal": "'Paper card from 1985' vs our NFC card, cut side by side.",
+   "tools": [
+    "ai-edit",
+    "artlist"
+   ],
+   "stills": [
+    "stills/arc-browser-hq1.jpg",
+    "stills/arc-browser-hq2.jpg",
+    "stills/arc-browser-hq3.jpg",
+    "stills/arc-browser-hqdefault.jpg"
+   ]
+  },
+  {
+   "slug": "vercel-ship",
+   "title": "Develop. Preview. Ship.",
+   "brand": "Vercel",
+   "url": "https://www.youtube.com/watch?v=Kas0jIob5QQ",
+   "kind": "saas-brand",
+   "industry": "developer-tools",
+   "moods": [
+    "minimal",
+    "bold",
+    "dark"
+   ],
+   "techniques": [
+    "logo-motion",
+    "three-word-rhythm",
+    "black-void"
+   ],
+   "hook": "Black screen, one white triangle appears.",
+   "cuts": "Fast, in a three-beat pattern.",
+   "camera": "Simple 2D/3D motion of the logo shape.",
+   "palette": "Pure black and white.",
+   "type": "Huge bold words, three-beat rhythm.",
+   "sound": "Tight electronic beat; each word lands on a hit.",
+   "story": "Three words, three beats, logo.",
+   "cta": "Logo.",
+   "why": "Three-beat rhythm is easy to remember. Minimal frames make each change a strong pattern interrupt.",
+   "steal": "'Tap. Build. Grow.' three-beat line for Unite-Group cards.",
+   "tools": [
+    "ai-edit",
+    "artlist"
+   ],
+   "stills": [
+    "stills/vercel-ship-hq1.jpg",
+    "stills/vercel-ship-hq2.jpg",
+    "stills/vercel-ship-hq3.jpg",
+    "stills/vercel-ship-hqdefault.jpg"
+   ]
+  },
+  {
+   "slug": "coca-cola-holidays",
+   "title": "Holidays Are Coming",
+   "brand": "Coca-Cola",
+   "url": "https://www.youtube.com/watch?v=Yy6fByUmPuE",
+   "kind": "brand-film",
+   "industry": "food-drink",
+   "moods": [
+    "warm",
+    "festive",
+    "nostalgic"
+   ],
+   "techniques": [
+    "ritual",
+    "light",
+    "return-cue"
+   ],
+   "hook": "Glowing red trucks in snowy night; the famous jingle starts.",
+   "cuts": "Slow-medium, 2-3 s shots.",
+   "camera": "Smooth tracking alongside trucks, wide reveals.",
+   "palette": "Red, warm gold lights, cool blue night.",
+   "type": "Script logo only.",
+   "sound": "The same jingle every year.",
+   "story": "Arrival, wonder, togetherness, logo.",
+   "cta": "Brand only.",
+   "why": "Repeating the same song and image every year builds a ritual people look forward to (mere exposure, nostalgia).",
+   "steal": "A sound logo (same 3-note chime) at the end of every Margot video.",
+   "tools": [
+    "artlist",
+    "elevenlabs",
+    "heygen"
+   ],
+   "stills": [
+    "stills/coca-cola-holidays-hq1.jpg",
+    "stills/coca-cola-holidays-hq2.jpg",
+    "stills/coca-cola-holidays-hq3.jpg",
+    "stills/coca-cola-holidays-hqdefault.jpg"
+   ]
+  },
+  {
+   "slug": "qantas-home",
+   "title": "I Still Call Australia Home",
+   "brand": "Qantas",
+   "url": "https://www.youtube.com/watch?v=-niyYHexMTo",
+   "kind": "brand-film",
+   "industry": "travel",
+   "moods": [
+    "emotional",
+    "proud",
+    "warm"
+   ],
+   "techniques": [
+    "song",
+    "faces",
+    "landscape"
+   ],
+   "hook": "A lone figure on a wide golden Australian beach.",
+   "cuts": "Slow: long held shots.",
+   "camera": "Wide landscapes, close faces, slow moves.",
+   "palette": "Gold, ocean blue, warm skin tones.",
+   "type": "Very little text.",
+   "sound": "Famous song sung by a choir.",
+   "story": "Leaving, missing home, coming home.",
+   "cta": "Brand line.",
+   "why": "Emotion, faces and a famous song make a strong peak, so the ad is remembered.",
+   "steal": "Real Australian small-business owners, faces first, warm gold light (no slang).",
+   "tools": [
+    "artlist"
+   ],
+   "stills": [
+    "stills/qantas-home-hq1.jpg",
+    "stills/qantas-home-hq2.jpg",
+    "stills/qantas-home-hq3.jpg",
+    "stills/qantas-home-hqdefault.jpg"
+   ]
+  },
+  {
+   "slug": "ikea-relax",
+   "title": "Let's Relax",
+   "brand": "IKEA",
+   "url": "https://www.youtube.com/watch?v=2BXRGzjo1_Q",
+   "kind": "brand-film",
+   "industry": "retail/home",
+   "moods": [
+    "funny",
+    "calm",
+    "surprising"
+   ],
+   "techniques": [
+    "slow-motion",
+    "contrast",
+    "tableau"
+   ],
+   "hook": "A busy, fancy scene with people frozen in a tableau.",
+   "cuts": "Slow, calm, then a payoff.",
+   "camera": "Locked-off wide tableau, slow push.",
+   "palette": "Rich warm interior colours.",
+   "type": "Small simple type.",
+   "sound": "Soft music, comic timing.",
+   "story": "Tension, then a relaxing payoff.",
+   "cta": "Brand line.",
+   "why": "Contrast between chaos and calm; it gives the viewer a breath.",
+   "steal": "Show a messy wallet of paper cards, then one calm tap.",
+   "tools": [
+    "artlist"
+   ],
+   "stills": [
+    "stills/ikea-relax-hq1.jpg",
+    "stills/ikea-relax-hq2.jpg",
+    "stills/ikea-relax-hq3.jpg",
+    "stills/ikea-relax-hqdefault.jpg"
+   ]
+  },
+  {
+   "slug": "dji-mini4",
+   "title": "Meet DJI Mini 4 Pro",
+   "brand": "DJI",
+   "url": "https://www.youtube.com/watch?v=nbXneZzFh8w",
+   "kind": "launch-film",
+   "industry": "consumer-tech",
+   "moods": [
+    "epic",
+    "adventurous",
+    "clean"
+   ],
+   "techniques": [
+    "aerial",
+    "product-orbit",
+    "spec-callouts"
+   ],
+   "hook": "Drone rises from a hand into a huge landscape.",
+   "cuts": "Medium-fast, matched to music.",
+   "camera": "Aerial reveals, orbits, product macros.",
+   "palette": "Natural greens, blue sky, grey product.",
+   "type": "Thin spec callouts beside the product.",
+   "sound": "Epic build, whooshes on fly-bys.",
+   "story": "Product, what it can do, wow shots, specs.",
+   "cta": "Buy now.",
+   "why": "Shows the result (the amazing shot) not just the gadget.",
+   "steal": "Show the client's result: a website on a phone, then the leads coming in.",
+   "tools": [
+    "artlist",
+    "blender"
+   ],
+   "stills": [
+    "stills/dji-mini4-hq1.jpg",
+    "stills/dji-mini4-hq2.jpg",
+    "stills/dji-mini4-hq3.jpg",
+    "stills/dji-mini4-hqdefault.jpg"
+   ]
+  },
+  {
+   "slug": "gopro-hero13",
+   "title": "Why HERO13 Black is the most versatile",
+   "brand": "GoPro",
+   "url": "https://www.youtube.com/watch?v=bl95AUr1Xx0",
+   "kind": "launch-film",
+   "industry": "consumer-tech",
+   "moods": [
+    "action",
+    "energetic",
+    "bold"
+   ],
+   "techniques": [
+    "pov",
+    "speed-ramp",
+    "big-number"
+   ],
+   "hook": "Giant '13' fills the frame.",
+   "cuts": "Fast in action parts, with speed ramps.",
+   "camera": "POV and action shots, speed ramps on impacts.",
+   "palette": "Deep blue, white type.",
+   "type": "Huge numbers, condensed bold type.",
+   "sound": "Hard-hitting track; impacts on cuts.",
+   "story": "Number hook, features, action proof.",
+   "cta": "Shop.",
+   "why": "A big number is a simple hook; speed ramps give a jolt at key moments.",
+   "steal": "Speed ramp on the card tap moment: fast in, slow at the tap, fast out.",
+   "tools": [
+    "ai-edit",
+    "artlist"
+   ],
+   "stills": [
+    "stills/gopro-hero13-hq1.jpg",
+    "stills/gopro-hero13-hq2.jpg",
+    "stills/gopro-hero13-hq3.jpg",
+    "stills/gopro-hero13-hqdefault.jpg"
+   ]
+  },
+  {
+   "slug": "artlist-biggame",
+   "title": "Artlist Big Game Commercial 2026",
+   "brand": "Artlist",
+   "url": "https://www.youtube.com/watch?v=yqxaKfMss4Q",
+   "kind": "tv-ad",
+   "industry": "creative-tools",
+   "moods": [
+    "funny",
+    "cinematic",
+    "surprising"
+   ],
+   "techniques": [
+    "celebrity",
+    "absurd",
+    "ai-generated"
+   ],
+   "hook": "A polar bear sitting next to a person in a real-looking scene.",
+   "cuts": "Fast: 30 s.",
+   "camera": "Cinematic coverage of absurd scenes.",
+   "palette": "Natural cinematic colours.",
+   "type": "Clean bold title.",
+   "sound": "Big music swings and comic SFX.",
+   "story": "Absurd setup, twist, brand.",
+   "cta": "Brand and site.",
+   "why": "Absurd image plus real-looking quality makes people stop and ask 'what?' (curiosity gap).",
+   "steal": "A Higgsfield absurd opener: a giant business card landing on a street.",
+   "tools": [
+    "artlist",
+    "higgsfield"
+   ],
+   "stills": [
+    "stills/artlist-biggame-hq1.jpg",
+    "stills/artlist-biggame-hq2.jpg",
+    "stills/artlist-biggame-hq3.jpg",
+    "stills/artlist-biggame-hqdefault.jpg"
+   ]
+  },
+  {
+   "slug": "heinz-wait",
+   "title": "The Wait (15 s)",
+   "brand": "Heinz",
+   "url": "https://www.youtube.com/watch?v=MetnY15HIho",
+   "kind": "social-cut",
+   "industry": "food-drink",
+   "moods": [
+    "funny",
+    "simple",
+    "nostalgic"
+   ],
+   "techniques": [
+    "one-gag",
+    "product-ritual",
+    "short"
+   ],
+   "hook": "A diner table and the famous slow ketchup bottle.",
+   "cuts": "Slow, with a single payoff.",
+   "camera": "Locked-off, simple.",
+   "palette": "Red and warm diner tones.",
+   "type": "Minimal.",
+   "sound": "Ambient diner sound, comic timing.",
+   "story": "Wait, wait, payoff.",
+   "cta": "Brand line.",
+   "why": "Open loop: you wait for the ketchup to drop (Zeigarnik). The pay-off feels good.",
+   "steal": "'Wait for it' open loop: card hovers before the tap, then the site appears.",
+   "tools": [
+    "artlist"
+   ],
+   "stills": [
+    "stills/heinz-wait-hq1.jpg",
+    "stills/heinz-wait-hq2.jpg",
+    "stills/heinz-wait-hq3.jpg",
+    "stills/heinz-wait-hqdefault.jpg"
+   ]
+  },
+  {
+   "slug": "higgsfield-still",
+   "title": "STILL (Higgsfield Global Film Festival 2026)",
+   "brand": "The Blue Horizon AI",
+   "url": "https://www.youtube.com/watch?v=PcYDG7gyMZU",
+   "kind": "ai-short-film",
+   "industry": "ai-film",
+   "moods": [
+    "cinematic",
+    "moody",
+    "emotional"
+   ],
+   "techniques": [
+    "ai-generated",
+    "consistent-character",
+    "film-grade"
+   ],
+   "hook": "Two faces in soft film light with a single title.",
+   "cuts": "Slow, cinematic.",
+   "camera": "AI-generated dolly and push moves with consistent faces.",
+   "palette": "Teal and warm skin, film look.",
+   "type": "Elegant thin serif title.",
+   "sound": "Cinematic score.",
+   "story": "Short film arc.",
+   "cta": "None (festival entry).",
+   "why": "Shows what Higgsfield can do with consistent characters and a film grade.",
+   "steal": "Use consistent-character mode so Margot looks the same in every clip.",
+   "tools": [
+    "artlist",
+    "elevenlabs",
+    "heygen",
+    "higgsfield"
+   ],
+   "stills": [
+    "stills/higgsfield-still-hq1.jpg",
+    "stills/higgsfield-still-hq2.jpg",
+    "stills/higgsfield-still-hq3.jpg",
+    "stills/higgsfield-still-hqdefault.jpg"
+   ]
+  },
+  {
+   "slug": "hf-bullet-time",
+   "title": "Bullet time (Higgsfield effect)",
+   "brand": "Higgsfield",
+   "url": "https://higgsfield.ai (preset: Bullet time)",
+   "kind": "preset",
+   "industry": "ai-effect",
+   "moods": [
+    "dramatic",
+    "playful"
+   ],
+   "techniques": [
+    "bullet-time",
+    "freeze",
+    "orbit"
+   ],
+   "hook": "A moment frozen mid-air (food, drinks) as the camera moves around it.",
+   "cuts": "One shot, about 5 s.",
+   "camera": "Orbit around a frozen moment.",
+   "palette": "Depends on input.",
+   "type": "None.",
+   "sound": "Add a whoosh in and a 'freeze' hit.",
+   "story": "One frozen moment.",
+   "cta": "n/a",
+   "why": "Freezing time breaks expectation and gives the eye time to explore.",
+   "steal": "Freeze the moment the card touches the phone, orbit around it.",
+   "tools": [
+    "artlist",
+    "blender",
+    "higgsfield"
+   ],
+   "stills": [
+    "stills/hf-bullet-time.jpg"
+   ]
+  },
+  {
+   "slug": "hf-earth-zoom",
+   "title": "Earth zoom (Higgsfield effect)",
+   "brand": "Higgsfield",
+   "url": "https://higgsfield.ai (preset: Earth zoom)",
+   "kind": "preset",
+   "industry": "ai-effect",
+   "moods": [
+    "epic",
+    "scale"
+   ],
+   "techniques": [
+    "crash-zoom",
+    "scale-shift"
+   ],
+   "hook": "From space straight down to one person or place.",
+   "cuts": "One continuous move.",
+   "camera": "Plunge from orbit through clouds to street level.",
+   "palette": "Blue planet to local colours.",
+   "type": "None.",
+   "sound": "Rising whoosh into a hit.",
+   "story": "Big to small.",
+   "cta": "n/a",
+   "why": "Scale change is a strong hook and says 'this is about YOU, here'.",
+   "steal": "Zoom from Australia map down to the client's shop front.",
+   "tools": [
+    "artlist",
+    "higgsfield"
+   ],
+   "stills": [
+    "stills/hf-earth-zoom.jpg"
+   ]
+  },
+  {
+   "slug": "hf-eyes-in",
+   "title": "Eyes in (Higgsfield effect)",
+   "brand": "Higgsfield",
+   "url": "https://higgsfield.ai (preset: Eyes in)",
+   "kind": "preset",
+   "industry": "ai-effect",
+   "moods": [
+    "intense",
+    "surprising"
+   ],
+   "techniques": [
+    "crash-zoom",
+    "face",
+    "portal"
+   ],
+   "hook": "Camera dives straight into a person's eye.",
+   "cuts": "One fast move, about 3-5 s.",
+   "camera": "Fast push into the eye, then a new world.",
+   "palette": "Depends on input.",
+   "type": "None.",
+   "sound": "Sharp whoosh and a deep hit.",
+   "story": "Portal to next scene.",
+   "cta": "n/a",
+   "why": "Faces and eyes grab attention; the dive is a pattern interrupt.",
+   "steal": "Dive into Margot's eye and come out inside a client's website.",
+   "tools": [
+    "artlist",
+    "elevenlabs",
+    "heygen",
+    "higgsfield"
+   ],
+   "stills": [
+    "stills/hf-eyes-in.jpg"
+   ]
+  },
+  {
+   "slug": "hf-lidar-transition",
+   "title": "Lidar transition (Higgsfield effect)",
+   "brand": "Higgsfield",
+   "url": "https://higgsfield.ai (preset: Lidar transition)",
+   "kind": "preset",
+   "industry": "ai-effect",
+   "moods": [
+    "tech",
+    "futuristic"
+   ],
+   "techniques": [
+    "scan",
+    "3d-world",
+    "transition"
+   ],
+   "hook": "The world turns into glowing scanned points around the subject.",
+   "cuts": "One move.",
+   "camera": "World tilts as a point-cloud scan sweeps across.",
+   "palette": "Dark with cyan scan lines.",
+   "type": "None.",
+   "sound": "Digital sweep SFX.",
+   "story": "Real to digital.",
+   "cta": "n/a",
+   "why": "Shows 'the tech behind it' in a way people can see.",
+   "steal": "Scan a real business card, then rebuild it as our NFC card.",
+   "tools": [
+    "artlist",
+    "blender",
+    "higgsfield"
+   ],
+   "stills": [
+    "stills/hf-lidar-transition.jpg"
+   ]
+  },
+  {
+   "slug": "hf-cutout",
+   "title": "Cutout (Higgsfield effect)",
+   "brand": "Higgsfield",
+   "url": "https://higgsfield.ai (preset: Cutout)",
+   "kind": "preset",
+   "industry": "ai-effect",
+   "moods": [
+    "playful",
+    "graphic"
+   ],
+   "techniques": [
+    "paper-layers",
+    "parallax"
+   ],
+   "hook": "The scene breaks into floating paper cut-out layers.",
+   "cuts": "One move.",
+   "camera": "Layers drift apart in depth.",
+   "palette": "Depends on input.",
+   "type": "None.",
+   "sound": "Paper rustle SFX.",
+   "story": "Real to graphic.",
+   "cta": "n/a",
+   "why": "Turning a real scene into layers feels crafted and new.",
+   "steal": "Break an old website into layers, then reassemble it as the new site.",
+   "tools": [
+    "artlist",
+    "higgsfield"
+   ],
+   "stills": [
+    "stills/hf-cutout.jpg"
+   ]
+  },
+  {
+   "slug": "hf-world-morphing",
+   "title": "World morphing (Higgsfield effect)",
+   "brand": "Higgsfield",
+   "url": "https://higgsfield.ai (preset: World morphing)",
+   "kind": "preset",
+   "industry": "ai-effect",
+   "moods": [
+    "surreal",
+    "epic"
+   ],
+   "techniques": [
+    "world-fold",
+    "transition"
+   ],
+   "hook": "The background lifts and folds around a person who stays still.",
+   "cuts": "One move.",
+   "camera": "Environment folds like the movie Inception.",
+   "palette": "Depends on input.",
+   "type": "None.",
+   "sound": "Deep rumble and whoosh.",
+   "story": "Old world to new world.",
+   "cta": "n/a",
+   "why": "Big physical change while the person stays calm makes a strong 'before to after'.",
+   "steal": "Margot stands still while her street folds into her client's new website.",
+   "tools": [
+    "artlist",
+    "elevenlabs",
+    "heygen",
+    "higgsfield"
+   ],
+   "stills": [
+    "stills/hf-world-morphing.jpg"
+   ]
+  },
+  {
+   "slug": "hf-echo-wave",
+   "title": "Echo Wave (Higgsfield SaaS motion)",
+   "brand": "Higgsfield",
+   "url": "https://higgsfield.ai (preset: Echo Wave)",
+   "kind": "preset",
+   "industry": "saas-motion",
+   "moods": [
+    "clean",
+    "tech"
+   ],
+   "techniques": [
+    "grid",
+    "wave",
+    "ui-motion"
+   ],
+   "hook": "A dark green grid with a wave moving through it.",
+   "cuts": "Short loop.",
+   "camera": "Flat motion graphics.",
+   "palette": "Dark green and lines.",
+   "type": "Clean sans.",
+   "sound": "Soft pulse SFX.",
+   "story": "Background motion for UI.",
+   "cta": "n/a",
+   "why": "Moving grids look techy without distracting.",
+   "steal": "Background for the NFC-wave visual (signal rippling out of the card).",
+   "tools": [
+    "artlist",
+    "higgsfield"
+   ],
+   "stills": [
+    "stills/hf-echo-wave.jpg"
+   ]
+  },
+  {
+   "slug": "hf-chrome-core",
+   "title": "Chrome Core (Higgsfield mixed media)",
+   "brand": "Higgsfield",
+   "url": "https://higgsfield.ai (preset: Chrome Core)",
+   "kind": "preset",
+   "industry": "mixed-media",
+   "moods": [
+    "bold",
+    "premium",
+    "edgy"
+   ],
+   "techniques": [
+    "chrome",
+    "product-hero"
+   ],
+   "hook": "Liquid chrome object, very glossy.",
+   "cuts": "Short.",
+   "camera": "Slow turn of the object.",
+   "palette": "Silver, black, reflections.",
+   "type": "Bold type.",
+   "sound": "Metallic hits.",
+   "story": "Product hero.",
+   "cta": "n/a",
+   "why": "High-shine materials pull the eye (contrast and highlights).",
+   "steal": "Chrome version of the Unite-Group logo for the end card.",
+   "tools": [
+    "artlist",
+    "blender",
+    "higgsfield"
+   ],
+   "stills": [
+    "stills/hf-chrome-core.jpg"
+   ]
+  }
+ ]
+}

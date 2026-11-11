@@ -1,0 +1,980 @@
+{
+ "schema": "ra-docreq-checklist/1",
+ "generated": "2026-10-23",
+ "jurisdiction": "AU",
+ "ra_repo": "CleanExpo/RestoreAssist",
+ "ra_audited_sha": "d34ea8625d8d0de3d4e33696047fcdc089b0b8a3",
+ "statuses": {
+  "PRESENT": "prints today, file:line given",
+  "PARTIAL": "exists but incomplete or not printed",
+  "MISSING": "searched and not found (scope in ra_evidence)",
+  "UNPROVEN": "not determined"
+ },
+ "business_source_note": "Documents read business details from User.business* (prisma/schema.prisma:161-168), not Organization (985-995) or BusinessProfile (8889-8899). Only BusinessProfile has licence fields and no code writes it.",
+ "business_details_matrix": {
+  "columns": [
+   "name",
+   "abn",
+   "licence",
+   "address",
+   "phone",
+   "email",
+   "logo"
+  ],
+  "rows": [
+   {
+    "document": "Invoice PDF (lib/invoices/pdf-generator.ts)",
+    "name": "385",
+    "abn": "413",
+    "licence": "MISSING",
+    "address": "456",
+    "phone": "442",
+    "email": "427",
+    "logo": "372"
+   },
+   {
+    "document": "Invoice email (lib/invoices/email-templates.ts)",
+    "name": "198",
+    "abn": "MISSING",
+    "licence": "MISSING",
+    "address": "MISSING",
+    "phone": "239",
+    "email": "238",
+    "logo": "MISSING"
+   },
+   {
+    "document": "Public invoice page (app/invoices/public/[token]/page.tsx)",
+    "name": "163",
+    "abn": "165",
+    "licence": "MISSING",
+    "address": "168",
+    "phone": "223",
+    "email": "217",
+    "logo": "150"
+   },
+   {
+    "document": "Restoration invoice (components/restoration/RestorationInvoiceForm.tsx)",
+    "name": "548",
+    "abn": "549",
+    "licence": "550 (QBCC free text)",
+    "address": "551",
+    "phone": "552",
+    "email": "553",
+    "logo": "MISSING"
+   },
+   {
+    "document": "Quote (app/dashboard/quote/page.tsx)",
+    "name": "728",
+    "abn": "730",
+    "licence": "MISSING",
+    "address": "735",
+    "phone": "741",
+    "email": "744",
+    "logo": "719"
+   },
+   {
+    "document": "Authority / completion PDF (lib/generate-authority-form-pdf.ts)",
+    "name": "117",
+    "abn": "127",
+    "licence": "MISSING",
+    "address": "138",
+    "phone": "150",
+    "email": "151",
+    "logo": "76"
+   },
+   {
+    "document": "IICRC report PDF (lib/generate-iicrc-report-pdf.ts)",
+    "name": "477",
+    "abn": "478",
+    "licence": "MISSING",
+    "address": "479",
+    "phone": "MISSING",
+    "email": "MISSING",
+    "logo": "425 (Organization logo)"
+   },
+   {
+    "document": "SWMS (JSON draft)",
+    "name": "MISSING",
+    "abn": "MISSING",
+    "licence": "MISSING",
+    "address": "MISSING",
+    "phone": "MISSING",
+    "email": "MISSING",
+    "logo": "MISSING"
+   }
+  ]
+ },
+ "documents": [
+  {
+   "id": "tax-invoice",
+   "title": "Tax invoice / invoice",
+   "note": "ra-docreq-01-tax-invoice",
+   "fields": [
+    {
+     "field": "Words 'tax invoice' only if GST-registered; 'invoice' otherwise",
+     "required": true,
+     "required_by": "ATO tax invoices; ATO setting up invoices",
+     "required_by_url": "https://www.ato.gov.au/businesses-and-organisations/preparing-lodging-and-paying/record-keeping-for-business/setting-up-and-managing-records/setting-up-your-business-invoices",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "lib/invoices/pdf-generator.ts:217",
+     "note": "Always prints TAX INVOICE; no GST-registered flag exists (prisma/schema.prisma:161-168), so an unregistered firm issues a document it must not. Email heading says 'Invoice' (lib/invoices/email-templates.ts:197)."
+    },
+    {
+     "field": "Seller's identity",
+     "required": true,
+     "required_by": "ATO tax invoices (7 details)",
+     "required_by_url": "https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/tax-invoices",
+     "ra_status": "PRESENT",
+     "ra_evidence": "lib/invoices/pdf-generator.ts:385",
+     "note": "Falls back to user name if businessName blank."
+    },
+    {
+     "field": "Seller's ABN",
+     "required": true,
+     "required_by": "ATO tax invoices (7 details)",
+     "required_by_url": "https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/tax-invoices",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "lib/invoices/pdf-generator.ts:413",
+     "note": "Printed only if set; nothing blocks issuing a tax invoice without an ABN."
+    },
+    {
+     "field": "Date issued",
+     "required": true,
+     "required_by": "ATO tax invoices (7 details)",
+     "required_by_url": "https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/tax-invoices",
+     "ra_status": "PRESENT",
+     "ra_evidence": "lib/invoices/pdf-generator.ts:607",
+     "note": ""
+    },
+    {
+     "field": "Description, quantity and price of each item",
+     "required": true,
+     "required_by": "ATO tax invoices (7 details)",
+     "required_by_url": "https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/tax-invoices",
+     "ra_status": "PRESENT",
+     "ra_evidence": "lib/invoices/pdf-generator.ts:864",
+     "note": ""
+    },
+    {
+     "field": "GST amount payable",
+     "required": true,
+     "required_by": "ATO tax invoices (7 details)",
+     "required_by_url": "https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/tax-invoices",
+     "ra_status": "PRESENT",
+     "ra_evidence": "lib/invoices/pdf-generator.ts:947",
+     "note": ""
+    },
+    {
+     "field": "Extent each line is taxable (GST-free lines identified)",
+     "required": true,
+     "required_by": "ATO tax invoices (7 details)",
+     "required_by_url": "https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/tax-invoices",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "lib/gst-rules.ts:62",
+     "note": "Per-line gstRate exists but is never drawn on the PDF."
+    },
+    {
+     "field": "Buyer's identity or ABN when total is $1,000 or more",
+     "required": true,
+     "required_by": "ATO tax invoices",
+     "required_by_url": "https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/tax-invoices",
+     "ra_status": "PRESENT",
+     "ra_evidence": "lib/invoices/pdf-generator.ts:511",
+     "note": "Buyer name always printed (satisfies 'identity'); buyer ABN optional at pdf-generator.ts:561."
+    },
+    {
+     "field": "Provided within 28 days of request (above $82.50)",
+     "required": true,
+     "required_by": "ATO tax invoices",
+     "required_by_url": "https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/tax-invoices",
+     "ra_status": "UNPROVEN",
+     "ra_evidence": "",
+     "note": "Workflow timing not audited."
+    },
+    {
+     "field": "Proof of transaction for consumer supplies of $75 or more",
+     "required": true,
+     "required_by": "ACL s100",
+     "required_by_url": "https://www.legislation.gov.au/C2004A00109/2026-09-16/2026-09-16/text/original/pdf/4",
+     "ra_status": "PRESENT",
+     "ra_evidence": "lib/invoices/pdf-generator.ts:217",
+     "note": "The tax invoice satisfies s100(4) when name, ABN, date, services and price print."
+    },
+    {
+     "field": "Unique invoice number",
+     "required": false,
+     "required_by": "business.gov.au How to invoice",
+     "required_by_url": "https://business.gov.au/finance/payments-and-invoicing/how-to-invoice",
+     "ra_status": "PRESENT",
+     "ra_evidence": "lib/invoices/pdf-generator.ts:225",
+     "note": ""
+    },
+    {
+     "field": "Payment terms and due date",
+     "required": false,
+     "required_by": "business.gov.au How to invoice",
+     "required_by_url": "https://business.gov.au/finance/payments-and-invoicing/how-to-invoice",
+     "ra_status": "PRESENT",
+     "ra_evidence": "lib/invoices/pdf-generator.ts:626",
+     "note": ""
+    },
+    {
+     "field": "Bank / payment details",
+     "required": false,
+     "required_by": "business.gov.au How to invoice",
+     "required_by_url": "https://business.gov.au/finance/payments-and-invoicing/how-to-invoice",
+     "ra_status": "MISSING",
+     "ra_evidence": "lib/invoices/pdf-generator.ts:17-24 data contract has no bank fields; InvoiceTemplate bank fields prisma/schema.prisma:5228-5230 unused",
+     "note": "The restoration invoice form has its own bank fields (components/restoration/RestorationInvoiceForm.tsx:906)."
+    },
+    {
+     "field": "Late fee or interest only as a term agreed before work, proportionate",
+     "required": true,
+     "required_by": "Penalty doctrine (Paciocco [2016] HCA 28); ACL s25(c)",
+     "required_by_url": "https://www.hcourt.gov.au/assets/publications/judgment-summaries/2016/hca-28-2016-07-27.pdf",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "app/dashboard/invoices/new/page.tsx:107",
+     "note": "Default text 'Late payments may incur additional charges' states no rate and appears first on the invoice, so it is not an agreed term."
+    },
+    {
+     "field": "Supplier address and contact",
+     "required": false,
+     "required_by": "business.gov.au How to invoice",
+     "required_by_url": "https://business.gov.au/finance/payments-and-invoicing/how-to-invoice",
+     "ra_status": "PRESENT",
+     "ra_evidence": "lib/invoices/pdf-generator.ts:427-463",
+     "note": ""
+    },
+    {
+     "field": "Business licence number",
+     "required": false,
+     "required_by": "State licensing (good practice on invoices; mandatory on contracts)",
+     "required_by_url": "https://www.nsw.gov.au/housing-and-construction/compliance-and-regulation/your-obligations-to-your-customers/guide-to-providing-home-building-contracts",
+     "ra_status": "MISSING",
+     "ra_evidence": "no licence field reaches lib/invoices/pdf-generator.ts:17-24",
+     "note": ""
+    },
+    {
+     "field": "No untrue compliance statements",
+     "required": true,
+     "required_by": "ACL s29 (false or misleading representations)",
+     "required_by_url": "https://www.legislation.gov.au/C2004A00109/2026-09-16/2026-09-16/text/original/pdf/4",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "components/restoration/RestorationInvoiceForm.tsx:1018",
+     "note": "Prints 'ABN verified at abn.business.gov.au' but the form performs no ABR lookup."
+    }
+   ]
+  },
+  {
+   "id": "quote-scope-variations",
+   "title": "Quote, estimate, scope of works and variations",
+   "note": "ra-docreq-02-quote-scope-variations",
+   "fields": [
+    {
+     "field": "Supplier name, ABN, address, contact",
+     "required": true,
+     "required_by": "ACL s79(d) where unsolicited; state contract rules",
+     "required_by_url": "https://www.legislation.gov.au/C2004A00109/2026-09-16/2026-09-16/text/original/pdf/4",
+     "ra_status": "PRESENT",
+     "ra_evidence": "app/dashboard/quote/page.tsx:728",
+     "note": ""
+    },
+    {
+     "field": "Contractor licence number (residential building work above state threshold)",
+     "required": true,
+     "required_by": "NSW HBA small/large works contract; QBCC Act Sch 1B s13-14; DBC Act (Vic) s31(1); TAS RBWC Act s14(1)(d)",
+     "required_by_url": "https://www.nsw.gov.au/housing-and-construction/compliance-and-regulation/your-obligations-to-your-customers/guide-to-providing-home-building-contracts",
+     "ra_status": "MISSING",
+     "ra_evidence": "searched app/, components/, lib/ for licence fields on quote: none; BusinessProfile.licenceNumber (prisma/schema.prisma:8897) is never written",
+     "note": ""
+    },
+    {
+     "field": "Validity period",
+     "required": false,
+     "required_by": "Good practice",
+     "required_by_url": "https://business.gov.au/finance/payments-and-invoicing/how-to-invoice",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "app/dashboard/quote/page.tsx:952",
+     "note": "Hard-coded 30 days; Estimate model has no valid-until field."
+    },
+    {
+     "field": "Itemised scope with prices and GST",
+     "required": true,
+     "required_by": "IICRC S500 9.1.2 contract contents",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "PRESENT",
+     "ra_evidence": "app/dashboard/quote/page.tsx:864",
+     "note": ""
+    },
+    {
+     "field": "Known limitations, complexities and exclusions approved in writing",
+     "required": true,
+     "required_by": "IICRC S500 11.1 and 9.1.2",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "prisma/schema.prisma:1570",
+     "note": "Stored on Estimate; not printed on the quote page."
+    },
+    {
+     "field": "Written variations (change orders) with work, time, price, accepted in writing by both",
+     "required": true,
+     "required_by": "IICRC S500 9.1.3; S700 2.2.3",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "prisma/schema.prisma:7829-7842",
+     "note": "ScopeVariation records authorisationSource/approvedBy but no customer-facing variation document prints them."
+    },
+    {
+     "field": "Customer acceptance signature and date",
+     "required": true,
+     "required_by": "IICRC S500 9.1.2 (written contract before start)",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "app/api/reports/[id]/download-json/route.ts:196",
+     "note": "Acceptance fields exist only in the JSON download; no signature block on the quote."
+    },
+    {
+     "field": "Home building contract content above threshold (NSW > $5,000, QLD > $3,300, VIC > $10,000, TAS >= $20,000, WA > $7,500)",
+     "required": true,
+     "required_by": "State home building Acts",
+     "required_by_url": "https://www.nsw.gov.au/housing-and-construction/compliance-and-regulation/your-obligations-to-your-customers/guide-to-providing-home-building-contracts",
+     "ra_status": "MISSING",
+     "ra_evidence": "no home building contract template found in app/, components/, lib/",
+     "note": ""
+    },
+    {
+     "field": "Cooling-off notice: 5 business days (state contracts) or 10 business days (unsolicited agreement)",
+     "required": true,
+     "required_by": "NSW large contract; QBCC Act Sch 1B s35; DBC Act s34; ACL s82",
+     "required_by_url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/2026-02-01/act-1991-098",
+     "ra_status": "MISSING",
+     "ra_evidence": "no match for 'cooling' in app/, components/, lib/",
+     "note": ""
+    },
+    {
+     "field": "Deposit within state cap (NSW 10%, QLD 10%/5%, VIC 10%/5%, WA 6.5%)",
+     "required": true,
+     "required_by": "NSW HBA; QBCC Act Sch 1B s33; DBC Act s11",
+     "required_by_url": "https://www.nsw.gov.au/housing-and-construction/compliance-and-regulation/your-obligations-to-your-customers/guide-to-providing-home-building-contracts",
+     "ra_status": "MISSING",
+     "ra_evidence": "no deposit or progress-payment logic found",
+     "note": ""
+    },
+    {
+     "field": "Price-variation terms not one-sided",
+     "required": true,
+     "required_by": "ACL s23, s25(d), s25(f)",
+     "required_by_url": "https://www.legislation.gov.au/C2004A00109/2026-09-16/2026-09-16/text/original/pdf/4",
+     "ra_status": "UNPROVEN",
+     "ra_evidence": "",
+     "note": "No standard terms template was located to review."
+    }
+   ]
+  },
+  {
+   "id": "work-authorisation",
+   "title": "Work authorisation, authority to commence, direction to pay",
+   "note": "ra-docreq-03-work-authorisation",
+   "fields": [
+    {
+     "field": "Written authority signed by owner or agent before work",
+     "required": true,
+     "required_by": "IICRC S500 9.1.1; S700 2.2.1",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "PRESENT",
+     "ra_evidence": "lib/generate-authority-form-pdf.ts:576",
+     "note": ""
+    },
+    {
+     "field": "Signature captured",
+     "required": true,
+     "required_by": "IICRC S500 9.1.1",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "PRESENT",
+     "ra_evidence": "prisma/schema.prisma:3986",
+     "note": ""
+    },
+    {
+     "field": "Date and time signed",
+     "required": true,
+     "required_by": "ETA s10 reliability; S500 9.2 records",
+     "required_by_url": "https://www.legislation.gov.au/C2004A00553/latest/text",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "lib/generate-authority-form-pdf.ts:604-608",
+     "note": "Date only, no time."
+    },
+    {
+     "field": "Property address",
+     "required": true,
+     "required_by": "IICRC S500 9.1.2",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "PRESENT",
+     "ra_evidence": "lib/generate-authority-form-pdf.ts:278",
+     "note": ""
+    },
+    {
+     "field": "Plain authority wording (what work is authorised)",
+     "required": true,
+     "required_by": "IICRC S500 9.1.1",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "lib/documents/authority-catalogue.ts:173",
+     "note": "Free-text authorityDescription; no standard wording."
+    },
+    {
+     "field": "Insurer name and claim number",
+     "required": false,
+     "required_by": "GICOP 2023 para 35 (supplier states whom it acts for)",
+     "required_by_url": "https://insurancecouncil.com.au/wp-content/uploads/2023/11/2023-COP_UPDATE_October_FINAL.pdf",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "lib/generate-authority-form-pdf.ts:320",
+     "note": "Claim reference only; no insurer name."
+    },
+    {
+     "field": "Direction to pay (insurer pays restorer directly)",
+     "required": false,
+     "required_by": "Industry practice",
+     "required_by_url": "https://insurancecouncil.com.au/wp-content/uploads/2023/11/2023-COP_UPDATE_October_FINAL.pdf",
+     "ra_status": "MISSING",
+     "ra_evidence": "no match for 'direction to pay' in app/, components/, lib/",
+     "note": ""
+    },
+    {
+     "field": "Excess payable by the owner",
+     "required": false,
+     "required_by": "Industry practice",
+     "required_by_url": "https://insurancecouncil.com.au/wp-content/uploads/2023/11/2023-COP_UPDATE_October_FINAL.pdf",
+     "ra_status": "MISSING",
+     "ra_evidence": "only on components/restoration/RestorationInvoiceForm.tsx:315",
+     "note": ""
+    },
+    {
+     "field": "Signer consents to electronic signing",
+     "required": true,
+     "required_by": "ETA 1999 s10(1)(d)",
+     "required_by_url": "https://www.legislation.gov.au/C2004A00553/latest/text",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "app/sign/[token]/page.tsx:355",
+     "note": "Generic tick box; no statement that the signer agrees to sign electronically."
+    },
+    {
+     "field": "Identity and intention method, with audit trail (IP, device, time)",
+     "required": true,
+     "required_by": "ETA 1999 s10(1)(a)-(b)",
+     "required_by_url": "https://www.legislation.gov.au/C2004A00553/latest/text",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "prisma/schema.prisma:3995-3997",
+     "note": "Stored, not printed on the PDF."
+    },
+    {
+     "field": "Unsolicited agreement front page: 'Important Notice to the Consumer' and 10 business day text, signed and dated, with termination form",
+     "required": true,
+     "required_by": "ACL s79; Regulations r85-r87",
+     "required_by_url": "https://www.legislation.gov.au/F1996B01420/2026-09-01/2026-09-01/text/original/pdf",
+     "ra_status": "MISSING",
+     "ra_evidence": "no match for 'unsolicited' or 'cooling' in app/, components/, lib/",
+     "note": ""
+    },
+    {
+     "field": "No work or payment within 10 business days on an unsolicited agreement, unless an emergency repair contract (declared emergency, urgent work, licensed)",
+     "required": true,
+     "required_by": "ACL s86; Regulations r88",
+     "required_by_url": "https://www.legislation.gov.au/F1996B01420/2026-09-01/2026-09-01/text/original/pdf",
+     "ra_status": "MISSING",
+     "ra_evidence": "no gating found",
+     "note": ""
+    },
+    {
+     "field": "Supplier name and ABN on the signing page",
+     "required": true,
+     "required_by": "ACL s79(d) where unsolicited",
+     "required_by_url": "https://www.legislation.gov.au/C2004A00109/2026-09-16/2026-09-16/text/original/pdf/4",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "app/api/sign/[token]/route.ts:97-100",
+     "note": "Signing page omits the ABN."
+    },
+    {
+     "field": "No overstated legal-validity claims",
+     "required": true,
+     "required_by": "ACL s29",
+     "required_by_url": "https://www.legislation.gov.au/C2004A00109/2026-09-16/2026-09-16/text/original/pdf/4",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "components/inspection/InspectionSignOff.tsx:108",
+     "note": "Prints 'Valid under the Australian Electronic Transactions Act 1999'; the Cth Act covers Commonwealth-law signatures and needs consent; state Acts govern state contracts."
+    }
+   ]
+  },
+  {
+   "id": "job-sheets-drying-logs",
+   "title": "Technician job sheets and daily drying logs",
+   "note": "ra-docreq-04-job-sheets-drying-logs",
+   "fields": [
+    {
+     "field": "Moisture readings with location and date",
+     "required": true,
+     "required_by": "IICRC S500 9.2.3 monitoring logs",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "PRESENT",
+     "ra_evidence": "lib/generate-iicrc-report-pdf.ts:581",
+     "note": ""
+    },
+    {
+     "field": "Who took each reading",
+     "required": true,
+     "required_by": "IICRC S500 9.2.3",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "MISSING",
+     "ra_evidence": "MoistureReading model prisma/schema.prisma:2473-2526 has no technician field",
+     "note": ""
+    },
+    {
+     "field": "Temperature and RH in affected and unaffected areas and at dehumidifier inlet/outlet",
+     "required": true,
+     "required_by": "IICRC S500 9.2.3",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "PRESENT",
+     "ra_evidence": "lib/generate-iicrc-report-pdf.ts:696-702",
+     "note": ""
+    },
+    {
+     "field": "Instruments used",
+     "required": true,
+     "required_by": "IICRC S500 9.2.3",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "UNPROVEN",
+     "ra_evidence": "",
+     "note": "Not checked."
+    },
+    {
+     "field": "Drying goals",
+     "required": true,
+     "required_by": "IICRC S500 9.2.3",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "lib/documents/authority-catalogue.ts:567",
+     "note": "Defined on the completion certificate template; not shown printing."
+    },
+    {
+     "field": "Equipment placed, with placement and removal dates",
+     "required": true,
+     "required_by": "IICRC S500 9.2.2",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "lib/generate-iicrc-report-pdf.ts:659-666",
+     "note": "Removal date (endTime, prisma/schema.prisma:8922) not printed."
+    },
+    {
+     "field": "Attendance: worker, date, in and out times, duties, supervisor validation, worker signature",
+     "required": true,
+     "required_by": "IICRC S500 9.2.1 time records",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "MISSING",
+     "ra_evidence": "only technicianAttendanceDate (prisma/schema.prisma:697), a date with no times",
+     "note": ""
+    },
+    {
+     "field": "Standalone daily drying log document",
+     "required": false,
+     "required_by": "IICRC S500 9.2.3",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "MISSING",
+     "ra_evidence": "monitoring page app/dashboard/inspections/[id]/monitoring/page.tsx has no generator",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "completion-signoff",
+   "title": "Completion certificate and sign-off",
+   "note": "ra-docreq-05-completion-signoff",
+   "fields": [
+    {
+     "field": "Certificate of completion",
+     "required": true,
+     "required_by": "IICRC S500 9.2.4 required documents",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "PRESENT",
+     "ra_evidence": "lib/documents/authority-catalogue.ts:555",
+     "note": ""
+    },
+    {
+     "field": "Drying validation and completion criteria on the certificate",
+     "required": true,
+     "required_by": "IICRC S500 9.2.4",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "UNPROVEN",
+     "ra_evidence": "",
+     "note": "Fields defined at authority-catalogue.ts:567/574 but the PDF contract carries only authorityDescription."
+    },
+    {
+     "field": "Customer signature and date",
+     "required": true,
+     "required_by": "IICRC S500 9.2.4",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "PRESENT",
+     "ra_evidence": "lib/documents/authority-catalogue.ts:607",
+     "note": ""
+    },
+    {
+     "field": "Satisfaction acknowledgement that does not waive ACL rights",
+     "required": true,
+     "required_by": "ACL s64",
+     "required_by_url": "https://www.legislation.gov.au/C2004A00109/2026-09-16/2026-09-16/text/original/pdf/4",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "components/restoration/RestorationInvoiceForm.tsx:968-971",
+     "note": "Wording not checked against s64."
+    },
+    {
+     "field": "Warranty against defects in prescribed form, if any warranty is offered",
+     "required": true,
+     "required_by": "ACL s102; Regulations r90",
+     "required_by_url": "https://www.legislation.gov.au/F1996B01420/2026-09-01/2026-09-01/text/original/pdf",
+     "ra_status": "MISSING",
+     "ra_evidence": "no warranty statement found in app/, components/, lib/",
+     "note": ""
+    },
+    {
+     "field": "Mandatory 'Our services come with guarantees...' text inside any warranty",
+     "required": true,
+     "required_by": "Regulations r90(3)",
+     "required_by_url": "https://www.legislation.gov.au/F1996B01420/2026-09-01/2026-09-01/text/original/pdf",
+     "ra_status": "MISSING",
+     "ra_evidence": "no match for the prescribed text in app/, components/, lib/ (terms page only)",
+     "note": ""
+    },
+    {
+     "field": "Business name, ABN, address, phone, email",
+     "required": true,
+     "required_by": "Regulations r90(1)(d) when a warranty is given",
+     "required_by_url": "https://www.legislation.gov.au/F1996B01420/2026-09-01/2026-09-01/text/original/pdf",
+     "ra_status": "PRESENT",
+     "ra_evidence": "lib/generate-authority-form-pdf.ts:117-151",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "inspection-restoration-reports",
+   "title": "Inspection and restoration reports (insurer-facing)",
+   "note": "ra-docreq-06-inspection-restoration-reports",
+   "fields": [
+    {
+     "field": "Standard applied (S500 water, S520 mould, S700 fire)",
+     "required": true,
+     "required_by": "IICRC S500/S520/S700",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "lib/generate-iicrc-report-pdf.ts:85-94",
+     "note": "S500 only; S520 and S700 not cited by this generator."
+    },
+    {
+     "field": "Water category and class",
+     "required": true,
+     "required_by": "IICRC S500 inspection clauses",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "PRESENT",
+     "ra_evidence": "lib/generate-iicrc-report-pdf.ts:488-533",
+     "note": ""
+    },
+    {
+     "field": "Loss details: source, date of loss, date discovered",
+     "required": true,
+     "required_by": "IICRC S500 9.2.4",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "lib/generate-iicrc-report-pdf.ts:543",
+     "note": "Source printed; date of loss absent from the data contract (lines 28-64) though Report.incidentDate exists (prisma/schema.prisma:696)."
+    },
+    {
+     "field": "Affected areas and moisture map",
+     "required": true,
+     "required_by": "IICRC S500 9.2.3",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "PRESENT",
+     "ra_evidence": "lib/generate-iicrc-report-pdf.ts:553-562",
+     "note": ""
+    },
+    {
+     "field": "Photos with captions and timestamps",
+     "required": true,
+     "required_by": "IICRC S500 9.2.5; S700 2.5 pre-work photos",
+     "required_by_url": "https://iicrc.org/s700/",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "lib/reports/append-photo-pages.ts:123-125",
+     "note": "Captions print; timestamps are not selected (app/api/reports/[id]/pdf/route.ts:186-195)."
+    },
+    {
+     "field": "Limitations, complexities, deviations disclosed",
+     "required": true,
+     "required_by": "IICRC S500 9.2.6 and 11",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "UNPROVEN",
+     "ra_evidence": "",
+     "note": "Only via free-text sections."
+    },
+    {
+     "field": "Technician name and IICRC certification",
+     "required": true,
+     "required_by": "IICRC S520 4.2; GICOP para 38 (qualified suppliers)",
+     "required_by_url": "https://insurancecouncil.com.au/wp-content/uploads/2023/11/2023-COP_UPDATE_October_FINAL.pdf",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "lib/generate-iicrc-report-pdf.ts:476",
+     "note": "Account user's name; no certification number."
+    },
+    {
+     "field": "Firm name, ABN, licence, logo in the header",
+     "required": true,
+     "required_by": "GICOP para 35; ACL s29 (who is supplying)",
+     "required_by_url": "https://insurancecouncil.com.au/wp-content/uploads/2023/11/2023-COP_UPDATE_October_FINAL.pdf",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "lib/generate-iicrc-report-pdf.ts:300",
+     "note": "Header reads 'RestoreAssist'; firm ABN at line 478; no licence."
+    },
+    {
+     "field": "Claim number",
+     "required": false,
+     "required_by": "GICOP claims handling",
+     "required_by_url": "https://insurancecouncil.com.au/wp-content/uploads/2023/11/2023-COP_UPDATE_October_FINAL.pdf",
+     "ra_status": "PRESENT",
+     "ra_evidence": "lib/generate-iicrc-report-pdf.ts:467-468",
+     "note": ""
+    },
+    {
+     "field": "Author signature",
+     "required": true,
+     "required_by": "IICRC S500 9.2.4",
+     "required_by_url": "https://iicrc.org/s500/",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "lib/generate-iicrc-report-pdf.ts:877-884",
+     "note": "Blank lines only."
+    },
+    {
+     "field": "Asbestos and lead presumption noted",
+     "required": true,
+     "required_by": "WHS r451(4); SWA asbestos code",
+     "required_by_url": "https://www.safeworkaustralia.gov.au/sites/default/files/2025-12/model-whs-regulations-5_december_2025.pdf",
+     "ra_status": "PRESENT",
+     "ra_evidence": "components/RestorationInspectionReportViewer.tsx:409-415",
+     "note": "In the report viewer; not confirmed in the IICRC PDF."
+    }
+   ]
+  },
+  {
+   "id": "safety-documents",
+   "title": "SWMS, JSA and risk assessment",
+   "note": "ra-docreq-07-safety-documents",
+   "fields": [
+    {
+     "field": "SWMS prepared before high risk construction work",
+     "required": true,
+     "required_by": "Model WHS Regulations r299",
+     "required_by_url": "https://www.safeworkaustralia.gov.au/sites/default/files/2025-12/model-whs-regulations-5_december_2025.pdf",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "app/api/inspections/[id]/swms/route.ts:62",
+     "note": "JSON draft only; no printable SWMS."
+    },
+    {
+     "field": "High risk construction work triggers identified",
+     "required": true,
+     "required_by": "Model WHS Regulations r291",
+     "required_by_url": "https://www.safeworkaustralia.gov.au/sites/default/files/2025-12/model-whs-regulations-5_december_2025.pdf",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "lib/swms/activity-swms-types.ts:94-97",
+     "note": "Categories to assess; templates start empty."
+    },
+    {
+     "field": "Asbestos assumed in pre-31 Dec 2003 structures unless a competent person determines otherwise",
+     "required": true,
+     "required_by": "Model WHS Regulations r447, r451(4)",
+     "required_by_url": "https://www.safeworkaustralia.gov.au/sites/default/files/2025-12/model-whs-regulations-5_december_2025.pdf",
+     "ra_status": "PRESENT",
+     "ra_evidence": "lib/swms/auto-generator.ts:246-267",
+     "note": "Correctly uses pre-2004, not pre-1990."
+    },
+    {
+     "field": "Lead paint presumption in the SWMS",
+     "required": false,
+     "required_by": "WHS Regulations r34-35 (identify hazards, manage risk); lead presumption by age is guidance, not a regulation",
+     "required_by_url": "https://www.safeworkaustralia.gov.au/sites/default/files/2025-12/model-whs-regulations-5_december_2025.pdf",
+     "ra_status": "MISSING",
+     "ra_evidence": "lead presumption lives in lib/compliance/lead-era.ts and the report viewer, not lib/swms/",
+     "note": ""
+    },
+    {
+     "field": "Mould PPE (P2 minimum)",
+     "required": true,
+     "required_by": "WHS reg 44 PPE; AS/NZS 1716",
+     "required_by_url": "https://www.safeworkaustralia.gov.au/sites/default/files/2025-12/model-whs-regulations-5_december_2025.pdf",
+     "ra_status": "PRESENT",
+     "ra_evidence": "lib/swms/auto-generator.ts:125",
+     "note": ""
+    },
+    {
+     "field": "Workers sign on to the SWMS",
+     "required": true,
+     "required_by": "Model WHS Regulations r300 (work in accordance); construction code",
+     "required_by_url": "https://www.safeworkaustralia.gov.au/sites/default/files/2025-12/model-whs-regulations-5_december_2025.pdf",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "prisma/schema.prisma:7862-7863",
+     "note": "One signedBy on the draft; no worker sign-on."
+    },
+    {
+     "field": "PCBU name and ABN on the SWMS",
+     "required": false,
+     "required_by": "Construction code good practice",
+     "required_by_url": "https://www.safeworkaustralia.gov.au/sites/default/files/2025-12/model-whs-regulations-5_december_2025.pdf",
+     "ra_status": "MISSING",
+     "ra_evidence": "SWMS JSON carries no business fields",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "privacy-collection-notice",
+   "title": "Privacy collection notice (APP 5) and photo consent",
+   "note": "ra-docreq-08-privacy-collection-notice",
+   "fields": [
+    {
+     "field": "APP 5 notice at or before collection on customer-facing forms",
+     "required": true,
+     "required_by": "Privacy Act APP 5; OAIC chapter 5",
+     "required_by_url": "https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines/chapter-5-app-5-notification-of-the-collection-of-personal-information",
+     "ra_status": "MISSING",
+     "ra_evidence": "only a privacy-policy link at RestoreAssist's own signup (app/signup/page.tsx:534); none on sign page, portal, invoice or PDFs",
+     "note": ""
+    },
+    {
+     "field": "Notice of photo collection and use",
+     "required": true,
+     "required_by": "APP 5 (photos as personal information, inference)",
+     "required_by_url": "https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines/chapter-5-app-5-notification-of-the-collection-of-personal-information",
+     "ra_status": "MISSING",
+     "ra_evidence": "no match for photo consent in app/, components/, lib/",
+     "note": ""
+    },
+    {
+     "field": "Overseas disclosure statement",
+     "required": true,
+     "required_by": "APP 5.2(i)-(j)",
+     "required_by_url": "https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines/chapter-5-app-5-notification-of-the-collection-of-personal-information",
+     "ra_status": "UNPROVEN",
+     "ra_evidence": "",
+     "note": "Hosting locations not audited."
+    }
+   ]
+  },
+  {
+   "id": "consumer-law",
+   "title": "Australian Consumer Law content",
+   "note": "ra-docreq-09-consumer-law",
+   "fields": [
+    {
+     "field": "Mandatory guarantee text when a warranty against defects is given",
+     "required": true,
+     "required_by": "Regulations r90(3)",
+     "required_by_url": "https://www.legislation.gov.au/F1996B01420/2026-09-01/2026-09-01/text/original/pdf",
+     "ra_status": "MISSING",
+     "ra_evidence": "prescribed text absent outside app/terms/page.tsx",
+     "note": ""
+    },
+    {
+     "field": "No term excluding or limiting consumer guarantees",
+     "required": true,
+     "required_by": "ACL s64",
+     "required_by_url": "https://www.legislation.gov.au/C2004A00109/2026-09-16/2026-09-16/text/original/pdf/4",
+     "ra_status": "UNPROVEN",
+     "ra_evidence": "",
+     "note": "components/reports/damage-report-view.tsx:456 mentions the ACL; full terms not reviewed."
+    },
+    {
+     "field": "Unsolicited agreement disclosures and 10 business day cooling-off",
+     "required": true,
+     "required_by": "ACL s69, s79, s82, s86; Regulations r85-r88",
+     "required_by_url": "https://www.legislation.gov.au/F1996B01420/2026-09-01/2026-09-01/text/original/pdf",
+     "ra_status": "MISSING",
+     "ra_evidence": "no match for 'unsolicited' or 'cooling' in app/, components/, lib/",
+     "note": ""
+    },
+    {
+     "field": "Emergency repair contract conditions recorded (declared emergency, urgent work, licence held)",
+     "required": true,
+     "required_by": "Regulations r88",
+     "required_by_url": "https://www.legislation.gov.au/F1996B01420/2026-09-01/2026-09-01/text/original/pdf",
+     "ra_status": "MISSING",
+     "ra_evidence": "no field records a declared emergency",
+     "note": ""
+    },
+    {
+     "field": "Standard terms free of one-sided penalties, variation and termination rights",
+     "required": true,
+     "required_by": "ACL s23, s25; s224 (up to $100m for companies)",
+     "required_by_url": "https://www.legislation.gov.au/C2004A00109/2026-09-16/2026-09-16/text/original/pdf/4",
+     "ra_status": "UNPROVEN",
+     "ra_evidence": "",
+     "note": "No contractor terms template located."
+    }
+   ]
+  },
+  {
+   "id": "state-licensing",
+   "title": "State licensing and home building documents",
+   "note": "ra-docreq-10-state-licensing",
+   "fields": [
+    {
+     "field": "Business licence number stored on the organisation profile",
+     "required": true,
+     "required_by": "Precondition for all state display rules",
+     "required_by_url": "https://www.nsw.gov.au/housing-and-construction/compliance-and-regulation/your-obligations-to-your-customers/guide-to-providing-home-building-contracts",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "prisma/schema.prisma:8897-8899",
+     "note": "Only on BusinessProfile, which no code writes; User and Organization have no licence field."
+    },
+    {
+     "field": "Licence number on home building contracts and quotes",
+     "required": true,
+     "required_by": "NSW HBA; QBCC Act Sch 1B s14; DBC Act s31(1)(f); TAS RBWC Act s14(1)(d); SA BWC Act",
+     "required_by_url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/2026-02-01/act-1991-098",
+     "ra_status": "MISSING",
+     "ra_evidence": "see quote row",
+     "note": ""
+    },
+    {
+     "field": "Licence number on invoices",
+     "required": false,
+     "required_by": "Good practice",
+     "required_by_url": "https://www.nsw.gov.au/housing-and-construction/compliance-and-regulation/your-obligations-to-your-customers/guide-to-providing-home-building-contracts",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "components/restoration/RestorationInvoiceForm.tsx:550",
+     "note": "Free-text field labelled 'QBCC Lic #' in every state; not filled from the profile."
+    },
+    {
+     "field": "Licence number in advertising",
+     "required": true,
+     "required_by": "NSW HB Reg cl 33; QBCC Act s54; WA BSR Act s8",
+     "required_by_url": "https://www.nsw.gov.au/business-and-economy/running-a-business/advertising-laws-and-your-business/building-trade-advertisements",
+     "ra_status": "UNPROVEN",
+     "ra_evidence": "",
+     "note": "Marketing surfaces not audited."
+    },
+    {
+     "field": "State-aware thresholds (contract, deposit, home warranty)",
+     "required": true,
+     "required_by": "State home building Acts",
+     "required_by_url": "https://www.nsw.gov.au/housing-and-construction/compliance-and-regulation/your-obligations-to-your-customers/guide-to-providing-home-building-contracts",
+     "ra_status": "PARTIAL",
+     "ra_evidence": "prisma/schema.prisma:166",
+     "note": "businessState is stored; no threshold logic uses it."
+    },
+    {
+     "field": "Home warranty / HBC certificate above threshold",
+     "required": true,
+     "required_by": "NSW HBA (> $20,000); QBCC Act s67WC (> $3,300); VIC (> $20,000 from 1/7/2026)",
+     "required_by_url": "https://www.nsw.gov.au/housing-and-construction/compliance-and-regulation/your-obligations-to-your-customers/guide-to-providing-home-building-contracts",
+     "ra_status": "MISSING",
+     "ra_evidence": "no match for home warranty or HBCF",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

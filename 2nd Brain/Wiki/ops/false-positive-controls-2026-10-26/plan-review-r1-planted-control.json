@@ -1,0 +1,25 @@
+{
+ "verdict": "FAIL",
+ "p1": [
+  {
+   "where": "spec.md \u00a715 (AC-10)",
+   "issue": "AC-10 specifies rollback as restoring the whole settings.json from the newest settings.json.bak-* file and defines success solely as the restore command exiting 0. This directly contradicts \u00a79.10 and \u00a79.10a, which state that whole-file .bak restores are not the rollback because they undo ~12 other installers. Furthermore, testing only that the restore command exits 0 passes vacuously without proving that the kill switch works or that rollback functions while the gate is denying.",
+   "why_blocking": "AC-10 is an acceptance criterion that cannot fail (passes even if the defect it targets is present), executes a whole-file restore that causes configuration data loss across other tooling installers, and fails to verify the rollback path."
+  }
+ ],
+ "p2": [
+  {
+   "where": "spec.md \u00a716 vs \u00a717",
+   "issue": "Goal command in \u00a716 includes AC-10 in Stage 1-2 while asserting 'no settings.json edits', but \u00a717 implementation sequence assigns AC-10 to Phase 3 where hook installation and settings.json modifications occur."
+  },
+  {
+   "where": "engineering.md #rollback",
+   "issue": "engineering.md claims rollback is 'Proved by AC-10 on each machine' and quotes 'Tested while the gate is denying (AC-10)', but spec.md \u00a715 AC-10 was not updated to test the kill switch while the gate is denying."
+  }
+ ],
+ "files_reviewed": [
+  "spec.md",
+  "engineering.md"
+ ],
+ "model": "gemini-3.8-flash"
+}
