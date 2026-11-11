@@ -1,9 +1,9 @@
 ---
 type: index
 name: Wiki/analyst
-description: OKF index — 701 concepts, 0 subfolders
+description: OKF index — 711 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-11-09
+updated: 2026-11-11
 ---
 
 <!-- okf:generated -->
@@ -623,6 +623,14 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-11-08-what-does-the-evidence-say-about-q]] — 2026-11-08-what-does-the-evidence-say-about-q
 - [[2026-11-08-what-does-the-evidence-say-about-research-topic]] — 2026-11-08-what-does-the-evidence-say-about-research-topic
 - [[2026-11-08-what-does-the-evidence-say-about-what-s-competit]] — 2026-11-08-what-does-the-evidence-say-about-what-s-competit
+- [[2026-11-10-what-does-the-evidence-say-about-ccw-churn-risk]] — 2026-11-10-what-does-the-evidence-say-about-ccw-churn-risk
+- [[2026-11-10-what-does-the-evidence-say-about-q]] — 2026-11-10-what-does-the-evidence-say-about-q
+- [[2026-11-10-what-does-the-evidence-say-about-research-topic]] — 2026-11-10-what-does-the-evidence-say-about-research-topic
+- [[2026-11-10-what-does-the-evidence-say-about-what-s-competit]] — 2026-11-10-what-does-the-evidence-say-about-what-s-competit
+- [[2026-11-11-what-does-the-evidence-say-about-ccw-churn-risk]] — 2026-11-11-what-does-the-evidence-say-about-ccw-churn-risk
+- [[2026-11-11-what-does-the-evidence-say-about-q]] — 2026-11-11-what-does-the-evidence-say-about-q
+- [[2026-11-11-what-does-the-evidence-say-about-research-topic]] — 2026-11-11-what-does-the-evidence-say-about-research-topic
+- [[2026-11-11-what-does-the-evidence-say-about-what-s-competit]] — 2026-11-11-what-does-the-evidence-say-about-what-s-competit
 - [[breach-review-2026-06-10]] — breach-review-2026-06-10
 - [[breach-review-2026-06-11]] — breach-review-2026-06-11
 - [[breach-review-2026-06-13]] — breach-review-2026-06-13
@@ -711,6 +719,8 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[breach-review-2026-11-06]] — breach-review-2026-11-06
 - [[breach-review-2026-11-07]] — breach-review-2026-11-07
 - [[breach-review-2026-11-08]] — breach-review-2026-11-08
+- [[breach-review-2026-11-10]] — breach-review-2026-11-10
+- [[breach-review-2026-11-11]] — breach-review-2026-11-11
 - [[launchd-relay-proof-20260610085710]] — Launchd relay proof
 - [[relay-proof-20260610084420]] — Relay proof
 
