@@ -47,7 +47,12 @@ EOF
     STUB="$HP/$NAME"
     SMARK="# chain-to-repo-$NAME v1"
     if [ -f "$STUB" ] && ! grep -q "$SMARK" "$STUB"; then
-      echo "BLOCKED: $STUB exists and is not the chain stub; add a call to the repo hook by hand" >&2
+      # Another delegator that already runs the repo's own hook does the same job: keep it.
+      if grep -q 'rev-parse --git-dir' "$STUB" && grep -q "hooks/$NAME" "$STUB"; then
+        echo "kept existing delegator $STUB"
+        continue
+      fi
+      echo "BLOCKED: $STUB exists and does not run the repo's own $NAME; add a call to the repo hook by hand" >&2
       exit 1
     fi
     mkdir -p "$HP"
