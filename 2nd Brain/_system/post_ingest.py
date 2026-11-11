@@ -29,7 +29,10 @@ import sys
 import time
 from pathlib import Path
 
-REPO = Path(os.environ.get("BRAIN1_REPO", str(Path.home() / "2nd-brain"))).resolve()
+# Default to the vault this file lives in, so the loop works wherever a machine keeps its
+# checkout (MacBook ~/2nd-brain, Mini "~/2nd Brain"). A fixed home path made the Mini report
+# UNAVAILABLE (UNI-3311, 11/11/2026).
+REPO = Path(os.environ.get("BRAIN1_REPO", str(Path(__file__).resolve().parents[2]))).resolve()
 INDEX_ROOTS = [REPO / "2nd Brain", REPO / "Wiki"]
 OKF = REPO / "2nd Brain" / "_system" / "okf-index.py"
 SYNC = Path(os.environ.get(
