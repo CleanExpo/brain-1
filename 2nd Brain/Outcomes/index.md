@@ -1,9 +1,9 @@
 ---
 type: index
 name: Outcomes
-description: OKF index — 72 concepts, 13 subfolders
+description: OKF index — 74 concepts, 12 subfolders
 okf_version: "0.1"
-updated: 2026-11-09
+updated: 2026-11-11
 ---
 
 <!-- okf:generated -->
@@ -14,7 +14,6 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 ## Subfolders
 - [[2026-10-16-argon-writing-agent-ready-web/index]]
 - [[2026-10-16-synthex-ree-search-intelligence/index]]
-- [[Outcomes/index]]
 - [[carsi/index]]
 - [[dr-ai-website-preview-2026-07-13/index]]
 - [[organic-growth/index]]
@@ -27,7 +26,6 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[work-discovery/index]]
 
 ## Concepts
-- [[2026-10-26-proof-loop-spec]] — Proof Loop spec (replace the false-positive system): spec-only outcome, gate PASS, awaits Phill 3 yes/no
 - [[2026-05-26-nexus-daily-brief]] — Nexus Daily Operating Brief — 2026-05-26
 - [[2026-05-27-nexus-daily-brief]] — Nexus Daily Operating Brief — 2026-05-27
 - [[2026-05-28-nexus-daily-brief]] — Unite-Group Nexus Daily Operating Brief — 2026-05-28
@@ -94,14 +92,12 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-10-21-developer-docs-digest]] — Developer docs digest — first ingest (21/10/2026)
 - [[2026-10-22-ai-service-ideas-catalogue]] — AI service ideas catalogue — first intake (22/10/2026)
 - [[2026-10-22-nexus-mission-control-research-library]] — Nexus Mission Control research library (22/10/2026)
+- [[2026-10-23-ra-document-requirements]] — RestoreAssist AU document requirements and audit (23/10/2026)
 - [[2026-10-24-board-nexus-os-charter]] — Board on the Nexus OS charter (24/10/2026)
 - [[2026-10-24-nexus-landing-page-research]] — Nexus landing page research and the Website Operating System, night of 24/10/2026: Nine research pages, the confirmed charter, the Piece Register (521 pieces) in the vault with its self-audit, the /spm spec draft, three design treatments judged blind and published to the canvas, the decision card; what is still missing and what only Phill can decide
 - [[2026-10-24-nexus-os-charter]] — Nexus OS charter v0, and overnight build start
+- [[2026-10-26-proof-loop-spec]] — Outcome: Proof Loop spec (replace the false-positive system), 26/10/2026
 - [[client-programme-oversight-latest]] — Client Programme Oversight — latest receipt
 - [[daily_ops_template]] — Daily ops — YYYY-MM-DD
 - [[weekly_scorecard]] — Weekly scorecard — Week YYYY-WW
-- [[2026-10-22-ai-service-ideas-catalogue]] — AI service ideas catalogue first intake: 31 Next New Thing episodes, 171-video channel catalog, GitHub/HF/X tools radar; YouTube history and Discord not reached; not committed
-- [[2026-10-20-codex-paid-tools-readiness]] — Codex paid tools readiness evidence snapshot: native hooks/editor authentication, 03:48 creative credits, permanent branded Remotion route, four Claude identities/current capacity, two Cursor desktops, remaining review and storage gates
-- [[2026-10-15-wool-course-plaud-import]] — Six Plaud wool-course discussions imported with complete available transcripts, source provenance and coverage caveats
-- [[2026-10-23-ra-document-requirements]] — RestoreAssist AU document requirements (10 notes + checklist JSON under Wiki/knowledge/restoreassist-documents) and read-only audit of origin/main d34ea862; not legal advice; not committed
 

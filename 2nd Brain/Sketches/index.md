@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sketches
-description: OKF index — 26 concepts, 0 subfolders
+description: OKF index — 27 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-11-09
+updated: 2026-11-11
 ---
 
 <!-- okf:generated -->
@@ -22,6 +22,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[12-control-panel-shell]] — Fat-marker sketch — Control Panel shell (UNI-2339 implement path)
 - [[13-nexus-mission-control]] — Fat-marker sketch — Nexus Mission Control (rev 3, grill-closed)
 - [[14-lexicon-vocabulary-layer]] — Sketch — the lexicon / vocabulary layer
+- [[14-pdo-goal-analyze-async]] — Sketch: Pi-Dev-Ops goal analysis, submit then poll
 - [[15-lookahead]] — Sketch — lookahead
 - [[16-harness-guardrail-audit]] — Sketch 16 — Harness Guardrail Audit (bloat vs load-bearing)
 - [[17-system-one-decisions]] — Sketch 17 — "Smart if-statements" for Pi-Dev-Ops (Jev / jevlike)

@@ -1,7 +1,7 @@
 ---
 type: index
 name: inbox
-description: OKF index — 55 concepts, 0 subfolders
+description: OKF index — 54 concepts, 0 subfolders
 okf_version: "0.1"
 updated: 2026-11-11
 ---
@@ -66,5 +66,4 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[tradehall-whole-hall-reference-design-direction-10-10-2026]] — TradeHall whole-Hall reference design direction — 10/10/2026
 - [[tradehall-wp01-resumed-source-custody-and-inactive-callback-reconciliation-08-10-2026]] — TradeHall WP01 resumed source custody and inactive callback reconciliation — 08/10/2026
 - [[voicestudio-offline-mobile-candidate-and-model-rights-boundary-24-10-2026]] — VoiceStudio offline mobile candidate and model rights boundary — 24/10/2026
-- [[voicestudio-offline-qualification-coverage-09-11-2026]] — VoiceStudio offline qualification coverage — 09/11/2026
 

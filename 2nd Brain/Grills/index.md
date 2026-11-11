@@ -1,9 +1,9 @@
 ---
 type: index
 name: Grills
-description: OKF index — 20 concepts, 0 subfolders
+description: OKF index — 21 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-11-09
+updated: 2026-11-11
 ---
 
 <!-- okf:generated -->
@@ -20,6 +20,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[12-control-panel-shell]] — Grill transcript — Control Panel shell (UNI-2339)
 - [[13-nexus-mission-control]] — Grill transcript — nexus-mission-control
 - [[14-lexicon-vocabulary-layer]] — Grill transcript
+- [[14-pdo-goal-analyze-async]] — Grill transcript — pdo-goal-analyze-async
 - [[15-lookahead]] — Grill transcript
 - [[16-harness-guardrail-audit]] — Grill transcript — harness-guardrail-audit
 - [[18-owners-corner]] — Grill transcript — owners-corner
@@ -33,4 +34,3 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[25-founder-batch-2026-11-09]] — Grill transcript: founder batch 09/11/2026
 - [[ra-first-paying-clients-2026-10-12]] — Grill transcript — RestoreAssist: first paying clients
 
-- [[14-pdo-goal-analyze-async]] - Pi-Dev-Ops goal analysis submit-then-poll (card M-PDO-GOAL-ANALYZE-ASYNC), resolved 2026-11-08 (Q1-Q9)

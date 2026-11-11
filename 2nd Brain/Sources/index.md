@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sources
-description: OKF index — 59 concepts, 7 subfolders
+description: OKF index — 67 concepts, 7 subfolders
 okf_version: "0.1"
-updated: 2026-11-09
+updated: 2026-11-11
 ---
 
 <!-- okf:generated -->
@@ -65,15 +65,6 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[OpenAI's Monopoly Is Over! Local Intelligence is Finally Here]] — OpenAI's Monopoly Is Over! Local Intelligence is Finally Here: Get lifetime access to my SaaS bundle (for a one-time purchase):👉️ https://simonl.ink/founderstack(Right now - $300 OFF the original price)
 - [[README]] — Sources — inbox
 - [[SOURCE-LIBRARY]] — Source Library
-- [[agents/2026-08-17-techjacks-10-best-hermes-agent-skills]] — Tech Jacks "10 Best Hermes Agent Skills", captured 17/08/2026 via Exa (WebFetch 403); v0.19.0 figures; ingested to [[hermes-agent-skills]]
-- [[ra-docreq-ato-tax-invoices-2026-10-23]] — ATO and business.gov.au: tax invoice and invoice requirements, captured 23/10/2026 for [[knowledge/restoreassist-documents/ra-docreq-00-hub]]
-- [[ra-docreq-acl-consumer-guarantees-warranty-text-2026-10-23]] — ACL: services guarantees, proof of transaction and warranty text, captured 23/10/2026 for [[knowledge/restoreassist-documents/ra-docreq-00-hub]]
-- [[ra-docreq-acl-unsolicited-consumer-agreements-2026-10-23]] — ACL: unsolicited consumer agreements, cooling-off, emergency repair contract, captured 23/10/2026 for [[knowledge/restoreassist-documents/ra-docreq-00-hub]]
-- [[ra-docreq-acl-unfair-contract-terms-penalties-2026-10-23]] — Unfair contract terms (ACL s23-25, s224) and late-fee penalty doctrine, captured 23/10/2026 for [[knowledge/restoreassist-documents/ra-docreq-00-hub]]
-- [[ra-docreq-electronic-transactions-act-signatures-2026-10-23]] — Electronic Transactions Act 1999 s10: electronic signatures, captured 23/10/2026 for [[knowledge/restoreassist-documents/ra-docreq-00-hub]]
-- [[ra-docreq-privacy-app5-collection-notice-2026-10-23]] — OAIC APP 5 collection notice and small business exemption, captured 23/10/2026 for [[knowledge/restoreassist-documents/ra-docreq-00-hub]]
-- [[ra-docreq-whs-swms-asbestos-model-regs-2026-10-23]] — Model WHS Regulations: SWMS and pre-2004 asbestos assumption, captured 23/10/2026 for [[knowledge/restoreassist-documents/ra-docreq-00-hub]]
-- [[ra-docreq-state-home-building-licensing-2026-10-23]] — State home building thresholds, licensing and licence-number display, captured 23/10/2026 for [[knowledge/restoreassist-documents/ra-docreq-00-hub]]
 - [[Seu Agente de Código começa cego em toda tarefa (o Graft resolve isso)]] — Seu Agente de Código começa cego em toda tarefa (o Graft resolve isso): Graft é uma ferramenta que cria uma estrutura de grafo no seu projeto e consegue: reduzir tokens, fazer a IA responder mais rápido e garantir entregas melhores!⭐ Conheça a Formação Claude Code: http
 - [[These 5 Claude Code Mods Are Insanely Good]] — These 5 Claude Code Mods Are Insanely Good: Five Claude Code mods that save you, Blast Radius stops destructive commands, Replay Theater shows edits in order, and three more that catch what the built-ins miss.Claude Code shipped mods on Octob
 - [[This Fixes Claude's Biggest Problem (Karpathy's Method)]] — This Fixes Claude's Biggest Problem (Karpathy's Method): Granola is the AI notepad for professionals in back-to-back meetings.Try Granola for Free today! https://go.granola.ai/austin-marcheseIn this video, we solve Claudes biggest problem, it's memory an
@@ -81,6 +72,14 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[This ONE Claude Skill Helps You Think Clearer Than 99% of People]] — This ONE Claude Skill Helps You Think Clearer Than 99% of People: Get the FREE Roast Room council: https://www.skool.com/ai-automation-society/about?el=roast-room-council&hcategory=youtube-videos&utm_campaign=free-groupFREE First Client SOP: https://app.aiautomatio
 - [[You Should Be Using Jev’s Browser Agent, Here’s Why]] — You Should Be Using Jev’s Browser Agent, Here’s Why: 🚀Join the Agentic Academy: https://skool.com/scrapesGrab the Jev Browser doc here: https://skool.com/scrapesai👀 Get Customers from ChatGPT: https://dub.sh/rankspot-ytDon't miss the next build - h
 - [[i built an open source keyword research tool]] — i built an open source keyword research tool: I built Keyword Pro because I wanted one place to see what people search for, why they search, how difficult the keywords are, and where the useful opportunities are.Keyword Pro is a local, open-sou
+- [[ra-docreq-acl-consumer-guarantees-warranty-text-2026-10-23]] — Australian Consumer Law: services guarantees, proof of transaction and the mandatory warranty-against-defects text
+- [[ra-docreq-acl-unfair-contract-terms-penalties-2026-10-23]] — Unfair contract terms for small business (ACL s23-25, s224) and the penalty doctrine for late fees (Paciocco, HCA 2016)
+- [[ra-docreq-acl-unsolicited-consumer-agreements-2026-10-23]] — Australian Consumer Law: unsolicited consumer agreements, cooling-off and the emergency repair contract exception
+- [[ra-docreq-ato-tax-invoices-2026-10-23]] — ATO and business.gov.au: tax invoice and invoice requirements
+- [[ra-docreq-electronic-transactions-act-signatures-2026-10-23]] — Electronic Transactions Act 1999 (Cth) s10: electronic signatures
+- [[ra-docreq-privacy-app5-collection-notice-2026-10-23]] — OAIC APP guidelines chapter 5: collection notice (APP 5) and the small business exemption
+- [[ra-docreq-state-home-building-licensing-2026-10-23]] — State and territory home building thresholds: licensing, written contracts, deposits, home warranty and licence-number display
+- [[ra-docreq-whs-swms-asbestos-model-regs-2026-10-23]] — Model WHS Regulations (5 December 2025): SWMS for high risk construction work and the pre-2004 asbestos assumption
 - [[sfc-v1-abr-access-and-sole-trader-names-2026-10-22]] — ABR ABN Lookup web services: access terms, public data and sole-trader names
 - [[sfc-v1-au-agency-redesign-pricing-onboarding-2026-10-22]] — Australian agency website design and redesign: published prices, inclusions and onboarding
 - [[sfc-v1-au-privacy-spam-acl-obligations-2026-10-22]] — Privacy Act, Spam Act and Australian Consumer Law obligations for the website-redesign sign-up flow
