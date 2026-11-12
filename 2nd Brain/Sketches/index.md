@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sketches
-description: OKF index — 27 concepts, 0 subfolders
+description: OKF index — 28 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-11-11
+updated: 2026-11-12
 ---
 
 <!-- okf:generated -->
@@ -34,6 +34,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[carsi-course-rebuild-credentials-features]] — CARSI Course Rebuild — Own Credentials + Full Learning Feature Set
 - [[durable-agent-harness-2026-10-14]] — Durable Agent Harness — fat-marker sketch
 - [[heygen-render-failure-recovery]] — HeyGen Render Failure — Recovery Runbook
+- [[one-shot-idea-method-2026-11-12]] — Sketch: Method to one-shot an idea (Mission Control)
 - [[overnight-quick-wins-2026-08-22]] — Quick-Win Money Map — Overnight Builds ($0 in, $$$ out)
 - [[ra-first-paying-clients-2026-10-11]] — RestoreAssist — from "not working" to first paying clients (fat marker)
 - [[synthex-aeo-6-pack-2026-08-23]] — Synthex AEO 6-Pack — Content Briefs
