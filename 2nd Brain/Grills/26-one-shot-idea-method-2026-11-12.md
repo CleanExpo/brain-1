@@ -133,6 +133,12 @@ Eleven questions asked; Phill accepted one recommendation (Q1) and overrode ten.
 - Writing "live", "working" or "deployed" on a card where nothing was seen running.
 - Changing runner labels beyond decision 5.
 
+**Corrections by the lead after the last answer (12/11/2026, from reading the files):**
+- Q7 said Jev could join the red team for Pi-Dev-Ops ideas on day one. That was wrong. The lead had checked that `.jev-approved.json` exists, not what it allows. It allows exactly four files under `jev_platform/` and two fixed question templates; an idea's plan or prompt is not on it. Jev needs a new approved question and the prompt's bytes approved in a reviewed commit, and since the prompt is only committed at GO, Jev's turn can only come after GO. Decided item 7 is to be read with this.
+- Q6 said each question goes to "the phone channel Mission Control already uses for `/idea`". The server already sends Telegram messages from its watchdogs, but the idea pipeline sends none, so the phone copy is new wiring that reuses an existing sender.
+- Decided item 7 calls abliteration "a fourth voice". Phill's answer set a cap for it; treating it as a red-team voice is the lead's reading. It is left out of the first build until the sign-in and the rule change.
+- New lead's default: if the product on an idea was defaulted and not confirmed by Phill himself, no paid engine runs for that idea.
+
 **Appetite (Shape Up time budget):** 1w
 
 **Next step:** fold these decisions into the design (`~/session-handoffs/one-shot-idea-method-20261112.md`), answer the pending Codex review of that design, then hand the build to an Opus session through `/spm`.
