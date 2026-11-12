@@ -54,6 +54,15 @@ Consequences for the build (lead's design, not asked): the answer is read plainl
 
 ## Q7: Which engines the first red team uses
 **My recommendation:** Codex is the challenger and Cursor steps in when Codex is at its limit; Jev and every other engine wait for version two. Both are live subscription lanes today (`lane_registry.py --list`, read 12/11/2026), so the red team costs nothing extra and works for CCW ideas as well.
+**Phill's answer:** "Add Jev"
+**Resolution:** DECIDED (override): the first red team is Codex (challenger), Cursor (stand-in when Codex is at its limit) and Jev as an added voice.
+
+Consequences, from the standing Jev rule (`~/.claude/CLAUDE.md`), not asked: Jev is advisory and never clears or blocks; every Jev run carries a hard `--max-usd` inside the $20 a day cap; only files listed in a committed `.jev-approved.json` are sent; Jev stays off CCW ideas until Toby's written approval is on file, so a CCW red team is Codex and Cursor only. Jev is the one metered engine in the method, so the allowance-cap branch now has a dollar part.
+
+Read from the repositories (local `origin/main` refs on the Mini, 12/11/2026, not fetched in this step): `.jev-approved.json` is PRESENT in Pi-Dev-Ops and absent in Synthex, RestoreAssist, Unite-Group, CARSI, Disaster-Recovery, DR-NRPG, CCW-CRM and skills-library. So on day one Jev can only join the red team for Pi-Dev-Ops ideas. For any other product the red team runs on Codex and Cursor until that product's repository commits its own approval file, which is a reviewed change in that repository and not something the method creates.
+
+## Q8: Who decides when builder and challenger still disagree after two rounds
+**My recommendation:** you do, at GO. Any point still disputed after two rounds stops the idea at GO, even an internal-tooling idea, and the screen shows both positions in one line each with my recommendation. A model that settles its own dispute is marking its own work, which the 24/03/2026 Anthropic finding says skews positive.
 **Phill's answer:** (waiting)
 **Resolution:** (open)
 
