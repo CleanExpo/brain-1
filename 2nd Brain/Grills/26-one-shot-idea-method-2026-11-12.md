@@ -63,6 +63,18 @@ Read from the repositories (local `origin/main` refs on the Mini, 12/11/2026, no
 
 ## Q8: Who decides when builder and challenger still disagree after two rounds
 **My recommendation:** you do, at GO. Any point still disputed after two rounds stops the idea at GO, even an internal-tooling idea, and the screen shows both positions in one line each with my recommendation. A model that settles its own dispute is marking its own work, which the 24/03/2026 Anthropic finding says skews positive.
+**Phill's answer:** "Lead decides"
+**Resolution:** DECIDED (override): when builder and challenger still disagree after two rounds, the lead model settles it and the idea keeps moving.
+
+Consequences (lead's design, not asked): this matches the standing rule for plans (`~/.claude/CLAUDE.md`, review rounds: after round 2, park the findings, tell Phill in one line, keep building). So each settled dispute is written down with both positions and the lead's reason, parked on the card, listed at the top of the one-shot prompt as "disputed, settled by lead", and sent to Phill as one line. He sees it at GO for a product or CCW idea and at merge for an internal one.
+
+Limit that this answer does not change, from the same standing rule: it covers disputes about the plan and the prompt (step 4). For built code (step 8) the review tiers still bind: a blocking finding on a Tier 1 area (sign-in, permissions, payments, database changes, customer data, secrets) is fixed and re-reviewed until it passes, and the lead cannot settle it away. Known weakness, recorded and not re-argued: at step 4 the plan is the lead's own work, so the lead is settling a dispute it is party to; the written record shown at GO and merge is the check on that.
+
+## Branch answered from the codebase, not asked: where the one-shot prompt is kept
+One home, per the no-go on a second store. Before GO the draft sits on the idea card in the store Mission Control already has (`.harness/idea-pipeline/`). At GO it is committed in the product's own repository as the spec with its locked finish lines, where the Done contract already lives (`.claude/done/`); the idea card and the Linear ticket then hold a link and the file's hash, never a copy. Resolution: DECIDED (by existing convention; lead's design, open to challenge in the pitch).
+
+## Q9: Allowance cap per idea
+**My recommendation:** Jev is hard-stopped at $2 per idea, which leaves room for ten ideas a day inside the $20 cap. The subscription engines need no new cap beyond the two rounds already decided; when one is at its limit the idea waits and never moves to a paid engine. What one Jev run costs has not been measured here, so $2 is an estimate to tighten after the first ideas.
 **Phill's answer:** (waiting)
 **Resolution:** (open)
 
