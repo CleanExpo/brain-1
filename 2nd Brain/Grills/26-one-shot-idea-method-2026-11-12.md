@@ -75,6 +75,13 @@ One home, per the no-go on a second store. Before GO the draft sits on the idea 
 
 ## Q9: Allowance cap per idea
 **My recommendation:** Jev is hard-stopped at $2 per idea, which leaves room for ten ideas a day inside the $20 cap. The subscription engines need no new cap beyond the two rounds already decided; when one is at its limit the idea waits and never moves to a paid engine. What one Jev run costs has not been measured here, so $2 is an estimate to tighten after the first ideas.
+**Phill's answer:** "$1/idea is plenty for Jev & $1 for Obliteration is plenty also"
+**Resolution:** DECIDED (override): Jev is hard-stopped at $1 per idea, and abliteration (read from "Obliteration"; the lead's reading) is hard-stopped at $1 per idea. Codex and Cursor keep the two-round limit and wait when at their limit.
+
+Consequences (lead's design, not asked): this answer names abliteration as a fourth red-team voice, which Q7 did not include, so the red team is now Codex, Cursor, Jev and abliteration. It sets a spending limit; it does not by itself switch abliteration on. Two earlier conditions still stand and both are Phill's: his sign-in to the service, and the wording change to the accounts-only rule in `~/.claude/CLAUDE.md`, which today names Jev as the only paid exception. Until both are done the abliteration step is skipped and the card says "not run", never "passed". Lead's cautious defaults, open to override: abliteration stays off CCW ideas the same way Jev does, and its spend counts inside the same $20 a day as Jev. Worst case per idea is $2 of paid spend.
+
+## Q10: What "live" means for an idea with no web page
+**My recommendation:** every one-shot prompt names its own live check before GO: one command or one screen that shows the new behaviour in its real place. "Live" means that check was run after merge by an engine that did not build it, and the output is saved on the card. Your Done rule already says a merge is not "working" until the behaviour has been seen running.
 **Phill's answer:** (waiting)
 **Resolution:** (open)
 
