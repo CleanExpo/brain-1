@@ -14,6 +14,32 @@ Not asked because already decided: autonomy for internal tooling (decision 5, 12
 
 ## Q1: Which ideas enter the method
 **My recommendation:** only ideas Phill marks PROMOTE (the one-word verdict the panel already has). Scouting plus a red-team round spends Fable and Codex allowance, and most ideas get parked; every other branch (cost cap, queueing, where the grill sits) depends on this.
+**Phill's answer:** "Default"
+**Resolution:** DECIDED (recommendation accepted)
+
+## Q2: Which kind of idea the first version handles
+**My recommendation:** ideas about your own internal tooling in Pi-Dev-Ops only, for the first version. GO already files its ticket to that one project by default (`IDEA_GO_PROJECT`), decision 5 already lets internal tooling start on its own, and a mistake there touches no client. Product and client-facing ideas come in the second version, once one internal idea has gone from prompt to live.
+**Phill's answer:** "Include products"
+**Resolution:** DECIDED (override): the first version handles product ideas as well as internal tooling.
+
+Consequences read from the code, not asked (Pi-Dev-Ops `origin/main` `1b2bcd96`): the registry lists 16 projects (`config/harness/projects.json`), an idea card has no product field, and GO files every idea to the one project named by `IDEA_GO_PROJECT` (default `pi-dev-ops`). So the build must add a product to each idea card and file GO to that product's project. Lead's design default: the scout step proposes the product and Phill confirms it as the first grill question on that idea. Decision 5 still holds: a product idea waits for GO.
+
+## Q3: Which products are in for the first version
+**My recommendation:** your own products in (RestoreAssist, CARSI, Synthex, Disaster Recovery and NRPG, Unite-Group); CCW out until the second version. CCW-CRM is a paying client's live system, and your own rule needs Toby's written approval before CCW code or data goes to a second-vendor reviewer, which the red-team step does on every idea.
+**Phill's answer:** "Include CCW"
+**Resolution:** DECIDED (override): CCW is in the first version alongside Phill's own products.
+
+Correction by the lead: the recommendation worded the Toby rule wider than it is written. The standing rule (`~/.claude/CLAUDE.md`, Jev exception) is that CCW code or data goes to Jev only with Toby's written approval. It names Jev, not every second-vendor reviewer. So for CCW ideas the red team runs on the Codex and Cursor subscription lanes, and Jev stays off CCW until Toby's written approval is on file. This answer does not change that rule.
+
+## Q4: Where the grill happens
+**My recommendation:** in a Claude desktop chat for the first version, with every question and answer written back to the idea card. A grill needs lookups between questions (Q2 here changed Q3 after a read of the code), which a chat already does; a question screen inside the Mission Control panel is the largest piece of new front end and can follow in version two.
+**Phill's answer:** "In the panel"
+**Resolution:** DECIDED (override): the grill happens inside the Mission Control Idea panel in the first version.
+
+Consequences for the build (lead's design, not asked): the idea card gains a question block showing one question at a time, the recommended answer as a one-press button, and a free-text box for an override. Each answer is stored on the card verbatim and starts a read-only runner job that does any lookups and writes the next question, so the lookups a chat would do still happen between questions.
+
+## Q5: What happens when a grill question goes unanswered
+**My recommendation:** the idea waits, for every kind of idea, and the card shows "waiting on you" on the panel. Nothing proceeds on the recommended answers by itself. A grill that answers its own questions is the scout agreeing with itself, which is the skin-deep fault this method exists to remove.
 **Phill's answer:** (waiting)
 **Resolution:** (open)
 
