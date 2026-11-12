@@ -47,6 +47,13 @@ Consequences for the build (lead's design, not asked): every answer taken this w
 
 ## Q6: How long a question waits before the default is taken
 **My recommendation:** 24 hours, with the time left shown on the card. That covers a working day and a night, so a question asked late is still there in the morning, and no idea stalls for longer than a day.
+**Phill's answer:** "One hour"
+**Resolution:** DECIDED (override): a grill question waits one hour, then the recommended answer is taken.
+
+Consequences for the build (lead's design, not asked): the answer is read plainly, so the hour runs round the clock; a question asked while Phill is away from the panel will usually default. Two design defaults follow: the card shows the minutes left, and each new question is also sent to the phone channel Mission Control already uses for `/idea`, so the hour is a real chance to answer. Whether the clock should pause outside working hours is a RABBIT HOLE, to revisit after the first ideas have run.
+
+## Q7: Which engines the first red team uses
+**My recommendation:** Codex is the challenger and Cursor steps in when Codex is at its limit; Jev and every other engine wait for version two. Both are live subscription lanes today (`lane_registry.py --list`, read 12/11/2026), so the red team costs nothing extra and works for CCW ideas as well.
 **Phill's answer:** (waiting)
 **Resolution:** (open)
 
