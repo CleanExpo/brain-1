@@ -82,6 +82,15 @@ Consequences (lead's design, not asked): this answer names abliteration as a fou
 
 ## Q10: What "live" means for an idea with no web page
 **My recommendation:** every one-shot prompt names its own live check before GO: one command or one screen that shows the new behaviour in its real place. "Live" means that check was run after merge by an engine that did not build it, and the output is saved on the card. Your Done rule already says a merge is not "working" until the behaviour has been seen running.
+**Phill's answer:** "Merged is enough"
+**Resolution:** DECIDED (override): for an idea with no web page the method ends at merge. There is no separate after-merge check step for those ideas.
+
+Consequences (lead's design, not asked): the proof for such an idea is all done before merge, at step 8, where another vendor opens the built thing against the locked finish lines; that step is unchanged. An idea with a web page keeps its live check after merge, because this answer was about ideas without one.
+
+Limit that this answer does not change, from the standing rules (`~/.claude/CLAUDE.md`: "A merged fix needs observed runtime behavior before it is called deployed or working"; Done gate): the card's final state for these ideas reads "merged", and the method never writes "live", "working" or "deployed" on a card where nothing was seen running. The step is dropped; the word is not borrowed.
+
+## Q11: Appetite (time budget for the build)
+**My recommendation:** two weeks, cut into small pull requests, with week one delivering scout, the panel grill and the one-shot prompt, and week two the red team and the prove step. The answers in this grill roughly doubled the first version (products, CCW, a question screen with a one-hour clock, four red-team voices, spend limits), and the red team cannot start until package A's runner exists.
 **Phill's answer:** (waiting)
 **Resolution:** (open)
 
