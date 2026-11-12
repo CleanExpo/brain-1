@@ -2,7 +2,7 @@
 type: grill
 component: one-shot-idea-method
 sketch: ../Sketches/one-shot-idea-method-2026-11-12.md
-status: in-progress
+status: resolved
 created: 2026-11-12
 ---
 
@@ -91,19 +91,48 @@ Limit that this answer does not change, from the standing rules (`~/.claude/CLAU
 
 ## Q11: Appetite (time budget for the build)
 **My recommendation:** two weeks, cut into small pull requests, with week one delivering scout, the panel grill and the one-shot prompt, and week two the red team and the prove step. The answers in this grill roughly doubled the first version (products, CCW, a question screen with a one-hour clock, four red-team voices, spend limits), and the red team cannot start until package A's runner exists.
-**Phill's answer:** (waiting)
-**Resolution:** (open)
+**Phill's answer:** "One week"
+**Resolution:** DECIDED (override): the first version gets one week.
+
+Consequences (lead's design, not asked): the week is fixed, so the scope is what gives. Cut order if it does not fit, last-needed first: abliteration wiring (off anyway until the sign-in and the rule change), Jev for products other than Pi-Dev-Ops (no approval file there yet), the phone copy of each question. Anything cut becomes a card with an owner, not a silent drop. The red team still cannot start before package A's runner exists; if that is not merged inside the week, the week delivers the product field, the scout step, the panel grill and the one-shot prompt, and the red team follows.
 
 ---
 
 ## Final state
 
+Eleven questions asked; Phill accepted one recommendation (Q1) and overrode ten. Every answer above is his words, verbatim. Text marked "lead's design" or "lead's default" is not his decision and can be challenged in the pitch.
+
 **Decided:**
+1. Entry: only ideas Phill marks PROMOTE.
+2. Kinds: internal tooling and product ideas. The idea card gains a product; GO files to that product's project; the scout proposes the product and Phill confirms it as the first grill question.
+3. Products: Phill's own products and CCW.
+4. The grill runs inside the Mission Control Idea panel: one question at a time, the recommended answer as a one-press button, a free-text box.
+5. An unanswered question takes the recommended answer, stored as "defaulted, not answered by Phill" and listed at the top of the one-shot prompt.
+6. A question waits one hour, round the clock; the card shows the minutes left and the question also goes to the phone channel.
+7. Red team: Codex challenges, Cursor stands in when Codex is at its limit, Jev is an added advisory voice (only where a repository has a committed `.jev-approved.json`; today Pi-Dev-Ops only), abliteration is a fourth voice once switched on.
+8. A dispute still open after two rounds is settled by the lead, in writing, with one line to Phill. Blocking findings on Tier 1 built code are still fixed until they pass.
+9. The one-shot prompt has one home: on the idea card until GO, then in the product's repository beside its finish lines; card and ticket hold a link and hash (answered from the codebase).
+10. Paid spend: Jev $1 per idea, abliteration $1 per idea, both hard-stopped. Subscription engines wait when at their limit.
+11. An idea with no web page ends at merge and its card reads "merged". An idea with a web page keeps its live check.
+12. Appetite: one week.
 
 **Rabbit holes (to be revisited):**
+- Whether the one-hour clock pauses outside working hours.
+- What one Jev or abliteration run costs is unmeasured; a $1 stop may end a run early. A stopped run is recorded as "not completed", never as a pass.
+- At the plan stage the lead settles a dispute it is party to; the written record at GO and merge is the only check.
+- Abliteration off CCW, and its spend counted inside the $20 a day, are lead's defaults awaiting Phill's word.
+- Approval files for Jev in the product repositories other than Pi-Dev-Ops.
+- Whether one week holds; the cut order above applies.
 
 **No-gos (explicitly excluded):**
+- A second pipeline, store or panel.
+- Auto-merge. Merge is Phill's.
+- Any paid engine other than Jev, and abliteration once Phill has signed in and changed the accounts-only rule. No abliteration call before both.
+- Jev on CCW code or data without Toby's written approval.
+- Moving an idea to a paid engine because a subscription engine is at its limit.
+- Writing "live", "working" or "deployed" on a card where nothing was seen running.
+- Changing runner labels beyond decision 5.
 
-**Appetite (Shape Up time budget):**
+**Appetite (Shape Up time budget):** 1w
 
-**Next step:** promote to `Pitches/one-shot-idea-method.md`
+**Next step:** fold these decisions into the design (`~/session-handoffs/one-shot-idea-method-20261112.md`), answer the pending Codex review of that design, then hand the build to an Opus session through `/spm`.

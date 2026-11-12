@@ -1,9 +1,9 @@
 ---
 type: sketch
 component: one-shot-idea-method
-status: draft
-rabbit_holes: []
-no_gos: [second-pipeline-or-store, auto-merge, api-key-lanes-other-than-jev, abliteration-before-sign-in, changing-runner-labels-beyond-decision-5]
+status: grilled
+rabbit_holes: [answer-clock-outside-working-hours, paid-run-cost-unmeasured, lead-settles-own-plan-dispute, abliteration-ccw-and-daily-cap-defaults, jev-approval-files-other-repos, one-week-fit]
+no_gos: [second-pipeline-or-store, auto-merge, paid-engines-other-than-jev-and-abliteration, abliteration-before-sign-in-and-rule-change, jev-on-ccw-without-toby-approval, paid-fallback-at-quota, live-word-without-observed-run, changing-runner-labels-beyond-decision-5]
 created: 2026-11-12
 ---
 
@@ -49,9 +49,20 @@ Exists in Mission Control today (Pi-Dev-Ops `origin/main` `1b2bcd96`): steps 1, 
 - The plan lane runs one `claude -p` call with no model named and with Bash, Edit and Write denied.
 - The idea card store is JSON under `.harness/idea-pipeline/`; the panel takes a one-word verdict only.
 
+All ten branches resolved on 12/11/2026; answers and the final state are in the grill transcript.
+
 RABBIT HOLES:
+- Whether the one-hour answer clock pauses outside working hours.
+- Cost of one Jev or abliteration run is unmeasured against the $1 per idea stop.
+- The lead settles plan-stage disputes it is party to.
+- Abliteration off CCW and inside the $20 a day: lead's defaults awaiting Phill's word.
+- Jev approval files for product repositories other than Pi-Dev-Ops.
+- Whether one week holds.
 
 NO-GOS:
 - A second pipeline, store or panel.
 - Auto-merge.
-- Any API-key lane other than Jev; any abliteration call before the sign-in.
+- Any paid engine other than Jev, and abliteration once Phill has signed in and changed the accounts-only rule; no abliteration call before both.
+- Jev on CCW code or data without Toby's written approval.
+- Moving to a paid engine because a subscription engine is at its limit.
+- Writing "live", "working" or "deployed" on a card where nothing was seen running.
