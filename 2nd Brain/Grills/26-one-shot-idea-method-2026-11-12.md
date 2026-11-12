@@ -40,6 +40,13 @@ Consequences for the build (lead's design, not asked): the idea card gains a que
 
 ## Q5: What happens when a grill question goes unanswered
 **My recommendation:** the idea waits, for every kind of idea, and the card shows "waiting on you" on the panel. Nothing proceeds on the recommended answers by itself. A grill that answers its own questions is the scout agreeing with itself, which is the skin-deep fault this method exists to remove.
+**Phill's answer:** "Proceed on defaults"
+**Resolution:** DECIDED (override): an unanswered grill question is answered with the recommended answer and the idea moves on.
+
+Consequences for the build (lead's design, not asked): every answer taken this way is stored on the card as "defaulted, not answered by Phill" and listed at the top of the one-shot prompt, so the red team, the GO screen and the merge review all see which answers were never his. Read with decision 5: an internal-tooling idea can now run from PROMOTE to a pull request with no further touch from Phill until merge; a product or CCW idea still stops at GO. This answer opens one child branch: how long a question waits before the default is taken (Q6).
+
+## Q6: How long a question waits before the default is taken
+**My recommendation:** 24 hours, with the time left shown on the card. That covers a working day and a night, so a question asked late is still there in the morning, and no idea stalls for longer than a day.
 **Phill's answer:** (waiting)
 **Resolution:** (open)
 
