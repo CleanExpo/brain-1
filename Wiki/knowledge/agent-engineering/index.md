@@ -1,9 +1,9 @@
 ---
 type: index
 name: knowledge/agent-engineering
-description: OKF index — 95 concepts, 0 subfolders
+description: OKF index — 96 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-11-08
+updated: 2026-11-12
 ---
 
 <!-- okf:generated -->
@@ -17,6 +17,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[agentic-coding-model-routing-watchlist-2026-07-18]] — Agentic Coding Model Routing Watchlist 2026-07-18
 - [[ai-cybersecurity-risk-intake-2026-07-17]] — AI Cybersecurity Risk Intake 2026-07-17
 - [[ai-safety-via-debate-irving]] — AI Safety via Debate
+- [[ai-system-layers-sourced-map-2026-11-12]] — Fifteen layers of an AI agent system: in the box, build it yourself, no dependable answer found (sourced map, Nov 2026)
 - [[ailabs-channel-2026-08-scan]] — AI Labs (@AILABS-393) — channel scan, 30 most recent videos
 - [[anthropic-api-version-2026-10-21-sdk-v2]] — Anthropic API Version 2026-10-21: Sampling Params Removed, SDK Majors Bump, MIT → Apache 2.0
 - [[anthropic-claude-design]] — Claude Design and /design-sync
