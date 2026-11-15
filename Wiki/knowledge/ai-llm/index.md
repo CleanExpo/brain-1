@@ -1,9 +1,9 @@
 ---
 type: index
 name: knowledge/ai-llm
-description: OKF index — 64 concepts, 0 subfolders
+description: OKF index — 66 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-11-11
+updated: 2026-11-15
 ---
 
 <!-- okf:generated -->
@@ -17,6 +17,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[anthropic-building-effective-agents]] — Building Effective AI Agents
 - [[anthropic-claude-5-5-family-launch]] — Claude 5.5 Family Launch: Opus 5.5, Sonnet 5.5 & Haiku 5.5 — Cheaper Tiers, Thinking Can No Longer Be Disabled
 - [[anthropic-claude-fable-5-1-mythos-5-1-launch]] — Claude Fable 5.1 & Mythos 5.1: Quartered Cache-Read Pricing, Mid-Conversation Effort & Thinking Controls
+- [[anthropic-claude-fable-5-2-mythos-5-2-launch]] — Claude Fable 5.2 & Mythos 5.2 Launch: Stricter Prefix Checks, Narrowed Advisor Pool, Fast Mode at $16/$80
 - [[anthropic-claude-opus-5-launch]] — Claude Opus 5 Launch: 1M-Context Default, Thinking-On-By-Default, Effort Ladder to `max`
 - [[anthropic-claude-platform-aug-2026-watermarking-pricing]] — Anthropic Aug 2026: Claude Text Watermarking (SynthID-Text), Sonnet 5 Pricing Made Permanent, Workspace-ID Header
 - [[anthropic-claude-tool-use-documentation]] — Tool Use with Claude (Function Calling / Structured Tool Use)
@@ -34,6 +35,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[google-gemini-3-6-flash-family-launch]] — Gemini 3.6 Flash, 3.5 Flash-Lite & 3.5 Flash Cyber: Token-Efficient Flash Tier for Agentic Workloads
 - [[google-gemini-3-7-flash-launch]] — Gemini 3.7 Flash Launch: Faster Coding/Agentic Benchmarks, Default Agentic Video, Halved Introductory Price
 - [[google-gemini-4-argon-launch]] — Gemini 4 Argon: Google's First New Flagship Since Gemini 3, Plus Gemini 3.8 Flash GA
+- [[google-gemini-4-carbon-launch]] — Gemini 4 Carbon: Google's Cybersecurity-Focused Flagship, GA Nov 10 2026
 - [[gpt-3-language-models-are-few-shot-learners]] — Language Models are Few-Shot Learners (GPT-3)
 - [[gptq-post-training-quantization]] — GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers
 - [[graphrag-microsoft-local-to-global]] — From Local to Global: A Graph RAG Approach to Query-Focused Summarization (GraphRAG)

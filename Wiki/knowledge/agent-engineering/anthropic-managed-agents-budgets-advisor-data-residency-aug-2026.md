@@ -8,16 +8,16 @@ institution: "Anthropic"
 authors: ["Anthropic"]
 url: "https://platform.claude.com/docs/en/release-notes/api"
 published: 2026-08-07
-retrieved: 2026-09-06
+retrieved: 2026-11-15
 evidence_grade: A2
 grounds: [fleet-eng, synthex]
-tags: [claude-managed-agents, anthropic, agent-orchestration, session-budgets, advisor-tool, data-residency, skills, inference-hooks, api-changes, infrastructure-as-code, ant-cli]
+tags: [claude-managed-agents, anthropic, agent-orchestration, session-budgets, advisor-tool, data-residency, skills, inference-hooks, api-changes, infrastructure-as-code, ant-cli, self-hosted]
 status: verified
 ---
 
 # Claude Managed Agents: Session Budgets, Advisor Pattern, Data Residency & GitHub-Sourced Skills
 
-> **Source:** Anthropic · Claude Platform release notes (API changelog) · [Aug 7, Aug 5, Aug 19 & Sep 3, 2026 entries](https://platform.claude.com/docs/en/release-notes/api) · retrieved 2026-09-06 (direct fetch)
+> **Source:** Anthropic · Claude Platform release notes (API changelog) · [Aug 7, Aug 5, Aug 19, Sep 3 & Nov 12, 2026 entries](https://platform.claude.com/docs/en/release-notes/api) · retrieved 2026-11-15 (direct fetch)
 > **Evidence grade:** A2 — official first-party API/platform documentation, dated changelog entries.
 
 ## Why this matters
@@ -32,6 +32,7 @@ Four API additions shipped in one week to Claude Managed Agents — Anthropic's 
 - **Per-tool domain allow/block lists (Aug 19).** A Managed Agents agent's `web_search` and `web_fetch` tools (in the `agent_toolset_20260401` toolset) can now be restricted to `allowed_domains` or `blocked_domains` set on the tool's entry in the `configs` array; `web_fetch` also accepts `max_content_tokens` and `web_search` accepts `user_location`. Each `configs` entry is now identified by `name` and optionally typed, and old requests passing only `name`/`enabled`/`permission_policy` still work — Anthropic, Claude Platform release notes, Aug 19 2026.
 - **Memory stores in self-hosted sandboxes (Aug 19).** Managed Agents sessions running in a self-hosted sandbox can now attach memory stores: the Python, TypeScript, and Go SDK workers download each attached store into the sandbox at its `mount_path` and sync the agent's changes back — previously memory stores were only usable in Anthropic-hosted sandboxes — Anthropic, Claude Platform release notes, Aug 19 2026.
 - **`ant` CLI v1.30.0 — Infrastructure as Code (Sep 3).** A new `ant apply` command manages agents, environments, skills, memory stores, and deployments declaratively from files checked into a repository, generating a `claude-lock.json` lockfile to track resource state — enabling CI/CD-style workflows for consistent Managed Agents resource management across machines instead of one-off API/console changes — Anthropic, Claude Platform release notes, Sep 3 2026.
+- **Self-hosted Claude Managed Agents (Nov 12).** The whole Managed Agents service — not just self-hosted sandboxes (Aug 19, above) — can now run on the customer's own infrastructure: agents, sessions, and session history are stored there instead of on Anthropic's infrastructure. The self-hosted server still sends model inference requests out to a chosen provider (Anthropic by default). Access requires contacting an Anthropic account team — Anthropic, Claude Platform release notes, Nov 12 2026.
 
 ## Durable principles (the teaching)
 1. Hard per-session spend caps with a distinct stop reason (rather than a silent cutoff or post-hoc bill) is the correct shape for cost-guarding a long-running autonomous agent — the session state must make "stopped because of budget" distinguishable from "stopped because task complete" or "stopped because of an error."
@@ -42,6 +43,7 @@ Four API additions shipped in one week to Claude Managed Agents — Anthropic's 
 6. Domain allow/block lists on an agent's own `web_search`/`web_fetch` tools are a narrower, cheaper safety control than inference hooks or full sandboxing — appropriate when the risk is "the agent fetches the wrong site," not "the agent's entire inference stream needs external governance."
 7. Extending a hosted-runtime feature (memory stores) from the vendor's own sandbox to a self-hosted one, via a sync-on-mount/sync-back worker rather than requiring the store to live in the vendor's infrastructure, is the shape to expect when a platform wants feature parity without forcing full migration to its hosting.
 8. A dedicated declarative-apply CLI with a lockfile (`ant apply` / `claude-lock.json`) for agent-platform resources is the same Terraform/Pulumi-style convergence agent infrastructure is following elsewhere — once a platform's resources (agents, environments, skills, memory stores, deployments) are numerous enough to need version-controlled, repeatable provisioning, expect a lockfile-based apply tool rather than direct API/console mutation as the durable pattern.
+9. Self-hosting the *orchestration layer* (sessions, history, control plane) while still delegating model inference out to a chosen provider is a distinct tier from self-hosting the model weights themselves — it answers data-locality/compliance concerns about where agent state lives without requiring the customer to also run inference infrastructure. This is the same split seen in Google's "self-host the Gemini stack, not Gemini" framing (the model still runs on the vendor's cloud) — a durable pattern for any agent-runtime product that wants on-prem data-residency without giving up a hosted model.
 
 ## Key quotes (fair use — short)
 > "A session that reaches its budget pauses with the `budget_reached` stop reason instead of starting new model requests." — Anthropic, Claude Platform release notes, Aug 7 2026.

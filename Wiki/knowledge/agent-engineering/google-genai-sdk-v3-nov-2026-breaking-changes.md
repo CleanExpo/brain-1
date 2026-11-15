@@ -8,10 +8,10 @@ institution: "Google DeepMind"
 authors: ["Google"]
 url: "https://raw.githubusercontent.com/googleapis/python-genai/main/CHANGELOG.md"
 published: 2026-11-06
-retrieved: 2026-11-08
+retrieved: 2026-11-15
 evidence_grade: A2
 grounds: [fleet-eng, synthex]
-tags: [google, gemini, python-genai, sdk, breaking-change, api-version, httpx2, transcription]
+tags: [google, gemini, python-genai, sdk, breaking-change, api-version, httpx2, transcription, decisions-api, byos, thinking-level]
 status: verified
 ---
 
@@ -44,7 +44,18 @@ A major-version SDK bump ships two breaking changes that affect every `python-ge
 - **fleet-eng** — before upgrading any Gemini integration to `python-genai` v3.0.0, pin `api_version` explicitly if behaviour depends on `v1beta`-specific fields, and verify TLS/proxy connectivity under `httpx2`'s OS-trust-store default before relying on a previously working custom CA setup.
 - **synthex** — the `GenerateVideos`-disabled change should be checked against any workflow that generates video via the Gemini Developer API before upgrading; re-verify against `aistudio.google.com`/`ai.google.dev` once reachable, since this is currently UNVERIFIED as to scope/permanence.
 
+## Update — v3.1.0–v3.3.0 (Nov 10–12, 2026)
+Three further point releases shipped the following week, direct-fetched from the same official `python-genai` CHANGELOG (A2):
+- **Decisions API (v3.2.0, Nov 11).** `client.decisions.create` added to the GenAI SDKs — see the dedicated page for this capability ([[knowledge/agent-engineering/google-gemini-decisions-api-nov-2026]]).
+- **Self-hosted BYOS mode for environments (v3.2.0, Nov 11).** SDKs and CLI gain a "bring your own stack" self-hosted mode for environments, plus `system_instruction`, `custom_config`, and `environment_key` — Google, `python-genai` CHANGELOG, v3.2.0.
+- **`gemini-4-carbon` added to the Interactions `Model` enum (v3.1.0, Nov 10)** — confirms the Nov 10 GA date for Gemini 4 Carbon; see [[knowledge/ai-llm/google-gemini-4-carbon-launch]].
+- **`gemini-omni-1.2-flash` made the default `gemini-api video` model (v3.1.0, Nov 10)**, plus `xhigh` added to `ThinkingLevel` (v3.1.0, extended across all SDKs/CLI in v3.3.0) and to Interactions `ThinkingLevel` — a new, more expensive reasoning-effort tier above the existing ladder — Google, `python-genai` CHANGELOG, v3.1.0/v3.3.0.
+- **Documentation links continue migrating from `ai.google.dev` to `aistudio.google.com`** (v3.1.0) — reinforcing the migration signal already flagged in this page's original entry.
+- Not written up separately: `--flavor=interactions-eap` packaging (v3.3.0) and assorted `FinishReason`/enum additions — internal packaging/housekeeping, non-material.
+
 ## Links & further reading
 - [python-genai CHANGELOG](https://raw.githubusercontent.com/googleapis/python-genai/main/CHANGELOG.md)
 - Related: [[knowledge/agent-engineering/anthropic-api-version-2026-10-21-sdk-v2]]
 - Related: [[knowledge/agent-engineering/google-gemini-api-oct-2026-store-param-video-understanding-live-context]]
+- Related: [[knowledge/agent-engineering/google-gemini-decisions-api-nov-2026]]
+- Related: [[knowledge/ai-llm/google-gemini-4-carbon-launch]]
