@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sketches
-description: OKF index — 28 concepts, 0 subfolders
+description: OKF index — 29 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-11-12
+updated: 2026-11-15
 ---
 
 <!-- okf:generated -->
@@ -30,6 +30,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[19-owner-led-groups]] — Sketch 19 — Owner-led groups and the availability board (Owners Corner)
 - [[20-portfolio-marketing-calendar]] — Sketch: portfolio marketing calendar (Synthex)
 - [[21-founder-waiting-items]] — Sketch: clear everything waiting on Phill (03/11/2026)
+- [[26-ra-after-standard-values]] — RestoreAssist after the standard-derived values come out (fat-marker)
 - [[ai-course-carpet-cleaners-1day]] — Sketch — 1-Day AI Course for Australian Trade Business Owners (Ways to Grow Using AI)
 - [[carsi-course-rebuild-credentials-features]] — CARSI Course Rebuild — Own Credentials + Full Learning Feature Set
 - [[durable-agent-harness-2026-10-14]] — Durable Agent Harness — fat-marker sketch

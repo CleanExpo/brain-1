@@ -1,9 +1,9 @@
 ---
 type: index
 name: inbox
-description: OKF index — 54 concepts, 0 subfolders
+description: OKF index — 58 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-11-11
+updated: 2026-11-15
 ---
 
 <!-- okf:generated -->
@@ -32,6 +32,8 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[openshorts-teaching-clip-framing-candidate-21-10-2026]] — OpenShorts teaching-clip framing candidate — 21/10/2026
 - [[restoreassist-ra-7091-exact-candidate-review-25-07-2026]] — RestoreAssist RA-7091 exact-candidate review — 25/07/2026
 - [[restoreassist-rana-hardening-reconciliation-28-07-2026]] — RestoreAssist Rana hardening reconciliation — 28/07/2026
+- [[runpod-global-installation-and-verified-connection-uni-3387-13-11-2026]] — Runpod global installation and verified connection — UNI-3387 — 13/11/2026
+- [[runpod-uni-3387-final-connection-receipt-mini-verified]] — Runpod UNI-3387 final connection receipt — Mini verified
 - [[second-brain-continuous-knowledge-and-local-model-evaluation-mandate-12-08-2026]] — Second Brain continuous knowledge and local-model evaluation mandate — 12/08/2026
 - [[smoke-black-sky-accepted-raise-the-room-new-tradehall-entry-candidate-07-10-2026]] — Smoke Black Sky accepted; Raise the Room new TradeHall entry candidate — 07/10/2026
 - [[smoke-black-sky-approved-as-expohall-entry-song-07-10-2026]] — Smoke Black Sky approved as ExpoHall entry song — 07/10/2026
@@ -41,6 +43,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[smoke-black-sky-loop-edit-rejected-preserve-approved-opening-07-10-2026]] — Smoke Black Sky loop edit rejected — preserve approved opening — 07/10/2026
 - [[smoke-black-sky-revision-2-rejected-expanded-outlaw-anthem-take-3-generated-07-10-2026]] — Smoke Black Sky — revision 2 rejected; expanded outlaw anthem take 3 generated — 07/10/2026
 - [[three-js-r187-lightmapper-tradehall-static-lighting-candidate-02-11-2026]] — Three.js r187 LightMapper — TradeHall static lighting candidate, 02/11/2026
+- [[tinyhand-annotation-candidate-and-click-proof-boundary-13-11-2026]] — TinyHand annotation candidate and click-proof boundary — 13/11/2026
 - [[tradeexpo-film-spm-production-spec-and-gates-10-10-2026]] — TradeExpo film SPM production spec and gates — 10/10/2026
 - [[tradehall-and-restoration-world-source-audit-remedy-12-10-2026]] — TradeHall and Restoration World source audit remedy — 12/10/2026
 - [[tradehall-app-first-commercial-northstar-and-receiving-boundary-08-10-2026]] — TradeHall app-first commercial NorthStar and receiving boundary — 08/10/2026
@@ -66,4 +69,5 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[tradehall-whole-hall-reference-design-direction-10-10-2026]] — TradeHall whole-Hall reference design direction — 10/10/2026
 - [[tradehall-wp01-resumed-source-custody-and-inactive-callback-reconciliation-08-10-2026]] — TradeHall WP01 resumed source custody and inactive callback reconciliation — 08/10/2026
 - [[voicestudio-offline-mobile-candidate-and-model-rights-boundary-24-10-2026]] — VoiceStudio offline mobile candidate and model rights boundary — 24/10/2026
+- [[voicestudio-offline-qualification-coverage-09-11-2026]] — VoiceStudio offline qualification coverage — 09/11/2026
 

@@ -1,9 +1,9 @@
 ---
 type: index
 name: Grills
-description: OKF index — 22 concepts, 0 subfolders
+description: OKF index — 23 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-11-12
+updated: 2026-11-15
 ---
 
 <!-- okf:generated -->
@@ -33,5 +33,6 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[24-founder-batch-2026-11-06]] — Grill transcript: founder batch 06/11/2026
 - [[25-founder-batch-2026-11-09]] — Grill transcript: founder batch 09/11/2026
 - [[26-one-shot-idea-method-2026-11-12]] — Grill transcript: Method to one-shot an idea (Mission Control)
+- [[26-ra-after-standard-values]] — Grill transcript — RestoreAssist after the standard-derived values come out
 - [[ra-first-paying-clients-2026-10-12]] — Grill transcript — RestoreAssist: first paying clients
 

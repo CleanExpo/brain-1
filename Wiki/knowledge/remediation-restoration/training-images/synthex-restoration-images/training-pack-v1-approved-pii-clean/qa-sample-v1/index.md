@@ -1,9 +1,9 @@
 ---
 type: index
 name: knowledge/remediation-restoration/training-images/synthex-restoration-images/training-pack-v1-approved-pii-clean/qa-sample-v1
-description: OKF index — 0 concepts, 1 subfolders
+description: OKF index — 1 concepts, 1 subfolders
 okf_version: "0.1"
-updated: 2026-11-11
+updated: 2026-11-15
 ---
 
 <!-- okf:generated -->
@@ -13,4 +13,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 
 ## Subfolders
 - [[thumbs/index]]
+
+## Concepts
+- [[qa_visual_findings]] — Visual QA sample — Synthex Restoration Training Pack v1
 
