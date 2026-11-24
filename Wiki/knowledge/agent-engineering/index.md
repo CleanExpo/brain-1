@@ -1,9 +1,9 @@
 ---
 type: index
 name: knowledge/agent-engineering
-description: OKF index — 96 concepts, 0 subfolders
+description: OKF index — 97 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-11-12
+updated: 2026-11-15
 ---
 
 <!-- okf:generated -->
@@ -48,6 +48,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[github-actions-running-jobs-in-container]] — Running Jobs in a Container — GitHub Actions Documentation
 - [[github-collector-degraded-evidence-mode-2026-07-18]] — GitHub Collector Degraded Evidence Mode 2026-07-18
 - [[google-gemini-api-oct-2026-store-param-video-understanding-live-context]] — Gemini API SDK, Oct 21–29 2026: Default Request Storage for New Paid Projects, Video Understanding, Live In-Session Context Updates
+- [[google-gemini-decisions-api-nov-2026]] — Gemini Decisions API & Gemini Decision 1: Calibrated Multi-Choice Scoring at $0.10/MTok Input, Free Output
 - [[google-genai-sdk-v3-nov-2026-breaking-changes]] — Google python-genai SDK v3.0.0 (Nov 6 2026): Default API Version Switches to v1, httpx2 Becomes Default HTTP Client
 - [[google-open-knowledge-format]] — Open Knowledge Format (OKF)
 - [[graph-engineering-community-coinage]] — Graph engineering and fleet engineering are community coinages, not Anthropic terms
