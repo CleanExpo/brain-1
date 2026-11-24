@@ -1,9 +1,9 @@
 ---
 type: index
 name: Grills
-description: OKF index — 23 concepts, 0 subfolders
+description: OKF index — 32 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-11-15
+updated: 2026-11-25
 ---
 
 <!-- okf:generated -->
@@ -34,5 +34,14 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[25-founder-batch-2026-11-09]] — Grill transcript: founder batch 09/11/2026
 - [[26-one-shot-idea-method-2026-11-12]] — Grill transcript: Method to one-shot an idea (Mission Control)
 - [[26-ra-after-standard-values]] — Grill transcript — RestoreAssist after the standard-derived values come out
+- [[27-founder-batch-2026-11-16]] — Grill transcript: founder batch 16/11/2026
+- [[28-founder-batch-2026-11-19]] — Grill transcript: founder batch 19/11/2026
+- [[29-founder-batch-2026-11-20]] — Grill transcript: founder batch 20/11/2026
+- [[30-founder-batch-2026-11-21]] — Grill transcript: founder batch 21/11/2026
+- [[31-founder-batch-2026-11-22]] — Grill transcript: founder batch 22/11/2026
+- [[32-founder-batch-2026-11-23]] — Grill transcript: founder batch 23/11/2026
+- [[33-founder-batch-2026-11-24]] — Grill transcript: founder batch 24/11/2026
+- [[34-ccw-optix-deed-walkthrough-2026-11-24]] — Grill transcript: CCW / Optix deed, plain-English walkthrough
+- [[35-ccw-optix-rates-and-fees-2026-11-24]] — Grill transcript: CCW / Optix new rates and fees
 - [[ra-first-paying-clients-2026-10-12]] — Grill transcript — RestoreAssist: first paying clients
 

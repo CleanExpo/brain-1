@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sources
-description: OKF index — 67 concepts, 7 subfolders
+description: OKF index — 69 concepts, 7 subfolders
 okf_version: "0.1"
-updated: 2026-11-11
+updated: 2026-11-25
 ---
 
 <!-- okf:generated -->
@@ -36,6 +36,8 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[2026-10-23-ai-landing-page-generators-paste]] — AI-assisted landing page generators (pasted by Phill, 23/10/2026)
 - [[2026-10-23-ai-website-builders-survey-paste]] — AI website builders, open-source projects and Hugging Face spaces (pasted by Phill, 23/10/2026)
 - [[2026-10-24-ai-marketing-agency-website-master-spec-paste]] — AI Marketing Agency website master specification v0.1 (pasted by Phill, 24/10/2026)
+- [[2026-11-23-dex-horthy-12-rules-software-factory-no-slop--NFMsM2y0Vk]] — 12 Rules for a Software Factory That Doesn't Ship Slop
+- [[2026-11-25-zubair-trabzada-build-your-own-jarvis-prompt-pack]] — Build Your Own JARVIS: the free prompt pack
 - [[3 Levels of Claude MEMORY Clearly Explained (& how to setup)]] — 3 Levels of Claude MEMORY Clearly Explained (& how to setup): Claude memory and how to set it up.Free AI Masterclass: https://halfdaythursdays.com/done-by-aiAI Recipe Vault: https://eliotprince.com/ai-recipe-vault Claude has three separate memory spaces,
 - [[5 Skills That Make ChatGPT & Claude Better at Everything]] — 5 Skills That Make ChatGPT & Claude Better at Everything: In this video, Igor shows off his favorite skills and shares them with you so that you can get the same results from your Claude or ChatGPT. Enjoy! :)Links:Want to save time, get more leverage, and
 - [[6 Insane Trending GitHub AI Design Repos You Need to Use]] — 6 Insane Trending GitHub AI Design Repos You Need to Use: AI design tools for Claude Code: a 6-repo AI design tutorial.Thanks Cline for sponsoring this video! Try ClinePass to access open-weight coding models directly in Cline and get 80% off through this l
