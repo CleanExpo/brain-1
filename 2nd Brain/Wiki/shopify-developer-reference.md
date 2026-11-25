@@ -142,3 +142,5 @@ Recommendation: start with (a), move to (b) only if the list arrives repeatedly.
 Spot-checked by the lead session on 2026-11-25 against the source pages: 2026-10 on the Admin GraphQL page, the deprecated mutation page pointing to inventorySetQuantities, the inventory CSV 15 MB limit and Option 1 Value column.
 
 Cross-refs: [[zoho-developer-reference]] · [[bulcs-stock-import-to-shopify-2026-11-25]] · [[_archive-may-2026/research-agentic-platforms-2026-05-14]]
+
+Start page for all Shopify knowledge: [[shopify-knowledge-hub]].
