@@ -1,6 +1,6 @@
 ---
 type: wiki
-updated: 2026-11-25
+updated: 2026-11-26
 ---
 
 # The "neutral reporting system": RestoreAssist National Inspection Report (NIR), status 25/11/2026
@@ -47,6 +47,10 @@ The design principle the shipped work follows: who said what is always shown. As
 | RA-8284: forensic PDF, detailed assessment and enhanced notes are water-only; fire and mould are refused | Backlog | A mould campaign cannot promise those report types for mould |
 | RA-8553: "Third-party information relied on" section, per-sample records, hygienist and assessor report types | Backlog | The full chain of who said what is not finished |
 | PR #2715 (RA-8642, lab result inputs) | Open | Not live |
+
+## Live site check, 26/11/2026
+
+restoreassist.app has no mention of NIR, "National Inspection Report", "moisture mapping", "neutral", "independent" or "unbiased" on any page; `/nir` and `/national-inspection-report` return 404. What the site does say: 22 report sections, 17 evidence classes, moisture logs, thermal imaging, photos, chain of custody, and "AI drafts watermarked until you confirm ownership". Campaign copy must use those words, not NIR or neutral.
 
 ## Positioning conflict to resolve
 

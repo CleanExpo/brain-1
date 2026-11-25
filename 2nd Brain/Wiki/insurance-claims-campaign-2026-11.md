@@ -1,6 +1,6 @@
 ---
 type: wiki
-updated: 2026-11-25
+updated: 2026-11-26
 ---
 
 # Campaign plan: "Who said what" (insurance claims evidence), drafts 25/11/2026
@@ -11,10 +11,10 @@ updated: 2026-11-25
 
 | Asset | Brand | Audience | Verdict 25/11/2026 | Clears when |
 |---|---|---|---|---|
-| LinkedIn post: delay complaints and good records start with training | CARSI | technicians, owners | BLOCK | water, drying and mould courses confirmed live |
-| LinkedIn post: 18,350 update-rule breaches; your report can be clear | RestoreAssist | restoration contractors | BLOCK | RA-8620 and RA-7861 closed; trial terms confirmed live |
-| Homeowner explainer section: what to do after water or mould damage | Disaster Recovery | homeowners in Australia and New Zealand | BLOCK | Australia and NZ coverage confirmed on the live site; legal read of the AFCA and NZ dispute lines |
-| Member email: the revised Insurance Code and your reports | NRPG | opted-in members | BLOCK | a real member benefit exists on nrpg.business |
+| LinkedIn post: delay complaints and good records start with training | CARSI | technicians, owners | CLEARED for Phill's review (26/11/2026) | posting is Phill's call |
+| LinkedIn post: 18,350 update-rule breaches; your report can be clear | RestoreAssist | restoration contractors | BLOCK | RA-8620 and RA-7861 closed (trial terms confirmed live 26/11/2026) |
+| Homeowner explainer section: what to do after water or mould damage | Disaster Recovery | homeowners in Australia and New Zealand | BLOCK | DR-1016 (insurer claims on the DR pages it links to); legal read of the AFCA and NZ dispute lines |
+| Member email: the revised Insurance Code and your reports | NRPG | opted-in members | BLOCK | a real member benefit exists; DR-1014 (broken links) and DR-1015 (fee stated two ways) closed |
 
 ## Rules the campaign follows
 
@@ -26,3 +26,12 @@ updated: 2026-11-25
 ## Why this fits the income plan
 
 The ranked income plan puts CARSI second and RestoreAssist third. This campaign feeds both with no ad spend: organic posts, a search page on DR, and a possible public submission to ASIC consultation CS 70 (closes 23/12/2026). A submission is Phill's decision.
+
+## Live service audit, 25-26/11/2026 (read-only, real browser at desktop and 390px)
+
+| Site | Result | Gaps filed |
+|---|---|---|
+| carsi.com.au | 59 of 60 URLs 200; 82 courses; water, moisture and Level 1-3 mould courses live ($29 to $149) | GP-801 ("From $20" vs cheapest $29 seen); GP-625 comment (All-Access checkout still unverified, now behind account creation) |
+| restoreassist.app | healthy (deploymentSha b8dc687); 15-day trial, 50 reports, no card, then $99 AUD a month | none. The site has no NIR, "neutral" or "independent" wording, so the campaign must not use them |
+| disasterrecovery.com.au | claim form and 1300 309 361 work; AU and NZ stated, one NZ page | DR-1016 (insurer logo strip and approval claims, Australian insurer line on the Auckland page); DR-1017 (Trade Hall menu link leaves the domain; analytics script 404) |
+| nrpg.business | login and join work; 9 home-page links 404; /about says "Coming Soon" | DR-1014 (broken links, stale /about); DR-1015 (homeowner payment and contractor fee stated differently across DR and NRPG) |
