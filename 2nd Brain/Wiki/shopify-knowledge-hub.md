@@ -60,3 +60,5 @@ Before any of this is built it goes through /spm, so the spec and acceptance tes
 - Winter '27 Edition: not announced on https://www.shopify.com/editions as of 25/11/2026.
 
 Cross-refs: [[bulcs-holdings]] · [[website-factory-plan-and-schedule-2026-10-24]]
+
+Mirror run: 25/11/2026, finished without failures. Help Center 2,685 of 2,685 URLs fetched; shopify.dev 3,189 of 3,189 URLs fetched (2,851 new, 338 already on disk because several URLs resolve to the same page). Result: 5,538 unique Markdown files, 66 MB, in ~/knowledge-cache/shopify/pages/ (manifests list each URL with its SHA-256).
