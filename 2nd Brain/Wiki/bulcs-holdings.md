@@ -61,7 +61,7 @@ bulcs.com.au is Bulcs' own WooCommerce shop (341 product URLs, SKUs and in-stock
 
 Domain check (whois and dig, 25/11/2026): moisturemeterexperts.com.au is already a Shopify store (179 products, Debut-based 2022 theme); bulcs.com.au is WooCommerce at Discover Web Hosting with Microsoft 365 email; aeroair.com.au is registered to BULCS HOLDINGS PTY LTD but has no DNS; iaqventilation.com.au and airpurifier.net.au are not registered, so the division domains listed above are unconfirmed. Request list and go-live path: [[bulcs-website-rebuild-requirements-2026-11-25]].
 
-Decision 25/11/2026 (Phill): Ivi wants a new Shopify account for BEWG and Bulcs. What BEWG is remains UNVERIFIED; the pilot table in [[search-intelligence/unite-living-website-pricing-2026-10]] records this work as pro bono.
+Decision 25/11/2026 (Phill): Ivi wants a new Shopify account for BEWG and Bulcs. BEWG is a separate company from Bulcs (Phill, 25/11/2026); its legal name, ABN and domain are still unknown; the pilot table in [[search-intelligence/unite-living-website-pricing-2026-10]] records this work as pro bono.
 
 ## Cross-refs
 [[businesses-overview]] · [[nrpg]] · [[restore-assist]] · [[operational-priorities-q2-2026]]

@@ -36,9 +36,13 @@ How Shopify handles two brands (official pages via search summaries, seen 2026-1
 - Each store on Basic, Grow or Advanced pays its own plan (inferred from the pricing page, UNVERIFIED). AU prices per month, monthly or yearly billing: Basic A$56 or A$42, Grow A$149 or A$114, Advanced A$575 or A$431, Plus from A$3,700 (source: https://www.shopify.com/au/pricing, seen 2026-11-25).
 - Agency route: the owner creates the account under their own email and approves us as a collaborator; or a Shopify Partner builds a development store and transfers it, after which the client picks a plan; the transfer cannot be undone (source: https://help.shopify.com/en/partners/manage-clients-stores/development-stores/hand-off-development-stores, seen 2026-11-25). Whether Unite-Group holds a Shopify Partner account: UNVERIFIED.
 
+Confirmed 25/11/2026 (Phill): BEWG is a separate company from Bulcs. That settles it: two Shopify stores, one per company. Each store sets up its own Shopify Payments with that company's ABN, directors and bank account, and its own GST settings (source: https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/australia/requirements, seen 2026-11-25). Grouping both stores in one Organization requires the same person to own both stores (source: https://help.shopify.com/en/manual/your-account/manage-orgs-and-stores, seen 2026-11-25); if BEWG has different owners or directors, keep it as a fully separate account. Still needed from Ivi: BEWG's legal name, ABN, domain and who owns it.
+
+Moisture Meter Experts (lead session recommendation): keep it running as its own store and bring it into the Bulcs owner's Organization, then rebuild its theme after the two new stores are live. That avoids moving a working store during the build.
+
 Recommended setup (lead session, 25/11/2026):
 1. Ivi creates the Shopify account herself, under a Bulcs email she controls, so she owns it and can complete Shopify Payments in her own name.
-2. One Organization with two stores: Bulcs and BEWG, each with its own domain, theme and brand. If BEWG turns out to be a range inside Bulcs rather than a separate business, one store with BEWG as a collection is simpler and halves the plan cost.
+2. Two stores, Bulcs and BEWG (separate companies, confirmed 25/11/2026), each with its own domain, theme, brand, payments and GST settings; grouped in one Organization only if one person owns both.
 3. She approves our collaborator request on each store.
 4. Decide with Ivi whether Moisture Meter Experts (already on Shopify) joins the Organization or is rebuilt into the Bulcs store.
 
@@ -51,8 +55,7 @@ Commercial status is still "prospect/proposal unproven" ([[bulcs-holdings]]): no
 ## What we need from Ivi (the request list)
 
 **1. Decisions and brief**
-- What BEWG is: a separate business, a brand, or a product range; its legal entity, ABN and domain.
-- Whether BEWG and Bulcs need separate stores, or one store can carry both.
+- BEWG (a separate company): its legal name, ABN, directors, domain, and whether Ivi owns it.
 - Roughly what share of sales are paid online at checkout versus quotes or invoices.
 - Which sites are in scope: bulcs.com.au only, or also Moisture Meter Experts, bulcsholdings.com.au and bulcsholdings.com.
 - The correct domains for IAQ Ventilation and Air Purifier, and whether AeroAir should go live.
