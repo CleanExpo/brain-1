@@ -11,6 +11,11 @@ updated: 2026-11-25
 
 - The exact name "Neutral Non-Bias Reporting System" appears nowhere in the wiki, the repositories (Unite-Group, Disaster-Recovery, DR-NRPG, Synthex, CARSI, Pi-Dev-Ops, RestoreAssist, Command Desk), Linear, or the desktop and CLI session transcripts on the MacBook (searched 25/11/2026). It appears only in Phill's request of 25/11/2026.
 - The client report work (Ivi; a second Melbourne mould claim) was not found on the MacBook. It may sit on the Mac Mini or the PC. The lead session was asked on 25/11/2026. Client names and claim details stay out of this page and out of all marketing.
+- Leads checked 25/11/2026 (none settles it):
+  - Mac Mini repo `CARSI-victorian-mould-pathways` (`/Volumes/Mini Mini 2T Storage/code/`): the drive is mounted, but reads over SSH fail with "Interrupted system call", probably a macOS privacy block on remote access to the external drive. Not read.
+  - RestoreAssist mould work (RA-7686, RA-8540, RA-8541) points to the RestoreAssist report PDF as the source of mould reports. This is a lead, not proof.
+  - SerpentSpore (Sam's Zoho Forms mould assessment tool, [[competitor-serpentspore-mould-assessment-2026-07-08]]) is a separate competitor tool. Whether any client report data came from it is unknown.
+  - Open question for Phill: which product produced the Ivi and Melbourne mould reports, and where are they kept?
 - Concept origin: synced skill `restoreassist-national-inspection-report-nir-initiative` (cites IICRC S500, S520, S700 and state building code triggers).
 
 ## What has shipped (merged to main and live)
