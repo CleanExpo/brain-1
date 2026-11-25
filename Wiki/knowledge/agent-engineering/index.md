@@ -1,9 +1,9 @@
 ---
 type: index
 name: knowledge/agent-engineering
-description: OKF index — 97 concepts, 0 subfolders
+description: OKF index — 99 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-11-15
+updated: 2026-11-25
 ---
 
 <!-- okf:generated -->
@@ -49,6 +49,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[github-collector-degraded-evidence-mode-2026-07-18]] — GitHub Collector Degraded Evidence Mode 2026-07-18
 - [[google-gemini-api-oct-2026-store-param-video-understanding-live-context]] — Gemini API SDK, Oct 21–29 2026: Default Request Storage for New Paid Projects, Video Understanding, Live In-Session Context Updates
 - [[google-gemini-decisions-api-nov-2026]] — Gemini Decisions API & Gemini Decision 1: Calibrated Multi-Choice Scoring at $0.10/MTok Input, Free Output
+- [[google-genai-sdk-nov-2026-byos-interactions-rename]] — Google python-genai SDK, Nov 16-18 2026: Self-Hosted BYOS Mode, 'Interactions' Naming Migration, Tool Search/Retrieval
 - [[google-genai-sdk-v3-nov-2026-breaking-changes]] — Google python-genai SDK v3.0.0 (Nov 6 2026): Default API Version Switches to v1, httpx2 Becomes Default HTTP Client
 - [[google-open-knowledge-format]] — Open Knowledge Format (OKF)
 - [[graph-engineering-community-coinage]] — Graph engineering and fleet engineering are community coinages, not Anthropic terms
@@ -75,6 +76,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[nist-ir-7966-ssh-access-management]] — NIST IR 7966: Security of Interactive and Automated Access Management Using Secure Shell (SSH)
 - [[nist-sp-800-218-ssdf]] — NIST SP 800-218: Secure Software Development Framework (SSDF) v1.1
 - [[nous-hermes-agent]] — Hermes Agent — Nous Research's self-improving open-source agent harness
+- [[openai-agents-api-nov-2026-live-mcp-budget-controls-background-windows]] — OpenAI Agents/Responses & Live API, Nov 16-19 2026: Live MCP Server Config, Managed Agents Budget Controls, Background-Processing Windows
 - [[openai-agents-api-nov-2026-residency-caching-identity-delegation]] — OpenAI Agents/Responses API, Nov 1–5 2026: Data Residency, 12-Hour Response Caching, Workload-Identity Federation, Live Response Delegation
 - [[openai-agents-api-oct-2026-delegation-context-compaction-time-awareness]] — OpenAI Agents/Responses API, Oct 25–31 2026: Delegation Controls, Context Compaction, Session Review, Time Awareness
 - [[openai-agents-sdk-orchestration-docs]] — OpenAI Agents SDK — Multi-Agent Orchestration & Handoffs

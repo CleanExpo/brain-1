@@ -1,7 +1,7 @@
 ---
 type: index
 name: Grills
-description: OKF index — 32 concepts, 0 subfolders
+description: OKF index — 33 concepts, 0 subfolders
 okf_version: "0.1"
 updated: 2026-11-25
 ---
@@ -43,5 +43,6 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[33-founder-batch-2026-11-24]] — Grill transcript: founder batch 24/11/2026
 - [[34-ccw-optix-deed-walkthrough-2026-11-24]] — Grill transcript: CCW / Optix deed, plain-English walkthrough
 - [[35-ccw-optix-rates-and-fees-2026-11-24]] — Grill transcript: CCW / Optix new rates and fees
+- [[36-founder-batch-2026-11-25]] — Grill transcript: founder batch 25/11/2026
 - [[ra-first-paying-clients-2026-10-12]] — Grill transcript — RestoreAssist: first paying clients
 

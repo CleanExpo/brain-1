@@ -1,9 +1,9 @@
 ---
 type: index
 name: knowledge/ai-llm
-description: OKF index — 66 concepts, 0 subfolders
+description: OKF index — 69 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-11-15
+updated: 2026-11-25
 ---
 
 <!-- okf:generated -->
@@ -36,6 +36,8 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[google-gemini-3-7-flash-launch]] — Gemini 3.7 Flash Launch: Faster Coding/Agentic Benchmarks, Default Agentic Video, Halved Introductory Price
 - [[google-gemini-4-argon-launch]] — Gemini 4 Argon: Google's First New Flagship Since Gemini 3, Plus Gemini 3.8 Flash GA
 - [[google-gemini-4-carbon-launch]] — Gemini 4 Carbon: Google's Cybersecurity-Focused Flagship, GA Nov 10 2026
+- [[google-gemini-4-hydrogen-launch]] — Gemini 4 Hydrogen: Google's Fast, Everyday Gemini 4 Tier, GA Nov 12 2026
+- [[google-gemini-4-neon-launch]] — Gemini 4 Neon: Google's Mid-Tier Frontier Model for Coding & Science, GA Nov 18 2026
 - [[gpt-3-language-models-are-few-shot-learners]] — Language Models are Few-Shot Learners (GPT-3)
 - [[gptq-post-training-quantization]] — GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers
 - [[graphrag-microsoft-local-to-global]] — From Local to Global: A Graph RAG Approach to Query-Focused Summarization (GraphRAG)
@@ -55,6 +57,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[openai-gpt-5-6-launch]] — GPT-5.6 Launch: Sol/Terra/Luna Family, Programmatic Tool Calling & Multi-Agent Orchestration
 - [[openai-gpt-5-6-sol]] — GPT-5.6 Sol / Terra / Luna and official prompting guidance
 - [[openai-gpt-6-1-terra-launch]] — GPT-6.1 Terra: OpenAI Ships a Terra Tier for GPT-6 After All
+- [[openai-gpt-6-2-astra-sol-launch]] — GPT-6.2 Astra & Sol: 20% Cheaper Astra, First 'High' Self-Improvement Threshold Model
 - [[openai-gpt-6-astra-launch]] — GPT-6 Astra: OpenAI's First Model to Cross the Preparedness Framework's Critical Cybersecurity Threshold
 - [[openai-gpt-6-sol-luna-launch]] — GPT-6 Sol & Luna: Mid-Tier and Low-Cost Siblings Join the GPT-6 Astra Family
 - [[openai-gpt-rosalind-launch]] — GPT-Rosalind: OpenAI's Gated Life-Sciences Reasoning Model Built on GPT-6 Astra
