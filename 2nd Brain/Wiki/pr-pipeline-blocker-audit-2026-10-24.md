@@ -1,6 +1,6 @@
 ---
 type: wiki
-updated: 2026-10-24
+updated: 2026-11-26
 title: PR pipeline blocker audit
 ---
 
@@ -224,3 +224,21 @@ Ranked by time saved per unit of effort. "Phill" = a repo setting or spending de
 - Whether managed Code Review is available on Phill's plan.
 - Whether `pr_shepherd` runs on a schedule and what it covered. I saw the launchd job and state files only.
 - The Mini and PC machines: only this MacBook was inspected.
+
+## 8. Update 26 Nov 2026: green PRs missing only the release receipt
+
+Eleven CleanExpo PRs had every check green and lacked only `nexus/release-receipt`. A side session ran the gate on each.
+
+### Why receipts stopped appearing ([UNI-3575](https://linear.app/unite-group/issue/UNI-3575))
+- The installed `~/.claude` checkout on this MacBook has been half-merged since 22 Nov. `bot_receipt.py` carries conflict markers, so `pr_shepherd` crashes on every run and its wrapper hides the crash.
+- The mesh runner has no receipt step, so mesh PRs never get one.
+- CARSI and cloud-session PRs have no receipt autopublish on this Mac.
+- Proposed permanent fix is in UNI-3575; not built as of 26 Nov.
+
+### Run release checks one at a time per repository
+- Two `pr_release_gate.py issue` runs in the same repo at once (sharing one `.git`) failed with a bare "git command failed" (Unite-Group 1430). The same run passed alone. Run gate issues serially per repo; this extends rule 10 in Section 6.
+
+### Result ([UNI-3576](https://linear.app/unite-group/issue/UNI-3576))
+- PR_MERGE_READY (Codex review PASS, clean-env tests, receipt published, GitHub green on the exact head): Unite-Group 1427, 1428, 1429, 1430, 1432; skills-library 290 (P2 in UNI-3574); CARSI 1358 (merge is founder-only).
+- Skipped as Tier 1, need Phill: RestoreAssist 2715 (NIR insurance claim panel), skills-library 259 (secrets and Supabase write gates), CARSI 1359 (learner XP eligibility), CARSI 1360 (learner personal data in retention report).
+- Nothing merged. Full table: `~/session-handoffs/2026-11-25-ccw-optix-pickup.md`, "Overnight 25-26 Nov".

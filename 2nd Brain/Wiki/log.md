@@ -797,3 +797,5 @@ Append-only. Format: `YYYY-MM-DD | operation | pages affected | summary`
 2026-11-25 | ingest | shopify-knowledge-hub.md | Shopify docs mirror finished: 5,538 unique Markdown pages (66 MB), no failures; recorded on the hub page.
 
 2026-11-25 | ingest | abc-730-suncorp-whistleblower-2026-11-24.md (new), insurance-claims-handling-australia-data-2026-11.md (new), neutral-reporting-system-nir-2026-11.md (new), insurance-claims-campaign-2026-11.md (new), index.md | Phill asked to research the ABC 7.30 Suncorp whistleblower report for a campaign around our reporting work. Claims checked against Suncorp, ASIC, ICA and AFCA (via trade press) sources; reporting system mapped to RestoreAssist NIR (identity unverified); four campaign drafts blocked by the claim gate pending live checks and RA-8620/RA-7861.
+
+2026-11-26 | ingest | pr-pipeline-blocker-audit-2026-10-24.md | Receipts backlog: why receipts stopped (UNI-3575), run gate issues serially per repo, 7 of 11 PRs merge-ready and 4 Tier 1 skips (UNI-3576).
