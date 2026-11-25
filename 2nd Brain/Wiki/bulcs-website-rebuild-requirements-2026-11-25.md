@@ -22,6 +22,26 @@ Prepared 25/11/2026, before any request is sent to Ivi Sims ([[bulcs-holdings]])
 
 Inference, not confirmed with Bulcs: the Debut base theme is a pre-Online Store 2.0 theme, so the Moisture Meter Experts store would need a new theme as part of any rebuild.
 
+## Decision update — 25/11/2026 (Phill)
+
+Phill: "Ivi want to build a new Shopify account for BEWG and Bulcs." So the platform is Shopify, on a new account, covering two brands: Bulcs and BEWG.
+
+What BEWG is remains UNVERIFIED: the only wiki mention is the pilot table in [[search-intelligence/unite-living-website-pricing-2026-10]], which lists "BEWG (Ivi Sims) | Friend, pro bono" with "What BEWG is" as the blocking item. No BEWG domain was found (bewg.com.au not registered; bewg.au and bewg.com resolve to unrelated parked or third-party hosts, owner not checked) and a web search found nothing (25/11/2026). The same table records this work as pro bono, which conflicts with the SOW and deposit step below; Phill to confirm.
+
+How Shopify handles two brands (official pages via search summaries, seen 2026-11-25; not every page read in full):
+- One owner can hold several stores on one login and switch between them; two or more stores can be grouped into an Organization if the same person owns all of them, with one billing currency (source: https://help.shopify.com/en/manual/your-account/manage-orgs-and-stores, seen 2026-11-25).
+- Several domains can point at one store (source: https://help.shopify.com/en/manual/international/managing-international-domains, seen 2026-11-25), but a different look per domain on one store is not documented: UNVERIFIED, treat as not supported.
+- Expansion stores (extra stores at no extra plan fee) are a Plus feature (source: https://www.shopify.com/au/pricing, seen 2026-11-25).
+- No Shopify-built way to share products or stock between two stores was found; a third-party sync app would be needed: UNVERIFIED.
+- Each store on Basic, Grow or Advanced pays its own plan (inferred from the pricing page, UNVERIFIED). AU prices per month, monthly or yearly billing: Basic A$56 or A$42, Grow A$149 or A$114, Advanced A$575 or A$431, Plus from A$3,700 (source: https://www.shopify.com/au/pricing, seen 2026-11-25).
+- Agency route: the owner creates the account under their own email and approves us as a collaborator; or a Shopify Partner builds a development store and transfers it, after which the client picks a plan; the transfer cannot be undone (source: https://help.shopify.com/en/partners/manage-clients-stores/development-stores/hand-off-development-stores, seen 2026-11-25). Whether Unite-Group holds a Shopify Partner account: UNVERIFIED.
+
+Recommended setup (lead session, 25/11/2026):
+1. Ivi creates the Shopify account herself, under a Bulcs email she controls, so she owns it and can complete Shopify Payments in her own name.
+2. One Organization with two stores: Bulcs and BEWG, each with its own domain, theme and brand. If BEWG turns out to be a range inside Bulcs rather than a separate business, one store with BEWG as a collection is simpler and halves the plan cost.
+3. She approves our collaborator request on each store.
+4. Decide with Ivi whether Moisture Meter Experts (already on Shopify) joins the Organization or is rebuilt into the Bulcs store.
+
 ## Recommendation to Phill (decision needed)
 
 Rebuild bulcs.com.au on Shopify, under a Shopify account Ivi owns, and bring Moisture Meter Experts onto the same design system. Reasons: Bulcs already pays for and runs one Shopify store; the stock import Phill asked about lands in Shopify; and the house Vercel template is a brochure site with no checkout ([[client-website-rebuild-intake-checklist]], open decisions). Also decide: one combined store or separate stores per brand, which Shopify plan, and whether trade pricing ("Call for Price") uses Shopify B2B (available on Basic, Grow, Advanced and Plus; source: https://help.shopify.com/en/manual/b2b/requirements-and-considerations, seen 2026-11-25).
@@ -31,6 +51,9 @@ Commercial status is still "prospect/proposal unproven" ([[bulcs-holdings]]): no
 ## What we need from Ivi (the request list)
 
 **1. Decisions and brief**
+- What BEWG is: a separate business, a brand, or a product range; its legal entity, ABN and domain.
+- Whether BEWG and Bulcs need separate stores, or one store can carry both.
+- Roughly what share of sales are paid online at checkout versus quotes or invoices.
 - Which sites are in scope: bulcs.com.au only, or also Moisture Meter Experts, bulcsholdings.com.au and bulcsholdings.com.
 - The correct domains for IAQ Ventilation and Air Purifier, and whether AeroAir should go live.
 - Goals, best-selling products, target customers (contractors, consultants, hygienists), pages to keep or drop.
@@ -90,18 +113,19 @@ Commercial status is still "prospect/proposal unproven" ([[bulcs-holdings]]): no
 
 ## Draft request to Ivi (not sent; needs Phill's yes)
 
-Subject: What we need to rebuild the BULCS website
+Subject: What we need to build the BULCS and BEWG Shopify stores
 
 Hi Ivi,
 
-To design and rebuild bulcs.com.au and bring it live without disrupting your email or orders, we need a few things from you. None of it needs a password: for each system you either send us a file or add us as a user.
+To design and build your new BULCS and BEWG Shopify stores and bring them live without disrupting your email or orders, we need a few things from you. None of it needs a password: for each system you either send us a file or add us as a user.
 
-1. A short call (20 minutes) to confirm which sites are in scope, the main goals and who approves.
-2. Your WooCommerce product export and your current stock-take spreadsheet.
-3. Logo files, brand colours, and any photos or videos you own.
-4. Your ABN and legal entity details for the website footer.
-5. User access to Google Analytics, Search Console, Tag Manager and your social pages (we will send the steps).
-6. Confirmation of who manages your domain (Web Address Registration) and your web host (Discover Web Hosting), so the switch keeps your Microsoft 365 email working.
+1. A short call (20 minutes) to confirm which sites are in scope, what BEWG covers, how most customers buy (online checkout or quotes), and who approves.
+2. When you create the new Shopify account for BULCS and BEWG, please use a company email you control, then approve the access request we send. We will walk you through it.
+3. Your WooCommerce product export and your current stock-take spreadsheet.
+4. Logo files, brand colours, and any photos or videos you own.
+5. Your ABN and legal entity details for the website footer.
+6. User access to Google Analytics, Search Console, Tag Manager and your social pages (we will send the steps).
+7. Confirmation of who manages your domain (Web Address Registration) and your web host (Discover Web Hosting), so the switch keeps your Microsoft 365 email working.
 
 We will send a shared folder link for the files.
 
