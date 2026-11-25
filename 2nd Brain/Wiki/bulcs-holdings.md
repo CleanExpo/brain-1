@@ -1,6 +1,6 @@
 ---
 type: wiki
-updated: 2026-05-11
+updated: 2026-11-25
 ---
 
 # Bulcs Holdings (Client)
@@ -52,6 +52,10 @@ BLD SCI offers bespoke design and build services for discerning clients.
 *   **Approach:** Supports self-builds and custom designs, removing technical stress for the client.
 *   **Commitment:** Prioritizes minimal environmental impact and sustainability in all builds.
 *   **Goal:** Aims to make sustainable housing accessible and standard.
+
+## Stock import question — 25/11/2026
+
+bulcs.com.au is Bulcs' own WooCommerce shop (341 product URLs, SKUs and in-stock status public, no quantities, REST API closed). Stock-take quantities must come from Bulcs as a spreadsheet or WooCommerce export. Detail and import route: [[bulcs-stock-import-to-shopify-2026-11-25]].
 
 ## Cross-refs
 [[businesses-overview]] · [[nrpg]] · [[restore-assist]] · [[operational-priorities-q2-2026]]

@@ -1,7 +1,6 @@
 ---
 type: index
-updated: 2026-10-23
-updated: 2026-11-09
+updated: 2026-11-25
 ---
 
 # Wiki Index
@@ -415,8 +414,11 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 
 ## Clients (External)
 - [[bulcs-holdings]] — Bulcs Holdings (Ivi Sims, VIC) — IAQ/restoration equipment, inbound 2026-05-08, proposal in progress
+- [[bulcs-stock-import-to-shopify-2026-11-25]] — bulcs.com.au is Bulcs' own WooCommerce shop (341 products, SKUs and in-stock status public, no quantities, REST API closed); stock-take must come from Bulcs as a spreadsheet or WooCommerce export; Shopify CSV import route and exact blocker
 - [[ccw]] — Carpet Cleaners Warehouse — $33,000/yr ARR ($2,750/month), first paying external client
 - [[semrush-api]] — Semrush API reference, unit costs, portfolio business registry, key endpoints
+- [[shopify-developer-reference]] — Shopify dev reference (seen 2026-11-25): hosting, themes, Admin GraphQL 2026-10, productSet + inventorySetQuantities, bulk ops, product and inventory CSV (15 MB, matches on Handle not SKU), webhooks, AI Toolkit and Dev MCP install commands
+- [[zoho-developer-reference]] — Zoho dev reference (seen 2026-11-25): AU data centre (accounts.zoho.com.au, zohoapis.com.au), OAuth self-client, CRM V8, Inventory v1 (adjustments, native Shopify sync), Books v3, Zoho MCP and Catalyst agent skills
 
 ## Live Ingestion
 
