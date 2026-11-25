@@ -1,6 +1,6 @@
 ---
 type: wiki
-updated: 2026-10-24
+updated: 2026-11-25
 ---
 
 # Living business cards: the offer as shipped, and how to sell it
@@ -8,6 +8,16 @@ updated: 2026-10-24
 Checked on 23/10/2026 against the live site (https://unite-group.in), the Unite-Group working checkout and the earlier card research. It feeds the spec for the new unite-group.in landing page. House rules applied: [[nexus-doctrine]]. Film references: [[unite-cards/reference-board-2026-10-23]].
 
 Labels: **UNVERIFIED** means no current source was opened. **Second-hand** means a note from another research pass that I did not re-open. **Live** means read from the public site on 23/10/2026.
+
+## Update 25/11/2026: what changed since this page was written
+
+The sections below describe the site on 23/10/2026. Re-read on 25/11/2026, several gaps are closed. Where the two disagree, this update wins.
+
+- Tiers are now named Starter pack ($249, 3 rounds of changes) and Business Pack ($449, 10 rounds), plus staff cards at $199 each with no limit, all GST included. Payment is taken by CARSI Pty Ltd. Grounded 2026-11-25: https://unite-group.in/cards/order (fetched 2026-11-25).
+- "ABN pending" is gone: every footer shows ABN 95 691 477 844. Card order terms now exist with delivery targets (preview within 5 business days of receiving details), revisions, 12 months' hosting, refunds and ACL wording. Grounded 2026-11-25: https://unite-group.in/cards/terms (fetched 2026-11-25).
+- Crawler files now match the pages: sitemap lists /cards, /cards/order and /cards/terms; llms.txt describes the card and links the order page; robots.txt no longer blocks GPTBot or ChatGPT-User. Grounded 2026-11-25: https://unite-group.in/sitemap.xml, /llms.txt, /robots.txt (fetched 2026-11-25).
+- First-party privacy-safe analytics (site_events) is live and keeps utm tags, except tags with 6+ digits in a row (UNI-3570).
+- Still open: 0 live sales and 0 enquiries as of 25/11/2026; the $199 Stripe product text does not match the site (UNI-3569); card follow-up emails are switched off. How to sell it now: [[income-plan-ranked-2026-11-25]].
 
 ## What this means for the Unite-Group landing page
 
