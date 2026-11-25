@@ -57,6 +57,10 @@ BLD SCI offers bespoke design and build services for discerning clients.
 
 bulcs.com.au is Bulcs' own WooCommerce shop (341 product URLs, SKUs and in-stock status public, no quantities, REST API closed). Stock-take quantities must come from Bulcs as a spreadsheet or WooCommerce export. Detail and import route: [[bulcs-stock-import-to-shopify-2026-11-25]].
 
+## Website rebuild prep — 25/11/2026
+
+Domain check (whois and dig, 25/11/2026): moisturemeterexperts.com.au is already a Shopify store (179 products, Debut-based 2022 theme); bulcs.com.au is WooCommerce at Discover Web Hosting with Microsoft 365 email; aeroair.com.au is registered to BULCS HOLDINGS PTY LTD but has no DNS; iaqventilation.com.au and airpurifier.net.au are not registered, so the division domains listed above are unconfirmed. Request list and go-live path: [[bulcs-website-rebuild-requirements-2026-11-25]].
+
 ## Cross-refs
 [[businesses-overview]] · [[nrpg]] · [[restore-assist]] · [[operational-priorities-q2-2026]]
 

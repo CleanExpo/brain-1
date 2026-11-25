@@ -415,10 +415,13 @@ Content-oriented catalog of all pages. One line per page. See [[log]] for histor
 ## Clients (External)
 - [[bulcs-holdings]] — Bulcs Holdings (Ivi Sims, VIC) — IAQ/restoration equipment, inbound 2026-05-08, proposal in progress
 - [[bulcs-stock-import-to-shopify-2026-11-25]] — bulcs.com.au is Bulcs' own WooCommerce shop (341 products, SKUs and in-stock status public, no quantities, REST API closed); stock-take must come from Bulcs as a spreadsheet or WooCommerce export; Shopify CSV import route and exact blocker
+- [[bulcs-website-rebuild-requirements-2026-11-25]] — What we need from Ivi to rebuild bulcs.com.au (brief, products and stock, brand, invite-only access, owner-only steps), observed current stack (WooCommerce at Discover Web Hosting, Microsoft 365 mail, MME already on Shopify, two division domains unregistered), go-live path and an unsent draft request
 - [[ccw]] — Carpet Cleaners Warehouse — $33,000/yr ARR ($2,750/month), first paying external client
 - [[semrush-api]] — Semrush API reference, unit costs, portfolio business registry, key endpoints
 - [[shopify-developer-reference]] — Shopify dev reference (seen 2026-11-25): hosting, themes, Admin GraphQL 2026-10, productSet + inventorySetQuantities, bulk ops, product and inventory CSV (15 MB, matches on Handle not SKU), webhooks, AI Toolkit and Dev MCP install commands
 - [[zoho-developer-reference]] — Zoho dev reference (seen 2026-11-25): AU data centre (accounts.zoho.com.au, zohoapis.com.au), OAuth self-client, CRM V8, Inventory v1 (adjustments, native Shopify sync), Books v3, Zoho MCP and Catalyst agent skills
+- [[client-website-rebuild-intake-checklist]] — Reusable client intake list and 11-step go-live path for any website rebuild, built from the J1/cj-04/L08-L10 house pages plus Shopify and AU legal sources; access by invite only, never passwords
+- [[shopify-woocommerce-migration-go-live-au]] — Moving WooCommerce to Shopify in Australia (seen 2026-11-25): migration checklist, what the Store Migration app does not import, owner-only Shopify Payments details, DNS values, 100,000 redirect limit, launch steps, B2B, AU legal basics
 
 ## Live Ingestion
 
