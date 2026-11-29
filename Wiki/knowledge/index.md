@@ -462,6 +462,8 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 - [[knowledge/agent-engineering/rfc6749-oauth2-client-credentials]] — RFC 6749: The OAuth 2.0 Authorization Framework — Client Credentials Grant · IETF (Internet Engineering Task Force) (A1)
 - [[knowledge/agent-engineering/testcontainers-official-docs]] — Testcontainers — Official Documentation · Docker, Inc. / Testcontainers (A1)
 - [[knowledge/agent-engineering/webpack-tree-shaking-guide]] — Tree Shaking — webpack Guides · webpack (OpenJS Foundation project) (A1)
+- [[knowledge/agent-engineering/anthropic-platform-nov-2026-opus-4-5-deprecation-efs-linked-billing]] — Anthropic Platform, Nov 16–23 2026: Opus 4.5 Deprecation, Enterprise Frontier Safeguards Beta, Linked Billing, Analytics Session-Counting Change · Anthropic (A2)
+- [[knowledge/agent-engineering/openai-agents-api-nov-2026-spend-alerts-session-vaults-healthcare-models]] — OpenAI Agents/Responses SDK, Nov 23–26 2026: Agent Session Spending Limits, Spend Alerts, Session Vaults, Healthcare Model IDs · OpenAI (A2)
 
 ## Restoration World library (wave 1, 2026-10-22)
 Each note also carries apprentice_year, jurisdiction and game facets (see README).

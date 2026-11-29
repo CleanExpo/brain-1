@@ -1,9 +1,9 @@
 ---
 type: index
 name: knowledge/agent-engineering
-description: OKF index — 99 concepts, 0 subfolders
+description: OKF index — 101 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-11-25
+updated: 2026-11-29
 ---
 
 <!-- okf:generated -->
@@ -27,6 +27,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[anthropic-loop-engineering-getting-started]] — Loop engineering: Getting started with loops
 - [[anthropic-managed-agents-budgets-advisor-data-residency-aug-2026]] — Claude Managed Agents: Session Budgets, Advisor Pattern, Data Residency & GitHub-Sourced Skills
 - [[anthropic-message-threads-nov-2026]] — Anthropic Message Threads (Beta): Server-Side Conversation State for the Messages API
+- [[anthropic-platform-nov-2026-opus-4-5-deprecation-efs-linked-billing]] — Anthropic Platform, Nov 16–23 2026: Opus 4.5 Deprecation, Enterprise Frontier Safeguards Beta, Linked Billing, Analytics Session-Counting Change
 - [[anthropic-platform-oct-2026-usage-cost-api-fast-mode-deprecation]] — Anthropic Platform, Late Oct 2026: 128MB Request Limit, Usage & Cost Analytics API Beta, Opus 4.8 Fast Mode Deprecated
 - [[anthropic-tool-use-ga-browser-tool-python-sdk-v1-aug-2026]] — Claude API: Computer/Browser Use Tools Reach GA, Files/Skills APIs Exit Beta, Python SDK v1.0
 - [[autogen-multi-agent-conversation-arxiv-2308-08155]] — AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation
@@ -78,6 +79,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[nous-hermes-agent]] — Hermes Agent — Nous Research's self-improving open-source agent harness
 - [[openai-agents-api-nov-2026-live-mcp-budget-controls-background-windows]] — OpenAI Agents/Responses & Live API, Nov 16-19 2026: Live MCP Server Config, Managed Agents Budget Controls, Background-Processing Windows
 - [[openai-agents-api-nov-2026-residency-caching-identity-delegation]] — OpenAI Agents/Responses API, Nov 1–5 2026: Data Residency, 12-Hour Response Caching, Workload-Identity Federation, Live Response Delegation
+- [[openai-agents-api-nov-2026-spend-alerts-session-vaults-healthcare-models]] — OpenAI Agents/Responses SDK, Nov 23–26 2026: Agent Session Spending Limits, Spend Alerts, Session Vaults, Healthcare Model IDs
 - [[openai-agents-api-oct-2026-delegation-context-compaction-time-awareness]] — OpenAI Agents/Responses API, Oct 25–31 2026: Delegation Controls, Context Compaction, Session Review, Time Awareness
 - [[openai-agents-sdk-orchestration-docs]] — OpenAI Agents SDK — Multi-Agent Orchestration & Handoffs
 - [[owasp-secrets-management-cheat-sheet]] — OWASP Secrets Management Cheat Sheet
