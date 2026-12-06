@@ -6,7 +6,7 @@ One line per page: `- [[knowledge/<domain>/<slug>]] — title · institution (gr
 
 Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info … F6 = unreliable/unverifiable).
 
-**385 sources across 12 domains** · seeded 2026-07-12.
+**388 sources across 12 domains** · seeded 2026-07-12.
 
 ## Academy navigation and authoring
 - [[Academy Dashboard]] — Academy operating dashboard
@@ -464,6 +464,9 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 - [[knowledge/agent-engineering/webpack-tree-shaking-guide]] — Tree Shaking — webpack Guides · webpack (OpenJS Foundation project) (A1)
 - [[knowledge/agent-engineering/anthropic-platform-nov-2026-opus-4-5-deprecation-efs-linked-billing]] — Anthropic Platform, Nov 16–23 2026: Opus 4.5 Deprecation, Enterprise Frontier Safeguards Beta, Linked Billing, Analytics Session-Counting Change · Anthropic (A2)
 - [[knowledge/agent-engineering/openai-agents-api-nov-2026-spend-alerts-session-vaults-healthcare-models]] — OpenAI Agents/Responses SDK, Nov 23–26 2026: Agent Session Spending Limits, Spend Alerts, Session Vaults, Healthcare Model IDs · OpenAI (A2)
+- [[knowledge/agent-engineering/anthropic-platform-dec-2026-sonnet-4-5-retirement-managed-agents-bedrock-terraform]] — Anthropic Platform, Nov 30–Dec 4 2026: Sonnet 4.5 Retired, Opus 4.8 Fast Mode Removed, Managed Agents on Bedrock, Terraform Provider Beta · Anthropic (A2)
+- [[knowledge/agent-engineering/openai-agents-api-dec-2026-agent-memory-external-storage-spend-limits]] — OpenAI Agents/Platform SDK, Nov 30–Dec 5 2026: Agent Memory & History, Custom External-Storage Providers, Project Key Spend Limits, Evals Deprecated · OpenAI (A2)
+- [[knowledge/agent-engineering/google-genai-sdk-dec-2026-agent-templates-interactions-api]] — Google python-genai SDK v3.7.0 (Dec 2 2026): Agent Templates, Interactions API SystemInputStep, Server-Side Tool Invocations · Google DeepMind (A2)
 
 ## Restoration World library (wave 1, 2026-10-22)
 Each note also carries apprentice_year, jurisdiction and game facets (see README).

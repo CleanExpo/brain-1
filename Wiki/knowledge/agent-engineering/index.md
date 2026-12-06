@@ -1,9 +1,9 @@
 ---
 type: index
 name: knowledge/agent-engineering
-description: OKF index — 101 concepts, 0 subfolders
+description: OKF index — 104 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-11-29
+updated: 2026-12-06
 ---
 
 <!-- okf:generated -->
@@ -27,6 +27,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[anthropic-loop-engineering-getting-started]] — Loop engineering: Getting started with loops
 - [[anthropic-managed-agents-budgets-advisor-data-residency-aug-2026]] — Claude Managed Agents: Session Budgets, Advisor Pattern, Data Residency & GitHub-Sourced Skills
 - [[anthropic-message-threads-nov-2026]] — Anthropic Message Threads (Beta): Server-Side Conversation State for the Messages API
+- [[anthropic-platform-dec-2026-sonnet-4-5-retirement-managed-agents-bedrock-terraform]] — Anthropic Platform, Nov 30–Dec 4 2026: Sonnet 4.5 Retired, Opus 4.8 Fast Mode Removed, Managed Agents on Bedrock, Terraform Provider Beta
 - [[anthropic-platform-nov-2026-opus-4-5-deprecation-efs-linked-billing]] — Anthropic Platform, Nov 16–23 2026: Opus 4.5 Deprecation, Enterprise Frontier Safeguards Beta, Linked Billing, Analytics Session-Counting Change
 - [[anthropic-platform-oct-2026-usage-cost-api-fast-mode-deprecation]] — Anthropic Platform, Late Oct 2026: 128MB Request Limit, Usage & Cost Analytics API Beta, Opus 4.8 Fast Mode Deprecated
 - [[anthropic-tool-use-ga-browser-tool-python-sdk-v1-aug-2026]] — Claude API: Computer/Browser Use Tools Reach GA, Files/Skills APIs Exit Beta, Python SDK v1.0
@@ -50,6 +51,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[github-collector-degraded-evidence-mode-2026-07-18]] — GitHub Collector Degraded Evidence Mode 2026-07-18
 - [[google-gemini-api-oct-2026-store-param-video-understanding-live-context]] — Gemini API SDK, Oct 21–29 2026: Default Request Storage for New Paid Projects, Video Understanding, Live In-Session Context Updates
 - [[google-gemini-decisions-api-nov-2026]] — Gemini Decisions API & Gemini Decision 1: Calibrated Multi-Choice Scoring at $0.10/MTok Input, Free Output
+- [[google-genai-sdk-dec-2026-agent-templates-interactions-api]] — Google python-genai SDK v3.7.0 (Dec 2 2026): Agent Templates, Interactions API SystemInputStep, Server-Side Tool Invocations
 - [[google-genai-sdk-nov-2026-byos-interactions-rename]] — Google python-genai SDK, Nov 16-18 2026: Self-Hosted BYOS Mode, 'Interactions' Naming Migration, Tool Search/Retrieval
 - [[google-genai-sdk-v3-nov-2026-breaking-changes]] — Google python-genai SDK v3.0.0 (Nov 6 2026): Default API Version Switches to v1, httpx2 Becomes Default HTTP Client
 - [[google-open-knowledge-format]] — Open Knowledge Format (OKF)
@@ -77,6 +79,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[nist-ir-7966-ssh-access-management]] — NIST IR 7966: Security of Interactive and Automated Access Management Using Secure Shell (SSH)
 - [[nist-sp-800-218-ssdf]] — NIST SP 800-218: Secure Software Development Framework (SSDF) v1.1
 - [[nous-hermes-agent]] — Hermes Agent — Nous Research's self-improving open-source agent harness
+- [[openai-agents-api-dec-2026-agent-memory-external-storage-spend-limits]] — OpenAI Agents/Platform SDK, Nov 30–Dec 5 2026: Agent Memory & History, Custom External-Storage Providers, Project Key Spend Limits, Evals Deprecated
 - [[openai-agents-api-nov-2026-live-mcp-budget-controls-background-windows]] — OpenAI Agents/Responses & Live API, Nov 16-19 2026: Live MCP Server Config, Managed Agents Budget Controls, Background-Processing Windows
 - [[openai-agents-api-nov-2026-residency-caching-identity-delegation]] — OpenAI Agents/Responses API, Nov 1–5 2026: Data Residency, 12-Hour Response Caching, Workload-Identity Federation, Live Response Delegation
 - [[openai-agents-api-nov-2026-spend-alerts-session-vaults-healthcare-models]] — OpenAI Agents/Responses SDK, Nov 23–26 2026: Agent Session Spending Limits, Spend Alerts, Session Vaults, Healthcare Model IDs
