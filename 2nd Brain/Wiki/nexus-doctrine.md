@@ -60,7 +60,7 @@ If Phill repeats a complaint, the system rule is wrong. Fix the skill or brief, 
 2. Cite every load-bearing claim. Evidence on screen. (wiki: nexus-human-voice-2026-05-11)
 3. Hold the verdict until the evidence is on the table: last 20%. (wiki: nexus-human-voice-2026-05-11)
 4. Speak to one person: "you", never "stakeholders" or "operators". (wiki: nexus-human-voice-2026-05-11)
-5. Australian English. "Look", "right", "mate" once or twice, at the pivot. No profanity. (wiki: nexus-human-voice-2026-05-11)
+5. Australian English, in plain professional wording: no slang or forced colloquialisms (CLAUDE.md language rule, which supersedes earlier style notes). No profanity. (wiki: nexus-human-voice-2026-05-11)
 6. Banned: "not just X, but Y" triplets, "in today's fast-paced world", rhetorical questions to the audience, hedge stacks, "leverage, unleash, transformative, holistic, synergy, journey". (wiki: nexus-human-voice-2026-05-11)
 7. One unverifiable specific claim in client copy fails it. (wiki: brand-guardian)
 8. Each brand speaks in its own voice. (wiki: brand-guardian)
