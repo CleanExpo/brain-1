@@ -359,6 +359,7 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 - [[knowledge/ai-llm/openai-gpt-6-2-astra-sol-launch]] — GPT-6.2 Astra & Sol: 20% Cheaper Astra, First 'High' Self-Improvement Threshold Model · OpenAI (B2)
 - [[knowledge/ai-llm/openai-gpt-5-6-cyber-daybreak-launch]] — GPT-5.6-Cyber & Daybreak: OpenAI's Gated Dual-Use Cybersecurity Model · OpenAI (A2)
 - [[knowledge/ai-llm/openai-gpt-5-6-launch]] — GPT-5.6 Launch: Sol/Terra/Luna Family, Programmatic Tool Calling & Multi-Agent Orchestration · OpenAI (A2)
+- [[knowledge/ai-llm/openai-gpt-6-3-astra-launch]] — GPT-6.3 Astra Launch: Native Audio/Video Perception, 24-Hour Persistent Mode, Simultaneous Critical-Cyber/High-Self-Improvement Classification · OpenAI (B2)
 - [[knowledge/ai-llm/openai-gpt-6-astra-launch]] — GPT-6 Astra: OpenAI's First Model to Cross the Preparedness Framework's Critical Cybersecurity Threshold · OpenAI (B2)
 - [[knowledge/ai-llm/openai-gpt-6-1-terra-launch]] — GPT-6.1 Terra: OpenAI Ships a Terra Tier for GPT-6 After All · OpenAI (B2)
 - [[knowledge/ai-llm/openai-gpt-6-sol-luna-launch]] — GPT-6 Sol & Luna: Mid-Tier and Low-Cost Siblings Join the GPT-6 Astra Family · OpenAI (B2)
@@ -467,6 +468,8 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 - [[knowledge/agent-engineering/anthropic-platform-dec-2026-sonnet-4-5-retirement-managed-agents-bedrock-terraform]] — Anthropic Platform, Nov 30–Dec 4 2026: Sonnet 4.5 Retired, Opus 4.8 Fast Mode Removed, Managed Agents on Bedrock, Terraform Provider Beta · Anthropic (A2)
 - [[knowledge/agent-engineering/openai-agents-api-dec-2026-agent-memory-external-storage-spend-limits]] — OpenAI Agents/Platform SDK, Nov 30–Dec 5 2026: Agent Memory & History, Custom External-Storage Providers, Project Key Spend Limits, Evals Deprecated · OpenAI (A2)
 - [[knowledge/agent-engineering/google-genai-sdk-dec-2026-agent-templates-interactions-api]] — Google python-genai SDK v3.7.0 (Dec 2 2026): Agent Templates, Interactions API SystemInputStep, Server-Side Tool Invocations · Google DeepMind (A2)
+- [[knowledge/agent-engineering/anthropic-platform-dec-2026-async-tools-permission-policies-workload-auth]] — Anthropic Platform, Dec 8–11 2026: Async Tools on the Messages API & Managed Agents, Permission Policies for Custom Tools, Workload Authorization Grants · Anthropic (A2)
+- [[knowledge/agent-engineering/openai-agents-api-dec-2026-responses-healthcare-watermarking-cyber-access]] — OpenAI Agents/Responses SDK, Dec 6–12 2026: Cyber Access Programs, Subagent Token Usage, Persistent Reasoning/Clock Tools, Healthcare Models, Watermarking Settings, Session Expiration · OpenAI (A2)
 
 ## Restoration World library (wave 1, 2026-10-22)
 Each note also carries apprentice_year, jurisdiction and game facets (see README).

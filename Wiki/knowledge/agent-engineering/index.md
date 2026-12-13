@@ -1,9 +1,9 @@
 ---
 type: index
 name: knowledge/agent-engineering
-description: OKF index — 104 concepts, 0 subfolders
+description: OKF index — 106 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-12-06
+updated: 2026-12-13
 ---
 
 <!-- okf:generated -->
@@ -20,6 +20,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[ai-system-layers-sourced-map-2026-11-12]] — Fifteen layers of an AI agent system: in the box, build it yourself, no dependable answer found (sourced map, Nov 2026)
 - [[ailabs-channel-2026-08-scan]] — AI Labs (@AILABS-393) — channel scan, 30 most recent videos
 - [[anthropic-api-version-2026-10-21-sdk-v2]] — Anthropic API Version 2026-10-21: Sampling Params Removed, SDK Majors Bump, MIT → Apache 2.0
+- [[anthropic-platform-dec-2026-async-tools-permission-policies-workload-auth]] — Anthropic Platform, Dec 8–11 2026: Async Tools on the Messages API & Managed Agents, Permission Policies for Custom Tools, Workload Authorization Grants
 - [[anthropic-claude-design]] — Claude Design and /design-sync
 - [[anthropic-cross-session-messaging]] — Cross-session messaging in Claude Code
 - [[anthropic-dynamic-workflows-claude-code]] — Dynamic workflows in Claude Code
@@ -80,6 +81,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[nist-sp-800-218-ssdf]] — NIST SP 800-218: Secure Software Development Framework (SSDF) v1.1
 - [[nous-hermes-agent]] — Hermes Agent — Nous Research's self-improving open-source agent harness
 - [[openai-agents-api-dec-2026-agent-memory-external-storage-spend-limits]] — OpenAI Agents/Platform SDK, Nov 30–Dec 5 2026: Agent Memory & History, Custom External-Storage Providers, Project Key Spend Limits, Evals Deprecated
+- [[openai-agents-api-dec-2026-responses-healthcare-watermarking-cyber-access]] — OpenAI Agents/Responses SDK, Dec 6–12 2026: Cyber Access Programs, Subagent Token Usage, Persistent Reasoning/Clock Tools, Healthcare Models, Watermarking Settings, Session Expiration
 - [[openai-agents-api-nov-2026-live-mcp-budget-controls-background-windows]] — OpenAI Agents/Responses & Live API, Nov 16-19 2026: Live MCP Server Config, Managed Agents Budget Controls, Background-Processing Windows
 - [[openai-agents-api-nov-2026-residency-caching-identity-delegation]] — OpenAI Agents/Responses API, Nov 1–5 2026: Data Residency, 12-Hour Response Caching, Workload-Identity Federation, Live Response Delegation
 - [[openai-agents-api-nov-2026-spend-alerts-session-vaults-healthcare-models]] — OpenAI Agents/Responses SDK, Nov 23–26 2026: Agent Session Spending Limits, Spend Alerts, Session Vaults, Healthcare Model IDs

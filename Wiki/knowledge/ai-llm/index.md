@@ -1,9 +1,9 @@
 ---
 type: index
 name: knowledge/ai-llm
-description: OKF index — 69 concepts, 0 subfolders
+description: OKF index — 70 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-11-25
+updated: 2026-12-13
 ---
 
 <!-- okf:generated -->
@@ -58,6 +58,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[openai-gpt-5-6-sol]] — GPT-5.6 Sol / Terra / Luna and official prompting guidance
 - [[openai-gpt-6-1-terra-launch]] — GPT-6.1 Terra: OpenAI Ships a Terra Tier for GPT-6 After All
 - [[openai-gpt-6-2-astra-sol-launch]] — GPT-6.2 Astra & Sol: 20% Cheaper Astra, First 'High' Self-Improvement Threshold Model
+- [[openai-gpt-6-3-astra-launch]] — GPT-6.3 Astra Launch: Native Audio/Video Perception, 24-Hour Persistent Mode, Simultaneous Critical-Cyber/High-Self-Improvement Classification
 - [[openai-gpt-6-astra-launch]] — GPT-6 Astra: OpenAI's First Model to Cross the Preparedness Framework's Critical Cybersecurity Threshold
 - [[openai-gpt-6-sol-luna-launch]] — GPT-6 Sol & Luna: Mid-Tier and Low-Cost Siblings Join the GPT-6 Astra Family
 - [[openai-gpt-rosalind-launch]] — GPT-Rosalind: OpenAI's Gated Life-Sciences Reasoning Model Built on GPT-6 Astra
