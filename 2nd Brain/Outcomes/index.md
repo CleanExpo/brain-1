@@ -1,9 +1,9 @@
 ---
 type: index
 name: Outcomes
-description: OKF index — 74 concepts, 13 subfolders
+description: OKF index — 74 concepts, 12 subfolders
 okf_version: "0.1"
-updated: 2026-11-15
+updated: 2026-12-17
 ---
 
 <!-- okf:generated -->
@@ -14,7 +14,6 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 ## Subfolders
 - [[2026-10-16-argon-writing-agent-ready-web/index]]
 - [[2026-10-16-synthex-ree-search-intelligence/index]]
-- [[Outcomes/index]]
 - [[carsi/index]]
 - [[dr-ai-website-preview-2026-07-13/index]]
 - [[organic-growth/index]]

@@ -1,9 +1,9 @@
 ---
 type: index
 name: Sources
-description: OKF index — 69 concepts, 9 subfolders
+description: OKF index — 69 concepts, 7 subfolders
 okf_version: "0.1"
-updated: 2026-11-25
+updated: 2026-12-17
 ---
 
 <!-- okf:generated -->
@@ -12,8 +12,6 @@ updated: 2026-11-25
 _Read this first. Lists every concept + subfolder here so an agent loads only what it needs (OKF / LLM-Wiki pattern)._
 
 ## Subfolders
-- [[2026-11-25-ccw-optix-correspondence/index]]
-- [[2026-11-25-skool-ai-workshop-pdfs/index]]
 - [[Claude-Code-Club/index]]
 - [[Completed/index]]
 - [[_archived-2026-05-15/index]]

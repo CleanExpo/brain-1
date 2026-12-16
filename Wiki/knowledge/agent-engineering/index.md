@@ -3,7 +3,7 @@ type: index
 name: knowledge/agent-engineering
 description: OKF index — 106 concepts, 0 subfolders
 okf_version: "0.1"
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 <!-- okf:generated -->
@@ -20,7 +20,6 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[ai-system-layers-sourced-map-2026-11-12]] — Fifteen layers of an AI agent system: in the box, build it yourself, no dependable answer found (sourced map, Nov 2026)
 - [[ailabs-channel-2026-08-scan]] — AI Labs (@AILABS-393) — channel scan, 30 most recent videos
 - [[anthropic-api-version-2026-10-21-sdk-v2]] — Anthropic API Version 2026-10-21: Sampling Params Removed, SDK Majors Bump, MIT → Apache 2.0
-- [[anthropic-platform-dec-2026-async-tools-permission-policies-workload-auth]] — Anthropic Platform, Dec 8–11 2026: Async Tools on the Messages API & Managed Agents, Permission Policies for Custom Tools, Workload Authorization Grants
 - [[anthropic-claude-design]] — Claude Design and /design-sync
 - [[anthropic-cross-session-messaging]] — Cross-session messaging in Claude Code
 - [[anthropic-dynamic-workflows-claude-code]] — Dynamic workflows in Claude Code
@@ -28,6 +27,7 @@ _Read this first. Lists every concept + subfolder here so an agent loads only wh
 - [[anthropic-loop-engineering-getting-started]] — Loop engineering: Getting started with loops
 - [[anthropic-managed-agents-budgets-advisor-data-residency-aug-2026]] — Claude Managed Agents: Session Budgets, Advisor Pattern, Data Residency & GitHub-Sourced Skills
 - [[anthropic-message-threads-nov-2026]] — Anthropic Message Threads (Beta): Server-Side Conversation State for the Messages API
+- [[anthropic-platform-dec-2026-async-tools-permission-policies-workload-auth]] — Anthropic Platform, Dec 8–11 2026: Async Tools on the Messages API & Managed Agents, Permission Policies for Custom Tools, Workload Authorization Grants
 - [[anthropic-platform-dec-2026-sonnet-4-5-retirement-managed-agents-bedrock-terraform]] — Anthropic Platform, Nov 30–Dec 4 2026: Sonnet 4.5 Retired, Opus 4.8 Fast Mode Removed, Managed Agents on Bedrock, Terraform Provider Beta
 - [[anthropic-platform-nov-2026-opus-4-5-deprecation-efs-linked-billing]] — Anthropic Platform, Nov 16–23 2026: Opus 4.5 Deprecation, Enterprise Frontier Safeguards Beta, Linked Billing, Analytics Session-Counting Change
 - [[anthropic-platform-oct-2026-usage-cost-api-fast-mode-deprecation]] — Anthropic Platform, Late Oct 2026: 128MB Request Limit, Usage & Cost Analytics API Beta, Opus 4.8 Fast Mode Deprecated
