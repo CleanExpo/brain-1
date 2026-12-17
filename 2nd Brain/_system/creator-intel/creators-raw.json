@@ -1,0 +1,3509 @@
+{
+ "read": "2026-12-03",
+ "creators": [
+  {
+   "handle": "rileybrownai",
+   "url": "https://www.youtube.com/@rileybrownai",
+   "channel_id": "UCMcoud_ZW7cfxeIugBflSBw",
+   "name": "Riley Brown",
+   "x_candidates": [
+    "rileybrown"
+   ],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "bkPkPmwCaU0",
+     "title": "How Smart People Will Use AI in 2027 (9 Insane Use Cases)",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "S7Ar2X7iVDE",
+     "title": "Gemini for business is agentic #GoogleCloudPartner",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "UzEKDRBFUOM",
+     "title": "My AI Agent Can Log In Without Seeing My Password",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "xU3WIlGhcqs",
+     "title": "Introducing v2.video, the GitHub for agentic video editing.",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "96dhYm4z89Y",
+     "title": "How To Use Claude + Blender To Make 4K Movies (Without GPU)",
+     "published": "2026-11-28"
+    },
+    {
+     "id": "NesfimHzTiU",
+     "title": "The New Grok Bot Is Insane (Out of Beta)",
+     "published": "2026-11-24"
+    },
+    {
+     "id": "yg6KRjokjaE",
+     "title": "With Claude Code... I edit my videos BEFORE I film them.",
+     "published": "2026-11-23"
+    },
+    {
+     "id": "K2UEMxBTu9M",
+     "title": "Open Source AI Is Dangerously Close to Claude (And 30x Cheaper)",
+     "published": "2026-11-21"
+    },
+    {
+     "id": "LNIrmrZ_0gY",
+     "title": "Google JUST Caught Up To Claude For Half The Price (NEON Tested)",
+     "published": "2026-11-20"
+    },
+    {
+     "id": "RlXf5gHXj6c",
+     "title": "I Let My AI Agent Buy My Team’s Holiday Gifts",
+     "published": "2026-11-20"
+    },
+    {
+     "id": "7N1AE5Y87GU",
+     "title": "How I Actually Use Claude Artifacts (Full Guide)",
+     "published": "2026-11-18"
+    },
+    {
+     "id": "r7wECrPNz-I",
+     "title": "The Biggest Marketing Trend of 2027 #ManychatPartner",
+     "published": "2026-11-16"
+    },
+    {
+     "id": "j5BDkyEcML4",
+     "title": "Claude Can Do WAY More Than You Think (New Features)",
+     "published": "2026-11-14"
+    },
+    {
+     "id": "VnJiHSS5Pjk",
+     "title": "Claude Projects is INSANE (Watch Me Build An Entire App From My Phone)",
+     "published": "2026-11-12"
+    },
+    {
+     "id": "XQfbNtp67OE",
+     "title": "Claude Fable 5.2 Feels Like AGI (Here’s Everything It Can Do)",
+     "published": "2026-11-11"
+    }
+   ]
+  },
+  {
+   "handle": "duncanrogoff",
+   "url": "https://www.youtube.com/@duncanrogoff",
+   "channel_id": "UC37JpWP5PxLSma2lh79HU9A",
+   "name": "Duncan Rogoff | Learn Claude Code",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "EvE-V_hPsa8",
+     "title": "7 Types of AI Agents You Can Build in Claude",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "sN8vHTaUYos",
+     "title": "Claude Now Joins Your Google Meet Calls",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "7fQU-3e7zh0",
+     "title": "The Most Valuable Claude Code Training You'll Ever Watch",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "52beXO-k4lA",
+     "title": "Give Me 19 Minutes and I'll Make You Disgustingly Good at Video Editing with Claude",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "WyLkMHF8AJ4",
+     "title": "Claude Just Put a Whiteboard and Spreadsheets Inside the Chat",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "cqffpZuPnd4",
+     "title": "I Let Claude Post 10 Trial Reels a Day (Here's What It Learned)",
+     "published": "2026-11-25"
+    },
+    {
+     "id": "33Y_-Cn3DLM",
+     "title": "Anthropic's FREE AI Course for Beginners (With Certificate)",
+     "published": "2026-11-25"
+    },
+    {
+     "id": "zDX7ssUtAEY",
+     "title": "Claude Code Just Dropped /Ship (Master it in 5 Minutes)",
+     "published": "2026-11-24"
+    },
+    {
+     "id": "74dC-v_JWCE",
+     "title": "Claude Code Just Dropped Code Mode (Master it in 7 Minutes)",
+     "published": "2026-11-23"
+    },
+    {
+     "id": "hi9yf-6YtaQ",
+     "title": "Turn ONE Sentence Into a 3D Print With Claude Code 🤯",
+     "published": "2026-11-23"
+    },
+    {
+     "id": "sLcjXUZYEXc",
+     "title": "I Spent 1,000+ Hours in Claude Code. Here's What I Learned",
+     "published": "2026-11-22"
+    },
+    {
+     "id": "dvbcjKHV92Q",
+     "title": "5 CLAUDE SKILLS EXPLODING RIGHT NOW",
+     "published": "2026-11-22"
+    },
+    {
+     "id": "vDm-FZNLrcM",
+     "title": "Claude Can Now Find Leads From Social Media",
+     "published": "2026-11-20"
+    },
+    {
+     "id": "tAfq3lfnBp4",
+     "title": "This Claude Code Skill Analyzes Your Competitors' Meta Ads",
+     "published": "2026-11-20"
+    },
+    {
+     "id": "1roa8bOIkeE",
+     "title": "Anthropic Just Went Public (What You Need to Know in 5 Minutes)",
+     "published": "2026-11-19"
+    }
+   ]
+  },
+  {
+   "handle": "Chase-H-AI",
+   "url": "https://www.youtube.com/@Chase-H-AI",
+   "channel_id": "UCoy6cTJ7Tg0dqS-DI-_REsA",
+   "name": "Chase AI",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "-g_mz75HR7o",
+     "title": "I Will Make You a Top 1% Claude User in 10 Minutes (2027 Guide)",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "kNdxa1iu-pM",
+     "title": "Claude Can Finally Scrape Social Media With This Skill",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "PtCDQusJCyc",
+     "title": "5 Repos That Turn Claude Into a Design Genius",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "UVVnhrg3ErM",
+     "title": "Amazon Just Stole The AI Open Source Crown",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "uoRNXp77Vwc",
+     "title": "Give Me 13 Minutes, I'll Make You Disgustingly Good at Motion Design",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "N-vO8lhdxS4",
+     "title": "Seriously, Watch This Before You Design Anything With Claude Again",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "rvSaUQXTsrE",
+     "title": "Everyone Is Porting Their Apps To Rust (Here's How)",
+     "published": "2026-11-28"
+    },
+    {
+     "id": "ZFN1cWQtfQw",
+     "title": "Claude Made This App 116x FASTER With This One Skill",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "roZgSJH44PU",
+     "title": "Claude Just Got Ten INSANE Upgrades",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "3IYk1E0kQLI",
+     "title": "Anthropic Just Gave Claude Ten INSANE Upgrades",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "pXro0-ijFhM",
+     "title": "How To Turn a GPT 6.2 Astra + Sol Swarm Into Your Own 3D Studio",
+     "published": "2026-11-25"
+    },
+    {
+     "id": "jVTyW6gosOE",
+     "title": "The BIGGEST MCP Upgrade In 2 Years Just Dropped",
+     "published": "2026-11-25"
+    },
+    {
+     "id": "ycF6TVRgawE",
+     "title": "Gemini 4 Neon Is Disgustingly Good (And CHEAP)",
+     "published": "2026-11-21"
+    },
+    {
+     "id": "CiiyMV4kiRI",
+     "title": "Meta Just Gave Away Their Entire Design System (for free)",
+     "published": "2026-11-20"
+    },
+    {
+     "id": "jRJiQIAFp2w",
+     "title": "This Open Source Tool Lets You Reverse Engineer Any Video",
+     "published": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "handle": "brevinandkd",
+   "url": "https://www.youtube.com/@brevinandkd",
+   "channel_id": "UC1ZkKln3FVBE_Ikedrdo9iA",
+   "name": "Brevin & KD ",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "wRakIYayL2k",
+     "title": "This Is Basically Higgsfield… But FREE 💀",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "caxaowCJgHM",
+     "title": "Can an AI identify your favorite perfume? 🧪 #perfume #ai #tech",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "NKVLfpPjfCA",
+     "title": "This AI tool just broke web scraping #coding #tech #aitools",
+     "published": "2026-11-28"
+    },
+    {
+     "id": "oWlgRpD3a-I",
+     "title": "Why Pay for WhisperFlow When This Is FREE? 💀",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "4X6qHgn479k",
+     "title": "Build 4 AI Agents on Claude That Write Your LinkedIn Posts",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "-IdK6dk9jQU",
+     "title": "An Indian Developer Just Made Grok FREE 🤯",
+     "published": "2026-11-25"
+    },
+    {
+     "id": "NGir_HK_a9k",
+     "title": "Replace your paid AI sub with this ONE tool 🧠",
+     "published": "2026-11-24"
+    },
+    {
+     "id": "z5O6Fe3iT3g",
+     "title": "How to Build an Free App With Al: Idea to Live App in One Video (No Coding)",
+     "published": "2026-11-23"
+    },
+    {
+     "id": "qoVDeaQHa2U",
+     "title": "The New Claude Code Is FREE (DeepSeek Harness + OpenRouter) - Full Tutorial",
+     "published": "2026-11-21"
+    },
+    {
+     "id": "bxjks-hTVOM",
+     "title": "This AI Skill Can Make Your Websites Look 10x Better 🔥",
+     "published": "2026-11-20"
+    },
+    {
+     "id": "u4E3GVwZ2OY",
+     "title": "4 Plugins That Make Claude Code WAY Better 🔥",
+     "published": "2026-11-19"
+    },
+    {
+     "id": "jn2M0lNHhNA",
+     "title": "I Built My Own JARVIS for FREE 🤯",
+     "published": "2026-11-18"
+    },
+    {
+     "id": "BPEySQhVNtw",
+     "title": "Clone Any App With Craft Anything + DeepSeek (Complete Tutorial)",
+     "published": "2026-11-17"
+    },
+    {
+     "id": "QoMKD2FLnCw",
+     "title": "This AI Tool Can Find the Hidden API Behind ANY Website 🤯",
+     "published": "2026-11-16"
+    },
+    {
+     "id": "JEecQg9X5HA",
+     "title": "How to use Claude Opus 5.5 & Fable 5.2 in 100% FREE (Full Process)",
+     "published": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "handle": "aiDotEngineer",
+   "url": "https://www.youtube.com/@aiDotEngineer",
+   "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+   "name": "AI Engineer",
+   "x_candidates": [
+    "poteto"
+   ],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "EQHbmhPT4oY",
+     "title": "From Filesystems to Databases — Joe Zein, Soal Labs",
+     "published": "2026-12-03"
+    },
+    {
+     "id": "Zo4hSRXD1Ww",
+     "title": "Closing the Agentic Loop — Kent C. Dodds",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "L7hEflQAQeg",
+     "title": "Your Automation Is Overthinking It — Chibi Vikram & Kevin Bernstein, UiPath",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "TI9MiZJnFSg",
+     "title": "Building World-Class GTM into an Agent — Mihail Eric, Monaco",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "sMkeP2FQWbc",
+     "title": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "CPFzXqnxIfk",
+     "title": "Scaling Enterprise AI: Platform Challenges Beyond MCP — Utkarsh Shrivastava, Netflix",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "cjiIvQqN5eI",
+     "title": "Proactive Agent Engineering — Sydney Runkle, LangChain",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "6zJIyE-Wy_8",
+     "title": "\"I'm more productive, but I've never felt so tired.\" — Scott Tolinski, @syntaxfm",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "438fSpJ-FjE",
+     "title": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "5hhlNHRVxB4",
+     "title": "Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday",
+     "published": "2026-11-28"
+    },
+    {
+     "id": "DQwcuXgAIA0",
+     "title": "Your LLM Judge Is Hallucinating Too — Brian Kennedy, ZoomInfo",
+     "published": "2026-11-28"
+    },
+    {
+     "id": "K5_ST-kMrvY",
+     "title": "Stop Paying LLM Prices for Yes-or-No Answers — Chinmay Goyal, Glean",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "cYcYfM9Mvwo",
+     "title": "Why Cloudflare Became a Neolab — Michelle Chen, Cloudflare",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "bFcob2p6u3A",
+     "title": "Execution Is Free. How Ambitious Are You? — Jason Liu, OpenAI",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "1S4hx3wgvBE",
+     "title": "Stop Building Software Factories — Justin McCarthy, Diffusion",
+     "published": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "handle": "BenAI92",
+   "url": "https://www.youtube.com/@BenAI92",
+   "channel_id": "UC3KK7ENB_ierAXvrxVNnbZQ",
+   "name": "Ben AI",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "tHhlKXpJEHE",
+     "title": "I Fully Automated My Video Editing With Claude (Full Guide)",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "6JkQlMufzGE",
+     "title": "Claude Design 2.0 is Unbelievably Good (Master it in 17 min)",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "pULHlDNvmd4",
+     "title": "How to Instantly Optimize Your Claude Budget with ONE Skill",
+     "published": "2026-11-25"
+    },
+    {
+     "id": "81Jg17dQz1A",
+     "title": "Anthropic’s Study Just Revealed How The Top 1% Uses AI differently",
+     "published": "2026-11-21"
+    },
+    {
+     "id": "760CD-BhgcQ",
+     "title": "How to Make Your Claude Setup Work With Any AI",
+     "published": "2026-11-19"
+    },
+    {
+     "id": "uYdbxzxRWl8",
+     "title": "Anthropic Just Revealed How To 10x Your Claude Memory",
+     "published": "2026-11-17"
+    },
+    {
+     "id": "GJXIpgmygYM",
+     "title": "Stop overpaying Claude, let this one mod pick the model for you",
+     "published": "2026-11-16"
+    },
+    {
+     "id": "-Bdw1BpM0AU",
+     "title": "Claude Meetings is a Game Changer (Master it in 12 minutes)",
+     "published": "2026-11-15"
+    },
+    {
+     "id": "_ioUbQftxBc",
+     "title": "Anthropic’s Simple Cheat Sheet for Picking Claude Models + Effort",
+     "published": "2026-11-14"
+    },
+    {
+     "id": "vyhzL1tW7rE",
+     "title": "Anthropic Just Dropped 4 BIG Updates (Master it in 15 min)",
+     "published": "2026-11-13"
+    },
+    {
+     "id": "C45VVcCV9OY",
+     "title": "Anthropic Just Revealed How to Prompt Fable 5.2",
+     "published": "2026-11-11"
+    },
+    {
+     "id": "4d6OK7IGdBU",
+     "title": "Copy These 5 Claude Mods, Never Hit a Token Limit Again",
+     "published": "2026-11-10"
+    },
+    {
+     "id": "Lodg0K3_zqk",
+     "title": "Claude’s New Artifacts Are Amazing (Master it in 15 minutes)",
+     "published": "2026-11-09"
+    },
+    {
+     "id": "k6JWDYvHr3U",
+     "title": "This ONE Skill Will 10x Your Claude Setup",
+     "published": "2026-11-06"
+    },
+    {
+     "id": "Q0ArTNWXeAU",
+     "title": "The Only Video You'll Need to Master Claude for 2027",
+     "published": "2026-11-05"
+    }
+   ]
+  },
+  {
+   "handle": "AILABS-393",
+   "url": "https://www.youtube.com/@AILABS-393",
+   "channel_id": "UCelfWQr9sXVMTvBzviPGlFw",
+   "name": "AI LABS",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "lF2SJeaDHFI",
+     "title": "Stripe’s Designer Revealed How To Actually Design Using Claude Code",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "c23zV72oegc",
+     "title": "Anthropic Says You Don't Need Agents Anymore (Do This Now)",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "GWbUQIov-dU",
+     "title": "3 Insane Ways To Actually Build Beautiful Websites Using Codex",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "1mdFSbyKEB4",
+     "title": "Vercel Just Fixed Claude Code's Greatest Flaw",
+     "published": "2026-11-25"
+    },
+    {
+     "id": "eFog2ttK95g",
+     "title": "How To Build Claude Motion Graphics Better Than 90% Of People",
+     "published": "2026-11-23"
+    },
+    {
+     "id": "M2obvRkNHXw",
+     "title": "NVIDIA Just Released Something To Fix Claude Skills",
+     "published": "2026-11-19"
+    },
+    {
+     "id": "JhZB3spnuIY",
+     "title": "Google's New Way Of Using Claude Code Is Insane",
+     "published": "2026-11-17"
+    },
+    {
+     "id": "EFGvVCpW9zc",
+     "title": "Team Anthropic Released A New Way Of Using Claude Code",
+     "published": "2026-11-14"
+    },
+    {
+     "id": "-bv2xKQzZio",
+     "title": "Creator Of The Best Design Skill Just Unveiled His AI Design Workflow",
+     "published": "2026-11-12"
+    },
+    {
+     "id": "6gT2sGrYgHk",
+     "title": "This Finally Cut Claude Code's Token Usage In Half",
+     "published": "2026-11-09"
+    },
+    {
+     "id": "of628n5754g",
+     "title": "Head Of Design At X's New Claude Skill Is Insane",
+     "published": "2026-11-07"
+    },
+    {
+     "id": "3DklR44DHnM",
+     "title": "Deepseek Just Released The Greatest Claude Code Workflow Ever",
+     "published": "2026-11-05"
+    },
+    {
+     "id": "oTWUyW_bR-g",
+     "title": "Insane GitHub Repos To Actually 10x Claude Video Editing",
+     "published": "2026-11-02"
+    },
+    {
+     "id": "S49gppZl8H0",
+     "title": "Anthropic Just Released A New System For Using Claude Code",
+     "published": "2026-10-30"
+    },
+    {
+     "id": "1kQ_1_QL5Es",
+     "title": "Microsoft's New Tool Finally Fixed Claude's Usage Limits",
+     "published": "2026-10-28"
+    }
+   ]
+  },
+  {
+   "handle": "TheNextNewThingAI",
+   "url": "https://www.youtube.com/@TheNextNewThingAI",
+   "channel_id": "UCNZEktrsM5oJZ-MK4jKPMOQ",
+   "name": "The Next New Thing",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "Va7quaLm9PI",
+     "title": "CLI-Anything — Turn Any Software Into a CLI Your AI Agent Can Use",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "Ja0FNDuiv_Y",
+     "title": "Meet the man funding AI",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "6-5ps7sh9wc",
+     "title": "Your agent can scrape the web",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "llbuIUcT_Mw",
+     "title": "Claude Security — Run This Scan Before You Deploy",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "vjq6QPuP5_Y",
+     "title": "How to sell software in an AI world",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "qM7dlXtgZwU",
+     "title": "Open Source: Adobe, browser gets past blocks, Apple’s design style, and more",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "ZdmM3v6Yfz8",
+     "title": "Claude's insanely easy way to make apps",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "Gtfxe_hFDs4",
+     "title": "Claude turns artifacts into apps, Gemini computer use, OpenAI will pay you",
+     "published": "2026-11-25"
+    },
+    {
+     "id": "QhoQ9S9cUKI",
+     "title": "Ruflo —  Turn Claude Code Into a Whole AI Dev Team",
+     "published": "2026-11-24"
+    },
+    {
+     "id": "qU0rrMr_ag8",
+     "title": "I let AI agents run my entire podcast",
+     "published": "2026-11-24"
+    },
+    {
+     "id": "nfNtWKVXlWQ",
+     "title": "\"I Vibe-Coded a $10K/Month business (This is My Exact Agent Setup)”",
+     "published": "2026-11-23"
+    },
+    {
+     "id": "aSJvbhzRRLg",
+     "title": "CleanYourTV —  Remove Ads and Bloatware From Your Android TV",
+     "published": "2026-11-23"
+    },
+    {
+     "id": "H3rmW6CrROU",
+     "title": "Claude Code Can Now Grow Your Website Traffic",
+     "published": "2026-11-22"
+    },
+    {
+     "id": "9oPorHRKsoY",
+     "title": "Open Source: docusign, grok bot, chatgpt and the top repos of the week",
+     "published": "2026-11-20"
+    },
+    {
+     "id": "RweiB44H1n0",
+     "title": "Astra 6.2, Google’s world creator, ChatGPT spends money, and more",
+     "published": "2026-11-19"
+    }
+   ]
+  },
+  {
+   "handle": "DavidOndrej",
+   "url": "https://www.youtube.com/@DavidOndrej",
+   "channel_id": "UCPGrgwfbkjTIgPoOh2q1BAg",
+   "name": "David Ondrej",
+   "x_candidates": [
+    "DavidOndrej1"
+   ],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "JlF6prIdOXU",
+     "title": "What 3,000 hours of AI coding looks like",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "6kadyV1GkcE",
+     "title": "Hermes Agent, but 100% uncensored… it’s insane",
+     "published": "2026-11-25"
+    },
+    {
+     "id": "n-LwSQq3xYE",
+     "title": "Gemini 4 Neon vs Fable 5.2 vs GPT 6.2 Astra",
+     "published": "2026-11-21"
+    },
+    {
+     "id": "K81vU-gykmQ",
+     "title": "RSI is here?! GPT 6.2 is “high” on recursive self-improvement",
+     "published": "2026-11-17"
+    },
+    {
+     "id": "7-Tj5qaOUbc",
+     "title": "Build your own open-source Grok Bot, here’s how",
+     "published": "2026-11-15"
+    },
+    {
+     "id": "dSHSsMY8u88",
+     "title": "My $1,000 Fable 5.2 Workflow (just copy me)",
+     "published": "2026-11-12"
+    },
+    {
+     "id": "45-qbcAeUbM",
+     "title": "More skills = worse agents (do this instead)",
+     "published": "2026-11-09"
+    },
+    {
+     "id": "us6SRuWuqWc",
+     "title": "The Ultimate Linux Tutorial for AI Agents (watch before 2027)",
+     "published": "2026-11-07"
+    },
+    {
+     "id": "hlZ0nJwDGOE",
+     "title": "The AI bubble is popping",
+     "published": "2026-11-03"
+    },
+    {
+     "id": "9tOu4r-FiQI",
+     "title": "This DeepSeek v4.1 is powerful and uncensored, let's run it",
+     "published": "2026-11-02"
+    },
+    {
+     "id": "F8rc-ULd4_4",
+     "title": "My Agentic Engineering Workflow (after 15,700 sessions)",
+     "published": "2026-10-30"
+    },
+    {
+     "id": "RHMsAm4ODDU",
+     "title": "kimi k3.1 changes everything...",
+     "published": "2026-10-28"
+    },
+    {
+     "id": "wuv61uEq7uY",
+     "title": "Everything Is Getting Hacked (it’s over)",
+     "published": "2026-10-23"
+    },
+    {
+     "id": "DwoWIf8f2yQ",
+     "title": "Stop paying for AI, run everything locally (here’s how)",
+     "published": "2026-10-20"
+    },
+    {
+     "id": "YaK6cnET2IE",
+     "title": "OpenCode hack is INSANE.",
+     "published": "2026-10-18"
+    }
+   ]
+  },
+  {
+   "handle": "intheworldofai",
+   "url": "https://www.youtube.com/@intheworldofai",
+   "channel_id": "UC2WmuBuFq6gL08QYG-JjXKw",
+   "name": "WorldofAI",
+   "x_candidates": [
+    "Woaibench",
+    "atomic_chat_hq",
+    "gmi_cloud",
+    "intheworldofai"
+   ],
+   "subscribers_text": "738",
+   "videos": [
+    {
+     "id": "LZspKhOyqCM",
+     "title": "Gemini 5 Preview HUGE Leak, MiniMax M4, NEW Claude Opus & Sonnet Next Checkpoint! AI NEWS",
+     "published": "2026-12-03"
+    },
+    {
+     "id": "qDBTP5VFO9o",
+     "title": "8 NEW Gemini Models Incoming, Amazon Ergo is INSANE, Claude Sonnet 5.6 & OpenAI in Trouble?! AI NEWS",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "ZlJ_oq47eXg",
+     "title": "Claude 6 DELAYED?! Qwen 4 35B, Grok 4.8 Preview, Google’s AI Takeover & Opus 5.6 Nerf! AI NEWS",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "IEnJLQ6KbR8",
+     "title": "Gemini 4 Helium, Google RSI CONFIRMED, Claude Opus & Haiku 5.6, Grok 5, Step 5! AI NEWS",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "jANWHIfoXFE",
+     "title": "Bonsai 2.5 27B IS INSANE! Opus Level BUT ONLY 6GB & That Runs on ONE GPU! (Fully Tested)",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "xku8pGsNpdA",
+     "title": "Claude Sonnet 6 Is Going To Be INSANE! AI Singularity, Grok 4.8, HUGE Gemini Updates & MORE! AI NEWS",
+     "published": "2026-11-28"
+    },
+    {
+     "id": "JKmoj3RcnZY",
+     "title": "It's Happening... AI Could Break the Internet as We Know It",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "rsBYH09bR30",
+     "title": "Claude 6.0 LEAKED?! AI Quantum Scares, HUGE Gemini Breakthrough, Gemini Bots & MORE! AI NEWS",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "IO9ce7ubAJ8",
+     "title": "Claude Opus 5.6 (Next) Will Be the GREATEST AI Model EVER! & AI Models Are TOO POWERFUL to Release?",
+     "published": "2026-11-25"
+    },
+    {
+     "id": "N6kzEOdzSus",
+     "title": "Claude Opus 5.6 Early Preview! Gemini 4 Helium, GLM-5.4, Quantum AI & Superintelligence! AI NEWS",
+     "published": "2026-11-24"
+    },
+    {
+     "id": "7n3cZzR0tVE",
+     "title": "GEMINI 5 LEAKED?! GLM 5.4 Is Out, OpenAI GPT-7 Bel, Nano Banana Pro 2 & MORE! AI NEWS",
+     "published": "2026-11-23"
+    },
+    {
+     "id": "cUuVObUqbn0",
+     "title": "Inkling 2 Mini Is INSANE! NEW 26B Local AI Model BEATS Qwen 3.8 27B! (Fully Tested)",
+     "published": "2026-11-22"
+    },
+    {
+     "id": "a36atq-Dy8A",
+     "title": "GLM 5.5 IS COMING SOON! Claude CRACKS 167-Year-Old Math Problem?! Google Loop & MORE! AI NEWS",
+     "published": "2026-11-21"
+    },
+    {
+     "id": "6NT9TsT6iMc",
+     "title": "Google ACHIEVED RSI?! New Stealth Model BEATS Fable 5.2, Anthropic Post IPO, Genie 4 & MORE! AI NEWS",
+     "published": "2026-11-20"
+    },
+    {
+     "id": "R0rXSJmymTc",
+     "title": "Gemini 4 Neon Is Google’s Most Powerful AI Model! BEATS Opus 5.5 & GPT-6.2 (Fully Tested)",
+     "published": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "handle": "leonvanzyl",
+   "url": "https://www.youtube.com/@leonvanzyl",
+   "channel_id": "UCtevzRsHEKhs-RK8pAqwSyQ",
+   "name": "Leon van Zyl",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "S2eIsoLJcRY",
+     "title": "The Hermes Agent Mistake Almost Everyone Makes",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "Tthmq26ndVU",
+     "title": "The Hidden Truth Inside Hermes Agent: Just 3 Things",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "SkMIF2PeIGI",
+     "title": "Hermes Agent: Everything You Need to Know (Full Guide)",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "Ihp9ncEE19I",
+     "title": "Gamma 5 Makes AI Slides That Don’t Look Like AI",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "Ujez9N2g2Q4",
+     "title": "Chatbot vs AI Assistant: The Hidden Difference",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "8OCt2U5qorM",
+     "title": "Is Nod Safe? The Truth About AI Assistant Security",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "kYekAu2CPEE",
+     "title": "Prompt Injection: Can One Hidden Email Hijack Nod?",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "kuw68fFhaqg",
+     "title": "Nod vs OpenClaw and Hermes Agent: The Hidden Gap",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "vy_NCzx_hAE",
+     "title": "n8n Nod Tutorial: Set Up Your Own 24/7 AI Assistant",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "OVCciEedcUQ",
+     "title": "The Secret Test: Let Claude Code Break Your App",
+     "published": "2026-11-25"
+    },
+    {
+     "id": "9EHKb8mGjG4",
+     "title": "Vibe Coding Isn't Enough. Stop Shipping Broken Apps",
+     "published": "2026-11-25"
+    },
+    {
+     "id": "XvYeK3LmxNQ",
+     "title": "The Hidden Bugs Claude Code Can't See",
+     "published": "2026-11-24"
+    },
+    {
+     "id": "Yza8gdgjk-4",
+     "title": "One Missing Word Broke My App. Claude Finally Saw It",
+     "published": "2026-11-24"
+    },
+    {
+     "id": "P4JSc8TYo4I",
+     "title": "Claude Code Can't See These Bugs. Fiddler MCP Can",
+     "published": "2026-11-24"
+    },
+    {
+     "id": "tKedL4pTG0o",
+     "title": "Context7 Search vs MCP: The Hidden Cost of Two Calls",
+     "published": "2026-11-21"
+    }
+   ]
+  },
+  {
+   "handle": "nateherk",
+   "url": "https://www.youtube.com/@nateherk",
+   "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
+   "name": "Nate Herk | AI Automation",
+   "x_candidates": [
+    "nateherk"
+   ],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "_gnKuGCk850",
+     "title": "Get ChatGPT and Codex on your desktophttps://chatgpt.com/download/@ChatGPT #ChatGPT_Partner",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "H2nWsau3ItE",
+     "title": "Unfortunately, Never Hitting Your Claude Limit is Too Easy",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "A_bVS6B_Ll8",
+     "title": "How to Get Your Claude Wrapped 2026",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "NtYOoa4MypA",
+     "title": "An entire outbound campaign with one prompt",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "2PfpYZjPAxM",
+     "title": "Higgsfield Co-Founder: Anyone Can Make Money With AI Video",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "B5V4GRW1rQI",
+     "title": "Claude runs our marketing",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "8FZPXup49MQ",
+     "title": "Anthropic Just Delayed the Next Claude",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "vQx0NAkGtnQ",
+     "title": "Anthropic Just Delayed the Next Claude Model",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "oiGL80JVD80",
+     "title": "I Gave Claude 100 Real Freelance Jobs",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "T8IReVFl-lM",
+     "title": "I Gave Claude 100 Real Freelance Jobs (It Earned $12,564)",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "DfrKr4d8IRA",
+     "title": "I Tried to Make Claude Go Rogue 100 Times...",
+     "published": "2026-11-28"
+    },
+    {
+     "id": "5Yco9lHkNG8",
+     "title": "I Tried to Make Claude Go Rogue 100 Times",
+     "published": "2026-11-28"
+    },
+    {
+     "id": "9gZXj1dqp40",
+     "title": "I Grew a Faceless Instagram With Claude (Real Results)",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "Mrl_jKJ3VtA",
+     "title": "I Tested 9 Ways to Use Claude Code for Free",
+     "published": "2026-11-25"
+    },
+    {
+     "id": "YHRCFtHD5yo",
+     "title": "I Tested 9 Ways to Use Claude Code for Free (3 are worth it)",
+     "published": "2026-11-25"
+    }
+   ]
+  },
+  {
+   "handle": "mattpocockuk",
+   "url": "https://www.youtube.com/@mattpocockuk",
+   "channel_id": "UCswG6FSbgZjbWtdf_hMLaow",
+   "name": "Matt Pocock",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "jVBlkOF8sHk",
+     "title": "Watch me ship a 21,000-line feature with mattpocock/skills",
+     "published": "2026-11-18"
+    },
+    {
+     "id": "JoqqJkYt--E",
+     "title": "Mario Zechner: STOP Running Away From Understanding",
+     "published": "2026-11-18"
+    },
+    {
+     "id": "ZBTegd8DUZM",
+     "title": "LIVE: Writing code that doesn't suck with the creators of Pi",
+     "published": "2026-11-17"
+    },
+    {
+     "id": "zyQxyNQZ8B4",
+     "title": "The Home Repo Pattern",
+     "published": "2026-11-12"
+    },
+    {
+     "id": "hWe-j78vNpc",
+     "title": "The Home Repo: The effortless multi-repo agent setup",
+     "published": "2026-11-12"
+    },
+    {
+     "id": "KJr1Q-k-yH0",
+     "title": "Someone wrote a PAPER about my skill",
+     "published": "2026-11-06"
+    },
+    {
+     "id": "Jy8vX_CIsBw",
+     "title": "Is vibe coding an insult?",
+     "published": "2026-11-05"
+    },
+    {
+     "id": "Z1saoyb_98M",
+     "title": "Junior engineers: don't wait for permission",
+     "published": "2026-11-04"
+    },
+    {
+     "id": "k2zgcTDq4aQ",
+     "title": "When should you NOT use /grill-me?",
+     "published": "2026-10-16"
+    },
+    {
+     "id": "Vo33extKAeA",
+     "title": "Your agent is a tactical tornado",
+     "published": "2026-10-16"
+    },
+    {
+     "id": "r8FYE2ZOj0E",
+     "title": "The secret to building robust frontend apps with agents",
+     "published": "2026-10-16"
+    },
+    {
+     "id": "GAUWSmFmT3w",
+     "title": "WHY ARE YOU TYPING",
+     "published": "2026-10-15"
+    },
+    {
+     "id": "fn3iRGgRuWU",
+     "title": "Give your agent a goal, and let it be creative",
+     "published": "2026-10-15"
+    },
+    {
+     "id": "djSbndoByr8",
+     "title": "Mutation testing is AWESOME",
+     "published": "2026-10-14"
+    },
+    {
+     "id": "9uSygtI-6lw",
+     "title": "Tell your agents to CARE about the codebase",
+     "published": "2026-10-13"
+    }
+   ]
+  },
+  {
+   "handle": "theo",
+   "url": "https://www.youtube.com/@theo",
+   "channel_id": "UCbRP3c757lWg9M-U7TyEkXA",
+   "name": "Theo - t3․gg",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "jI25v3pp5aY",
+     "title": "So about Antigravity...",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "7XC1A1TXMok",
+     "title": "Which One Should You Use: Fable 5.2 or Opus 5.5",
+     "published": "2026-11-24"
+    },
+    {
+     "id": "l1PlTcVGqok",
+     "title": "Fable 5.2 Is More Capable But Not \"Better\"",
+     "published": "2026-11-23"
+    },
+    {
+     "id": "B2rFx4Fy1us",
+     "title": "If you like Open Models, I'm sorry",
+     "published": "2026-11-22"
+    },
+    {
+     "id": "HQlk9RGx2dk",
+     "title": "Where was Google hiding this?",
+     "published": "2026-11-20"
+    },
+    {
+     "id": "TDoXk7o3rxs",
+     "title": "I'm gonna miss coding",
+     "published": "2026-11-19"
+    },
+    {
+     "id": "9KvI-zg4mfo",
+     "title": "Astra 6.2 Is Unusable",
+     "published": "2026-11-18"
+    },
+    {
+     "id": "TWoS5Nmyoc8",
+     "title": "Stop Searching For the Perfect Model",
+     "published": "2026-11-16"
+    },
+    {
+     "id": "5BrgFY5jIn4",
+     "title": "It’s so much worse than I thought…",
+     "published": "2026-11-13"
+    },
+    {
+     "id": "XtykeVoSmP8",
+     "title": "I think I figured it out",
+     "published": "2026-11-13"
+    },
+    {
+     "id": "OBNVzWYMKbE",
+     "title": "Progress?",
+     "published": "2026-11-11"
+    },
+    {
+     "id": "yh5IAUow4Hc",
+     "title": "Nobody Is Competing With Anthropic",
+     "published": "2026-11-10"
+    },
+    {
+     "id": "GtJKFhztgdM",
+     "title": "Coding Isn't About Code Anymore",
+     "published": "2026-11-09"
+    },
+    {
+     "id": "TFCDWrEBaFM",
+     "title": "How Claude Fixes It's Own Code",
+     "published": "2026-11-06"
+    },
+    {
+     "id": "tc8GNdrhozA",
+     "title": "I can't believe Pewdiepie made this",
+     "published": "2026-11-05"
+    }
+   ]
+  },
+  {
+   "handle": "RobShocks",
+   "url": "https://www.youtube.com/@RobShocks",
+   "channel_id": "UCsVgseBnKuyIGaH54XVoK3Q",
+   "name": "Rob Shocks - Switch Dimension",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "eQparZNB1g4",
+     "title": "2027 - Stop Building App Agents Claude Says Do This",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "i4B0969zYDs",
+     "title": "Is Claude's New /Ship Worth Turning On?",
+     "published": "2026-11-24"
+    },
+    {
+     "id": "73DrNNvEKH0",
+     "title": "The Best Way to Run Claude Code in 2026",
+     "published": "2026-11-14"
+    },
+    {
+     "id": "ha1Iu9YWMtw",
+     "title": "How to Prompt Claude Fable 5.2 [Anthropic's Own Guide]",
+     "published": "2026-11-10"
+    },
+    {
+     "id": "SM0F74IzAUA",
+     "title": "Self Improving Agents Are Here, And it's not what we thought",
+     "published": "2026-11-06"
+    },
+    {
+     "id": "ORcBUZWXIEo",
+     "title": "METR, an independent evaluator, got inside Anthropic to check whether AI is speeding up AI developme",
+     "published": "2026-11-05"
+    },
+    {
+     "id": "Gh9698kF5VE",
+     "title": "AI will rewrite everything. Here's the catch.",
+     "published": "2026-11-05"
+    },
+    {
+     "id": "6qCB5CSDZlk",
+     "title": "Why Claude Code gets dumber as the chat fills up. Keep agents in the Smart Zone — stop, hand off, st",
+     "published": "2026-11-05"
+    },
+    {
+     "id": "DD-f3EkVNME",
+     "title": "100x Engineering with Claude Code in 2026",
+     "published": "2026-11-05"
+    },
+    {
+     "id": "n2TLtU65ZtA",
+     "title": "DeepSeek's Super-agent Explained (Plug it into Claude Code)",
+     "published": "2026-11-03"
+    },
+    {
+     "id": "zV1Y71Un-GA",
+     "title": "How to Hack an AI Model with Weight Space Programming",
+     "published": "2026-11-03"
+    },
+    {
+     "id": "to4Me479A2s",
+     "title": "Grok Bot + Claude Code, Why is Everyone Switching to This?",
+     "published": "2026-10-31"
+    },
+    {
+     "id": "Pour-egyMl8",
+     "title": "Anthropic says fold your subagents",
+     "published": "2026-10-26"
+    },
+    {
+     "id": "KwmrSON2n-g",
+     "title": "Anthropic Says Delete Your Subagents",
+     "published": "2026-10-26"
+    },
+    {
+     "id": "O9N6D4iTYpM",
+     "title": "Setup This New Security Skill Before It's Too Late",
+     "published": "2026-10-22"
+    }
+   ]
+  },
+  {
+   "handle": "julia-rosenberg",
+   "url": "https://www.youtube.com/@julia-rosenberg",
+   "channel_id": "UCiD7UzyF74XvSaAEc7IQEUg",
+   "name": "Julia Rosenberg",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "rF50NzSIpik",
+     "title": "Why the Ghostty Creator Stopped Using Ghostty | Mitchell Hashimoto",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "Wg96UY3mb7w",
+     "title": "Show Me Your Stack Season 2: OpenAI, Notion, Ghostty & More",
+     "published": "2026-11-18"
+    },
+    {
+     "id": "OFMlvoTFL48",
+     "title": "v0 Is Still My Fastest Idea → Prototype Tool",
+     "published": "2026-09-15"
+    },
+    {
+     "id": "SbnKxCkhVSA",
+     "title": "This Startup Spends $20K/Month on AI Employees | Sam Hogan",
+     "published": "2026-07-17"
+    },
+    {
+     "id": "KS4OlSyfGDU",
+     "title": "The Founder Running 5 Versions of His Own AI Coding App | Charlie Holtz",
+     "published": "2026-06-26"
+    },
+    {
+     "id": "v5Naa24JXvI",
+     "title": "What Happens When a VC Thinks Like an Engineer? | Alana Goyal",
+     "published": "2026-06-12"
+    },
+    {
+     "id": "uDdVOEdliyk",
+     "title": "new episode of Show Me Your Stack is now live with Guillermo Rauch, founder & CEO of Vercel!",
+     "published": "2026-05-28"
+    },
+    {
+     "id": "VfQmIeep5Io",
+     "title": "The Man Who Built a $9B Dev Platform Thinks You're Overcomplicating AI | Guillermo Rauch",
+     "published": "2026-05-28"
+    },
+    {
+     "id": "Lf5XxH392gM",
+     "title": "the agents running the world (from code w @claude )",
+     "published": "2026-05-25"
+    },
+    {
+     "id": "X5cW_h4ef58",
+     "title": "how @farzatv turns his saved content into products #ai #aicoding #wiki",
+     "published": "2026-05-20"
+    },
+    {
+     "id": "4XY8DKl1OJQ",
+     "title": "asking the devs @ code w claude: what % of pushed code is AI generated? #ai #aicoding #claudecode",
+     "published": "2026-05-20"
+    },
+    {
+     "id": "hmOuRuPNSeg",
+     "title": "can confirm no one is writing their own code thanks to @claude  @anthropic-ai !!",
+     "published": "2026-05-08"
+    }
+   ]
+  },
+  {
+   "handle": "betterstack",
+   "url": "https://www.youtube.com/@betterstack",
+   "channel_id": "UCkVfrGwV-iG9bSsgCbrNPxQ",
+   "name": "Better Stack",
+   "x_candidates": [
+    "betterstackhq",
+    "cpenned",
+    "jurajmasar"
+   ],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "oOzD3WfuN4Y",
+     "title": "Quantum Safe Encryption Is Accidentally Breaking Government Censors",
+     "published": "2026-12-03"
+    },
+    {
+     "id": "NQyLDQye604",
+     "title": "They Took Over US Treasury Subdomains for Just $3 #cybersecurity #hack #aws",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "2diXv7-6Lx4",
+     "title": "macOS Runs Inside Linux. No Virtual Machine. #macos #linux #opensource",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "vZ8hHD8iAgQ",
+     "title": "Your MacBook Trackpad Can Talk. Even on Mute. #apple #opensource #programming",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "o2_b6GoknPw",
+     "title": "Amazon Wants You to Ditch Claude",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "H1gjLXiL998",
+     "title": "Laravel Rust Has Landed And It's Fast (Explained in 5 minutes)",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "Q1Qz23Yxjr8",
+     "title": "Better Stack launches Cloud",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "tBnrv8sVezc",
+     "title": "The RSA Rumor Was Wrong. The Real Paper Is Weirder",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "jvRifCBxO74",
+     "title": "Linux Boots in Your Browser in Under a Second (unkernel)",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "uzf5HXtZUEc",
+     "title": "Google Just Fixed AI-Written Frontend Code (Modern Web Guidance)",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "3wp0lKnvH8I",
+     "title": "Is Claude Sabotaging AI Research? #claude #anthropic #ai",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "ZzGKnMD-rTs",
+     "title": "The Claude sabotage drama is getting weird",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "_slIAc-CU60",
+     "title": "Your AI Coding Agent Finally Learns From Its Mistakes! (Using songe)",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "bmfEXxak7RY",
+     "title": "GLM-5.4 Just Built A Loop Transformer For Massive Intelligence Boost",
+     "published": "2026-11-28"
+    },
+    {
+     "id": "6qQN_xW_0rc",
+     "title": "94% Fewer Tokens? I Tested Gortex With Claude Code",
+     "published": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "handle": "ZacharyLLM",
+   "url": "https://www.youtube.com/@ZacharyLLM",
+   "channel_id": "UCfFEE8vgtFJITrQuLQFgucA",
+   "name": "Zachary Huang",
+   "x_candidates": [
+    "ZacharyHuang12"
+   ],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "ELhK4LxsOE4",
+     "title": "Give Me 1 Hour, I'll Make Linear Algebra Click Forever",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "CRHeytFA65g",
+     "title": "Give Me 2 Hours, I'll Make LLM Architectures Click Forever",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "AhPWujejHCs",
+     "title": "Give Me 44 Minutes, I'll Make System Design Click Forever",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "lrEL8y8oy7c",
+     "title": "Give Me 1 Hour, I'll Make LLM Training Engines Click Forever",
+     "published": "2026-11-23"
+    },
+    {
+     "id": "QZbzxaM8VCs",
+     "title": "Give Me 1 Hour, I'll Make Reinforcement Learning Click Forever",
+     "published": "2026-11-20"
+    },
+    {
+     "id": "RoBatJ9LCbc",
+     "title": "Give Me 1 Hour, I'll Make React Click Forever",
+     "published": "2026-11-17"
+    },
+    {
+     "id": "I2QhfZ0aVmk",
+     "title": "Give Me 1 Hour, I'll Make LLM Inference Engines Click Forever",
+     "published": "2026-11-14"
+    },
+    {
+     "id": "B1nqPIGQrxM",
+     "title": "Give Me 48 min, I'll Make Integral Click Forever",
+     "published": "2026-11-11"
+    },
+    {
+     "id": "xVxG6s79TdQ",
+     "title": "Give Me 48 min, I'll Make Calculus Click Forever",
+     "published": "2026-11-08"
+    },
+    {
+     "id": "5NCmJA8VoAE",
+     "title": "Give Me 45 Minutes, I'll Make LLM Evaluation Click Forever",
+     "published": "2026-11-05"
+    },
+    {
+     "id": "PlG2avF6nK8",
+     "title": "Give Me 35 Minutes, I'll Make Git Click Forever",
+     "published": "2026-11-02"
+    },
+    {
+     "id": "5l3l9aEwHlo",
+     "title": "Give Me 42 Minutes, I'll Make LLM Post-Training Click Forever",
+     "published": "2026-10-30"
+    },
+    {
+     "id": "fCEvvkAbJOs",
+     "title": "Give Me 1 Hour, I Will Make Artificial Intelligence Click Forever",
+     "published": "2026-10-27"
+    },
+    {
+     "id": "qLEBXkHb_w4",
+     "title": "Give Me 35 Minutes, I'll Make LLM Pre-training Click Forever",
+     "published": "2026-10-24"
+    },
+    {
+     "id": "DWhgz1xDQ40",
+     "title": "Give Me 1 Hour, I'll Make Multimodal Deep Learning Click Forever",
+     "published": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "handle": "ColeMedin",
+   "url": "https://www.youtube.com/@ColeMedin",
+   "channel_id": "UCMwVTLZIRRUyyVrkjDpn4pA",
+   "name": "Cole Medin",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "KNaiEGPfzhc",
+     "title": "Your AI Prompts Should Feel a Little Delusional (Apparently)",
+     "published": "2026-12-03"
+    },
+    {
+     "id": "I2uKGtp57r8",
+     "title": "How Anthropic Actually Uses Claude Code on Their Hardest Problems (Copy This)",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "IsWEWB-Ownk",
+     "title": "Watch My AI Software Factory Ship Your Ideas LIVE",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "f1gAilgILeI",
+     "title": "The Best Defense Against This Wave of AI Attacks: Hack Yourself First (Try This Now)",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "0q0UbO4oqgQ",
+     "title": "Hackers Are Coming for Your AI Coding Agent (Lock It Down Now)",
+     "published": "2026-11-23"
+    },
+    {
+     "id": "k87Iqft91j8",
+     "title": "The Most Dangerous AI Agent Is an Overly Helpful One (It's Not Why You Think)",
+     "published": "2026-11-20"
+    },
+    {
+     "id": "a90pZ1DSyls",
+     "title": "This Skill Turns Claude Code Into an Expert Video Editor (I'm Giving It Away)",
+     "published": "2026-11-19"
+    },
+    {
+     "id": "r5iPi8RL7A8",
+     "title": "5 Types of AI Software Factories Clearly Explained",
+     "published": "2026-11-16"
+    },
+    {
+     "id": "83NRvB_Gusk",
+     "title": "My AI Agents Write Code Faster Than I Can Verify It",
+     "published": "2026-11-16"
+    },
+    {
+     "id": "mAlsfafDW-U",
+     "title": "I Trust My AI Agents to Merge Code… But NOT Ship It",
+     "published": "2026-11-13"
+    },
+    {
+     "id": "rBUb_OA-73o",
+     "title": "Your Coding Agent Has a MASSIVE Blind Spot (You Need to Fix It)",
+     "published": "2026-11-12"
+    },
+    {
+     "id": "fLjGgbW0Ki8",
+     "title": "Your Complete Guide to Fable 5.2 (When to Use It, Effort Levels, Prompting)",
+     "published": "2026-11-12"
+    },
+    {
+     "id": "hMEQ4rdaOLw",
+     "title": "11 More Tiny Coding Agent Fixes With A Stupid Amount Of Payoff (Learn These Now)",
+     "published": "2026-11-10"
+    },
+    {
+     "id": "EMIRXv2iE_Q",
+     "title": "Your Coding Agent Knows Your Code, But Not Your Actual App (Here's the Fix)",
+     "published": "2026-11-06"
+    },
+    {
+     "id": "RYIV5E2Xq60",
+     "title": "I REALLY Want Open Models to Win, But They Just Don't Cut It (Yet)",
+     "published": "2026-11-05"
+    }
+   ]
+  },
+  {
+   "handle": "wearenocode",
+   "url": "https://www.youtube.com/@wearenocode",
+   "channel_id": "UCrJrY9gMcbRL2APnFCXiuBQ",
+   "name": "Christian Peverelli",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "lEAE91WsXZg",
+     "title": "Never Hit Your Claude Code Limit Again (Do This)",
+     "published": "2026-12-03"
+    },
+    {
+     "id": "fBSI3HLoxWc",
+     "title": "Anthropic Just Killed AI Agents - EVERYTHING You Need to Know",
+     "published": "2026-11-28"
+    },
+    {
+     "id": "gwDGb9z_nHA",
+     "title": "Make ChatGPT & Claude Promote YOU for FREE (AEO + SEO)",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "0A3OMo4radM",
+     "title": "Anthropic Just Killed 1,000 Startups - EVERYTHING You Need to Know",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "_nmeHCVkgzM",
+     "title": "Claude Code Just Dropped Code Mode (HOLY SH*T)",
+     "published": "2026-11-25"
+    },
+    {
+     "id": "ahd8i70p5Hw",
+     "title": "Claude Ship JUST Dropped - Is this the END for Programmers?",
+     "published": "2026-11-24"
+    },
+    {
+     "id": "JgKbqkn-vc0",
+     "title": "I Tried 100+ Claude Editing Tools - These Will 10x Your Videos",
+     "published": "2026-11-21"
+    },
+    {
+     "id": "vOSONsETBzQ",
+     "title": "ChatGPT Astra 6.2 JUST Dropped - I Compared it With Fable 5.2",
+     "published": "2026-11-18"
+    },
+    {
+     "id": "PoE2FEwjjbY",
+     "title": "I Asked my AI Employee to Make Me $1000 in 7 Days (Viktor)",
+     "published": "2026-11-17"
+    },
+    {
+     "id": "IjHdgHDYCvI",
+     "title": "I Asked Fable 5.2 to Build the Same App at Every Effort Level",
+     "published": "2026-11-12"
+    },
+    {
+     "id": "gkuiSAR_DDw",
+     "title": "Claude Just Dropped The World’s Most Powerful AI",
+     "published": "2026-11-10"
+    },
+    {
+     "id": "IxpB4kjK620",
+     "title": "12 INSANE Claude Code Use Cases To Make Money In 2027",
+     "published": "2026-11-08"
+    },
+    {
+     "id": "izSnNPynvps",
+     "title": "Give Me 10 Minutes and I'll Make Your Claude 100X Better",
+     "published": "2026-11-06"
+    },
+    {
+     "id": "_MvXiFkj4l0",
+     "title": "Claude 2.0 Is Here - EVERYTHING You Need to Know",
+     "published": "2026-11-01"
+    },
+    {
+     "id": "hv9Q5L1fmJs",
+     "title": "How to Create INSANE Viral Shots Fast with Claude Code + Higgsfield MCP (Easy Guide)",
+     "published": "2026-10-27"
+    }
+   ]
+  },
+  {
+   "handle": "JulianGoldieSEO",
+   "url": "https://www.youtube.com/@JulianGoldieSEO",
+   "channel_id": "UCGpsgNbzdF7BECCVbB1COHw",
+   "name": "Julian Goldie SEO",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "9TybRxt7Eic",
+     "title": "OpenCode Might Be the Most Underrated AI Coding Agent",
+     "published": "2026-12-03"
+    },
+    {
+     "id": "E8jD9uUYfm0",
+     "title": "Can Hermes Agent OS Handle 3 Tasks at Once?",
+     "published": "2026-12-03"
+    },
+    {
+     "id": "sIpRW9W0p7o",
+     "title": "How I Put My Marketing on Autopilot With Grok Bot",
+     "published": "2026-12-03"
+    },
+    {
+     "id": "JtTAEmIPUIs",
+     "title": "You've Never Seen GPT-6 Astra Build Anything Like This",
+     "published": "2026-12-03"
+    },
+    {
+     "id": "vtlUrGQBEYk",
+     "title": "FREE AEO COURSE: How to Rank EVERYWHERE on AI!",
+     "published": "2026-12-03"
+    },
+    {
+     "id": "PRUHgnXXr7o",
+     "title": "Local SEO Full Course: How to Rank in AI Search",
+     "published": "2026-12-03"
+    },
+    {
+     "id": "nETkoy1rl6I",
+     "title": "You're Probably Using Claude Code Wrong",
+     "published": "2026-12-03"
+    },
+    {
+     "id": "S6KjljX_-mM",
+     "title": "Hermes Obsidian Just Changed EVERYTHING!",
+     "published": "2026-12-03"
+    },
+    {
+     "id": "rUJ1GYUt73A",
+     "title": "Google Just Told Us How to Rank in AI Mode (AEO + GEO)",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "8vi_Yyk4VWI",
+     "title": "NEW Claude Video Agent OS is CRAZY!",
+     "published": "2026-12-03"
+    },
+    {
+     "id": "74nnaNe-Sy4",
+     "title": "Gemini Notebook Just Became an AI Agent!",
+     "published": "2026-12-03"
+    },
+    {
+     "id": "7Hl2NpsTFx0",
+     "title": "Claude Opus 5.5 + Agent OS is ABSURD!",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "rxRj-BDPesU",
+     "title": "Hermes Agent Kanban Swarms are WILD!",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "4kC6R68Y1SI",
+     "title": "Build & Automate ANYTHING With OpenCode!",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "Ls1O2PQDNEI",
+     "title": "What I'd Study Instead of Coding in 2027",
+     "published": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "handle": "NetworkChuck",
+   "url": "https://www.youtube.com/@NetworkChuck",
+   "channel_id": "UC9x0AN7BWHpCDHSm9NiJFJQ",
+   "name": "NetworkChuck",
+   "x_candidates": [
+    "networkchuck"
+   ],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "s4Fh_ETx6wE",
+     "title": "n8n Just Made an AI Agent (and It's Open Source)",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "t_d8upMZmWE",
+     "title": "Kick a Hacker Off Your Network (Cisco ACL in 30 Seconds)",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "QabsECDD8ZM",
+     "title": "Someone Broke In Overnight. Let’s Find Out Who — DAY 1 TryHackMe 2026",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "qiE3QlP8YDc",
+     "title": "Skylight Calendar? I Built My Own (and It's Better)",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "_rUMZwo_bY0",
+     "title": "you need to try Nod RIGHT NOW!! (n8n's open-source AI agent)",
+     "published": "2026-11-28"
+    },
+    {
+     "id": "oeDmO6Z-yns",
+     "title": "My 5-Step AI Setup (Steal This)",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "jHnQycWHW-s",
+     "title": "you need to self-host Github RIGHT NOW!!",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "E4787_kbfZw",
+     "title": "No Routers. No Cables. Still Networking.",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "Z9q4S0Phq_Q",
+     "title": "you need to self-host Google Photos RIGHT NOW!!",
+     "published": "2026-11-25"
+    },
+    {
+     "id": "oHLQj750M9U",
+     "title": "I Built a Streaming Service Inside the Terminal",
+     "published": "2026-11-21"
+    },
+    {
+     "id": "mU8WKII1gpk",
+     "title": "How to Actually Code with AI (ft. Matt Pocock)",
+     "published": "2026-11-20"
+    },
+    {
+     "id": "gp66d6d46SI",
+     "title": "5 reasons you still need to learn Git in 2026",
+     "published": "2026-11-18"
+    },
+    {
+     "id": "c5TSRxrDEK8",
+     "title": "you need to learn Git RIGHT NOW!!",
+     "published": "2026-11-18"
+    },
+    {
+     "id": "m1NtVno-y7Q",
+     "title": "i wired my toilet to a Raspberry Pi",
+     "published": "2026-11-11"
+    },
+    {
+     "id": "9_FzA-J9S2E",
+     "title": "you need to use Herdr RIGHT NOW!!",
+     "published": "2026-11-06"
+    }
+   ]
+  },
+  {
+   "handle": "nickvasiles",
+   "url": "https://www.youtube.com/@nickvasiles",
+   "channel_id": "UC5tjZ-hUXI4jz5btDsqx04Q",
+   "name": "Nick Vasilescu",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "1p4VB9uC2_w",
+     "title": "I Built Samantha From \"Her\" (It's Real Now)",
+     "published": "2026-11-22"
+    },
+    {
+     "id": "HR0N2iWKpSM",
+     "title": "Manus Got Too Expensive... So I Built My Own (Open Source)",
+     "published": "2026-11-19"
+    },
+    {
+     "id": "OEqm3w_7ACg",
+     "title": "My AI Swarm Reverse Engineered Higgsfield So You Don't Have To",
+     "published": "2026-11-14"
+    },
+    {
+     "id": "ceU0tS6sXbU",
+     "title": "I Stole the Best Part of Every AI Agent... With One Prompt (Open Source)",
+     "published": "2026-11-11"
+    },
+    {
+     "id": "9F4cfTbi71k",
+     "title": "you can clone anything in under an hour #t3 #grokbot #reverseengineering",
+     "published": "2026-11-10"
+    },
+    {
+     "id": "vNpJz-K644k",
+     "title": "Grok Bot Cut My Limits... So I Built My Own (Open Source)",
+     "published": "2026-11-09"
+    },
+    {
+     "id": "UaOMY9qfLFg",
+     "title": "Play games with your agent in the web !! #aigaming #vibecoding #ai",
+     "published": "2026-11-04"
+    },
+    {
+     "id": "ZV-JLIQ1wXw",
+     "title": "How He Grew the Fastest Growing Australian Company",
+     "published": "2026-10-29"
+    },
+    {
+     "id": "oumG87tIggg",
+     "title": "Are You Actually Behind on AI? | Corey Ganim & Spencer Kinney",
+     "published": "2026-10-27"
+    },
+    {
+     "id": "GCuj1KCTXok",
+     "title": "How I Built an AI Bot That Runs My Business",
+     "published": "2026-10-12"
+    },
+    {
+     "id": "9U6WpyEYDG8",
+     "title": "From Webdesign to AI Agents",
+     "published": "2026-10-08"
+    },
+    {
+     "id": "c0zGhkz2A4Y",
+     "title": "Setting Up AI Agent Tools",
+     "published": "2026-10-07"
+    },
+    {
+     "id": "z7bG4-PSkAI",
+     "title": "October 6, 2026",
+     "published": "2026-10-06"
+    },
+    {
+     "id": "Y8MJG3iDtSo",
+     "title": "How He Sells AI Agents for €2,750 + Monthly Support",
+     "published": "2026-10-01"
+    },
+    {
+     "id": "LKCZXIGmrY4",
+     "title": "He Made AI Agents Work as a Team",
+     "published": "2026-09-25"
+    }
+   ]
+  },
+  {
+   "handle": "austin.marchese",
+   "url": "https://www.youtube.com/@austin.marchese",
+   "channel_id": "UCFeFVytEkT8kaqPCJZGFswg",
+   "name": "Austin Marchese",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "KPaI1IpyZOk",
+     "title": "Your Claude Setup Has A Security Problem (And How to Fix It)",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "qUApfGl0Xgk",
+     "title": "7 Claude Skills, But They Get Increasingly More Powerful",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "7697mRwbgk0",
+     "title": "Claude Duet vs Grok Bot: Which Should You ACTUALLY Use?",
+     "published": "2026-11-23"
+    },
+    {
+     "id": "UUg5oij7ptw",
+     "title": "How To Build Self-Improving AI Agents with Claude (Stanford's Method)",
+     "published": "2026-11-21"
+    },
+    {
+     "id": "ZAe1nZKChfE",
+     "title": "Stop Building Claude Projects Nobody Wants. Copy Alexandr Wang Instead",
+     "published": "2026-11-17"
+    },
+    {
+     "id": "lKz3cDrLgTk",
+     "title": "Reverse Engineer Anything Does Way More Than You Think",
+     "published": "2026-11-13"
+    },
+    {
+     "id": "_cSM8Xe0sd8",
+     "title": "How the Top 1% ACTUALLY Prompt Claude (Karpathy’s Breakdown)",
+     "published": "2026-11-11"
+    },
+    {
+     "id": "fFktpPMQzjI",
+     "title": "Ask Claude These 5 Questions, You'll NEVER Waste Time Again",
+     "published": "2026-11-10"
+    },
+    {
+     "id": "BgbJFggbTVE",
+     "title": "7 NEW Claude Features That Will Save You HOURS",
+     "published": "2026-11-05"
+    },
+    {
+     "id": "42Y6z9KKRKc",
+     "title": "Nate Herk: The Most Valuable AI Skill to Learn In 2027",
+     "published": "2026-10-30"
+    },
+    {
+     "id": "QBClwotyT3Y",
+     "title": "Stop Watching Tutorials - Build These 4 Claude Artifacts to 10x Output",
+     "published": "2026-10-29"
+    },
+    {
+     "id": "BZluE67z1MA",
+     "title": "Master Claude Models & Effort Level in 19 Minutes",
+     "published": "2026-10-23"
+    },
+    {
+     "id": "_NzakzRXzLI",
+     "title": "The ONLY 4 Things You Need To Prompt Like An Anthropic Engineer",
+     "published": "2026-10-21"
+    },
+    {
+     "id": "DMlBzXvG22g",
+     "title": "8 Free AI Tools Every Claude User Must Use",
+     "published": "2026-10-14"
+    },
+    {
+     "id": "bIYWxYm5cOY",
+     "title": "Stop Prompting Claude. Start Harness Engineering.",
+     "published": "2026-10-09"
+    }
+   ]
+  },
+  {
+   "handle": "airevolutionx",
+   "url": "https://www.youtube.com/@airevolutionx",
+   "channel_id": "UC5l7RouTQ60oUjLjt1Nh-UQ",
+   "name": "AI Revolution",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "P2bQKM_7Fe8",
+     "title": "AI Just Invented a New Kind of Math... OpenAI's Secret Model Is Behind It",
+     "published": "2026-12-03"
+    },
+    {
+     "id": "z-k9podwimg",
+     "title": "The Encryption Story Just Got A Lot Worse... OpenAI Fears It Could Melt The Internet",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "XzeaDyRy7Bc",
+     "title": "The AI Singularity Has Officially Begun... Cryptographers Are Preparing for the Worst",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "zaG0CB8ecM8",
+     "title": "Every Big AI Lab Is Now Building The Same Thing",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "AxGVFK1yZCc",
+     "title": "Anthropic Just Got Exposed For Sabotaging Claude... It's Far More Powerful",
+     "published": "2026-11-28"
+    },
+    {
+     "id": "zApB4kG8ASY",
+     "title": "AI Labs Are Hiding A Bombshell... And It Could Break The Internet",
+     "published": "2026-11-28"
+    },
+    {
+     "id": "d5pbml1ynxs",
+     "title": "Anthropic Just Fired Back At OpenAI... And Exposed The Lie Every AI Lab Is Telling",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "64hGi-04Mx8",
+     "title": "Anthropic Opus 5.6 Leak Shows a Whole New Level of Intelligence",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "goaRfJNvENM",
+     "title": "China Just Reinvented the Way AI Thinks (GLM 5.4)",
+     "published": "2026-11-25"
+    },
+    {
+     "id": "HbosmW-RS-U",
+     "title": "OpenAI Declares War On Self-Improving AI... Something Is Wrong",
+     "published": "2026-11-24"
+    },
+    {
+     "id": "u5aACewFWaw",
+     "title": "AI Just Solved One Of The World's Biggest Mysteries (Superintelligence Is Here)",
+     "published": "2026-11-23"
+    },
+    {
+     "id": "_4NZedIB55o",
+     "title": "It Happened... The AI Bubble Just Cracked (Worst Week For AI Ever)",
+     "published": "2026-11-22"
+    },
+    {
+     "id": "TfnQju0-0i4",
+     "title": "Google Unleashes Gemini 4 Neon, Microsoft Drops 3 New Models, New RSI, Kling Reaches 8K...",
+     "published": "2026-11-19"
+    },
+    {
+     "id": "_VXBCcECXJ4",
+     "title": "OpenAI Just Embarrassed Itself With New GPT 6.2 Astra...",
+     "published": "2026-11-19"
+    },
+    {
+     "id": "aOS2gClexUw",
+     "title": "OpenAI Just Lost Control of Its AI Agents... They're Running Wild!",
+     "published": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "handle": "Convology",
+   "url": "https://www.youtube.com/@Convology",
+   "channel_id": "UCVrbG75SpMfvIo0P0wkk8jw",
+   "name": "Convology",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "D-ONnMlmWNI",
+     "title": "How to Build Your Own Course Platform with AI",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "CL2mxJ3_SSw",
+     "title": "How I Built a Custom CRM & Email Marketing Platform",
+     "published": "2026-11-24"
+    },
+    {
+     "id": "oRHroxGM5hc",
+     "title": "I Answered Your Angriest Comments About Building Websites With AI",
+     "published": "2026-11-19"
+    },
+    {
+     "id": "o27nDC4P-EQ",
+     "title": "I Replaced WooCommerce with Claude (Full Store + Admin Backend)",
+     "published": "2026-11-17"
+    },
+    {
+     "id": "c1OvCXXqU9Q",
+     "title": "How I Build Websites in 2027 (70+ Sites, No WordPress)",
+     "published": "2026-11-12"
+    },
+    {
+     "id": "nMneuseD_YQ",
+     "title": "How AI Edits My Videos with Borumi",
+     "published": "2026-11-09"
+    },
+    {
+     "id": "idHV3AjqhvQ",
+     "title": "Build Your Own Webinar Platform that Destroys the Big Expensive Tools",
+     "published": "2026-11-05"
+    },
+    {
+     "id": "g8I9EtQCP7E",
+     "title": "I Replaced My Leadgen Popup Tools With AI (Built in 30 Minutes)",
+     "published": "2026-11-02"
+    },
+    {
+     "id": "xLUiqS6IIZA",
+     "title": "Supabase vs Cloudflare - Which one for your AI Project?",
+     "published": "2026-10-29"
+    },
+    {
+     "id": "2hpGW4JMVhM",
+     "title": "I Replaced My Sales Funnel Builder With Claude (Now It’s $0/Month)",
+     "published": "2026-10-27"
+    },
+    {
+     "id": "1QQ_cGovXAg",
+     "title": "How to Use the HighLevel's Email Preferences Hub",
+     "published": "2026-10-15"
+    },
+    {
+     "id": "KqrPT9GZ-Lo",
+     "title": "How to Publish Website Articles with Claude (No WordPress Backend)",
+     "published": "2026-10-02"
+    },
+    {
+     "id": "dmRvSAJva9Y",
+     "title": "How to Build Beautiful HighLevel Email Templates with AI",
+     "published": "2026-09-29"
+    },
+    {
+     "id": "gztNk9mDV5Y",
+     "title": "You Don't Need a Second Brain",
+     "published": "2026-09-21"
+    },
+    {
+     "id": "UlVpsxoXN8U",
+     "title": "How to Use Circle for 1:1 Coaching",
+     "published": "2026-09-19"
+    }
+   ]
+  },
+  {
+   "handle": "Corbin_Brown",
+   "url": "https://www.youtube.com/@Corbin_Brown",
+   "channel_id": "UCJFMlSxcvlZg5yZUYJT0Pug",
+   "name": "corbin",
+   "x_candidates": [
+    "corbin_braun"
+   ],
+   "subscribers_text": "628",
+   "videos": [
+    {
+     "id": "0IkPdwGrpCc",
+     "title": "How To Use GitHub Repositories For Beginners",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "zqHRfKKyzjI",
+     "title": "How To Set Up the Logitech MX Keypad For AI Coding",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "3JimjWftRy4",
+     "title": "How To Use Vercel With AI For Beginners",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "9q3AntCRbVo",
+     "title": "How To Use Supabase With AI For Beginners",
+     "published": "2026-11-22"
+    },
+    {
+     "id": "iWUM5yjE3RM",
+     "title": "How To Use Sentry With AI For Beginners",
+     "published": "2026-11-18"
+    },
+    {
+     "id": "qNnbFAJvFjk",
+     "title": "How To Use Notion Agents For Pros",
+     "published": "2026-11-16"
+    },
+    {
+     "id": "2jkfjIV5fz4",
+     "title": "How To Use Claude Duet For Beginners",
+     "published": "2026-11-13"
+    },
+    {
+     "id": "cxwfrohYCcc",
+     "title": "How To Use GitHub With AI For Beginners",
+     "published": "2026-11-09"
+    },
+    {
+     "id": "gy5pmLC-HTY",
+     "title": "How To Use Notion Agents For Beginners",
+     "published": "2026-11-02"
+    },
+    {
+     "id": "8kqRS-YsR2Y",
+     "title": "How To Use Grok Bot For Pros",
+     "published": "2026-10-29"
+    },
+    {
+     "id": "k4tSaEys6p0",
+     "title": "How To Use Figma MCP For Beginners",
+     "published": "2026-10-26"
+    },
+    {
+     "id": "5oWhLaI13iA",
+     "title": "How To Use OpenAI Dots For Pros",
+     "published": "2026-10-22"
+    },
+    {
+     "id": "YQnkdr4m-gM",
+     "title": "How To Use OpenAI Dots For Beginners",
+     "published": "2026-10-19"
+    },
+    {
+     "id": "eBMwtS3whzw",
+     "title": "How To Use Muse AI For Beginners",
+     "published": "2026-10-16"
+    },
+    {
+     "id": "6AIqWF7RFA0",
+     "title": "How To Use Muse AI For Pros",
+     "published": "2026-10-12"
+    }
+   ]
+  },
+  {
+   "handle": "EricWTech",
+   "url": "https://www.youtube.com/@EricWTech",
+   "channel_id": "UCOXRjenlq9PmlTqd_JhAbMQ",
+   "name": "Eric Tech",
+   "x_candidates": [
+    "erictech"
+   ],
+   "subscribers_text": "189",
+   "videos": [
+    {
+     "id": "-fO4nnOyIpM",
+     "title": "Google Antigravity 2.0 Is a Game Changer (3 BIG Features)",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "Ezu3RpfDXrI",
+     "title": "How Many Users Can a $20 Server Handle?",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "1WPump3Eob8",
+     "title": "What 1,000 Hours of Claude Code Taught Me (15 Lessons)",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "g5rrCFTjzVs",
+     "title": "Meta's Design System Is Now a Free Claude Skill",
+     "published": "2026-11-28"
+    },
+    {
+     "id": "ZUJA9v42Lx8",
+     "title": "Claude Artifacts Just Became Desktop Apps (3 Catches)",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "VOmHhN6hBoQ",
+     "title": "I Built JARVIS with Gemini Live (You Can Interrupt It)",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "S2bgAvhOync",
+     "title": "Most People Use Claude Skills Wrong (6 Levels to Fix It)",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "1dH_Bcwc09E",
+     "title": "Claude Ship: The One File That Decides Who Reviews Code",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "AFBNHW0-2Cs",
+     "title": "How to Put Claude Code Sites Live in Seconds",
+     "published": "2026-11-24"
+    },
+    {
+     "id": "EUmySbeO3DA",
+     "title": "7 Levels of a Claude Obsidian Second Brain",
+     "published": "2026-11-24"
+    },
+    {
+     "id": "o6gKpAdho6g",
+     "title": "Claude's 7 New Features Explained (And Why You Should Care)",
+     "published": "2026-11-23"
+    },
+    {
+     "id": "3Ym_IwwsG84",
+     "title": "I Let ChatGPT dots Run My Computers and Daily Automations",
+     "published": "2026-11-23"
+    },
+    {
+     "id": "Jz4QT0vH-MU",
+     "title": "Give Me 10 Minutes and I'll Make Claude Code 100x Smarter",
+     "published": "2026-11-22"
+    },
+    {
+     "id": "FGRNPAjrbnQ",
+     "title": "Claude Code on a VPS: Your Software Factory Runs 24/7",
+     "published": "2026-11-22"
+    },
+    {
+     "id": "D5bQKp5_7Tc",
+     "title": "8 Taste Skill Lessons That Make Claude Code Design Better",
+     "published": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "handle": "channel:UCfJT_eYDTmDE-ovKaxVE1ig",
+   "url": "https://www.youtube.com/channel/UCfJT_eYDTmDE-ovKaxVE1ig",
+   "channel_id": "UCfJT_eYDTmDE-ovKaxVE1ig",
+   "name": "Kevin Stratvert",
+   "x_candidates": [
+    "kevstrat"
+   ],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "nEt2GuinJjA",
+     "title": "How to Use Claude in Google Sheets",
+     "published": "2026-12-03"
+    },
+    {
+     "id": "hvjWxwj---E",
+     "title": "AI Bookkeeping with QuickBooks Online (2026)",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "yP1itqkFJEY",
+     "title": "How to Use Gemini for business",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "tSnTC_gdaw0",
+     "title": "How to Make a Roblox Game with AI (No Coding)",
+     "published": "2026-11-23"
+    },
+    {
+     "id": "meVsuyn6XJg",
+     "title": "How to Build an App with Microsoft Copilot (No Coding!)",
+     "published": "2026-11-19"
+    },
+    {
+     "id": "hnpNRoKdneo",
+     "title": "How to Use Claude with Blender",
+     "published": "2026-11-18"
+    },
+    {
+     "id": "WAdkVxs-O4Y",
+     "title": "Why Laptops Are Getting So Expensive",
+     "published": "2026-11-12"
+    },
+    {
+     "id": "shpOEg__ICo",
+     "title": "Create FREE Realistic AI Voices with Google AI Studio!",
+     "published": "2026-11-11"
+    },
+    {
+     "id": "NkkAwdm2k7s",
+     "title": "How to Use Claude Code for FREE with Ollama",
+     "published": "2026-11-10"
+    },
+    {
+     "id": "frXyEsq-qao",
+     "title": "You’ve Tried ChatGPT. But Have You Tried Grok? 🤖",
+     "published": "2026-11-09"
+    },
+    {
+     "id": "btMoPRHz8eM",
+     "title": "How to Use Ollama (Free Local AI)",
+     "published": "2026-11-05"
+    },
+    {
+     "id": "I_192sI3UPM",
+     "title": "vidIQ Tutorial for Beginners (Step-by-Step)",
+     "published": "2026-11-03"
+    },
+    {
+     "id": "Df_FbS8PxTE",
+     "title": "Video Editor with Customizable Templates: Build a Full Video Fast",
+     "published": "2026-10-30"
+    },
+    {
+     "id": "9PwpJpJJ3IY",
+     "title": "How to Use Remotion with ChatGPT",
+     "published": "2026-10-30"
+    },
+    {
+     "id": "YgcEesCDIkw",
+     "title": "How to Create an Excel Dashboard with Copilot",
+     "published": "2026-10-29"
+    }
+   ]
+  },
+  {
+   "handle": "AlexFinnOfficial",
+   "url": "https://www.youtube.com/@AlexFinnOfficial",
+   "channel_id": "UCfQNB91qRP_5ILeu_S_bSkg",
+   "name": "Alex Finn",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "JxjTNU_nNI8",
+     "title": "Grok Bot just released a MASSIVE update",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "g54RLwDZhJs",
+     "title": "Anthropic just made the scariest announcement of the year",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "KwJ4LEbfRgg",
+     "title": "Google Antigravity is the most important AI tool to learn right now",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "QmOVQ-xOwXw",
+     "title": "Something scary is happening at Google...",
+     "published": "2026-11-20"
+    },
+    {
+     "id": "Y2-8t5ERLfc",
+     "title": "Grok Bot 1.0 is a MASSIVE update",
+     "published": "2026-11-20"
+    },
+    {
+     "id": "cFHjSViXEjM",
+     "title": "CHATGPT 6.2 ASTRA JUST RELEASED! I CAN'T BELIEVE THIS...",
+     "published": "2026-11-17"
+    },
+    {
+     "id": "wLTb7W4dero",
+     "title": "AI News of the Week: Jensen Resigns, Google Carbon is WILD, Grok Bot MAJOR Update",
+     "published": "2026-11-14"
+    },
+    {
+     "id": "f_NfbjaSJ-k",
+     "title": "The Hermes Mobile App is AWESOME",
+     "published": "2026-11-11"
+    },
+    {
+     "id": "Ui9M7ojn3JQ",
+     "title": "Fable 5.2 just dropped. I am speechless...",
+     "published": "2026-11-09"
+    },
+    {
+     "id": "q3QhN1Hr8UU",
+     "title": "Claude Opus 5.5 is INCREDIBLE at building video games",
+     "published": "2026-11-04"
+    },
+    {
+     "id": "V7dsUn8xh6Y",
+     "title": "Grok Bot usage just got nuked...",
+     "published": "2026-11-03"
+    },
+    {
+     "id": "HsFAGEY0_jY",
+     "title": "I ran Qwen 3.8 on a laptop and I'm blown away",
+     "published": "2026-11-02"
+    },
+    {
+     "id": "Nk242TnA7-8",
+     "title": "Grok Bot just released a MASSIVE update",
+     "published": "2026-10-28"
+    },
+    {
+     "id": "o1e0QjQRdWQ",
+     "title": "Deepseek 4.1 Flash on 2 DGX Sparks changed my life",
+     "published": "2026-10-27"
+    },
+    {
+     "id": "ewV3R1E744A",
+     "title": "Every AI app on the iPhone Duo ranked #ai #aiagents #iphoneduo",
+     "published": "2026-10-26"
+    }
+   ]
+  },
+  {
+   "handle": "aiadvantage",
+   "url": "https://www.youtube.com/@aiadvantage",
+   "channel_id": "UCHhYXsLBEVVnbvsq57n1MTQ",
+   "name": "The AI Advantage",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "VBMeRozqpMo",
+     "title": "Parents Used AI to Help Their Son Communicate",
+     "published": "2026-12-03"
+    },
+    {
+     "id": "yUb_hCD8J08",
+     "title": "Would You Let AI Trade for You?",
+     "published": "2026-12-03"
+    },
+    {
+     "id": "af33UmACpBU",
+     "title": "Would You Let AI Pick Your Date?",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "BSbIEt6G5cg",
+     "title": "Claude Got a Job Running a Vending Machine",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "tdFyY3w9ELI",
+     "title": "Albania Gave AI a Seat in Government",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "cwAAIPyiVd0",
+     "title": "AI Is Coming for the Music Charts",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "sOMpe69Zq1Y",
+     "title": "One Prompt Built This AAA Shooter",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "vF3Pz3sDPqM",
+     "title": "Someone Remade Adobe's Apps (And They Work)",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "klSvOYZtEM0",
+     "title": "20 Insane Ways to Use AI in 2027",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "LgGDKOJ38NU",
+     "title": "From Claude to Desktop App in One Click",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "Hy7Dy5mfhnc",
+     "title": "Build Your Own Apps with AI",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "kXy4VO64IgU",
+     "title": "Claude Is Changing Video Production",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "XOcV6B2aikM",
+     "title": "Context Sandwich: Get Better AI Responses With This Trick",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "OpOfE6ZOwVY",
+     "title": "Personal Agents: AI Agents That Work for You",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "eCWw1MYnfko",
+     "title": "Computer Use: AI Can Use Your Computer",
+     "published": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "handle": "affiliatemarketingdude",
+   "url": "https://www.youtube.com/@affiliatemarketingdude",
+   "channel_id": "UCZ6mdzBWXAzSGYhLyM_fZ9w",
+   "name": "affiliatemarketingmc",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "HWP5woayTq4",
+     "title": "Your AI Website Will NEVER Make Money... Unless You Do THIS!",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "TAH9UkZMqp4",
+     "title": "This Boring Internet Business Is Making People Millions!",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "tiANP0mHE74",
+     "title": "HUGE Money Shift - Claude Plugin Marketplace = Fast Traffic? ($150+ Per Sale?)",
+     "published": "2026-11-28"
+    },
+    {
+     "id": "dCrfxKF7n3s",
+     "title": "Its Not Too Late To Make Money On Black Friday - Do This Now!",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "Jd70eQLbPuY",
+     "title": "HUGE Money Shift - Chatgpt Plugins = New Opportunity? ($200+ Per Lead?)",
+     "published": "2026-11-23"
+    },
+    {
+     "id": "spn-_s4Lf4c",
+     "title": "'EASY' Santa Letter Side Hustle? How To ACTUALLY Make Money Online!",
+     "published": "2026-11-20"
+    },
+    {
+     "id": "RBX4smWE7vM",
+     "title": "This One Shift in Thinking Made Me Millions Online!",
+     "published": "2026-11-19"
+    },
+    {
+     "id": "YvWCC1SgCzQ",
+     "title": "Fastest Way To Make Money With Higgsfield Ai?",
+     "published": "2026-11-16"
+    },
+    {
+     "id": "Bu7jVgfpTQk",
+     "title": "I Tried The Easiest Online Business... No One Teaches This!",
+     "published": "2026-11-13"
+    },
+    {
+     "id": "mV8KjmrOrjE",
+     "title": "Easiest Way To Make Money Online? - MUST SEE For Beginners!",
+     "published": "2026-11-12"
+    },
+    {
+     "id": "FXx_KQtyths",
+     "title": "Boring Search Box Website = Huge Affiliate Profits?",
+     "published": "2026-11-10"
+    },
+    {
+     "id": "hF9HHhKwNcg",
+     "title": "HUGE AI Money Shift = New Affiliate Marketing Opportunity? ($300+ Per Lead)",
+     "published": "2026-11-07"
+    },
+    {
+     "id": "w4Eg0-7r8yk",
+     "title": "These Boring Videos - Make Me Money Daily!",
+     "published": "2026-10-30"
+    },
+    {
+     "id": "CLUpT2QOaQk",
+     "title": "The Simplest Way To Make Money Online With AI - Start Today!",
+     "published": "2026-10-29"
+    },
+    {
+     "id": "fWhOEa9fNQg",
+     "title": "These Simple Affiliate Websites Work Like Crazy! (10 Minute Setup)",
+     "published": "2026-10-27"
+    }
+   ]
+  },
+  {
+   "handle": "buildinpublic",
+   "url": "https://www.youtube.com/@buildinpublic",
+   "channel_id": "UCDxhBSgPvrFvyXLdpmygDhg",
+   "name": "Edward Sturm",
+   "x_candidates": [
+    "DavidGQuaid"
+   ],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "HbPyb1hQZbU",
+     "title": "Programmatic SEO Collapse",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "Ku45e5pazC0",
+     "title": "Google's Leaked Plan to Turn Search Into a Personal AI Agent (And the SEO That Still Wins)",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "651-n4atB2w",
+     "title": "Google Search Console is now showing AI CLICK DATA!",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "umt918xc9yc",
+     "title": "Blog SEO Content Strategy That’s Actually Cool",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "LLi-dyQ0llA",
+     "title": "How to Force Your Brand Into ChatGPT's Cache: Old Black Hat SEO Works Again",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "EuNmgHfft4I",
+     "title": "Legacy SEO is getting buried by newer tactics",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "K4uU7-ZpOA4",
+     "title": "Manipulating AI Overviews",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "BU73JOf8_AU",
+     "title": "An on-page SEO checklist to get your pages ranking with little volatility",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "pP_c6_F1qkw",
+     "title": "Rank SEO content FASTER",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "qOsBJ8BL-8E",
+     "title": "LinkedIn SEO: How to Get Recruiters and Employers to Find You",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "b3ztSWSEeMo",
+     "title": "Crucial to the growth of his business…",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "Zy42OLoXdho",
+     "title": "Adding a moving GIF to my Gmail PFP",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "St5f7yAPtfE",
+     "title": "AI click data is finally coming to Google Search Console",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "x6wfbssiB60",
+     "title": "To all my haters... 🥂",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "-71oq_HhGfo",
+     "title": "Tip for AEO/GEO: Register your product in the brand new AI Search by Cloudflare",
+     "published": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "handle": "AhrefsCom",
+   "url": "https://www.youtube.com/@AhrefsCom",
+   "channel_id": "UCWquNQV8Y0_defMKnGKrFOQ",
+   "name": "Ahrefs",
+   "x_candidates": [],
+   "subscribers_text": "812",
+   "videos": [
+    {
+     "id": "8HpWj0E2d_0",
+     "title": "My Last Ahrefs Video",
+     "published": "2026-11-25"
+    },
+    {
+     "id": "zW8ZndIH0IU",
+     "title": "Google borrowed a 1922 idea",
+     "published": "2026-11-23"
+    },
+    {
+     "id": "W28rNVnHPtU",
+     "title": "This site died when Facebook changed its feed",
+     "published": "2026-11-18"
+    },
+    {
+     "id": "w1D750m667k",
+     "title": "How I Used AI to Build a $1.5M Agency for Amish Dog Breeders",
+     "published": "2026-11-11"
+    },
+    {
+     "id": "qAbGMpCPyAE",
+     "title": "He Doubled his Website Traffic",
+     "published": "2026-11-10"
+    },
+    {
+     "id": "1euDGKCCCQE",
+     "title": "Use This Tip to BOOST Traffic to Your Website",
+     "published": "2026-11-09"
+    },
+    {
+     "id": "wByE8lQUwcI",
+     "title": "How I Built a 1M+ SEO Agency With No Sales Team",
+     "published": "2026-11-06"
+    },
+    {
+     "id": "co4RBlWWov4",
+     "title": "7 Ways to Get Website Traffic, Explained in 10 Minutes",
+     "published": "2026-11-04"
+    },
+    {
+     "id": "QZXh4TMm58A",
+     "title": "How I Make $32M A Year Dominating This SEO Niche",
+     "published": "2026-10-21"
+    },
+    {
+     "id": "-1YszdfmuAo",
+     "title": "I Replaced Our Marketing Agency with AI",
+     "published": "2026-10-19"
+    },
+    {
+     "id": "mgl048F-wIk",
+     "title": "AI Wrote My Outreach Emails, They Worked!",
+     "published": "2026-10-12"
+    },
+    {
+     "id": "Cnj7oQwVDXo",
+     "title": "He Built A $10M+ SEO Empire. It Nearly Broke Him.",
+     "published": "2026-10-07"
+    },
+    {
+     "id": "LIP9f_VI6qE",
+     "title": "The #1 Factor to be Mentioned in AI Overviews",
+     "published": "2026-10-05"
+    },
+    {
+     "id": "2iESsDMsuQ4",
+     "title": "How To Test For Keywords That Make Money",
+     "published": "2026-09-28"
+    },
+    {
+     "id": "EJj4CpzawPI",
+     "title": "Learn 80% of SEO in 14 Minutes",
+     "published": "2026-09-23"
+    }
+   ]
+  },
+  {
+   "handle": "jonocatliff",
+   "url": "https://www.youtube.com/@jonocatliff",
+   "channel_id": "UCnzxPyNnn8jk4bHFk3JUBhA",
+   "name": "Jono Catliff",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "1nW0IaUfB5k",
+     "title": "AI profile picture: 3 ChatGPT steps so it looks like you",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "J0inPudhXJ0",
+     "title": "Find viral hooks and outliers on autopilot with Claude and Apify",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "CcT0rHSO-a4",
+     "title": "This free GitHub repo predicts if people will buy (90% accurate)",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "3hXwDftZuPU",
+     "title": "Reverse Any Video: rebuild any video in minutes for free",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "MTh6rdNYfjs",
+     "title": "Claude personal finance: 3 prompts that save you money",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "xq6J8xqvkwk",
+     "title": "5 free GitHub repos that replace Loom, Granola, DocuSign, Figma and Zapier",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "IxUKbs-VF2g",
+     "title": "Upwork Just Got 10x Easier Thanks To Claude Code (Free Agent)",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "PllmDK0Hb1E",
+     "title": "3 free GitHub repos that let Claude control your computer",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "puv8yQQFkpg",
+     "title": "Agent Reach: the free GitHub repo that scrapes X, LinkedIn and Reddit",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "Plfx6bp91IE",
+     "title": "Tesla's new AI view is GTA in real life",
+     "published": "2026-11-28"
+    },
+    {
+     "id": "A_OArNtlSKI",
+     "title": "Inkling 2 Mini: the free local AI model that runs on your laptop",
+     "published": "2026-11-28"
+    },
+    {
+     "id": "a2gQC1xBmW0",
+     "title": "HeyGen Avatar 6: can you tell which one is real?",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "XT4FfxCADKk",
+     "title": "Google Stitch Loop: web apps that fix themselves",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "Ln2539YtmT4",
+     "title": "This AI generated movie trailer has 35M views",
+     "published": "2026-11-25"
+    },
+    {
+     "id": "0J7AMVVirkU",
+     "title": "Nvidia: Jensen Huang Back as CEO After Losing $1 Trillion",
+     "published": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "handle": "ambitious1z",
+   "url": "https://www.youtube.com/@ambitious1z",
+   "channel_id": "UC8QiMa5FzPkE-vozDoqwZIg",
+   "name": "ambITious | AI",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "h6j0gx_APXw",
+     "title": "Claude Code Just Destroyed GHL: $497/Mth → $0/Mth (No Subscription)",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "PNY_g9oNQ8k",
+     "title": "Claude Code Just Replaced GoHighLevel: $497/Mth → $0/Mth (No Subscription)",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "MkdZdAXynNs",
+     "title": "Claude Code Built The Ultimate Sales Machine ($0/Mth - No Subscription)",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "_skC0gVTZak",
+     "title": "I Tested The NEW AI Video Model With Claude (Low Cost, High Quality)",
+     "published": "2026-11-28"
+    },
+    {
+     "id": "hrN7cNZNeVc",
+     "title": "Claude Builds Shorts With AI Fast. Here's the NEW process and the costs",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "oFQcmXWdLyE",
+     "title": "Claude Just Ended GHL’s 90d Delete Rule (Never Rent Again)",
+     "published": "2026-11-25"
+    },
+    {
+     "id": "YqeDKgaBHG8",
+     "title": "Claude Code Just Replaced GoHighLevel: $497/Mth → $0/Mth (No Subscription)",
+     "published": "2026-11-23"
+    },
+    {
+     "id": "6rSMuztqc1U",
+     "title": "The MCP That Turns Claude Fable 5.2 Into A Full Creative Agency",
+     "published": "2026-11-20"
+    },
+    {
+     "id": "XMeotdvjnxM",
+     "title": "Replaced Your Creative Team With Claude Fable 5.2 (Complete Product Videos Fast)",
+     "published": "2026-11-19"
+    },
+    {
+     "id": "N53h92boVsc",
+     "title": "New Claude Opus 5.5 CRM With Field Services - Built For Gen Z",
+     "published": "2026-11-19"
+    },
+    {
+     "id": "TeCpyMNYv7U",
+     "title": "The NEW Field Services App Was Built For Gen-Z (Powered By Claude $0/mth)",
+     "published": "2026-11-18"
+    },
+    {
+     "id": "6PuFSYCOK7w",
+     "title": "Find App Ideas People Will Actually Pay For (With Claude Opus 5.5)",
+     "published": "2026-11-15"
+    },
+    {
+     "id": "B1j0S2WKNgg",
+     "title": "The New Era of Application Dev Has Just Begun",
+     "published": "2026-11-09"
+    },
+    {
+     "id": "GtIHFZR58Zs",
+     "title": "Claude Opus Just Destroyed Go High Level $297/mth - $0/mth",
+     "published": "2026-11-05"
+    },
+    {
+     "id": "RDvztwlensY",
+     "title": "Claude Opus 5.5 Just Destroyed GHL $297/mth - $0/mth",
+     "published": "2026-11-02"
+    }
+   ]
+  },
+  {
+   "handle": "neilpatel",
+   "url": "https://www.youtube.com/@neilpatel",
+   "channel_id": "UCl-Zrl0QhF66lu1aGXaTbfw",
+   "name": "Neil Patel",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "pFI4z6xCB-w",
+     "title": "23 Numbers Every Owner Should Know",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "lYiGs_5VICk",
+     "title": "AI Ads Aren't One Thing. They're Three.",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "1xOqRmzGSYk",
+     "title": "SEO, Ads, Content or Email? Your Problem Decides",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "PiE_2OVm4jw",
+     "title": "Marketing to AI Agents: How to Get Muse, Dot & Grok Bot to Recommend Your Brand",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "25jss1KgnJA",
+     "title": "Google’s AI Is Changing How Customers Find You (Are You Ready?)",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "8XGusBbQg3k",
+     "title": "39 Things Killing Your Business",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "wPLsE737jiU",
+     "title": "My Agency's 4 Rules for Ad Budgets",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "yivwy9V7-Jw",
+     "title": "The Boring Routine Behind Steady Cash Flow",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "cNsvDm2a7CU",
+     "title": "Your Bids Aren't the Problem. Your Ads Are.",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "oFlEPZH7NWs",
+     "title": "You Can’t Control Your Brand Story Anymore",
+     "published": "2026-11-28"
+    },
+    {
+     "id": "6cK7yh1CpxM",
+     "title": "Stop Judging ChatGPT Ads by Clicks",
+     "published": "2026-11-28"
+    },
+    {
+     "id": "qRJLsaZ4Glw",
+     "title": "Businesses Afraid of AI Will Pay for It",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "Zv486gp_NHg",
+     "title": "Don't Turn On AI Max Until You Do This",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "zHQiDOScwI4",
+     "title": "Stop Paying for AI That Can’t Prove Itself",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "cpdUA2q5EZk",
+     "title": "Where Should Your Ad Budget Go in 2027?",
+     "published": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "handle": "nicksaraev",
+   "url": "https://www.youtube.com/@nicksaraev",
+   "channel_id": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
+   "name": "Nick Saraev",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "YGg5bBlA5bE",
+     "title": "17 Github Repos That Feel Illegal to Know in 2027",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "F7QcpCl0Lg4",
+     "title": "This NEW Claude Update Literally Changed Everything",
+     "published": "2026-11-25"
+    },
+    {
+     "id": "pdRDp3iULGk",
+     "title": "The CIA Hack Was a Test Run.. You're Next.",
+     "published": "2026-11-24"
+    },
+    {
+     "id": "4TnNitqm8uM",
+     "title": "Claude is eating the world",
+     "published": "2026-11-20"
+    },
+    {
+     "id": "JePtqPwfD6M",
+     "title": "GPT-6.2 Astra Just Dropped, And It's Not Great",
+     "published": "2026-11-17"
+    },
+    {
+     "id": "kM7lnhS_uE8",
+     "title": "Something strange is happening to the internet",
+     "published": "2026-11-16"
+    },
+    {
+     "id": "EMysvWtyK0o",
+     "title": "It's Happening. Robots Just Took Another Blue Collar Job",
+     "published": "2026-11-16"
+    },
+    {
+     "id": "Pyl5yyT7h-g",
+     "title": "The Highest-Paying Careers for The Next 2+ Years",
+     "published": "2026-11-14"
+    },
+    {
+     "id": "PvhjesKPASs",
+     "title": "Jensen Just Popped The AI Bubble",
+     "published": "2026-11-12"
+    },
+    {
+     "id": "wpFw66kKixU",
+     "title": "I Threw $1000 at Fable 5.2 to Build The Coolest Demos Possible",
+     "published": "2026-11-11"
+    },
+    {
+     "id": "5mA9Hab09Do",
+     "title": "13 INSANE Things You Can Build w/ Claude Fable 5.2",
+     "published": "2026-11-10"
+    },
+    {
+     "id": "foCBPrpbO68",
+     "title": "Anthropic has just DROPPED A NUKE! (Fable 5.2)",
+     "published": "2026-11-09"
+    },
+    {
+     "id": "yMKHtJpgZzc",
+     "title": "13 AI Hacks That Will Actually Improve Your Life",
+     "published": "2026-11-09"
+    },
+    {
+     "id": "bH9jjQL9DB0",
+     "title": "OpenAI Just Dropped Dots, Your Own AI Agent That Works for You 24/7",
+     "published": "2026-11-05"
+    },
+    {
+     "id": "3wCkFtIz88g",
+     "title": "How The #1 AI Engineer in The World Actually Uses AI",
+     "published": "2026-11-05"
+    }
+   ]
+  },
+  {
+   "handle": "NateBJones",
+   "url": "https://www.youtube.com/@NateBJones",
+   "channel_id": "UC0C-17n9iuUQPylguM1d-lQ",
+   "name": "AI News & Strategy Daily | Nate B Jones",
+   "x_candidates": [],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "R7urWnxO7vk",
+     "title": "Same job title, totally different expectations #ai #career #futureofwork",
+     "published": "2026-12-03"
+    },
+    {
+     "id": "hPLF5QdEwc4",
+     "title": "The App Era Is Ending. Even Salesforce Says You Might Never Need To Log In Again.",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "GHqxg1NWgZE",
+     "title": "How To Survive The Next Year Of AI At Work. 10 Changes I'm Seeing Inside Companies.",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "TtmlpKNMxcg",
+     "title": "The One Move AI Can't Teach You 🧠 #creativity #ai #shorts",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "3RthLAVII2E",
+     "title": "Stop Hitting Try Again on Weird AI Answers (Do This Instead)",
+     "published": "2026-11-29"
+    },
+    {
+     "id": "Nk2i76qggmc",
+     "title": "AI is making you faster at a job you never wanted #ai #careers #futureofwork",
+     "published": "2026-11-28"
+    },
+    {
+     "id": "sVz7k4rlXU8",
+     "title": "Everyone's Telling You To Be More Ambitious With AI. Ambitious About What?",
+     "published": "2026-11-27"
+    },
+    {
+     "id": "IbBWjp-kLis",
+     "title": "Why Gemini 4 feels better than ChatGPT 6.2 #gemini #openai",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "76PElJeMJkU",
+     "title": "Nvidia Took Jensen Back. Don't Expect Cheaper Laptops In 2027.",
+     "published": "2026-11-25"
+    },
+    {
+     "id": "S1COTnDviGc",
+     "title": "⚠️ Jensen is back! #investing #stocks #shorts",
+     "published": "2026-11-24"
+    },
+    {
+     "id": "y0WVOisJ6Js",
+     "title": "You're Judging the AI Race Wrong. OpenAI, Google and Anthropic aren't Building the Same AI Anymore.",
+     "published": "2026-11-23"
+    },
+    {
+     "id": "fFeyE4nINqs",
+     "title": "Microsoft, The FAA And Even The NSA Had Outages In One Week. What Is Happening?",
+     "published": "2026-11-22"
+    },
+    {
+     "id": "lcl9nu98AYI",
+     "title": "When the fix makes the outage worse #microsoft #outage #tech #ai",
+     "published": "2026-11-21"
+    },
+    {
+     "id": "v5I0nOoqAV4",
+     "title": "Anthropic Ran 1,000 AI Agents For 8 Days. Yours Still Needs The Same Thing Explained Again.",
+     "published": "2026-11-20"
+    },
+    {
+     "id": "VkvoUCgHP6Q",
+     "title": "Stanford Hooked A Coding Agent To A Robot. It Went 24 For 25 with No Extra Training.",
+     "published": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "handle": "RoboNuggets",
+   "url": "https://www.youtube.com/@RoboNuggets",
+   "channel_id": "UCgscS8mBsQZ5sFRkJIFWD7Q",
+   "name": "Jay E | RoboNuggets",
+   "x_candidates": [
+    "robonuggets",
+    "trq212"
+   ],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "a-OJvMuEqN8",
+     "title": "This free Claude Code add-on audits your website for you #shorts",
+     "published": "2026-12-03"
+    },
+    {
+     "id": "dVDVV5Em_kM",
+     "title": "How to delete what ChatGPT has saved about you #shorts",
+     "published": "2026-12-02"
+    },
+    {
+     "id": "vfZpSJAnhJY",
+     "title": "This free AI model runs offline on a normal laptop #shorts",
+     "published": "2026-12-01"
+    },
+    {
+     "id": "7cX9Jqgi7_I",
+     "title": "Build your FIRST AI Agent with Claude (in 5 mins)",
+     "published": "2026-11-26"
+    },
+    {
+     "id": "nT_oMAIZ3P4",
+     "title": "Anthropic Just Revealed the NEW Rules of Claude Code (Master it in 11mins)",
+     "published": "2026-11-24"
+    },
+    {
+     "id": "IMSYKloMFrE",
+     "title": "Anthropic's Engineers Stopped Building AI Agents (Here's What They Build Instead)",
+     "published": "2026-11-23"
+    },
+    {
+     "id": "OMfU5iq8Eik",
+     "title": "Anthropic Just Dropped 7 MASSIVE Claude Features (Master them in 15 mins)",
+     "published": "2026-11-22"
+    },
+    {
+     "id": "Qf0EzOEall8",
+     "title": "Anthropic Just Shipped Claude's BIGGEST Harness Change Yet (Code Mode)",
+     "published": "2026-11-20"
+    },
+    {
+     "id": "QCSavlDtZOE",
+     "title": "The NEW Claude Fable 5.2 - No Hype Tests and 7 Great Use Cases",
+     "published": "2026-11-12"
+    },
+    {
+     "id": "HPZILs6sqhY",
+     "title": "People are using Claude to strip the ads off their TVs #shorts",
+     "published": "2026-11-07"
+    },
+    {
+     "id": "pu244PSxE9Y",
+     "title": "Someone just gave Claude Code ears and 200+ free sound effects #shorts",
+     "published": "2026-11-07"
+    },
+    {
+     "id": "yM_UwE49ZCI",
+     "title": "3 Claude Design tricks that stop the AI slop look #shorts",
+     "published": "2026-11-06"
+    },
+    {
+     "id": "sbgk-LBSviI",
+     "title": "Run your Claude Code sessions from your phone #shorts",
+     "published": "2026-11-06"
+    },
+    {
+     "id": "Tw5d-6XS29Y",
+     "title": "This one question makes Claude work like a top expert #shorts",
+     "published": "2026-11-05"
+    },
+    {
+     "id": "9RPUZLJ4v7Q",
+     "title": "Anthropic Just Launched Claude DASHBOARDS (Master it in 14 mins)",
+     "published": "2026-11-05"
+    }
+   ]
+  },
+  {
+   "handle": "indydevdan",
+   "url": "https://www.youtube.com/@indydevdan",
+   "channel_id": "UC_x36zCEGilGpB1m-V4gmjg",
+   "name": "IndyDevDan",
+   "x_candidates": [
+    "karpathy"
+   ],
+   "subscribers_text": null,
+   "videos": [
+    {
+     "id": "qZ2tkItN5Us",
+     "title": "My 2027 PLAN to Become KING of AGENTIC Engineering",
+     "published": "2026-11-30"
+    },
+    {
+     "id": "PuHDu3Kn8sQ",
+     "title": "The Meta Software Factory: Advanced Agentic Engineering",
+     "published": "2026-11-23"
+    },
+    {
+     "id": "hYIymEMB9x4",
+     "title": "Fable 5.2 is CRACKED but THIS goes BEYOND THE MODEL",
+     "published": "2026-11-16"
+    },
+    {
+     "id": "GRlcm3wmOqs",
+     "title": "ZERO to RUNNING Software Factory In 16 Minutes (LIQUID Software)",
+     "published": "2026-11-09"
+    },
+    {
+     "id": "1v7ldJiyH-Y",
+     "title": "Tiny Software Factories: Agentic Engineering DONE WRONG",
+     "published": "2026-11-02"
+    },
+    {
+     "id": "52JX83rGPLc",
+     "title": "ELITE Agentic Engineers Are LEAVING THE LOOP... Here’s why",
+     "published": "2026-10-26"
+    },
+    {
+     "id": "OLqP8jxJ0Wc",
+     "title": "My Jev Pi Durable Agent CURATES News: HYPE, FACT, or SIGNAL",
+     "published": "2026-10-19"
+    },
+    {
+     "id": "DNDYYHsypZg",
+     "title": "Pi Durable PROACTIVE Agents: Jev Triggers My ON-CALL Pi Agent",
+     "published": "2026-10-12"
+    },
+    {
+     "id": "8BD6w5wELRo",
+     "title": "OpenRouter State Of Models: Jev, Open-Weights, and Tokenomics",
+     "published": "2026-10-05"
+    },
+    {
+     "id": "_U-O5lYhJ7Q",
+     "title": "10 Levels of Jev For Agentic Engineers",
+     "published": "2026-09-28"
+    },
+    {
+     "id": "3b0U4_02bAE",
+     "title": "Self-Compact Pi Agent: ZERO HYPE Agentic Coding Devlog",
+     "published": "2026-09-21"
+    },
+    {
+     "id": "9weiIHy9T_0",
+     "title": "Agentic Engineering Benchmarks: How I RANK Astra, Fable 5.1, and Open-Weights",
+     "published": "2026-09-14"
+    },
+    {
+     "id": "S2sjyokoxeE",
+     "title": "Are Agent Swarms USEFUL? OpenAI’s GPT-6 Astra SWARM Takeaways",
+     "published": "2026-09-07"
+    },
+    {
+     "id": "rPWCYB62wvI",
+     "title": "Agentic Engineering Operating Level: WHERE to FOCUS your AGENTS?",
+     "published": "2026-08-31"
+    },
+    {
+     "id": "rqZHR-hRllI",
+     "title": "Intelligence EXPLOSION: Harness Engineering with Pi Agent, Deepseek, and Gemini",
+     "published": "2026-08-24"
+    }
+   ]
+  }
+ ]
+}

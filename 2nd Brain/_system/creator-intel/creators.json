@@ -1,0 +1,857 @@
+{
+  "tracking_since": "2026-12-03",
+  "read": "2026-12-15",
+  "source": "YouTube channel page + public RSS feed (feeds/videos.xml)",
+  "creators": [
+    {
+      "handle": "rileybrownai",
+      "name": "Riley Brown",
+      "channel_id": "UCMcoud_ZW7cfxeIugBflSBw",
+      "youtube": "https://www.youtube.com/@rileybrownai",
+      "x_candidates": [
+        "rileybrown"
+      ],
+      "x_status": "UNVERIFIED (link found on channel page; may be a guest or sponsor link)",
+      "latest_video": "2026-12-12",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=bkPkPmwCaU0",
+        "https://www.youtube.com/watch?v=S7Ar2X7iVDE",
+        "https://www.youtube.com/watch?v=UzEKDRBFUOM"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "VwKJVavqmqA",
+        "-V4VI0UIfO0"
+      ]
+    },
+    {
+      "handle": "duncanrogoff",
+      "name": "Duncan Rogoff | Learn Claude Code",
+      "channel_id": "UC37JpWP5PxLSma2lh79HU9A",
+      "youtube": "https://www.youtube.com/@duncanrogoff",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-14",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=EvE-V_hPsa8",
+        "https://www.youtube.com/watch?v=sN8vHTaUYos",
+        "https://www.youtube.com/watch?v=7fQU-3e7zh0"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "Gzwe5lgFwMw",
+        "qdVZLppBw9w"
+      ]
+    },
+    {
+      "handle": "Chase-H-AI",
+      "name": "Chase AI",
+      "channel_id": "UCoy6cTJ7Tg0dqS-DI-_REsA",
+      "youtube": "https://www.youtube.com/@Chase-H-AI",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-14",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=-g_mz75HR7o",
+        "https://www.youtube.com/watch?v=kNdxa1iu-pM",
+        "https://www.youtube.com/watch?v=PtCDQusJCyc"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "EYzW3slyG24",
+        "ezoixH2YtUQ",
+        "YqFgQoJkxuE"
+      ]
+    },
+    {
+      "handle": "brevinandkd",
+      "name": "Brevin & KD ",
+      "channel_id": "UC1ZkKln3FVBE_Ikedrdo9iA",
+      "youtube": "https://www.youtube.com/@brevinandkd",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-14",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=wRakIYayL2k",
+        "https://www.youtube.com/watch?v=caxaowCJgHM",
+        "https://www.youtube.com/watch?v=NKVLfpPjfCA"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "-80SJ7EfOEE",
+        "0ycLFQbqCZI"
+      ]
+    },
+    {
+      "handle": "aiDotEngineer",
+      "name": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "youtube": "https://www.youtube.com/@aiDotEngineer",
+      "x_candidates": [
+        "poteto"
+      ],
+      "x_status": "UNVERIFIED (link found on channel page; may be a guest or sponsor link)",
+      "latest_video": "2026-12-14",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=EQHbmhPT4oY",
+        "https://www.youtube.com/watch?v=Zo4hSRXD1Ww",
+        "https://www.youtube.com/watch?v=L7hEflQAQeg"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "GURwzKssTnk",
+        "jff02Et8VvA"
+      ]
+    },
+    {
+      "handle": "BenAI92",
+      "name": "Ben AI",
+      "channel_id": "UC3KK7ENB_ierAXvrxVNnbZQ",
+      "youtube": "https://www.youtube.com/@BenAI92",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-11",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=tHhlKXpJEHE",
+        "https://www.youtube.com/watch?v=6JkQlMufzGE",
+        "https://www.youtube.com/watch?v=pULHlDNvmd4"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "s5QNBNHzFEw",
+        "7xobCdCPdlU"
+      ]
+    },
+    {
+      "handle": "AILABS-393",
+      "name": "AI LABS",
+      "channel_id": "UCelfWQr9sXVMTvBzviPGlFw",
+      "youtube": "https://www.youtube.com/@AILABS-393",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-13",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=lF2SJeaDHFI",
+        "https://www.youtube.com/watch?v=c23zV72oegc",
+        "https://www.youtube.com/watch?v=GWbUQIov-dU"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "X1M1ceOcGjs",
+        "qFO7XklwjQ4"
+      ]
+    },
+    {
+      "handle": "TheNextNewThingAI",
+      "name": "The Next New Thing",
+      "channel_id": "UCNZEktrsM5oJZ-MK4jKPMOQ",
+      "youtube": "https://www.youtube.com/@TheNextNewThingAI",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-14",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=Va7quaLm9PI",
+        "https://www.youtube.com/watch?v=Ja0FNDuiv_Y",
+        "https://www.youtube.com/watch?v=6-5ps7sh9wc"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "NPpauGVSdVg",
+        "EoM5UX9KQ_c"
+      ]
+    },
+    {
+      "handle": "DavidOndrej",
+      "name": "David Ondrej",
+      "channel_id": "UCPGrgwfbkjTIgPoOh2q1BAg",
+      "youtube": "https://www.youtube.com/@DavidOndrej",
+      "x_candidates": [
+        "DavidOndrej1"
+      ],
+      "x_status": "UNVERIFIED (link found on channel page; may be a guest or sponsor link)",
+      "latest_video": "2026-12-08",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=JlF6prIdOXU",
+        "https://www.youtube.com/watch?v=6kadyV1GkcE",
+        "https://www.youtube.com/watch?v=n-LwSQq3xYE"
+      ],
+      "read": "2026-12-10",
+      "status": "resolved",
+      "seen_ids": [
+        "xvBzC-o7LcA"
+      ]
+    },
+    {
+      "handle": "intheworldofai",
+      "name": "WorldofAI",
+      "channel_id": "UC2WmuBuFq6gL08QYG-JjXKw",
+      "youtube": "https://www.youtube.com/@intheworldofai",
+      "x_candidates": [
+        "Woaibench",
+        "atomic_chat_hq",
+        "gmi_cloud",
+        "intheworldofai"
+      ],
+      "x_status": "UNVERIFIED (link found on channel page; may be a guest or sponsor link)",
+      "latest_video": "2026-12-14",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=LZspKhOyqCM",
+        "https://www.youtube.com/watch?v=qDBTP5VFO9o",
+        "https://www.youtube.com/watch?v=ZlJ_oq47eXg"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "Ha6MDD5Bl10",
+        "fpUuCtIBUW0"
+      ]
+    },
+    {
+      "handle": "leonvanzyl",
+      "name": "Leon van Zyl",
+      "channel_id": "UCtevzRsHEKhs-RK8pAqwSyQ",
+      "youtube": "https://www.youtube.com/@leonvanzyl",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-11",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=S2eIsoLJcRY",
+        "https://www.youtube.com/watch?v=Tthmq26ndVU",
+        "https://www.youtube.com/watch?v=SkMIF2PeIGI"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "9-aJLUIfKdc",
+        "WkbLwKPKqV0"
+      ]
+    },
+    {
+      "handle": "nateherk",
+      "name": "Nate Herk | AI Automation",
+      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
+      "youtube": "https://www.youtube.com/@nateherk",
+      "x_candidates": [
+        "nateherk"
+      ],
+      "x_status": "UNVERIFIED (link found on channel page; may be a guest or sponsor link)",
+      "latest_video": "2026-12-14",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=_gnKuGCk850",
+        "https://www.youtube.com/watch?v=H2nWsau3ItE",
+        "https://www.youtube.com/watch?v=A_bVS6B_Ll8"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "epWzsTTrEBQ",
+        "jkyNtE7BXlc"
+      ]
+    },
+    {
+      "handle": "mattpocockuk",
+      "name": "Matt Pocock",
+      "channel_id": "UCswG6FSbgZjbWtdf_hMLaow",
+      "youtube": "https://www.youtube.com/@mattpocockuk",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-11-18",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=jVBlkOF8sHk",
+        "https://www.youtube.com/watch?v=JoqqJkYt--E",
+        "https://www.youtube.com/watch?v=ZBTegd8DUZM"
+      ],
+      "read": "2026-12-03",
+      "status": "resolved"
+    },
+    {
+      "handle": "theo",
+      "name": "Theo - t3․gg",
+      "channel_id": "UCbRP3c757lWg9M-U7TyEkXA",
+      "youtube": "https://www.youtube.com/@theo",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-11",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=jI25v3pp5aY",
+        "https://www.youtube.com/watch?v=7XC1A1TXMok",
+        "https://www.youtube.com/watch?v=l1PlTcVGqok"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "fpjDwg-1ATA",
+        "yvVo3eq0UKE"
+      ]
+    },
+    {
+      "handle": "RobShocks",
+      "name": "Rob Shocks - Switch Dimension",
+      "channel_id": "UCsVgseBnKuyIGaH54XVoK3Q",
+      "youtube": "https://www.youtube.com/@RobShocks",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-11",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=eQparZNB1g4",
+        "https://www.youtube.com/watch?v=i4B0969zYDs",
+        "https://www.youtube.com/watch?v=73DrNNvEKH0"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "TpQQXLCioDg",
+        "EFBh2WjlsSI"
+      ]
+    },
+    {
+      "handle": "julia-rosenberg",
+      "name": "Julia Rosenberg",
+      "channel_id": "UCiD7UzyF74XvSaAEc7IQEUg",
+      "youtube": "https://www.youtube.com/@julia-rosenberg",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-14",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=rF50NzSIpik",
+        "https://www.youtube.com/watch?v=Wg96UY3mb7w",
+        "https://www.youtube.com/watch?v=OFMlvoTFL48"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "IGJN6GTt1WQ",
+        "r6d-Vw8uI8c"
+      ]
+    },
+    {
+      "handle": "betterstack",
+      "name": "Better Stack",
+      "channel_id": "UCkVfrGwV-iG9bSsgCbrNPxQ",
+      "youtube": "https://www.youtube.com/@betterstack",
+      "x_candidates": [
+        "betterstackhq",
+        "cpenned",
+        "jurajmasar"
+      ],
+      "x_status": "UNVERIFIED (link found on channel page; may be a guest or sponsor link)",
+      "latest_video": "2026-12-14",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=oOzD3WfuN4Y",
+        "https://www.youtube.com/watch?v=NQyLDQye604",
+        "https://www.youtube.com/watch?v=2diXv7-6Lx4"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "i5yQQQp8x9Q",
+        "YGVMw3P0qUo",
+        "YafF4wKPeJ0"
+      ]
+    },
+    {
+      "handle": "ZacharyLLM",
+      "name": "Zachary Huang",
+      "channel_id": "UCfFEE8vgtFJITrQuLQFgucA",
+      "youtube": "https://www.youtube.com/@ZacharyLLM",
+      "x_candidates": [
+        "ZacharyHuang12"
+      ],
+      "x_status": "UNVERIFIED (link found on channel page; may be a guest or sponsor link)",
+      "latest_video": "2026-12-14",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=ELhK4LxsOE4",
+        "https://www.youtube.com/watch?v=CRHeytFA65g",
+        "https://www.youtube.com/watch?v=AhPWujejHCs"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "ySw7u7Zn_P4",
+        "wWN7qePyL5k"
+      ]
+    },
+    {
+      "handle": "ColeMedin",
+      "name": "Cole Medin",
+      "channel_id": "UCMwVTLZIRRUyyVrkjDpn4pA",
+      "youtube": "https://www.youtube.com/@ColeMedin",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-14",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=KNaiEGPfzhc",
+        "https://www.youtube.com/watch?v=I2uKGtp57r8",
+        "https://www.youtube.com/watch?v=IsWEWB-Ownk"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "-K91f75tYjU",
+        "X0dchaShHMQ"
+      ]
+    },
+    {
+      "handle": "wearenocode",
+      "name": "Christian Peverelli",
+      "channel_id": "UCrJrY9gMcbRL2APnFCXiuBQ",
+      "youtube": "https://www.youtube.com/@wearenocode",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-14",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=lEAE91WsXZg",
+        "https://www.youtube.com/watch?v=fBSI3HLoxWc",
+        "https://www.youtube.com/watch?v=gwDGb9z_nHA"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "m12Nmojkd5g",
+        "-tu8LOhwJQI"
+      ]
+    },
+    {
+      "handle": "JulianGoldieSEO",
+      "name": "Julian Goldie SEO",
+      "channel_id": "UCGpsgNbzdF7BECCVbB1COHw",
+      "youtube": "https://www.youtube.com/@JulianGoldieSEO",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-14",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=9TybRxt7Eic",
+        "https://www.youtube.com/watch?v=E8jD9uUYfm0",
+        "https://www.youtube.com/watch?v=sIpRW9W0p7o"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "Jk3IbcAzTpc",
+        "uhiGr_8v6F4"
+      ]
+    },
+    {
+      "handle": "NetworkChuck",
+      "name": "NetworkChuck",
+      "channel_id": "UC9x0AN7BWHpCDHSm9NiJFJQ",
+      "youtube": "https://www.youtube.com/@NetworkChuck",
+      "x_candidates": [
+        "networkchuck"
+      ],
+      "x_status": "UNVERIFIED (link found on channel page; may be a guest or sponsor link)",
+      "latest_video": "2026-12-12",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=s4Fh_ETx6wE",
+        "https://www.youtube.com/watch?v=t_d8upMZmWE",
+        "https://www.youtube.com/watch?v=QabsECDD8ZM"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "lOqIh3iZy6U",
+        "c0Q4TW7bVcY"
+      ]
+    },
+    {
+      "handle": "nickvasiles",
+      "name": "Nick Vasilescu",
+      "channel_id": "UC5tjZ-hUXI4jz5btDsqx04Q",
+      "youtube": "https://www.youtube.com/@nickvasiles",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-14",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=1p4VB9uC2_w",
+        "https://www.youtube.com/watch?v=HR0N2iWKpSM",
+        "https://www.youtube.com/watch?v=OEqm3w_7ACg"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "ark4AaZNQ5k",
+        "0F-RwB1l4pA"
+      ]
+    },
+    {
+      "handle": "austin.marchese",
+      "name": "Austin Marchese",
+      "channel_id": "UCFeFVytEkT8kaqPCJZGFswg",
+      "youtube": "https://www.youtube.com/@austin.marchese",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-11",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=KPaI1IpyZOk",
+        "https://www.youtube.com/watch?v=qUApfGl0Xgk",
+        "https://www.youtube.com/watch?v=7697mRwbgk0"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "ErWXbg3ac-Q",
+        "OopVmTQMh_s"
+      ]
+    },
+    {
+      "handle": "airevolutionx",
+      "name": "AI Revolution",
+      "channel_id": "UC5l7RouTQ60oUjLjt1Nh-UQ",
+      "youtube": "https://www.youtube.com/@airevolutionx",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-13",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=P2bQKM_7Fe8",
+        "https://www.youtube.com/watch?v=z-k9podwimg",
+        "https://www.youtube.com/watch?v=XzeaDyRy7Bc"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "KgjbjRDxGGI",
+        "lHpkLmgezHo"
+      ]
+    },
+    {
+      "handle": "Convology",
+      "name": "Convology",
+      "channel_id": "UCVrbG75SpMfvIo0P0wkk8jw",
+      "youtube": "https://www.youtube.com/@Convology",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-14",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=D-ONnMlmWNI",
+        "https://www.youtube.com/watch?v=CL2mxJ3_SSw",
+        "https://www.youtube.com/watch?v=oRHroxGM5hc"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "8C3bggde2xY",
+        "c9vxmsXuhNI"
+      ]
+    },
+    {
+      "handle": "Corbin_Brown",
+      "name": "corbin",
+      "channel_id": "UCJFMlSxcvlZg5yZUYJT0Pug",
+      "youtube": "https://www.youtube.com/@Corbin_Brown",
+      "x_candidates": [
+        "corbin_braun"
+      ],
+      "x_status": "UNVERIFIED (link found on channel page; may be a guest or sponsor link)",
+      "latest_video": "2026-12-13",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=0IkPdwGrpCc",
+        "https://www.youtube.com/watch?v=zqHRfKKyzjI",
+        "https://www.youtube.com/watch?v=3JimjWftRy4"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "ED3Rg-0XGYQ",
+        "LY5Aow3YnAs"
+      ]
+    },
+    {
+      "handle": "EricWTech",
+      "name": "Eric Tech",
+      "channel_id": "UCOXRjenlq9PmlTqd_JhAbMQ",
+      "youtube": "https://www.youtube.com/@EricWTech",
+      "x_candidates": [
+        "erictech"
+      ],
+      "x_status": "UNVERIFIED (link found on channel page; may be a guest or sponsor link)",
+      "latest_video": "2026-12-12",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=-fO4nnOyIpM",
+        "https://www.youtube.com/watch?v=Ezu3RpfDXrI",
+        "https://www.youtube.com/watch?v=1WPump3Eob8"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "IQwSgelScFc",
+        "JoAWHd70Cps"
+      ]
+    },
+    {
+      "handle": "channel:UCfJT_eYDTmDE-ovKaxVE1ig",
+      "name": "Kevin Stratvert",
+      "channel_id": "UCfJT_eYDTmDE-ovKaxVE1ig",
+      "youtube": "https://www.youtube.com/channel/UCfJT_eYDTmDE-ovKaxVE1ig",
+      "x_candidates": [
+        "kevstrat"
+      ],
+      "x_status": "UNVERIFIED (link found on channel page; may be a guest or sponsor link)",
+      "latest_video": "2026-12-10",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=nEt2GuinJjA",
+        "https://www.youtube.com/watch?v=hvjWxwj---E",
+        "https://www.youtube.com/watch?v=yP1itqkFJEY"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "aeCZebyhprs",
+        "orWqp7D_asg"
+      ]
+    },
+    {
+      "handle": "AlexFinnOfficial",
+      "name": "Alex Finn",
+      "channel_id": "UCfQNB91qRP_5ILeu_S_bSkg",
+      "youtube": "https://www.youtube.com/@AlexFinnOfficial",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-14",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=JxjTNU_nNI8",
+        "https://www.youtube.com/watch?v=g54RLwDZhJs",
+        "https://www.youtube.com/watch?v=KwJ4LEbfRgg"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "2iyEefpRsUc",
+        "SL9NDZG7K84"
+      ]
+    },
+    {
+      "handle": "aiadvantage",
+      "name": "The AI Advantage",
+      "channel_id": "UCHhYXsLBEVVnbvsq57n1MTQ",
+      "youtube": "https://www.youtube.com/@aiadvantage",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-11",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=VBMeRozqpMo",
+        "https://www.youtube.com/watch?v=yUb_hCD8J08",
+        "https://www.youtube.com/watch?v=af33UmACpBU"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "j_enzdnZFmw",
+        "QRmXjzWfMAo"
+      ]
+    },
+    {
+      "handle": "affiliatemarketingdude",
+      "name": "affiliatemarketingmc",
+      "channel_id": "UCZ6mdzBWXAzSGYhLyM_fZ9w",
+      "youtube": "https://www.youtube.com/@affiliatemarketingdude",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-11",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=HWP5woayTq4",
+        "https://www.youtube.com/watch?v=TAH9UkZMqp4",
+        "https://www.youtube.com/watch?v=tiANP0mHE74"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "rUMXHDRKlKQ",
+        "hol6pJQZ1C8"
+      ]
+    },
+    {
+      "handle": "buildinpublic",
+      "name": "Edward Sturm",
+      "channel_id": "UCDxhBSgPvrFvyXLdpmygDhg",
+      "youtube": "https://www.youtube.com/@buildinpublic",
+      "x_candidates": [
+        "DavidGQuaid"
+      ],
+      "x_status": "UNVERIFIED (link found on channel page; may be a guest or sponsor link)",
+      "latest_video": "2026-12-13",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=HbPyb1hQZbU",
+        "https://www.youtube.com/watch?v=Ku45e5pazC0",
+        "https://www.youtube.com/watch?v=651-n4atB2w"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "X8jAk9QC2cw",
+        "M0W4VIUCCg8"
+      ]
+    },
+    {
+      "handle": "AhrefsCom",
+      "name": "Ahrefs",
+      "channel_id": "UCWquNQV8Y0_defMKnGKrFOQ",
+      "youtube": "https://www.youtube.com/@AhrefsCom",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-08",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=8HpWj0E2d_0",
+        "https://www.youtube.com/watch?v=zW8ZndIH0IU",
+        "https://www.youtube.com/watch?v=W28rNVnHPtU"
+      ],
+      "read": "2026-12-10",
+      "status": "resolved",
+      "seen_ids": [
+        "jdcEg6i_Wlw"
+      ]
+    },
+    {
+      "handle": "jonocatliff",
+      "name": "Jono Catliff",
+      "channel_id": "UCnzxPyNnn8jk4bHFk3JUBhA",
+      "youtube": "https://www.youtube.com/@jonocatliff",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-13",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=1nW0IaUfB5k",
+        "https://www.youtube.com/watch?v=J0inPudhXJ0",
+        "https://www.youtube.com/watch?v=CcT0rHSO-a4"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "VNZTvV2rfG4",
+        "flj2-nNsN4w"
+      ]
+    },
+    {
+      "handle": "ambitious1z",
+      "name": "ambITious | AI",
+      "channel_id": "UC8QiMa5FzPkE-vozDoqwZIg",
+      "youtube": "https://www.youtube.com/@ambitious1z",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-13",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=h6j0gx_APXw",
+        "https://www.youtube.com/watch?v=PNY_g9oNQ8k",
+        "https://www.youtube.com/watch?v=MkdZdAXynNs"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "gn-A0beC2Es",
+        "ST1sNxudBU4"
+      ]
+    },
+    {
+      "handle": "neilpatel",
+      "name": "Neil Patel",
+      "channel_id": "UCl-Zrl0QhF66lu1aGXaTbfw",
+      "youtube": "https://www.youtube.com/@neilpatel",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-14",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=pFI4z6xCB-w",
+        "https://www.youtube.com/watch?v=lYiGs_5VICk",
+        "https://www.youtube.com/watch?v=1xOqRmzGSYk"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "bVddl9oTfYU",
+        "9U2-gV7y9yA"
+      ]
+    },
+    {
+      "handle": "nicksaraev",
+      "name": "Nick Saraev",
+      "channel_id": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
+      "youtube": "https://www.youtube.com/@nicksaraev",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-11",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=YGg5bBlA5bE",
+        "https://www.youtube.com/watch?v=F7QcpCl0Lg4",
+        "https://www.youtube.com/watch?v=pdRDp3iULGk"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "-CpzxgwgSQg",
+        "DmQOx8Hm9FA"
+      ]
+    },
+    {
+      "handle": "NateBJones",
+      "name": "AI News & Strategy Daily | Nate B Jones",
+      "channel_id": "UC0C-17n9iuUQPylguM1d-lQ",
+      "youtube": "https://www.youtube.com/@NateBJones",
+      "x_candidates": [],
+      "x_status": "not found on channel page",
+      "latest_video": "2026-12-13",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=R7urWnxO7vk",
+        "https://www.youtube.com/watch?v=hPLF5QdEwc4",
+        "https://www.youtube.com/watch?v=GHqxg1NWgZE"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "CbH_hTv5xfc",
+        "AXOGHQcxBY0"
+      ]
+    },
+    {
+      "handle": "RoboNuggets",
+      "name": "Jay E | RoboNuggets",
+      "channel_id": "UCgscS8mBsQZ5sFRkJIFWD7Q",
+      "youtube": "https://www.youtube.com/@RoboNuggets",
+      "x_candidates": [
+        "robonuggets",
+        "trq212"
+      ],
+      "x_status": "UNVERIFIED (link found on channel page; may be a guest or sponsor link)",
+      "latest_video": "2026-12-09",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=7cX9Jqgi7_I",
+        "https://www.youtube.com/watch?v=nT_oMAIZ3P4",
+        "https://www.youtube.com/watch?v=IMSYKloMFrE"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "XGyc4Q7wAVE",
+        "W3vSpFSgNcA"
+      ]
+    },
+    {
+      "handle": "indydevdan",
+      "name": "IndyDevDan",
+      "channel_id": "UC_x36zCEGilGpB1m-V4gmjg",
+      "youtube": "https://www.youtube.com/@indydevdan",
+      "x_candidates": [
+        "karpathy"
+      ],
+      "x_status": "UNVERIFIED (link found on channel page; may be a guest or sponsor link)",
+      "latest_video": "2026-12-14",
+      "capture_targets": [
+        "https://www.youtube.com/watch?v=qZ2tkItN5Us",
+        "https://www.youtube.com/watch?v=PuHDu3Kn8sQ",
+        "https://www.youtube.com/watch?v=hYIymEMB9x4"
+      ],
+      "read": "2026-12-15",
+      "status": "resolved",
+      "seen_ids": [
+        "NiFJ-ooQJIo",
+        "rOdwPZjrRAQ"
+      ]
+    }
+  ]
+}
