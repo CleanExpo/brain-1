@@ -1,4 +1,6 @@
+# brain-1 agent rules
 
+Read `CLAUDE.md` in this folder first and follow it. It holds the guardrails, the repo facts and where to look.
 
 <!-- TRD-INTEGRATION-START -->
 ## Mandatory Truth, Research & Deliver gate
