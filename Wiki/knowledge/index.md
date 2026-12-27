@@ -322,6 +322,7 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 - [[knowledge/ai-llm/anthropic-claude-5-5-family-launch]] — Claude 5.5 Family Launch: Opus 5.5, Sonnet 5.5 & Haiku 5.5 — Cheaper Tiers, Thinking Can No Longer Be Disabled · Anthropic (A2)
 - [[knowledge/ai-llm/anthropic-claude-fable-5-1-mythos-5-1-launch]] — Claude Fable 5.1 & Mythos 5.1: Quartered Cache-Read Pricing, Mid-Conversation Effort & Thinking Controls · Anthropic (A2)
 - [[knowledge/ai-llm/anthropic-claude-fable-5-2-mythos-5-2-launch]] — Claude Fable 5.2 & Mythos 5.2 Launch: Stricter Prefix Checks, Narrowed Advisor Pool, Fast Mode at $16/$80 · Anthropic (A2)
+- [[knowledge/ai-llm/anthropic-claude-opus-5-6-sonnet-5-6-launch]] — Claude Opus 5.6 & Sonnet 5.6 Launch: Same Pricing as 5.5, Structured Outputs No Longer Guaranteed, Thinking Always-On on Sonnet · Anthropic (A2)
 - [[knowledge/ai-llm/anthropic-claude-opus-5-launch]] — Claude Opus 5 Launch: 1M-Context Default, Thinking-On-By-Default, Effort Ladder to `max` · Anthropic (A2)
 - [[knowledge/ai-llm/anthropic-claude-platform-aug-2026-watermarking-pricing]] — Anthropic Aug 2026: Claude Text Watermarking (SynthID-Text), Sonnet 5 Pricing Made Permanent, Workspace-ID Header · Anthropic (A2)
 - [[knowledge/ai-llm/anthropic-claude-tool-use-documentation]] — Tool Use with Claude (Function Calling / Structured Tool Use) · Anthropic (B2)
@@ -473,6 +474,7 @@ Evidence grade = Admiralty/NATO (A1 = fully reliable source + confirmed info …
 - [[knowledge/agent-engineering/google-genai-sdk-dec-2026-cache-control-service-tier-live-interactions]] — Google python-genai SDK v3.8.0–v3.12.0 (Dec 8–18 2026): cache_control on GenerateContentConfig, service_tier on Usage Metadata, Live Interactions Audio/Transcript Surface Public, Video Processing AUTO Mode · Google DeepMind (A2)
 - [[knowledge/agent-engineering/openai-agents-api-dec-2026-session-controls-video-caching-live-speech]] — OpenAI Agents/Responses SDK, Dec 14–18 2026: Agent Session Budget Warnings & Fleet Filtering, Prompt-Cache Breakpoints for Video, Live Speech/WebRTC Video, GPT-6.3 Astra Law Model ID, Org Webhook Endpoints · OpenAI (A2)
 - [[knowledge/agent-engineering/anthropic-platform-dec-2026-rust-sdk-plugins-ga-mcp-images-tls]] — Anthropic Platform & Claude Code, Dec 14–18 2026: Rust SDK Public Beta, Plugins API GA, MCP Connector Images, TLS P-384 Requirement, Terraform Breaking Changes, Auto-Compact Cut to 500K on Sonnet 5.5/Haiku 5.5, Opus 4.1 Retirement Dates · Anthropic (A2)
+- [[knowledge/agent-engineering/anthropic-platform-dec-2026-claude-tag-resumable-messages-2-1-354]] — Anthropic Platform & Claude Code, Dec 18–24 2026: Resumable Messages Beta, Claude Tag API Credentials, Usage/Cost Reports Can Return null, Claude Code 2.1.354 Ships sandbox.filesystem.ask & Connector File Transfer · Anthropic (A2)
 
 ## Restoration World library (wave 1, 2026-10-22)
 Each note also carries apprentice_year, jurisdiction and game facets (see README).
